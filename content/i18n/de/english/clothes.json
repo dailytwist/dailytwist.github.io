@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-23",
+  "slug": "clothes",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "👕",
+  "title": "Was trägst du?",
+  "summary": "Lerne, wie du über Alltagskleidung sprichst. Du erfährst außerdem, wie man das Verb wear verwendet.",
+  "sections": [
+    {
+      "h": "Grundlegende Kleidung",
+      "p": "Wir tragen jeden Tag verschiedene Kleidung. Wenn es heiß ist, tragen wir ein T-Shirt und Shorts. Wenn es kalt ist, tragen wir eine Jacke und eine Hose. Schau dir jetzt deine Kleidung an. Was hast du an? Wenn du diese Wörter lernst, kannst du dich ganz einfach mit Freunden über dein tägliches Outfit unterhalten.",
+      "ex": [
+        {
+          "en": "I wear a blue shirt to work.",
+          "mean": "Zu meiner Arbeitskleidung gehört ein blaues Hemd."
+        },
+        {
+          "en": "She wears a red dress today.",
+          "mean": "Ihr Outfit im Moment ist ein rotes Kleid."
+        },
+        {
+          "en": "He wears black shoes.",
+          "mean": "Seine Schuhe sind schwarz."
+        }
+      ]
+    },
+    {
+      "h": "Farben und Kleidung",
+      "p": "Wir verwenden oft Farben, um Kleidung zu beschreiben. Wir stellen das Farbwort vor das Kleidungsstück. Zum Beispiel sagen wir blaue Jeans oder ein weißer Hut. Das macht dein Englisch interessanter und hilft anderen genau zu verstehen, was du trägst.",
+      "ex": [
+        {
+          "en": "I have a yellow jacket.",
+          "mean": "Meine Jacke ist gelb."
+        },
+        {
+          "en": "He wears green trousers.",
+          "mean": "Seine Hose ist grün."
+        },
+        {
+          "en": "She likes her pink hat.",
+          "mean": "Der Hut ist pink und sie mag ihn."
+        }
+      ]
+    },
+    {
+      "h": "Über heute sprechen",
+      "p": "Um darüber zu sprechen, was du gerade an hast, verwende das Verb wear. I wear, you wear, he wears, she wears. Denk daran, bei he und she ein „s“ anzuhängen! Das ist sehr praktisch, wenn du einkaufen gehst oder über das Wetter sprichst.",
+      "ex": [
+        {
+          "en": "What do you wear in summer?",
+          "mean": "Welche Kleidung ziehst du an, wenn das Wetter heiß ist?"
+        },
+        {
+          "en": "Today I wear a warm sweater.",
+          "mean": "Im Moment ist mein Outfit ein warmer Pullover."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "shirt",
+      "mean": "Oberteil mit Knöpfen"
+    },
+    {
+      "en": "t-shirt",
+      "mean": "lässiges Kurzarm-Oberteil"
+    },
+    {
+      "en": "trousers",
+      "mean": "Kleidungsstück für die Beine"
+    },
+    {
+      "en": "jeans",
+      "mean": "blaue Jeanshose"
+    },
+    {
+      "en": "shoes",
+      "mean": "Fußbekleidung"
+    },
+    {
+      "en": "jacket",
+      "mean": "warmer Mantel für den Oberkörper"
+    },
+    {
+      "en": "dress",
+      "mean": "einteiliges Outfit für Frauen"
+    },
+    {
+      "en": "wear",
+      "mean": "Kleidung am Körper tragen"
+    }
+  ],
+  "tip": "Wirf jeden Morgen einen Blick in deinen Kleiderschrank und sprich die englischen Namen deiner Klamotten laut aus!",
+  "quiz": [
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "I put on my ___ on my feet.",
+      "choices": [
+        "shoes",
+        "shirts",
+        "jackets"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle das richtige Verb",
+      "en": "She ___ a nice red dress today.",
+      "choices": [
+        "wear",
+        "wears",
+        "wearing"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das passende Kleidungsstück",
+      "en": "When it is very cold outside, I wear a warm ___.",
+      "choices": [
+        "t-shirt",
+        "shorts",
+        "jacket"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "My blue ___ are comfortable for walking.",
+      "choices": [
+        "dress",
+        "jeans",
+        "hat"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle die richtige Frage",
+      "en": "___ do you wear in the summer?",
+      "choices": [
+        "What",
+        "Who",
+        "Where"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "He wears a white ___ with buttons to work.",
+      "choices": [
+        "shorts",
+        "shoes",
+        "shirt"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-29",
+  "title": "Test de Cultura General Diario: 29 de noviembre de 2026",
+  "questions": [
+    {
+      "category": "geography",
+      "question": "¿Cuál es el único país africano que tiene el español como idioma oficial?",
+      "options": [
+        "Guinea Ecuatorial",
+        "Mozambique",
+        "Angola",
+        "Cabo Verde"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Guinea Ecuatorial se independizó de España en 1968 y sigue siendo la única nación soberana de habla hispana en África."
+    },
+    {
+      "category": "science",
+      "question": "¿Cuál es la sustancia natural más dura conocida en la Tierra, medida en la escala de Mohs?",
+      "options": [
+        "Diamante",
+        "Topacio",
+        "Corindón",
+        "Cuarzo"
+      ],
+      "answer_index": 0,
+      "fun_fact": "El diamante alcanza un máximo de 10 en la escala de dureza mineral de Mohs debido a sus enlaces covalentes de carbono-carbono excepcionalmente fuertes."
+    },
+    {
+      "category": "history",
+      "question": "¿Durante qué campaña militar se descubrió la famosa piedra de Rosetta, que resultó clave para descifrar los jeroglíficos egipcios?",
+      "options": [
+        "Las Cruzadas",
+        "La conquista de Persia por Alejandro Magno",
+        "La invasión de Napoleón a Egipto",
+        "La anexión romana de Egipto"
+      ],
+      "answer_index": 2,
+      "fun_fact": "La piedra de Rosetta fue desenterrada por soldados franceses en 1799 cerca de la localidad de Rashid (Rosetta) durante la expedición de Napoleón Bonaparte."
+    },
+    {
+      "category": "movies & pop culture",
+      "question": "¿Qué película de ciencia ficción de 1982 dirigida por Ridley Scott está basada libremente en la novela de Philip K. Dick '¿Sueñan los androides con ovejas eléctricas?'?",
+      "options": [
+        "Minority Report",
+        "The Running Man",
+        "Blade Runner",
+        "Total Recall"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Blade Runner se ha convertido en una obra maestra fundamental del subgénero ciberpunk, famosa por su estética distópica de cine negro."
+    },
+    {
+      "category": "food",
+      "question": "¿Qué ingrediente principal le da al guacamole tradicional su característico fondo verde?",
+      "options": [
+        "Aguacate",
+        "Tomatillo",
+        "Cilantro",
+        "Jalapeño"
+      ],
+      "answer_index": 0,
+      "fun_fact": "El guacamole se remonta al Imperio azteca en Mesoamérica, donde originalmente se elaboraba con aguacates nativos machacados."
+    },
+    {
+      "category": "animals",
+      "question": "¿Cuál es la dieta principal de un panda gigante?",
+      "options": [
+        "Insectos",
+        "Pequeños roedores",
+        "Bambú",
+        "Pescado"
+      ],
+      "answer_index": 2,
+      "fun_fact": "El bambú constituye hasta el 99 por ciento de la dieta del panda gigante, y deben pasar hasta 12 horas al día comiéndolo para cubrir sus necesidades energéticas."
+    },
+    {
+      "category": "sports",
+      "question": "En el deporte del curling, ¿de qué material se fabrican tradicionalmente las piedras oficiales de competición?",
+      "options": [
+        "Mármol",
+        "Piedra caliza",
+        "Granito",
+        "Hierro fundido"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Prácticamente todas las piedras de curling de alto nivel están hechas de tipos raros y específicos de granito denso extraído en Ailsa Craig, una isla frente a la costa de Escocia."
+    },
+    {
+      "category": "language",
+      "question": "¿Qué término lingüístico se utiliza para las palabras en diferentes idiomas que comparten un origen común y un significado similar, como 'night' en inglés y 'nacht' en alemán?",
+      "options": [
+        "Homófonas",
+        "Polisémicas",
+        "Siglas",
+        "Cognados"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Los cognados a menudo ayudan a los estudiantes de idiomas a identificar palabras familiares en lenguas emparentadas debido a su ascendencia histórica compartida."
+    },
+    {
+      "category": "space",
+      "question": "¿Qué planeta de nuestro sistema solar rota de lado, rodando a lo largo de su órbita en lugar de girar como una peonza?",
+      "options": [
+        "Neptuno",
+        "Marte",
+        "Saturno",
+        "Urano"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Urano tiene una inclinación axial extrema de aproximadamente 98 grados, probablemente causada por una colisión masiva con un objeto del tamaño de la Tierra hace mucho tiempo."
+    },
+    {
+      "category": "history",
+      "question": "¿Qué tratado puso fin oficialmente a la Primera Guerra Mundial y se firmó en un famoso palacio francés en junio de 1919?",
+      "options": [
+        "Tratado de Versalles",
+        "Tratado de Westfalia",
+        "Tratado de Utrecht",
+        "Tratado de Gante"
+      ],
+      "answer_index": 0,
+      "fun_fact": "El Tratado de Versalles fue negociado por las potencias Aliadas e impuso fuertes reparaciones y pérdidas territoriales a Alemania."
+    }
+  ]
+}

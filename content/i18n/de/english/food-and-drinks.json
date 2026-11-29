@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-23",
+  "slug": "food-and-drinks",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "🍎",
+  "title": "Essen und Trinken",
+  "summary": "Lerne, wie man alltägliche Lebensmittel und Getränke auf Englisch benennt. Übe, das zu bestellen, was du gerne isst und trinkst.",
+  "sections": [
+    {
+      "h": "Über Essen sprechen",
+      "p": "Wir essen jeden Tag. Wenn wir über Essen sprechen, das wir mögen, verwenden wir einfache Wörter. Zum Frühstück, Mittagessen oder Abendessen können wir Obst, Brot oder Reis essen. Lernen wir die Namen einiger sehr beliebter Lebensmittel kennen, die Menschen auf der ganzen Welt essen.",
+      "ex": [
+        {
+          "en": "I eat an apple every day.",
+          "mean": "Äpfel sind ein gesundes Obst, das ich täglich esse."
+        },
+        {
+          "en": "Do you like bread?",
+          "mean": "Eine Frage, ob dir Brot gut schmeckt."
+        }
+      ]
+    },
+    {
+      "h": "Über Getränke sprechen",
+      "p": "Wenn du durstig bist, brauchst du ein Getränk. Wasser ist das beste Getränk für deinen Körper. Viele Menschen trinken morgens auch Tee oder Kaffee und kalten Saft, wenn das Wetter heiß ist. Lernen wir, wie man über diese Getränke spricht.",
+      "ex": [
+        {
+          "en": "I want a glass of water, please.",
+          "mean": "Eine höfliche Art, nach Wasser zu fragen."
+        },
+        {
+          "en": "She drinks tea with breakfast.",
+          "mean": "Tee ist ihr liebstes Morgengetränk."
+        }
+      ]
+    },
+    {
+      "h": "Sagen, was du magst",
+      "p": "Es ist ganz einfach, darüber zu sprechen, was du essen oder trinken möchtest. Du kannst „I like“ für Dinge sagen, die du magst, oder „I want“, wenn du in einem Geschäft oder Restaurant Essen bestellst. Höfliche Wörter wie „please“ sind sehr wichtig.",
+      "ex": [
+        {
+          "en": "I like bananas.",
+          "mean": "Bananen sind eine Frucht, die ich gerne esse."
+        },
+        {
+          "en": "Coffee, please.",
+          "mean": "Eine kurze und höfliche Art, Kaffee zu bestellen."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "apple",
+      "mean": "eine runde rote oder grüne Frucht"
+    },
+    {
+      "en": "bread",
+      "mean": "aus Mehl gebackenes Nahrungsmittel"
+    },
+    {
+      "en": "water",
+      "mean": "klare Flüssigkeit, die wir trinken"
+    },
+    {
+      "en": "tea",
+      "mean": "ein heißes Getränk aus Blättern"
+    },
+    {
+      "en": "coffee",
+      "mean": "ein heißes, dunkles Morgengetränk"
+    },
+    {
+      "en": "rice",
+      "mean": "kleine weiße oder braune Körner"
+    },
+    {
+      "en": "milk",
+      "mean": "weiße Flüssigkeit von Kühen"
+    },
+    {
+      "en": "banana",
+      "mean": "eine lange, süße, gelbe Frucht"
+    }
+  ],
+  "tip": "Schau dir das Essen in deiner Küche an und sprich die englischen Namen laut aus! Das hilft dir, sie dir schnell zu merken!",
+  "quiz": [
+    {
+      "ask": "Wähle das richtige Wort für die Lücke",
+      "en": "I drink a glass of ___ when I am thirsty.",
+      "choices": [
+        "water",
+        "bread",
+        "apple",
+        "rice"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle das richtige Wort für die Lücke",
+      "en": "An ___ is a red or green fruit.",
+      "choices": [
+        "milk",
+        "apple",
+        "coffee",
+        "tea"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Wort für die Lücke",
+      "en": "She drinks hot ___ in the morning.",
+      "choices": [
+        "water",
+        "banana",
+        "coffee",
+        "bread"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle das richtige Wort für die Lücke",
+      "en": "A ___ is a long yellow fruit.",
+      "choices": [
+        "banana",
+        "apple",
+        "rice",
+        "water"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle das richtige Wort für die Lücke",
+      "en": "We eat white ___ with our dinner.",
+      "choices": [
+        "tea",
+        "milk",
+        "water",
+        "rice"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Wähle das richtige Wort für die Lücke",
+      "en": "Cats and babies like to drink ___.",
+      "choices": [
+        "bread",
+        "milk",
+        "apple",
+        "coffee"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

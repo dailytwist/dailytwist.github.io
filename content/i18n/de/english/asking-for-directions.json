@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-23",
+  "slug": "asking-for-directions",
+  "cefr": "A1",
+  "cat": "phrases",
+  "emoji": "🗺️",
+  "title": "Nach dem Weg fragen und Wegbeschreibungen geben",
+  "summary": "In dieser Lektion lernst du, wie du in einer Stadt nach dem Weg fragst. Du erfährst außerdem, wie du anderen den Weg erklärst.",
+  "sections": [
+    {
+      "h": "Nach Orten fragen",
+      "p": "Wenn du in einer neuen Stadt bist und einen Ort suchst, musst du um Hilfe bitten. Ein höflicher Einstieg ist es, „Entschuldigung“ zu sagen. Danach kannst du fragen, wo sich ein bestimmter Ort befindet. Für einen einzelnen Ort verwenden wir das Verb „ist“. Du kannst zum Beispiel nach einer Bank, einem Hotel oder einem Bahnhof fragen. Die Leute helfen dir gerne, wenn du höflich bist.",
+      "ex": [
+        {
+          "en": "Excuse me, where is the train station?",
+          "mean": "Höflich nach dem Weg zum Bahnhof fragen."
+        },
+        {
+          "en": "Excuse me, is there a bank near here?",
+          "mean": "Fragen, ob eine Bank in der Nähe ist."
+        },
+        {
+          "en": "Where is the supermarket, please?",
+          "mean": "Eine einfache Art, nach dem Geschäft zu fragen."
+        }
+      ]
+    },
+    {
+      "h": "Einfache Wegbeschreibungen geben",
+      "p": "Wenn dich jemand um Hilfe bittet, musst du klare Anweisungen geben. Du kannst sagen, dass er oder sie geradeaus gehen, links abbiegen oder rechts abbiegen soll. Diese drei einfachen Wendungen sind sehr wichtig. Du kannst auch Wörter wie „neben“ oder „gegenüber“ verwenden, um zu zeigen, wo ein Gebäude liegt.",
+      "ex": [
+        {
+          "en": "Go straight.",
+          "mean": "Vorwärts gehen, ohne abzubiegen."
+        },
+        {
+          "en": "Turn left at the corner.",
+          "mean": "Auf die linke Seite gehen."
+        },
+        {
+          "en": "Turn right.",
+          "mean": "Auf die rechte Seite gehen."
+        }
+      ]
+    },
+    {
+      "h": "Orte in der Stadt",
+      "p": "Um nach dem Weg zu fragen, musst du die Namen wichtiger Orte in einer Stadt kennen. Eine Stadt hat viele nützliche Gebäude und Bereiche. Wenn du diese Wörter kennst, verstehst du die Antworten der Leute besser. Vielleicht brauchst du zum Beispiel ein Krankenhaus, einen Park oder ein Café.",
+      "ex": [
+        {
+          "en": "The hotel is next to the park.",
+          "mean": "Das Hotel und der Park liegen direkt nebeneinander."
+        },
+        {
+          "en": "The cafe is opposite the museum.",
+          "mean": "Das Café befindet sich auf der anderen Straßenseite gegenüber dem Museum."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Excuse me",
+      "mean": "höfliche Art, ein Gespräch mit einem Fremden zu beginnen"
+    },
+    {
+      "en": "Where is",
+      "mean": "nach einem Standort fragen"
+    },
+    {
+      "en": "Go straight",
+      "mean": "vorwärts gehen"
+    },
+    {
+      "en": "Turn left",
+      "mean": "auf die linke Seite gehen"
+    },
+    {
+      "en": "Turn right",
+      "mean": "auf die rechte Seite gehen"
+    },
+    {
+      "en": "Next to",
+      "mean": "neben etwas"
+    },
+    {
+      "en": "Opposite",
+      "mean": "gegenüber von etwas"
+    },
+    {
+      "en": "Station",
+      "mean": "Ort für Züge oder Busse"
+    }
+  ],
+  "tip": "Benutze deine Hände, wenn du nach links oder rechts zeigst, damit man dich besser versteht. Beginne immer mit einem Lächeln und „Entschuldigung“.",
+  "quiz": [
+    {
+      "ask": "Wähle die richtige Redewendung aus, um eine Frage höflich zu beginnen.",
+      "en": "___ , where is the hotel?",
+      "choices": [
+        "Excuse me",
+        "Thank you",
+        "Goodbye"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle die richtige Richtung für das Vorwärtsgehen.",
+      "en": "Go ___ down this street.",
+      "choices": [
+        "left",
+        "straight",
+        "right"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Wort für eine Richtungsänderung zur Seite deiner Schreibhand.",
+      "en": "Turn ___ at the traffic lights.",
+      "choices": [
+        "straight",
+        "stop",
+        "right"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle die richtige Präposition, wenn ein Ort auf der anderen Straßenseite liegt.",
+      "en": "The shop is ___ the park.",
+      "choices": [
+        "opposite",
+        "under",
+        "in"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle das richtige Verb, um nach einem einzelnen Ort zu fragen.",
+      "en": "Where ___ the train station?",
+      "choices": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle die richtige Redewendung, wenn sich ein Ort neben einem anderen befindet.",
+      "en": "The bank is ___ the post office.",
+      "choices": [
+        "on",
+        "next to",
+        "over"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

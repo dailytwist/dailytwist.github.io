@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-23",
+  "slug": "present-simple-questions",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "❓",
+  "title": "Fragen und Verneinungen bilden",
+  "summary": "Lerne, wie man Fragen und verneinte Sätze mit do und does bildet. So kannst du über tägliche Gewohnheiten und Routinen sprechen.",
+  "sections": [
+    {
+      "h": "Wie man Verneinungen mit do not und does not bildet",
+      "p": "Wenn du im Simple Present ‚nein‘ sagen möchtest, verwende do not oder does not vor dem Actionverb. Nutze do not (don't) bei I, you, we und they. Nutze does not (doesn't) bei he, she und it. Denk daran, dass das Hauptverb einfach bleibt und kein zusätzliches ‚s‘ am Ende bekommt.",
+      "ex": [
+        {
+          "en": "I don't drink coffee in the morning.",
+          "mean": "Etwas über dich selbst verneinen"
+        },
+        {
+          "en": "She doesn't work on Sundays.",
+          "mean": "Etwas über eine dritte Person verneinen"
+        },
+        {
+          "en": "We don't live in a big city.",
+          "mean": "Etwas über eine Gruppe verneinen"
+        }
+      ]
+    },
+    {
+      "h": "Wie man Fragen mit do stellt",
+      "p": "Um eine Frage über Gewohnheiten zu stellen, setze Do an den absoluten Anfang. Verwende Do bei I, you, we und they. Füge dann das Subjekt und das Actionverb hinzu. Halte die Antwort kurz und einfach mit ja oder nein.",
+      "ex": [
+        {
+          "en": "Do you speak English?",
+          "mean": "Eine andere Person fragen"
+        },
+        {
+          "en": "Do they like pizza?",
+          "mean": "Nach einer Gruppe fragen"
+        },
+        {
+          "en": "Do we have time?",
+          "mean": "Nach einem gemeinsamen Plan fragen"
+        }
+      ]
+    },
+    {
+      "h": "Wie das Fragemit does funktioniert",
+      "p": "Verwende Does, wenn du Fragen über he, she oder it stellst. Setze Does an den Satzanfang. Genau wie bei Verneinungen braucht das Hauptverb kein ‚s‘, weil das Wort does bereits zeigt, dass es sich um he, she oder it handelt.",
+      "ex": [
+        {
+          "en": "Does he play football?",
+          "mean": "Nach einer männlichen Person fragen"
+        },
+        {
+          "en": "Does she like cats?",
+          "mean": "Nach einer weiblichen Person fragen"
+        },
+        {
+          "en": "Does it rain a lot here?",
+          "mean": "Nach dem Wetter fragen"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Do",
+      "mean": "Fragewort für I, you, we, they"
+    },
+    {
+      "en": "Does",
+      "mean": "Fragewort für he, she, it"
+    },
+    {
+      "en": "Don't",
+      "mean": "tu nicht"
+    },
+    {
+      "en": "Doesn't",
+      "mean": "tut nicht"
+    },
+    {
+      "en": "Question",
+      "mean": "Satz, der nach Infos fragt"
+    },
+    {
+      "en": "Negative",
+      "mean": "Nein sagen"
+    },
+    {
+      "en": "Habit",
+      "mean": "Routine-Aktion"
+    }
+  ],
+  "tip": "Merk dir die Helfer-Regel: ‚He, she, it‘ mag immer den Buchstaben ‚s‘. Verwende deshalb Does und Doesn't für sie!",
+  "quiz": [
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "___ you like music?",
+      "choices": [
+        "Does",
+        "Do",
+        "Is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "She ___ like tea.",
+      "choices": [
+        "don't",
+        "doesn't",
+        "isn't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "___ he work on Mondays?",
+      "choices": [
+        "Do",
+        "Are",
+        "Does"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "We ___ eat meat.",
+      "choices": [
+        "doesn't",
+        "don't",
+        "aren't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "___ they play tennis?",
+      "choices": [
+        "Do",
+        "Does",
+        "Are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "He ___ live in London.",
+      "choices": [
+        "don't",
+        "doesn't",
+        "not"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

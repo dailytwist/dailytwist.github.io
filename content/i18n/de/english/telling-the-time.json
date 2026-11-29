@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-23",
+  "slug": "telling-the-time",
+  "cefr": "A1",
+  "cat": "phrases",
+  "emoji": "⏰",
+  "title": "Wie viel Uhr ist es?",
+  "summary": "Lerne, wie man auf Englisch nach der Uhrzeit fragt. Du wirst außerdem lernen, wie man die Uhrzeit ganz einfach angibt.",
+  "sections": [
+    {
+      "h": "Nach der Uhrzeit fragen",
+      "p": "Wenn du wissen möchtest, wie spät es ist, kannst du eine einfache Frage stellen. Normalerweise verwenden wir „What time is it?“. Das ist sehr höflich und nützlich, wenn du unterwegs bist, bei der Arbeit oder mit Freunden sprichst. Die Leute werden dich überall verstehen.",
+      "ex": [
+        {
+          "en": "Excuse me, what time is it?",
+          "mean": "Eine höfliche Art, nach der Uhrzeit zu fragen."
+        },
+        {
+          "en": "Do you have the time?",
+          "mean": "Eine weitere gängige Art, nach der Uhrzeit zu fragen."
+        }
+      ]
+    },
+    {
+      "h": "Die Uhrzeit nennen: volle Stunden",
+      "p": "Wenn der große Zeiger ganz oben auf der Uhr steht, ist es eine volle Stunde. Dafür verwenden wir das Wort „o'clock“. Wenn zum Beispiel der kleine Zeiger auf der Sieben und der große Zeiger auf der Zwölf steht, ist es Punkt sieben Uhr.",
+      "ex": [
+        {
+          "en": "It is three o'clock.",
+          "mean": "Es ist genau 3:00 Uhr."
+        },
+        {
+          "en": "It is ten o'clock.",
+          "mean": "Es ist genau 10:00 Uhr."
+        }
+      ]
+    },
+    {
+      "h": "Morgens oder nachmittags?",
+      "p": "Ein Tag hat 24 Stunden, aber das Zifferblatt zeigt nur Zahlen bis zwölf an. Um Missverständnisse zu vermeiden, können wir zusätzliche Wörter hinzufügen. Wir benutzen „in the morning“, „in the afternoon“ oder „at night“, um den Unterschied deutlich zu machen.",
+      "ex": [
+        {
+          "en": "It is eight o'clock in the morning.",
+          "mean": "Zeit aufzuwachen und zu frühstücken."
+        },
+        {
+          "en": "It is nine o'clock at night.",
+          "mean": "Zeit schlafen zu gehen."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "What time is it?",
+      "mean": "Nach der Uhrzeit fragen"
+    },
+    {
+      "en": "O'clock",
+      "mean": "Volle Stunde"
+    },
+    {
+      "en": "Clock",
+      "mean": "Gegenstand, der die Zeit anzeigt"
+    },
+    {
+      "en": "Morning",
+      "mean": "Früher Teil des Tages"
+    },
+    {
+      "en": "Afternoon",
+      "mean": "Mittlerer Teil des Tages"
+    },
+    {
+      "en": "Night",
+      "mean": "Dunkler Teil des Tages"
+    },
+    {
+      "en": "Hour",
+      "mean": "Sechzig Minuten"
+    }
+  ],
+  "tip": "Schau heute öfters auf deine Armbanduhr oder dein Handy und sprich die Uhrzeit auf Englisch laut aus!",
+  "quiz": [
+    {
+      "ask": "Wähle die richtige Frage aus, um nach der Uhrzeit zu fragen.",
+      "en": "___, what time is it?",
+      "choices": [
+        "Excuse me",
+        "Hello you",
+        "Thank you"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Vervollständige den Satz für 5:00 Uhr.",
+      "en": "It is five ___.",
+      "choices": [
+        "time",
+        "o'clock",
+        "clock"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle den passenden Zeitausdruck für den Sonnenaufgang.",
+      "en": "It is seven o'clock in the ___.",
+      "choices": [
+        "night",
+        "afternoon",
+        "morning"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle das richtige Verb aus.",
+      "en": "What time ___ it?",
+      "choices": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle den passenden Zeitausdruck für die Schlafenszeit.",
+      "en": "It is ten o'clock at ___.",
+      "choices": [
+        "night",
+        "morning",
+        "afternoon"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle eine andere Möglichkeit, nach der Uhrzeit zu fragen.",
+      "en": "Do you ___ the time?",
+      "choices": [
+        "make",
+        "see",
+        "have"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-23",
+  "slug": "ordering-at-a-restaurant",
+  "cefr": "A1",
+  "cat": "phrases",
+  "emoji": "☕",
+  "title": "Essen und Getränke bestellen",
+  "summary": "Lerne, wie man in einem Café auf Englisch Essen und Getränke bestellt. Übe höfliche Formulierungen für das Gespräch mit dem Kellner.",
+  "sections": [
+    {
+      "h": "Begrüßung und Tisch finden",
+      "p": "Wenn du in ein Café oder Restaurant gehst, begrüßt du als Erstes das Personal und sagst, wie viele Personen dabei sind. Mit ‚Hello‘ und ‚I would like‘ bist du sehr höflich. Halte deine Sätze kurz und lächle. So kann dir der Kellner ganz leicht einen schönen Platz zum Sitzen zeigen.",
+      "ex": [
+        {
+          "en": "Hello, a table for two, please.",
+          "mean": "Nach einem Tisch für zwei Personen fragen"
+        },
+        {
+          "en": "Hi, I would like a coffee, please.",
+          "mean": "Höflich nach einem Getränk fragen"
+        }
+      ]
+    },
+    {
+      "h": "Nach der Speisekarte fragen und bestellen",
+      "p": "Als Nächstes möchtest du sehen, welche Speisen und Getränke es gibt. Du kannst fragen: ‚Can I have the menu, please?‘ Wenn du weißt, was du möchtest, beginnst du deine Bestellung mit ‚Can I have‘ oder ‚I would like‘. Vergiss nie, ‚please‘ und ‚thank you‘ zu sagen, denn gute Manieren sind sehr wichtig.",
+      "ex": [
+        {
+          "en": "Can I have the menu, please?",
+          "mean": "Nach der Speisekarte fragen"
+        },
+        {
+          "en": "I would like a sandwich, please.",
+          "mean": "Dem Kellner deine Essenswahl mitteilen"
+        },
+        {
+          "en": "Can I have a glass of water?",
+          "mean": "Nach Wasser zum Trinken fragen"
+        }
+      ]
+    },
+    {
+      "h": "Nach der Rechnung fragen",
+      "p": "Wenn du mit Essen und Trinken fertig bist, wird es Zeit zu gehen. Du musst fragen, wie viel du bezahlen musst. Du kannst den Kellner ansehen und nach der Rechnung fragen. Du kannst auch fragen, ob sie Kreditkarten akzeptieren oder ob du bar bezahlen musst.",
+      "ex": [
+        {
+          "en": "Can I have the bill, please?",
+          "mean": "Bitten, das Essen zu bezahlen"
+        },
+        {
+          "en": "How much is it?",
+          "mean": "Nach dem Gesamtpreis fragen"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "menu",
+      "mean": "Speisekarte"
+    },
+    {
+      "en": "table",
+      "mean": "Sitzplatz"
+    },
+    {
+      "en": "water",
+      "mean": "kaltes Getränk"
+    },
+    {
+      "en": "coffee",
+      "mean": "heißes braunes Getränk"
+    },
+    {
+      "en": "sandwich",
+      "mean": "Sandwich"
+    },
+    {
+      "en": "bill",
+      "mean": "Rechnung"
+    },
+    {
+      "en": "please",
+      "mean": "höfliches Wort"
+    },
+    {
+      "en": "thank you",
+      "mean": "Dankesworte"
+    }
+  ],
+  "tip": "Beginne deine Bestellung immer mit ‚Can I have‘ und beende sie mit ‚please‘. Das ist eine sehr einfache und höfliche Art zu sprechen!",
+  "quiz": [
+    {
+      "ask": "Wähle die richtige höfliche Phrase aus",
+      "en": "___ a table for one, please.",
+      "choices": [
+        "Hello",
+        "Goodbye",
+        "No"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle das richtige Wort für die Speisekarte aus",
+      "en": "Can I have the ___, please?",
+      "choices": [
+        "pen",
+        "menu",
+        "book"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle die richtige Art aus, ein Getränk zu bestellen",
+      "en": "I ___ like a tea, please.",
+      "choices": [
+        "am",
+        "do",
+        "would"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle das passende Wort für das Ende des Essens aus",
+      "en": "Can I have the ___, please?",
+      "choices": [
+        "bill",
+        "chair",
+        "door"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle das richtige höfliche Wort aus",
+      "en": "A coffee, ___.",
+      "choices": [
+        "bad",
+        "please",
+        "wrong"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle die Frage aus, um nach dem Preis zu fragen",
+      "en": "___ much is it?",
+      "choices": [
+        "How",
+        "What",
+        "Where"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

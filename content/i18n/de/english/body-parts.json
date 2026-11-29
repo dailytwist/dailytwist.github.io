@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-23",
+  "slug": "body-parts",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "👤",
+  "title": "Körperteile",
+  "summary": "Lerne grundlegende Wörter für Teile des menschlichen Körpers. Danach kannst du über dein Gesicht, deine Arme und Beine sprechen.",
+  "sections": [
+    {
+      "h": "Dein Kopf und Gesicht",
+      "p": "Fangen wir ganz oben an! Du hast einen Kopf. In deinem Gesicht hast du zwei Augen zum Sehen und eine Nase zum Riechen. Außerdem hast du einen Mund zum Sprechen und Essen. Diese Wörter benutzen wir jeden Tag, wenn wir darüber reden, wie wir aussehen oder uns fühlen.",
+      "ex": [
+        {
+          "en": "I have two blue eyes.",
+          "mean": "Die Farbe meiner beiden Augen ist blau."
+        },
+        {
+          "en": "Open your mouth, please.",
+          "mean": "Bitte zeige das Innere deines Mundes."
+        },
+        {
+          "en": "My head hurts today.",
+          "mean": "Ich habe Schmerzen im Kopf."
+        }
+      ]
+    },
+    {
+      "h": "Arme und Hände",
+      "p": "Schauen wir uns als Nächstes die Körpermitte an. Du hast zwei Arme. Am Ende jedes Arms befindet sich eine Hand. An deinen Händen hast du Finger. Deine Hände und Finger nutzt du zum Schreiben, Halten von Gegenständen und Winken!",
+      "ex": [
+        {
+          "en": "Wash your hands before you eat.",
+          "mean": "Wasche deine Hände mit Wasser und Seife."
+        },
+        {
+          "en": "She has a ring on her finger.",
+          "mean": "An einem ihrer Finger ist ein Ring."
+        }
+      ]
+    },
+    {
+      "h": "Beine und Füße",
+      "p": "Zum Schluss kommen noch Beine und Füße. Du hast zwei Beine zum Stehen, Gehen und Laufen. Unten an jedem Bein hast du einen Fuß. Wenn es zwei davon sind, nennen wir sie Füße. Du ziehst Schuhe an deine Füße.",
+      "ex": [
+        {
+          "en": "My legs are tired from walking.",
+          "mean": "Ich bin viel gelaufen, deshalb brauchen meine Beine etwas Ruhe."
+        },
+        {
+          "en": "Put your shoes on your feet.",
+          "mean": "Stecke deine Füße in Schuhe."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "head",
+      "mean": "oberster Teil des Körpers"
+    },
+    {
+      "en": "eye",
+      "mean": "Organ zum Sehen"
+    },
+    {
+      "en": "nose",
+      "mean": "Organ zum Riechen"
+    },
+    {
+      "en": "mouth",
+      "mean": "wird zum Essen und Sprechen verwendet"
+    },
+    {
+      "en": "arm",
+      "mean": "Gliedmaße des Oberkörpers"
+    },
+    {
+      "en": "hand",
+      "mean": "am Ende des Arms"
+    },
+    {
+      "en": "finger",
+      "mean": "Finger an der Hand"
+    },
+    {
+      "en": "leg",
+      "mean": "Gliedmaße des Unterkörpers"
+    },
+    {
+      "en": "foot",
+      "mean": "wird zum Stehen verwendet"
+    },
+    {
+      "en": "feet",
+      "mean": "Mehrzahl von Fuß"
+    }
+  ],
+  "tip": "Zeige auf deine Körperteile, während du die englischen Wörter laut aussprichst. Sich zu bewegen hilft deinem Gehirn, neue Vokabeln schneller zu behalten!",
+  "quiz": [
+    {
+      "ask": "Wähle das richtige Wort zum Sehen.",
+      "en": "I look at the picture with my ___.",
+      "choices": [
+        "ears",
+        "eyes",
+        "nose"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Wort für die Mehrzahl von Fuß.",
+      "en": "I wear shoes on my two ___.",
+      "choices": [
+        "feet",
+        "foots",
+        "hands"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle den richtigen Körperteil.",
+      "en": "I write my name with a pen in my ___.",
+      "choices": [
+        "head",
+        "leg",
+        "hand"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle das richtige Wort, um Essen zu riechen.",
+      "en": "I smell the nice soup with my ___.",
+      "choices": [
+        "mouth",
+        "eye",
+        "nose"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle den richtigen Körperteil.",
+      "en": "I wear a hat on my ___.",
+      "choices": [
+        "head",
+        "foot",
+        "arm"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle den richtigen Körperteil zum Laufen.",
+      "en": "I use my two ___ to walk to the store.",
+      "choices": [
+        "ears",
+        "legs",
+        "eyes"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

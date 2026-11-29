@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-23",
+  "slug": "house-and-rooms",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "🏠",
+  "title": "Zimmer und Möbel",
+  "summary": "Lerne die Bezeichnungen für verschiedene Zimmer in einem Haus. Du lernst außerdem gängige Vokabeln für Möbelstücke.",
+  "sections": [
+    {
+      "h": "Zimmer im Haus",
+      "p": "Ein Haus hat verschiedene Zimmer. In jedem Zimmer machen wir unterschiedliche Dinge. Zum Beispiel schlafen wir im Schlafzimmer und wir kochen in der Küche. Wenn du diese Zimmer lernst, fällt es dir leichter, auf Englisch über dein Zuhause zu sprechen.",
+      "ex": [
+        {
+          "en": "This is my bedroom.",
+          "mean": "Hier schlafe ich."
+        },
+        {
+          "en": "The kitchen is big.",
+          "mean": "Der Raum zum Kochen ist groß."
+        },
+        {
+          "en": "We watch TV in the living room.",
+          "mean": "Wir sitzen und schauen hier fern."
+        }
+      ]
+    },
+    {
+      "h": "Möbel im Schlafzimmer",
+      "p": "Jedes Zimmer hat Möbel. Möbel sind die Dinge, die wir in einen Raum stellen, damit er praktisch ist. Im Schlafzimmer haben wir ein Bett zum Schlafen und einen Kleiderschrank, in dem unsere Kleidung sicher und ordentlich aufbewahrt wird.",
+      "ex": [
+        {
+          "en": "My bed is soft.",
+          "mean": "Mein Schlafplatz ist total gemütlich."
+        },
+        {
+          "en": "The clothes are in the wardrobe.",
+          "mean": "Meine Hemden und Hosen liegen im Schrank."
+        }
+      ]
+    },
+    {
+      "h": "Möbel im Wohnzimmer",
+      "p": "Das Wohnzimmer ist ein Ort zum Entspannen mit Familie und Freunden. Meistens haben wir ein bequemes Sofa zum Sitzen und einen kleinen Tisch für unseren Kaffee oder unsere Bücher. Es ist ein sehr gemütlicher Raum.",
+      "ex": [
+        {
+          "en": "The sofa is red.",
+          "mean": "Die lange Sitzgelegenheit ist rot."
+        },
+        {
+          "en": "There is a table in the room.",
+          "mean": "Hier steht ein Möbelstück mit vier Beinen."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "bedroom",
+      "mean": "Raum zum Schlafen"
+    },
+    {
+      "en": "kitchen",
+      "mean": "Raum zum Kochen"
+    },
+    {
+      "en": "living room",
+      "mean": "Raum zum Entspannen"
+    },
+    {
+      "en": "bathroom",
+      "mean": "Raum zum Waschen"
+    },
+    {
+      "en": "bed",
+      "mean": "Möbelstück zum Schlafen"
+    },
+    {
+      "en": "sofa",
+      "mean": "bequemer Sitz"
+    },
+    {
+      "en": "table",
+      "mean": "flaches Möbelstück mit Beinen"
+    },
+    {
+      "en": "wardrobe",
+      "mean": "Schrank für Kleidung"
+    }
+  ],
+  "tip": "Geh durch deine Wohnung und berühre jedes Möbelstück. Sag seinen englischen Namen dreimal laut auf.",
+  "quiz": [
+    {
+      "ask": "Wähle das richtige Zimmer",
+      "en": "We cook food in the ___.",
+      "choices": [
+        "bedroom",
+        "kitchen",
+        "bathroom"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Möbelstück",
+      "en": "You sleep in a ___ at night.",
+      "choices": [
+        "bed",
+        "table",
+        "sofa"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle das richtige Zimmer",
+      "en": "We watch television in the ___ room.",
+      "choices": [
+        "bed",
+        "living",
+        "bath"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Möbelstück",
+      "en": "Put your clothes in the ___.",
+      "choices": [
+        "table",
+        "lamp",
+        "wardrobe"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle das richtige Zimmer",
+      "en": "You take a shower in the ___.",
+      "choices": [
+        "kitchen",
+        "bedroom",
+        "bathroom"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle das richtige Möbelstück",
+      "en": "Sit on the comfortable ___ and watch TV.",
+      "choices": [
+        "sofa",
+        "bed",
+        "wardrobe"
+      ],
+      "answer_index": 0
+    }
+  ]
+}
