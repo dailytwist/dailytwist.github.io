@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-26",
+  "slug": "hobbies-and-free-time",
+  "cefr": "A2",
+  "cat": "vocab",
+  "emoji": "⚽",
+  "title": "Parlare di passatempi",
+  "summary": "Impara a parlare di ciò che ti piace fare nel tempo libero. Userai parole semplici per condividere le tue attività preferite.",
+  "sections": [
+    {
+      "h": "Usare 'Like' +ing",
+      "p": "Quando parliamo dei nostri hobby, spesso usiamo il verbo 'like' seguito da un'azione che termina in 'ing'. Questo è un ottimo modo per dire cosa ti piace fare nel weekend o dopo il lavoro. Ad esempio, se ti piace il calcio, dici 'I like playing football.' Ricordati di aggiungere 'ing' all'azione principale ogni volta.",
+      "ex": [
+        {
+          "en": "I like reading books in the evening.",
+          "mean": "Mi piace guardare e leggere libri la sera."
+        },
+        {
+          "en": "She likes listening to music.",
+          "mean": "A lei piace ascoltare canzoni e musica."
+        }
+      ]
+    },
+    {
+      "h": "Usare 'Play' e 'Do'",
+      "p": "Usiamo verbi d'azione diversi a seconda dell'hobby. Usiamo 'play' per gli sport di squadra e i giochi con la palla, come il calcio o il tennis. Usiamo 'do' per esercizi individuali o attività che non prevedono l'uso di una palla, come lo yoga o il karate. Sapere quando usare 'play' o 'do' renderà il tuo inglese molto naturale.",
+      "ex": [
+        {
+          "en": "I play tennis with my friend on Saturdays.",
+          "mean": "Faccio una partita a tennis con un amico ogni sabato."
+        },
+        {
+          "en": "He does yoga to relax after work.",
+          "mean": "Pratica yoga per sentirsi rilassato dopo il lavoro."
+        }
+      ]
+    },
+    {
+      "h": "Chiedere dei passatempi",
+      "p": "Per chiedere ad altre persone del loro tempo libero, usa la domanda 'What do you like doing?' oppure 'Do you like...?'. È un modo amichevole per iniziare una conversazione con qualcuno di nuovo. Puoi rispondere con 'Yes, I do' o 'No, I don't' e poi aggiungere un piccolo dettaglio sul tuo hobby.",
+      "ex": [
+        {
+          "en": "What do you like doing on the weekend?",
+          "mean": "Dimmi quali sono le tue attività preferite per il sabato e la domenica."
+        },
+        {
+          "en": "Do you like cooking?",
+          "mean": "Cucinare è qualcosa che ti piace?"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "hobby",
+      "mean": "attività per il tempo libero"
+    },
+    {
+      "en": "like",
+      "mean": "piacere / divertirsi"
+    },
+    {
+      "en": "play",
+      "mean": "fare uno sport o un gioco"
+    },
+    {
+      "en": "do",
+      "mean": "svolgere un'attività"
+    },
+    {
+      "en": "reading",
+      "mean": "guardare libri"
+    },
+    {
+      "en": "cooking",
+      "mean": "preparare da mangiare"
+    },
+    {
+      "en": "weekend",
+      "mean": "sabato e domenica"
+    },
+    {
+      "en": "music",
+      "mean": "suoni piacevoli"
+    }
+  ],
+  "tip": "Fai una lista di tre cose che fai ogni settimana. Prova a dirle ad alta voce usando 'I like...' prima di andare a dormire.",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "I like ___ tennis with my brother.",
+      "choices": [
+        "play",
+        "playing",
+        "plays"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "Do you like ___ books?",
+      "choices": [
+        "read",
+        "reads",
+        "reading"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "She ___ yoga every morning.",
+      "choices": [
+        "does",
+        "plays",
+        "likes"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la domanda corretta",
+      "en": "___ do you like doing in your free time?",
+      "choices": [
+        "Where",
+        "What",
+        "Who"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "We ___ football on Sunday.",
+      "choices": [
+        "do",
+        "play",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la risposta corretta",
+      "en": "Yes, I ___.",
+      "choices": [
+        "do",
+        "like",
+        "playing"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

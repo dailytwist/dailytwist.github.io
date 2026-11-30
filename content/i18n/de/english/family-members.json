@@ -1,0 +1,166 @@
+{
+  "date": "2026-10-22",
+  "slug": "family-members",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "👨‍👩‍",
+  "title": "Über deine Familie sprechen",
+  "summary": "Lerne, wie du deine Familienmitglieder auf Englisch benennst. Übe mit einfachen Wörtern zu sagen, wer zu deiner Familie gehört.",
+  "sections": [
+    {
+      "h": "Eltern und Geschwister",
+      "p": "Auf Englisch verwenden wir besondere Wörter für die Menschen in unserer Familie. Deine Mutter und dein Vater sind deine Eltern. Ein Bruder ist ein Junge von deiner Mutter und deinem Vater. Eine Schwester ist ein Mädchen von deiner Mutter und deinem Vater. Wir benutzen das Verb „have“, um über unsere Familie zu sprechen. Du kannst zum Beispiel sagen „I have one brother“ oder „I have a sister“.",
+      "ex": [
+        {
+          "en": "This is my mother.",
+          "mean": "Vorstellung deiner weiblichen Elternteil."
+        },
+        {
+          "en": "I have one brother.",
+          "mean": "Die Aussage, dass du einen männlichen Geschwisterteil hast."
+        },
+        {
+          "en": "She is my sister.",
+          "mean": "Zeigen deines weiblichen Geschwisterteils."
+        }
+      ]
+    },
+    {
+      "h": "Ehemann, Ehefrau und Kinder",
+      "p": "Wenn Menschen heiraten, ist der Mann ein Ehemann und die Frau eine Ehefrau. Dein Sohn ist dein männliches Kind. Deine Tochter ist dein weibliches Kind. Zusammen sind sie deine Kinder. Du kannst „I have two children“ sagen, um einfach und klar über deinen Sohn und deine Tochter zu sprechen.",
+      "ex": [
+        {
+          "en": "He is my husband.",
+          "mean": "Vorstellung deines verheirateten Mannes."
+        },
+        {
+          "en": "We have a daughter.",
+          "mean": "Die Aussage, dass du ein weibliches Kind hast."
+        },
+        {
+          "en": "This is my son.",
+          "mean": "Vorstellung deines männlichen Kindes."
+        }
+      ]
+    },
+    {
+      "h": "Großeltern",
+      "p": "Die Eltern deiner Mutter und die Eltern deines Vaters sind deine Großeltern. Der Mann ist dein Großvater und die Frau ist deine Großmutter. Im alltäglichen Englisch nennen viele Leute sie „grandpa“ und „grandma“, weil das freundlich und herzlich klingt. Du kannst sagen „My grandparents are very nice“.",
+      "ex": [
+        {
+          "en": "This is my grandfather.",
+          "mean": "Vorstellung des Vaters deiner Eltern."
+        },
+        {
+          "en": "My grandmother is kind.",
+          "mean": "Beschreibung der Mutter deiner Eltern."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "mother",
+      "mean": "weiblicher Elternteil"
+    },
+    {
+      "en": "father",
+      "mean": "männlicher Elternteil"
+    },
+    {
+      "en": "brother",
+      "mean": "männlicher Geschwisterteil"
+    },
+    {
+      "en": "sister",
+      "mean": "weiblicher Geschwisterteil"
+    },
+    {
+      "en": "husband",
+      "mean": "verheirateter Mann"
+    },
+    {
+      "en": "wife",
+      "mean": "verheiratete Frau"
+    },
+    {
+      "en": "son",
+      "mean": "männliches Kind"
+    },
+    {
+      "en": "daughter",
+      "mean": "weibliches Kind"
+    },
+    {
+      "en": "grandfather",
+      "mean": "Vater eines Elternteils"
+    },
+    {
+      "en": "grandmother",
+      "mean": "Mutter eines Elternteils"
+    }
+  ],
+  "tip": "Schau dir Fotos deiner Familie auf deinem Handy an. Zeige auf jede Person und sage ihren englischen Namen laut vor.",
+  "quiz": [
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "My mother and father are my ___.",
+      "choices": [
+        "parents",
+        "brothers",
+        "children"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "A boy from your mother and father is your ___.",
+      "choices": [
+        "sister",
+        "brother",
+        "wife"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "This is my ___ . She is married to me.",
+      "choices": [
+        "husband",
+        "son",
+        "wife"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "My parent's mother is my ___.",
+      "choices": [
+        "grandmother",
+        "grandfather",
+        "daughter"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "A girl child is your ___.",
+      "choices": [
+        "son",
+        "daughter",
+        "brother"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "I ___ one sister.",
+      "choices": [
+        "has",
+        "is",
+        "have"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-26",
+  "slug": "feelings-and-emotions",
+  "cefr": "A2",
+  "cat": "vocab",
+  "emoji": "😊",
+  "title": "Come ti senti oggi?",
+  "summary": "Impara a parlare dei tuoi sentimenti e delle tue emozioni in inglese. Fai e rispondi a semplici domande su come ti senti tu e le altre persone.",
+  "sections": [
+    {
+      "h": "Parlare di se stessi",
+      "p": "Per dire come ti senti in questo momento, usa il verbo 'to be' (am, is, are) seguito da un aggettivo che esprime un'emozione. Ad esempio, 'I am happy' o 'I am tired'. Quando vuoi parlare del passato, usa invece 'was' o 'were'. Queste frasi aiutano i tuoi amici e la tua famiglia a capire il tuo umore ogni giorno.",
+      "ex": [
+        {
+          "en": "I am happy today.",
+          "mean": "Mi sento bene in questo momento."
+        },
+        {
+          "en": "She is sad because it is raining.",
+          "mean": "Lei non è felice a causa della pioggia."
+        },
+        {
+          "en": "We were tired after work.",
+          "mean": "Ieri eravamo senza energie dopo aver lavorato."
+        }
+      ]
+    },
+    {
+      "h": "Chiedere dei sentimenti",
+      "p": "Vuoi sapere come si sente qualcuno? Chiedi semplicemente 'How are you?' o 'How do you feel?'. Per chiedere di un'altra persona, usa 'How is he?' o 'How is she?'. Le persone usano queste gentili domande ogni giorno quando incontrano amici, familiari o colleghi.",
+      "ex": [
+        {
+          "en": "How are you today?",
+          "mean": "Dimmi come ti senti adesso."
+        },
+        {
+          "en": "How does he feel?",
+          "mean": "Qual è il suo stato d'animo?"
+        },
+        {
+          "en": "Are you okay?",
+          "mean": "Ti senti bene?"
+        }
+      ]
+    },
+    {
+      "h": "Parole comuni per le emozioni",
+      "p": "Ci sono molte parole utili per descrivere diversi stati d'animo. Alcune parole sono positive, come 'happy' ed 'excited'. Altre parole mostrano sentimenti negativi, come 'angry' o 'sad'. Puoi anche descrivere il tuo corpo, ad esempio sentendoti 'tired' quando hai bisogno di dormire o 'thirsty' quando hai bisogno d'acqua.",
+      "ex": [
+        {
+          "en": "He is angry with the noise.",
+          "mean": "Lui è arrabbiato a causa del rumore forte."
+        },
+        {
+          "en": "I am excited for the trip.",
+          "mean": "Sono molto felice di andare in vacanza."
+        },
+        {
+          "en": "They are hungry now.",
+          "mean": "Loro vogliono mangiare del cibo."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "happy",
+      "mean": "sentirsi bene"
+    },
+    {
+      "en": "sad",
+      "mean": "sentirsi giù"
+    },
+    {
+      "en": "tired",
+      "mean": "aver bisogno di dormire"
+    },
+    {
+      "en": "angry",
+      "mean": "essere arrabbiato"
+    },
+    {
+      "en": "excited",
+      "mean": "molto felice"
+    },
+    {
+      "en": "hungry",
+      "mean": "volere del cibo"
+    },
+    {
+      "en": "thirsty",
+      "mean": "volere dell'acqua"
+    },
+    {
+      "en": "worried",
+      "mean": "sentirsi nervoso"
+    }
+  ],
+  "tip": "Disegna semplici faccine con emoji nel tuo quaderno con accanto le parole in inglese. Guardare le immagini aiuta il tuo cervello a ricordare le emozioni più velocemente.",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "I ran for one hour, so now I am ___.",
+      "choices": [
+        "happy",
+        "tired",
+        "angry"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la domanda corretta",
+      "en": "___ are you feeling today?",
+      "choices": [
+        "How",
+        "What",
+        "Who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "She has no food and her stomach hurts. She is ___.",
+      "choices": [
+        "thirsty",
+        "excited",
+        "hungry"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli il verbo corretto",
+      "en": "Yesterday, we ___ very happy at the party.",
+      "choices": [
+        "are",
+        "were",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "He got a new job and a big smile. He is ___.",
+      "choices": [
+        "sad",
+        "worried",
+        "happy"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la risposta corretta",
+      "en": "A: How are you? B: I ___ fine, thank you.",
+      "choices": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

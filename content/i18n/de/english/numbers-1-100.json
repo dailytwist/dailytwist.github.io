@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-22",
+  "slug": "numbers-1-100",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "🔢",
+  "title": "Zahlen, Alter und Telefonnummern",
+  "summary": "In dieser unterhaltsamen Lektion lernst du die Zahlen von 1 bis 100. Du erfährst außerdem, wie du dein Alter und deine Telefonnummer nennst.",
+  "sections": [
+    {
+      "h": "Zahlen von 1 bis 20",
+      "p": "Lernen wir zuerst die Grundzahlen. Die Zahlen von eins bis zehn sind einfach: one, two, three, four, five, six, seven, eight, nine, ten. Die Zahlen von elf bis zwanzig sind spezielle Wörter, die du auswendig lernen musst, wie eleven, twelve, fifteen und twenty.",
+      "ex": [
+        {
+          "en": "I have three cats.",
+          "mean": "Die Zahl ist drei."
+        },
+        {
+          "en": "She is twenty years old.",
+          "mean": "Die Zahl ist zwanzig."
+        }
+      ]
+    },
+    {
+      "h": "Zehnerzahlen (30 bis 100)",
+      "p": "Um in Zehnerschritten zu zählen, hängen wir ein „-ty“ an das Ende. Zum Beispiel: thirty, forty, fifty, sixty, seventy, eighty, ninety und one hundred. Um Zahlen wie 35 oder 42 zu bilden, sagst du einfach zuerst den Zehner und dann die kleine Zahl: thirty-five, forty-two.",
+      "ex": [
+        {
+          "en": "The book costs fifty dollars.",
+          "mean": "Die Zahl ist fünfzig."
+        },
+        {
+          "en": "My grandfather is seventy-five.",
+          "mean": "Die Zahl ist fünfundsiebzig."
+        }
+      ]
+    },
+    {
+      "h": "Dein Alter und deine Telefonnummer nennen",
+      "p": "Um zu sagen, wie alt du bist, verwendest du das Verb „to be“. Sag „I am“ und dann dein Alter. Um deine Telefonnummer mitzuteilen, nennst du jede Ziffer einzeln. Zum Beispiel ist 555-1234: five-five-five, one-two-three-four.",
+      "ex": [
+        {
+          "en": "I am twenty-five years old.",
+          "mean": "So sagst du, wie alt du bist."
+        },
+        {
+          "en": "My phone number is 555-4321.",
+          "mean": "So teilst du deine Telefonnummer mit."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "one",
+      "mean": "Zahl 1"
+    },
+    {
+      "en": "ten",
+      "mean": "Zahl 10"
+    },
+    {
+      "en": "twenty",
+      "mean": "Zahl 20"
+    },
+    {
+      "en": "fifty",
+      "mean": "Zahl 50"
+    },
+    {
+      "en": "one hundred",
+      "mean": "Zahl 100"
+    },
+    {
+      "en": "age",
+      "mean": "wie alt du bist"
+    },
+    {
+      "en": "phone number",
+      "mean": "Ziffern, um jemanden anzurufen"
+    }
+  ],
+  "tip": "Übe Zahlen, indem du die Preise von Dingen laut sagst, die du beim Einkaufen siehst! Sag außerdem jeden Tag deine Telefonnummer laut auf, um sie dir zu merken.",
+  "quiz": [
+    {
+      "ask": "Wähle die richtige Zahl für 30",
+      "en": "I have ___ pens.",
+      "choices": [
+        "thirteen",
+        "thirty",
+        "three",
+        "third"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle die richtige Art, das Alter zu sagen",
+      "en": "I ___ twenty years old.",
+      "choices": [
+        "have",
+        "am",
+        "do",
+        "make"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle die richtige Zahl für 100",
+      "en": "The maximum score is ___.",
+      "choices": [
+        "ten",
+        "fifty",
+        "one hundred",
+        "one thousand"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle die richtige Schreibweise für 15",
+      "en": "She is ___ years old.",
+      "choices": [
+        "fiveteen",
+        "fifteen",
+        "fifti",
+        "fivety"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Wort für den Telefonkontakt",
+      "en": "What is your phone ___?",
+      "choices": [
+        "number",
+        "age",
+        "name",
+        "house"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle die richtige Zahl für 80",
+      "en": "He is ___ years old.",
+      "choices": [
+        "eight",
+        "eighty",
+        "eighteen",
+        "Eighty-eight"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

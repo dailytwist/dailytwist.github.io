@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-26",
+  "slug": "should-shouldnt",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "💡",
+  "title": "Dare ottimi consigli: Should e Shouldn't",
+  "summary": "Impara a usare should e shouldn't per dare consigli ai tuoi amici. Ti eserciterai a fare proposte utili nelle situazioni di tutti i giorni.",
+  "sections": [
+    {
+      "h": "Quando usare 'should'",
+      "p": "Usiamo 'should' quando vogliamo dire a qualcuno che qualcosa è una buona idea. È educato e amichevole. Dopo 'should' usiamo sempre la forma base del verbo senza 'to'. Ad esempio, puoi dire 'You should sleep' o 'She help eat fruit'. Aiuta le persone a fare buone scelte.",
+      "ex": [
+        {
+          "en": "You should drink some water.",
+          "mean": "È una buona idea bere acqua."
+        },
+        {
+          "en": "He should study for the test.",
+          "mean": "È una buona idea che lui studi."
+        },
+        {
+          "en": "We should leave now.",
+          "mean": "È il momento giusto per noi di andare."
+        }
+      ]
+    },
+    {
+      "h": "Quando usare 'shouldn't'",
+      "p": "Usiamo 'shouldn't' (che significa should not) quando qualcosa è una cattiva idea. Vogliamo evitare che qualcuno faccia un errore o si faccia male. Proprio come 'should', usiamo il verbo base subito dopo. Ad esempio, 'You shouldn't stay up late' o 'They shouldn't eat that'.",
+      "ex": [
+        {
+          "en": "You shouldn't eat so much sugar.",
+          "mean": "Mangiare troppo zucchero è una cattiva idea."
+        },
+        {
+          "en": "She shouldn't drive too fast.",
+          "mean": "Guidare veloce è pericoloso per lei."
+        },
+        {
+          "en": "They shouldn't watch TV all day.",
+          "mean": "Guardare la TV tutto il giorno non va bene."
+        }
+      ]
+    },
+    {
+      "h": "Chiedere consigli con 'should'",
+      "p": "Puoi anche usare 'should' per chiedere consiglio ad altre persone quando non sei sicuro di cosa fare. Metti 'Should' proprio all'inizio della frase, seguito da 'I', 'we' o 'you'. Poi aggiungi l'azione principale.",
+      "ex": [
+        {
+          "en": "Should I wear a jacket today?",
+          "mean": "È una buona idea se metto la giacca?"
+        },
+        {
+          "en": "What should we buy for dinner?",
+          "mean": "Mi dai una buona idea per cena?"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "should",
+      "mean": "è una buona idea"
+    },
+    {
+      "en": "shouldn't",
+      "mean": "è una cattiva idea"
+    },
+    {
+      "en": "advice",
+      "mean": "suggerimenti utili"
+    },
+    {
+      "en": "drink water",
+      "mean": "avere dell'acqua da bere"
+    },
+    {
+      "en": "stay up late",
+      "mean": "andare a letto tardi"
+    },
+    {
+      "en": "wear a jacket",
+      "mean": "indossare vestiti pesanti"
+    },
+    {
+      "en": "good idea",
+      "mean": "qualcosa di intelligente da fare"
+    }
+  ],
+  "tip": "Ricorda che il verbo dopo should o shouldn't non cambia mai! Usa sempre il verbo semplice, come go, eat o sleep.",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta per un buon consiglio",
+      "en": "You ___ eat more vegetables because they are healthy.",
+      "choices": [
+        "should",
+        "shouldn't",
+        "are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta per un cattivo consiglio",
+      "en": "He ___ touch that hot stove!",
+      "choices": [
+        "should",
+        "shouldn't",
+        "do"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Completa la domanda",
+      "en": "___ I call a doctor?",
+      "choices": [
+        "Do",
+        "Are",
+        "Should"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli il consiglio giusto per un test",
+      "en": "They ___ study tonight for the big exam tomorrow.",
+      "choices": [
+        "shouldn't",
+        "should",
+        "does"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli il consiglio giusto per dormire",
+      "en": "You ___ go to bed so late on a school night.",
+      "choices": [
+        "should",
+        "shouldn't",
+        "can"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli il consiglio giusto in caso di pioggia",
+      "en": "It is raining. We ___ take an umbrella.",
+      "choices": [
+        "should",
+        "shouldn't",
+        "am"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-26",
+  "slug": "imperatives",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🛑",
+  "title": "Dare istruzioni: fai così!",
+  "summary": "Scopri come usare i verbi all'imperativo per dire alle persone cosa fare. Ti eserciterai a dare indicazioni semplici e comandi.",
+  "sections": [
+    {
+      "h": "Cosa sono gli imperativi?",
+      "p": "Usiamo l'imperativo per dire a qualcuno di fare qualcosa. È molto diretto. Devi solo usare la forma base del verbo. Non c'è bisogno di aggiungere parole come 'tu'. Ad esempio, invece di dire 'Tu apri la porta', dici semplicemente 'Apri la porta'. Usiamo gli imperativi per le ricette, le indicazioni stradali e le regole della classe.",
+      "ex": [
+        {
+          "en": "Open the window, please.",
+          "mean": "chiedere a qualcuno di aprire la finestra"
+        },
+        {
+          "en": "Sit down on the chair.",
+          "mean": "dire a qualcuno di sedersi"
+        },
+        {
+          "en": "Listen to the teacher.",
+          "mean": "fare attenzione alla persona che sta parlando"
+        }
+      ]
+    },
+    {
+      "h": "Imperativi negativi",
+      "p": "Per dire a qualcuno di NON fare qualcosa, mettiamo 'Don't' prima del verbo. 'Don't' è l'abbreviazione di 'Do not'. È molto utile per le norme di sicurezza e gli avvertimenti. Puoi usarlo a casa, al lavoro o per strada.",
+      "ex": [
+        {
+          "en": "Don't touch that hot pan!",
+          "mean": "non mettere le mani sulla padella calda"
+        },
+        {
+          "en": "Don't park your car here.",
+          "mean": "lasciare la tua auto in questo posto non è consentito"
+        },
+        {
+          "en": "Don't be late for class.",
+          "mean": "arrivare in orario"
+        }
+      ]
+    },
+    {
+      "h": "Rendere le istruzioni educate",
+      "p": "A volte gli imperativi possono sembrare un po' duri. Per essere educati, di solito aggiungiamo la parola 'please' all'inizio o alla fine della frase. Aggiungere 'please' fa sì che le persone siano felici di aiutarti.",
+      "ex": [
+        {
+          "en": "Please help me with this bag.",
+          "mean": "chiedere gentilmente aiuto"
+        },
+        {
+          "en": "Turn off the lights, please.",
+          "mean": "una richiesta gentile per buio la stanza"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "imperative",
+      "mean": "comando o istruzione"
+    },
+    {
+      "en": "verb",
+      "mean": "parola d'azione"
+    },
+    {
+      "en": "don't",
+      "mean": "non fare"
+    },
+    {
+      "en": "please",
+      "mean": "parola gentile"
+    },
+    {
+      "en": "turn left",
+      "mean": "andare sul lato sinistro"
+    },
+    {
+      "en": "stop",
+      "mean": "non muoversi"
+    },
+    {
+      "en": "open",
+      "mean": "aprire qualcosa"
+    },
+    {
+      "en": "listen",
+      "mean": "ascoltare con attenzione"
+    }
+  ],
+  "tip": "Pensa ai libri di ricette o ai videogiochi. Usano sempre brevi parole d'azione per dirti cosa fare dopo!",
+  "quiz": [
+    {
+      "ask": "Scegli l'istruzione corretta",
+      "en": "___ the door, it is cold outside.",
+      "choices": [
+        "Close",
+        "Closing",
+        "Closes"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli l'istruzione negativa corretta",
+      "en": "___ run in the hospital corridor.",
+      "choices": [
+        "Not",
+        "Don't",
+        "No"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Completa la richiesta gentile",
+      "en": "Please ___ quiet during the test.",
+      "choices": [
+        "are",
+        "is",
+        "be"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli il verbo corretto per una ricetta",
+      "en": "___ the eggs in a bowl.",
+      "choices": [
+        "Mix",
+        "Mixes",
+        "Mixed"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli l'avvertimento corretto",
+      "en": "___ feed the animals at the zoo.",
+      "choices": [
+        "No",
+        "Not",
+        "Don't"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli l'istruzione corretta per la guida",
+      "en": "___ at the red traffic light.",
+      "choices": [
+        "Go",
+        "Stop",
+        "Walk"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

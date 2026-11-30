@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-26",
+  "slug": "question-words",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "❓",
+  "title": "Fare domande: Cosa, Dove, Quando, Chi, Perché, Come",
+  "summary": "Scopri come usare le parole interrogative per chiedere informazioni importanti in inglese. Esercitati a formulare domande semplici per le conversazioni di tutti i giorni.",
+  "sections": [
+    {
+      "h": "Cosa, Dove e Quando",
+      "p": "Usiamo 'what' per chiedere informazioni sulle cose. Usiamo 'where' per chiedere dei luoghi. Usiamo 'when' per chiedere l'ora o i giorni. Metti queste parole interrogative proprio all'inizio della frase, prima del verbo, per ottenere le informazioni di cui hai bisogno.",
+      "ex": [
+        {
+          "en": "What is your name?",
+          "mean": "Per chiedere una cosa o un fatto."
+        },
+        {
+          "en": "Where do you live?",
+          "mean": "Per chiedere di un luogo."
+        },
+        {
+          "en": "When is your birthday?",
+          "mean": "Per chiedere l'ora."
+        }
+      ]
+    },
+    {
+      "h": "Chi, Perché e Come",
+      "p": "Usiamo 'who' per chiedere di una persona. Usiamo 'why' per chiedere un motivo, e di solito rispondiamo con 'because'. Usiamo 'how' per chiedere il modo in cui viene fatto qualcosa o per parlare di sentimenti e salute.",
+      "ex": [
+        {
+          "en": "Who is that man?",
+          "mean": "Per chiedere di una persona."
+        },
+        {
+          "en": "Why are you happy?",
+          "mean": "Per chiedere un motivo."
+        },
+        {
+          "en": "How are you today?",
+          "mean": "Per chiedere della salute o dei sentimenti."
+        }
+      ]
+    },
+    {
+      "h": "Formare la domanda",
+      "p": "Ricorda l'ordine corretto per la tua domanda. Inizia con la parola interrogativa, poi aggiungi il verbo ausiliare come 'do', 'does' o 'is', seguito dal soggetto e dall'azione principale. Questo aiuta le persone a capirti chiaramente.",
+      "ex": [
+        {
+          "en": "Where do you work?",
+          "mean": "Parola interrogativa più do e soggetto."
+        },
+        {
+          "en": "How do you make this?",
+          "mean": "Per chiedere il modo di fare qualcosa."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "What",
+      "mean": "chiede informazioni sulle cose"
+    },
+    {
+      "en": "Where",
+      "mean": "chiede informazioni sui luoghi"
+    },
+    {
+      "en": "When",
+      "mean": "chiede informazioni sul tempo"
+    },
+    {
+      "en": "Who",
+      "mean": "chiede informazioni sulle persone"
+    },
+    {
+      "en": "Why",
+      "mean": "chiede i motivi"
+    },
+    {
+      "en": "How",
+      "mean": "chiede informazioni sul modo"
+    },
+    {
+      "en": "Question word",
+      "mean": "inizio di una domanda"
+    }
+  ],
+  "tip": "Pensa alle 5 W e a 1 H. Scrivile su un cartoncino e guardalo ogni mattina per ricordartele.",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "___ is your favorite color?",
+      "choices": [
+        "What",
+        "Where",
+        "Who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "___ do you live?",
+      "choices": [
+        "When",
+        "Where",
+        "Why"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "___ is your English teacher?",
+      "choices": [
+        "Where",
+        "What",
+        "Who"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "___ do you go to sleep?",
+      "choices": [
+        "When",
+        "Who",
+        "How"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "___ are you sad?",
+      "choices": [
+        "How",
+        "Why",
+        "What"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "___ do you spell this word?",
+      "choices": [
+        "Who",
+        "What",
+        "How"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

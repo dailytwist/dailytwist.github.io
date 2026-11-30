@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-26",
+  "slug": "polite-requests",
+  "cefr": "A2",
+  "cat": "phrases",
+  "emoji": "🙋",
+  "title": "Chiedere gentilmente: Could, Would e May",
+  "summary": "Impara a chiedere le cose con cortesia in inglese. Userai could, would e may nella vita di tutti i giorni.",
+  "sections": [
+    {
+      "h": "Usare Could per richieste gentili",
+      "p": "Usiamo 'could' per chiedere qualcosa in modo gentile. È più morbido e carino rispetto a dire 'can'. Puoi usarlo quando parli con persone che non conosci bene, o nei negozi e ristoranti. È molto comune e utile nella vita quotidiana.",
+      "ex": [
+        {
+          "en": "Could you help me, please?",
+          "mean": "Per favore, mi aiuti."
+        },
+        {
+          "en": "Could I have the menu?",
+          "mean": "Mi dai il menu, per favore."
+        }
+      ]
+    },
+    {
+      "h": "Usare Would per offerte e desideri",
+      "p": "Usiamo 'would' per fare domande educate su ciò che qualcuno desidera. Spesso diciamo 'Would you like...?' quando offriamo cibo, bevande o aiuto a un amico o a un cliente. È un modo di parlare molto educato e amichevole.",
+      "ex": [
+        {
+          "en": "Would you like a cup of tea?",
+          "mean": "Vuoi del tè?"
+        },
+        {
+          "en": "Would you open the window?",
+          "mean": "Per favore, apri la finestra."
+        }
+      ]
+    },
+    {
+      "h": "Usare May per permessi formali",
+      "p": "Usiamo 'may' quando vogliamo chiedere il permesso in modo molto educato o formale. È perfetto per uffici, hotel o per parlare con insegnanti e capi. Suona un po' più serio di 'could', ma la gente lo usa ogni giorno.",
+      "ex": [
+        {
+          "en": "May I use your phone?",
+          "mean": "Posso usare il tuo telefono?"
+        },
+        {
+          "en": "May I come in?",
+          "mean": "Posso entrare nella stanza?"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Could",
+      "mean": "passato gentile di can"
+    },
+    {
+      "en": "Would",
+      "mean": "usato per offerte gentili"
+    },
+    {
+      "en": "May",
+      "mean": "permesso molto educato"
+    },
+    {
+      "en": "Please",
+      "mean": "parola per la cortesia"
+    },
+    {
+      "en": "Permission",
+      "mean": "dire di sì a fare qualcosa"
+    },
+    {
+      "en": "Offer",
+      "mean": "dare aiuto o cibo"
+    },
+    {
+      "en": "Formal",
+      "mean": "serio e corretto"
+    }
+  ],
+  "tip": "Immagina che 'May' indossi un bel completo per una riunione importante, mentre 'Could' e 'Would' siano i tuoi comodi abiti di tutti i giorni!",
+  "quiz": [
+    {
+      "ask": "Scegli la parola gentile corretta",
+      "en": "___ you help me carry this heavy bag, please?",
+      "choices": [
+        "Could",
+        "Do",
+        "Are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la migliore offerta gentile",
+      "en": "___ you like some water?",
+      "choices": [
+        "Do",
+        "Would",
+        "Can"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola formale per chiedere il permesso",
+      "en": "___ I leave the room now?",
+      "choices": [
+        "Must",
+        "Will",
+        "May"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Completa la domanda gentile",
+      "en": "Could I ___ the bill, please?",
+      "choices": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Seleziona l'inizio corretto per un'offerta gentile",
+      "en": "Would you like ___ coffee?",
+      "choices": [
+        "an",
+        "a",
+        "some"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la richiesta gentile corretta",
+      "en": "___ you please tell me the time?",
+      "choices": [
+        "Would",
+        "Could",
+        "Both are correct"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

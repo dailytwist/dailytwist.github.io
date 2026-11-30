@@ -1,0 +1,168 @@
+{
+  "date": "2026-10-26",
+  "slug": "have-to-must",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "📋",
+  "title": "Have to e Must per esprimere un obbligo",
+  "summary": "Impara a parlare di regole e cose che devi fare. Scopri la piccola differenza tra have to e must.",
+  "sections": [
+    {
+      "h": "Usare Have To",
+      "p": "Usiamo have to quando qualcosa è una regola. È un'altra persona o una legge a stabilire questa regola per te. Ad esempio, il tuo capo o la scuola. La forma cambia in has to per he, she e it. Nelle frasi negative usiamo don't have to o doesn't have to.",
+      "ex": [
+        {
+          "en": "I have to work on Monday.",
+          "mean": "Il mio lavoro richiede che io lavori."
+        },
+        {
+          "en": "She has to wear a uniform.",
+          "mean": "La sua scuola richiede una divisa."
+        },
+        {
+          "en": "You don't have to pay.",
+          "mean": "È gratuito."
+        }
+      ]
+    },
+    {
+      "h": "Usare Must",
+      "p": "Usiamo must quando chi parla ritiene che qualcosa sia molto importante. Spesso nasce dai tuoi sentimenti personali, non da una regola esterna. Must rimane uguale per tutti i pronomi come I, you, he e she. La forma negativa è mustn't, che significa che è importantissimo non fare una determinata cosa.",
+      "ex": [
+        {
+          "en": "I must call my mother today.",
+          "mean": "Voglio davvero farlo."
+        },
+        {
+          "en": "You must see this movie!",
+          "mean": "Lo consiglio vivamente."
+        },
+        {
+          "en": "We mustn't be late.",
+          "mean": "È molto importante essere puntuali."
+        }
+      ]
+    },
+    {
+      "h": "Have To vs Must",
+      "p": "Spesso, nella vita di tutti i giorni, i madrelingua usano have to e must in modi simili. Ricorda però che have to indica spesso una regola generale proveniente dal mondo esterno. Must esprime spesso un forte sentimento personale o una regola rigida scritta su un cartello.",
+      "ex": [
+        {
+          "en": "I have to clean my room.",
+          "mean": "I miei genitori vogliono che io lo faccia."
+        },
+        {
+          "en": "I must clean my room.",
+          "mean": "Sento che è molto sporco e voglio pulirlo."
+        }
+      ]
+    },
+    {
+      "h": "Domande con Have To",
+      "p": "Spesso formuliamo domande sulle regole usando have to. Usiamo do e does per fare domande al presente. Di solito non usiamo must nelle domande per le regole di tutti i giorni.",
+      "ex": [
+        {
+          "en": "Do you have to work tomorrow?",
+          "mean": "Per te è un giorno lavorativo?"
+        },
+        {
+          "en": "What time does she have to leave?",
+          "mean": "Qual è l'orario di partenza obbligatorio per lei?"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "have to",
+      "mean": "obbligo esterno"
+    },
+    {
+      "en": "has to",
+      "mean": "obbligo per lui/lei"
+    },
+    {
+      "en": "don't have to",
+      "mean": "non necessario"
+    },
+    {
+      "en": "must",
+      "mean": "forte obbligo"
+    },
+    {
+      "en": "mustn't",
+      "mean": "vietato"
+    },
+    {
+      "en": "rule",
+      "mean": "legge o istruzione"
+    },
+    {
+      "en": "uniform",
+      "mean": "speciali abiti da lavoro"
+    }
+  ],
+  "tip": "Ricorda che mustn't significa 'non farlo', mentre don't have to significa 'hai una scelta'.",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "I ___ finish this report today. My boss said it is urgent.",
+      "choices": [
+        "have to",
+        "has to",
+        "don't have to"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "Tomorrow is Saturday, so I ___ get up early.",
+      "choices": [
+        "must",
+        "don't have to",
+        "mustn't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "She ___ wear a coat. It is very cold outside.",
+      "choices": [
+        "have to",
+        "has to",
+        "don't have to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "You ___ touch that wire! It is dangerous.",
+      "choices": [
+        "must",
+        "mustn't",
+        "have to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "___ you have to work on weekends?",
+      "choices": [
+        "Does",
+        "Do",
+        "Are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "This food is delicious. You ___ try it!",
+      "choices": [
+        "must",
+        "mustn't",
+        "has to"
+      ],
+      "answer_index": 0
+    }
+  ]
+}
