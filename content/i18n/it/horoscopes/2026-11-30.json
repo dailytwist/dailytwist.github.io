@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-30",
+  "signs": {
+    "aries": {
+      "overview": "Il lunedì inizia con una carica di energia straordinaria, Ariete! Sei pronto a buttarti a capofitto in quel progetto che hai sognato per tutto il fine settimana. L'energia cosmica ti spinge a incanalare la tua leadership naturale in qualcosa di follemente creativo. Non lasciare che piccoli imprevisti di programma rallentino la tua marcia; il tuo entusiasmo inarrestabile è la tua arma segreta oggi. Concediti un ballo spontaneo in salotto per scacciare la pigrizia mattutina e ricaricare le pile in vista della frenesia pomeridiana.",
+      "love": "Fai una sorpresa alla persona del cuore portandole un caffè improvviso, solo perché la adori. Single? Una battuta spiritosa al bar di quartiere potrebbe svoltarti la giornata.",
+      "career": "Le tue idee audaci sono al centro della scena durante le riunioni del mattino, quindi parla senza esitazione. Fidati del tuo istinto per una svolta creativa.",
+      "wellness": "Inizia la mattinata con dieci saltelli per risvegliare ogni singolo muscolo.",
+      "lucky_number": 7,
+      "lucky_color": "Cremisi",
+      "mood": "Energico"
+    },
+    "taurus": {
+      "overview": "Oggi il piacere incontra la produttività, carissimo Toro. Il tuo amore per le atmosfere accoglienti è alle stelle, rendendo questo lunedì perfetto per rinnovare la tua postazione di lavoro con cuscini morbidi e luci calde. Mentre gli altri corrono in preda al panico, tu resti un'oasi di serena tranquillità. Lasciati guidare dalla tua proverbiale pazienza e goditi le piccole gioie sensoriali della giornata, dal ricco aroma del caffè mattutino al clic soddisfacente di un desktop digitale ben organizzato.",
+      "love": "Organizza una romantica serata casalinga a base dei tuoi piatti di conforto preferiti e buona musica. Un dolce tocco vale più di mille parole stasera.",
+      "career": "Chi va piano va sano e va lontano, e il tuo approccio metodico previene errori costosi. Ricontrolla i tuoi fogli di calcolo prima di premere invio.",
+      "wellness": "Prepara una rilassante tazza di camomilla e prenditi cinque minuti per respirare profondamente.",
+      "lucky_number": 14,
+      "lucky_color": "Verde salvia",
+      "mood": "Accogliente"
+    },
+    "gemini": {
+      "overview": "La tua mente oggi è una partita di ping-pong brillante di idee geniali, Gemelli! Il lunedì porta un turbinio di conversazioni stimolanti, messaggi spiritosi e deliziose micro-avventure. Potresti ritrovarti a destreggiarti tra tre hobby diversi prima di pranzo e, onestamente, dai il meglio di te nel bel mezzo del caos. Ricordati solo di prendere fiato ogni tanto per finire davvero quello che hai iniziato. Un incontro fortuito durante il tragitto potrebbe accendere una nuova, affascinante collaborazione.",
+      "love": "Flirta spudoratamente con il partner o manda un messaggio provocante alla tua cotta per mantenere vivo l'entusiasmo. La curiosità è il tuo miglior afrodisiaco.",
+      "career": "Il networking è il tuo superpotere in questo momento, quindi fai un salto da quel contatto che avevi in mente di risentire. Il multitasking ti riesce senza sforzo.",
+      "wellness": "Tieni un taccuino a portata di mano per svuotare la mente dai pensieri veloci prima di andare a dormire.",
+      "lucky_number": 23,
+      "lucky_color": "Giallo",
+      "mood": "Curioso"
+    },
+    "cancer": {
+      "overview": "Avvolgiti in una coperta invisibile di calore emotivo oggi, dolce Cancro. Le tue antenne intuitive sono sintonizzate su una frequenza altissima, rendendoti eccezionalmente empatico verso gli stati d'animo di chi ti circonda. Usa questo superpotere per diffondere gentilezza, ma ricordati di proteggere la tua preziosa energia dai vampiri energetici. Trasformare la tua casa in un santuario di pace farà miracoli per il tuo umore. Stasera ci vogliono una maratona di film nostalgici e calzettoni pelosi.",
+      "love": "Apri il tuo cuore e condividi un ricordo caro con qualcuno che ti fa sentire a casa. La vulnerabilità rafforza il vostro legame.",
+      "career": "La tua leadership empatica aiuta a risolvere con grazia una situazione tesa nel team. Affidati al tuo intuito per un progetto di gruppo.",
+      "wellness": "Fatti un bel bagno caldo con bolle di lavanda per lavare via lo stress della giornata.",
+      "lucky_number": 2,
+      "lucky_color": "Argento",
+      "mood": "Nostalgico"
+    },
+    "leo": {
+      "overview": "I riflettori si posizionano su di te senza sforzo oggi, splendido Leone! Persino un lunedì qualunque sembra una passerella quando ci metti il tuo inconfondibile tocco teatrale. Il tuo carisma naturale è al massimo, rendendo impossibile per chiunque ignorare i tuoi brillanti contributi. Condividi le tue visioni artistiche e lascia che il tuo sole interiore scaldi ogni stanza in cui entri. Un complimento inaspettato ti darà una spinta extra di sfacciata sicurezza.",
+      "love": "Pianifica una serata galante e glamour che vi permetta di vestirvi eleganti come non mai. Un affetto generoso fa scattare la scintilla.",
+      "career": "Prendi le redini di una presentazione e lascia che il tuo stile teatrale catturi il pubblico. La tua visione creativa ispira tutto il team.",
+      "wellness": "Mettiti in una posa di potere davanti allo specchio per un minuto intero per ricaricare la tua energia radiosa.",
+      "lucky_number": 5,
+      "lucky_color": "Oro",
+      "mood": "Radioso"
+    },
+    "virgo": {
+      "overview": "L'organizzazione è la tua lingua d'amore oggi, meticolosa Vergine. Il lunedì è il tuo parco giochi ideale perché adori i nuovi inizi e una lista di cose da fare ancora bianca. Incanala la tua leggendaria attenzione ai dettagli per ottimizzare le tue routine quotidiane e guarda come tutto va magicamente al suo posto. Non lasciare però che il perfezionismo ti rubi la gioia; ricorda che un compito completato è sempre meglio di uno rivisto all'infinito. Ricompensa il tuo duro lavoro con un dolce delizioso.",
+      "love": "Dimostra il tuo affetto con piccoli gesti di servizio, come mettere in ordine la scrivania caotica del partner. I gesti piccoli e premurosi valgono oro.",
+      "career": "La tua pianificazione impeccabile salva la situazione quando un imprevisto dell'ultimo minuto minaccia la tabella di marcia. I complimenti dei piani alti sono in arrivo.",
+      "wellness": "Fai qualche stretching alla scrivania per alleviare la tensione nel collo e nelle spalle.",
+      "lucky_number": 19,
+      "lucky_color": "Blu navy",
+      "mood": "Concentrato"
+    },
+    "libra": {
+      "overview": "L'armonia estetica è la tua missione principale oggi, affascinante Bilancia. Hai la straordinaria capacità di entrare in una stanza caotica e ripristinare all'istante equilibrio e bellezza. Che tu stia mediando un dibattito tra colleghi o creando la playlist perfetta per rilassarsi, il tuo tocco diplomatico fa veri miracoli. Regalati qualcosa di visivamente sbalorditivo questo pomeriggio, come un fresco mazzo di fiori per la tua scrivania. Amore e arte sono fortemente favoriti dalle stelle.",
+      "love": "Organizza un'uscita all'insegna della bellezza, come visitare una galleria d'arte locale o un bar pittoresco. Lusinghe e dolci complimenti scorrono a fiumi.",
+      "career": "Il lavoro di squadra fa realizzare i sogni, e tu sei il collante che tiene unito un progetto di gruppo. Il tuo contributo estetico valorizza il risultato finale.",
+      "wellness": "Pratica le posizioni di equilibrio nello yoga per ritrovare il tuo baricentro fisico.",
+      "lucky_number": 6,
+      "lucky_color": "Rosa",
+      "mood": "Armonioso"
+    },
+    "scorpio": {
+      "overview": "Il tuo magnetismo misterioso è fuori scala oggi, potente Scorpione. Vedi oltre le chiacchiere da bar e hai sete di connessioni profonde e autentiche che abbiano davvero un senso. La forte concentrazione di questo lunedì ti permette di tuffarti a capofitto in un progetto che ti appassiona e di emergere con risultati brillanti. Fidati del tuo istinto: oggi è più affilato che mai. Indossa i tuoi occhiali da sole scuri preferiti e sfodera la tua naturale e irresistibile energia da detective.",
+      "love": "Una conversazione intensa e profonda aumenta l'intimità in modi inaspettati. Mantieni i tuoi segreti un pizzico giocosi.",
+      "career": "La tua concentrazione laser ti aiuta a risolvere un enigma complesso che ha mandato in confusione gli altri per tutta la settimana. Fidati del tuo istinto investigativo.",
+      "wellness": "Spegni il telefono un'ora prima di andare a dormire per goderti un po' di sano mistero in tranquillità.",
+      "lucky_number": 9,
+      "lucky_color": "Marrone scuro",
+      "mood": "Intenso"
+    },
+    "sagittarius": {
+      "overview": "L'avventura ti chiama, selvaggio Sagittario, anche se sei solo seduto a una scrivania di lunedì! Il tuo ottimismo contagioso trasforma una giornata ordinaria in una spedizione mentale entusiasmante. Pianifica una futura fuga, iscriviti a un workshop affascinante o semplicemente prendi una nuova strada per tornare a casa e vedere cosa scopri. Il tuo entusiasmo è assolutamente contagioso, quindi diffondi questa risata contagiosa in lungo e in largo. Il mondo è il tuo parco giochi!",
+      "love": "Sorprendi la tua dolce metà con l'idea di un viaggio on the road improvvisato o parla dei tuoi sogni nel cassetto. Le risate sono il tuo afrodisiaco definitivo.",
+      "career": "Pensa in grande oggi e proponi quei concetti ambiziosi e fuori dagli schemi. Il tuo ottimismo contagioso conquisterà anche gli scettici.",
+      "wellness": "Fai una camminata a passo vivo all'aperto durante la pausa pranzo per fare il pieno di aria fresca e cielo aperto.",
+      "lucky_number": 3,
+      "lucky_color": "Viola",
+      "mood": "Avventuroso"
+    },
+    "capricorn": {
+      "overview": "Ambizione e praticità si incontrano nel modo più gratificante oggi, stakanovista Capricorno. Stai gettando solide basi per il successo a lungo termine e la tua mentalità strategica è praticamente inarrestabile. Mentre gli altri sognano a occhi aperti, tu esegui i piani con precisione militare. Non dimenticare di festeggiare i tuoi progressi costanti, non importa quanto piccolo sia il traguardo. Stasera, liberati delle scarpe e regalati una meritata e lussuosa sessione di relax.",
+      "love": "Dimostra la tua dedizione con una presenza costante e affidabile anziché con grandi parole. Una tranquilla serata insieme sembrerà incredibilmente romantica.",
+      "career": "La tua etica del lavoro disciplinata è un esempio brillante per tutto l'ufficio. Un grande obiettivo professionale è sempre più a portata di mano.",
+      "wellness": "Pratica una meditazione di radicamento per sciogliere la rigidità nella parte bassa della schiena.",
+      "lucky_number": 8,
+      "lucky_color": "Antracite",
+      "mood": "Ambizioso"
+    },
+    "aquarius": {
+      "overview": "Il tuo genio eccentrico sta brillando forte oggi, innovativo Acquario. Il lunedì porta idee brillanti e futuristiche che nessun altro potrebbe mai sognare. Non aver paura di condividere la tua visione eccentrica con il mondo, anche se suona un po' sopra le righe. Dai il meglio di te quando entri in contatto con anime affini che apprezzano la tua meravigliosa e strana prospettiva. Partecipa a una discussione in una community online o inizia un bel progetto che sfida lo status quo.",
+      "love": "Legatevi grazie a hobby bizzarri in comune e a stravaganti citazioni della cultura pop. Una storia d'amore non convenzionale si adatta alla perfezione al tuo stile.",
+      "career": "Le tue idee di brainstorming rivoluzionarie fanno risparmiare tempo e introducono nuove e brillanti soluzioni tecnologiche. Accogli il visionario che è in te.",
+      "wellness": "Bevi un grande bicchiere di acqua fredda e frizzante per rinfrescare la tua mente attiva.",
+      "lucky_number": 11,
+      "lucky_color": "Blu elettrico",
+      "mood": "Innovativo"
+    },
+    "pisces": {
+      "overview": "La tua immaginazione è un oceano meraviglioso e vorticoso di sogni oggi, magico Pesci. Il lunedì ti invita a incanalare la tua sensibilità artistica nella scrittura, nella pittura o semplicemente a sognare ad occhi aperti bellissime possibilità. Non lasciare che la praticità quotidiana appesantisca il tuo spirito etereo: fluttuaci attraverso con dolce grazia. Un'improvvisa ondata di ispirazione potrebbe colpirti mentre ascolti la tua playlist di musica d'ambiente preferita.",
+      "love": "Condividi le tue fantasie poetiche con qualcuno che apprezza il tuo cuore tenero e romantico. Uno sguardo da sognatore dice più di mille parole.",
+      "career": "La tua intuizione creativa ti guida verso una soluzione poetica che la sola logica non avrebbe potuto raggiungere. Lascia che sia la tua immaginazione a guidarti.",
+      "wellness": "Ascolta il dolce suono delle onde del mare o paesaggi sonori rilassanti mentre ti rilassi.",
+      "lucky_number": 12,
+      "lucky_color": "Verde acqua",
+      "mood": "Sognante"
+    }
+  }
+}

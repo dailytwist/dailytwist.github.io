@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-26",
+  "slug": "sports",
+  "cefr": "A2",
+  "cat": "vocab",
+  "emoji": "⚽",
+  "title": "Play, Go, Do: Sport",
+  "summary": "Scopri come usare play, go e do con i diversi sport. Ti eserciterai a costruire frasi corrette sui tuoi hobby.",
+  "sections": [
+    {
+      "h": "Quando usare PLAY",
+      "p": "Usiamo il verbo play per gli sport di squadra e i giochi con la palla. Di solito questi sport prevedono un vincitore, una palla e una squadra. Per esempio, si gioca a calcio con gli amici nel fine settimana. Si gioca anche a tennis, a basket e ai videogiochi.",
+      "ex": [
+        {
+          "en": "I play football on Saturdays.",
+          "mean": "Partecipo a una partita di calcio ogni sabato."
+        },
+        {
+          "en": "Do you play tennis?",
+          "mean": "Sei un giocatore di tennis?"
+        }
+      ]
+    },
+    {
+      "h": "Quando usare GO",
+      "p": "Usiamo il verbo go per le attività che finiscono in -ing. Di solito sono sport che si praticano all'aperto o in cui ci si muove molto, spesso da soli o in piccoli gruppi. Per esempio, si va a nuotare, a correre e in bicicletta.",
+      "ex": [
+        {
+          "en": "She likes to go swimming in summer.",
+          "mean": "Le piace nuotare quando fa caldo."
+        },
+        {
+          "en": "Let's go running this morning.",
+          "mean": "Voglio che corriamo insieme oggi."
+        }
+      ]
+    },
+    {
+      "h": "Quando usare DO",
+      "p": "Usiamo il verbo do per gli esercizi individuali e le arti marziali. Sono attività di fitness o sport che non usano la palla e di solito non finiscono in -ing. Per esempio, si fa yoga, karate e ginnastica per rimanere forti e in salute.",
+      "ex": [
+        {
+          "en": "I do yoga every morning.",
+          "mean": "Pratico yoga ogni giorno per sentirmi rilassato."
+        },
+        {
+          "en": "He does judo at the school club.",
+          "mean": "Pratica judo con la sua scuola."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "play",
+      "mean": "usato per gli sport con la palla"
+    },
+    {
+      "en": "go",
+      "mean": "usato per le attività in -ing"
+    },
+    {
+      "en": "do",
+      "mean": "usato per fitness e arti marziali"
+    },
+    {
+      "en": "football",
+      "mean": "sport di squadra con una palla rotonda"
+    },
+    {
+      "en": "swimming",
+      "mean": "muoversi nell'acqua"
+    },
+    {
+      "en": "yoga",
+      "mean": "esercizio di stretching e rilassamento"
+    },
+    {
+      "en": "basketball",
+      "mean": "sport con un canestro e una palla"
+    }
+  ],
+  "tip": "Ricorda: sport con la palla = play, parole in -ing = go, palestra e arti marziali = do. Ripeti le regole ad alta voce tre volte!",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "I want to ___ basketball with my friends.",
+      "choices": [
+        "go",
+        "play",
+        "do"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "My brother likes to ___ swimming every weekend.",
+      "choices": [
+        "go",
+        "play",
+        "do"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "Do you ___ yoga to relax?",
+      "choices": [
+        "play",
+        "go",
+        "do"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "They ___ tennis on Tuesday evenings.",
+      "choices": [
+        "play",
+        "go",
+        "make"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "Let's ___ running in the park.",
+      "choices": [
+        "do",
+        "play",
+        "go"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "She wants to ___ karate after school.",
+      "choices": [
+        "play",
+        "do",
+        "go"
+      ],
+      "answer_index": 1
+    }
+  ]
+}
