@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-22",
+  "slug": "alphabet-and-spelling",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "🔤",
+  "title": "Das englische Alphabet und die Rechtschreibung",
+  "summary": "In dieser Lektion lernst du die Namen der englischen Buchstaben. Du lernst außerdem, wie man deinen Namen buchstabiert.",
+  "sections": [
+    {
+      "h": "Das englische Alphabet",
+      "p": "Das englische Alphabet hat sechsundzwanzig Buchstaben. Es gibt fünf Vokale (A, E, I, O, U) und einundzwanzig Konsonanten. Jeder Buchstabe hat einen speziellen Namen. Wenn dich auf Englisch jemand nach deinem Namen fragt, musst du diesen oft Buchstabe für Buchstabe laut buchstabieren, damit er ihn richtig aufschreiben kann.",
+      "ex": [
+        {
+          "en": "A, B, C, D, E are the first five letters.",
+          "mean": "Der Anfang des Alphabets."
+        },
+        {
+          "en": "My name is Anna. A-N-N-A.",
+          "mean": "Wie man einen Namen ausspricht und buchstabiert."
+        }
+      ]
+    },
+    {
+      "h": "Wie man seinen Namen buchstabiert",
+      "p": "Wenn jemand fragt „How do you spell your name?“, nennst du jeden Buchstaben einzeln. Höre dir die Buchstabennamen genau an. Zum Beispiel klingt der Buchstabe „I“ wie „eye“ und der Buchstabe „Y“ wie „why“. Übe es, deinen Namen langsam auszusprechen.",
+      "ex": [
+        {
+          "en": "How do you spell that?",
+          "mean": "Bitte nenne mir die Buchstaben."
+        },
+        {
+          "en": "It is J-O-H-N.",
+          "mean": "Die Schreibweise des Namens John."
+        }
+      ]
+    },
+    {
+      "h": "Nützliche Fragen",
+      "p": "Im Alltag braucht man oft Hilfe beim Buchstabieren. Du kannst jemanden bitten, die Buchstaben zu wiederholen, wenn er zu schnell spricht. Höfliche Formulierungen helfen dir dabei, dich klar zu verständigen, wenn du neue Freunde triffst, in einem Hotel eincheckst oder telefonierst.",
+      "ex": [
+        {
+          "en": "Can you spell that, please?",
+          "mean": "Bitte gib mir die Buchstaben."
+        },
+        {
+          "en": "Could you repeat that slowly?",
+          "mean": "Sag es noch einmal mit etwas mehr Zeit."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "alphabet",
+      "mean": "alle Buchstaben von A bis Z"
+    },
+    {
+      "en": "letter",
+      "mean": "A, B, C usw."
+    },
+    {
+      "en": "spell",
+      "mean": "Buchstaben der Reihe nach aufsagen"
+    },
+    {
+      "en": "name",
+      "mean": "wie du genannt wirst"
+    },
+    {
+      "en": "vowel",
+      "mean": "A, E, I, O, U"
+    },
+    {
+      "en": "consonant",
+      "mean": "andere Buchstaben"
+    },
+    {
+      "en": "ask",
+      "mean": "wissen wollen"
+    },
+    {
+      "en": "repeat",
+      "mean": "noch einmal sagen"
+    }
+  ],
+  "tip": "Übe jeden Tag, deinen eigenen Namen und die Namen deiner Freunde zu buchstabieren. Sag die Buchstaben laut auf, um dir ihre Laute einzuprägen.",
+  "quiz": [
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "How do you ___ your name?",
+      "choices": [
+        "spell",
+        "read",
+        "write"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "There are twenty-six letters in the English ___.",
+      "choices": [
+        "book",
+        "alphabet",
+        "number"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle den richtigen Buchstaben",
+      "en": "Which of these is a vowel?",
+      "choices": [
+        "B",
+        "Z",
+        "A"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle die richtige Frage",
+      "en": "When you do not understand, you say: 'Can you ___ that, please?'",
+      "choices": [
+        "spell",
+        "sing",
+        "run"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle die richtige Bedeutung",
+      "en": "What does 'repeat' mean?",
+      "choices": [
+        "go home",
+        "say again",
+        "write down"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "My ___ is Maria.",
+      "choices": [
+        "pen",
+        "table",
+        "name"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-22",
+  "slug": "plural-nouns",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🍎",
+  "title": "Pluralformen: Einzahl und Mehrzahl",
+  "summary": "In dieser Lektion lernst du, wie man über mehr als eine Sache spricht. Wir schauen uns regelmäßige und unregelmäßige Pluralnomen an.",
+  "sections": [
+    {
+      "h": "Regelmäßige Pluswörter: Einfach -s anhängen",
+      "p": "Die meisten englischen Wörter sind regelmäßig. Wenn du zwei oder mehr von etwas hast, hängst du einfach ein „s“ an das Ende des Wortes. Aus einer Katze werden zum Beispiel zwei Katzen. Das ist der einfachste Weg, ein Wort in den Plural zu setzen, und du wirst ihn jeden Tag beim Sprechen und Schreiben auf Englisch benutzen.",
+      "ex": [
+        {
+          "en": "I have one cat and two dogs.",
+          "mean": "eine Katze plus zwei Hunde"
+        },
+        {
+          "en": "Please buy three apples at the store.",
+          "mean": "mehr als ein Apfel"
+        },
+        {
+          "en": "My books are on the table.",
+          "mean": "mehr als ein Buch"
+        }
+      ]
+    },
+    {
+      "h": "Wörter, die auf -ch, -sh, -s, -x enden",
+      "p": "Einige Wörter enden auf spezielle Laute wie ch, sh, s oder x. An diese Wörter kannst du nicht einfach ein „s“ anhängen. Stattdessen musst du „-es“ anhängen, damit man sie leicht aussprechen kann. Aus einer Schachtel werden zum Beispiel zwei Schachteln und aus einem Bus werden zwei Busse.",
+      "ex": [
+        {
+          "en": "I wash the dishes every evening.",
+          "mean": "mehr als ein Gericht"
+        },
+        {
+          "en": "There are two buses on the street.",
+          "mean": "mehr als ein Bus"
+        },
+        {
+          "en": "She has three boxes of shoes.",
+          "mean": "mehr als eine Schachtel"
+        }
+      ]
+    },
+    {
+      "h": "Unregelmäßige Pluralformen",
+      "p": "Einige häufige englische Wörter folgen nicht den Regeln. Ihre Schreibweise ändert sich im Plural komplett! Aus einem Kind werden zum Beispiel zwei Kinder und aus einem Mann werden zwei Männer. Du musst diese speziellen Wörter auswendig lernen, da die Leute sie ständig benutzen.",
+      "ex": [
+        {
+          "en": "The children are playing in the park.",
+          "mean": "mehr als ein Kind"
+        },
+        {
+          "en": "I see two men near the door.",
+          "mean": "mehr als ein Mann"
+        },
+        {
+          "en": "My feet are cold today.",
+          "mean": "beide meiner Füße"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "cat",
+      "mean": "kleines, pelziges Haustier"
+    },
+    {
+      "en": "cats",
+      "mean": "mehr als eine Katze"
+    },
+    {
+      "en": "bus",
+      "mean": "großes Fahrzeug für Fahrgäste"
+    },
+    {
+      "en": "buses",
+      "mean": "mehr als ein Bus"
+    },
+    {
+      "en": "child",
+      "mean": "junge Person"
+    },
+    {
+      "en": "children",
+      "mean": "mehr als ein Kind"
+    },
+    {
+      "en": "man",
+      "mean": "erwachsener Mann"
+    },
+    {
+      "en": "men",
+      "mean": "mehr als ein Mann"
+    }
+  ],
+  "tip": "Erstelle Karteikarten für unregelmäßige Wörter wie child und children. Übe jeden Tag, sie laut auszusprechen!",
+  "quiz": [
+    {
+      "ask": "Wähle die richtige Pluralform aus",
+      "en": "I have two ___ in my bag.",
+      "choices": [
+        "book",
+        "books",
+        "bookes"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle die richtige Pluralform aus",
+      "en": "The ___ are waiting for the bus.",
+      "choices": [
+        "man",
+        "mans",
+        "men"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle die richtige Pluralform aus",
+      "en": "Please clean the ___ after dinner.",
+      "choices": [
+        "dishs",
+        "dishes",
+        "dish"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle die richtige Pluralform aus",
+      "en": "I see three ___ playing outside.",
+      "choices": [
+        "childs",
+        "childes",
+        "children"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle die richtige Pluralform aus",
+      "en": "She bought four ___ at the market.",
+      "choices": [
+        "apple",
+        "apples",
+        "applese"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle die richtige Pluralform aus",
+      "en": "My ___ hurt after walking all day.",
+      "choices": [
+        "feets",
+        "foot",
+        "feet"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

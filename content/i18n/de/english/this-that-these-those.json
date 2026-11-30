@@ -1,0 +1,138 @@
+{
+  "date": "2026-10-22",
+  "slug": "this-that-these-those",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "👉",
+  "title": "Dies, das, diese, jene",
+  "summary": "Lerne, wie du auf Dinge zeigst, die in deiner Nähe oder weit weg sind. Du wirst außerdem lernen, wie du über eine Sache oder viele Dinge sprichst.",
+  "sections": [
+    {
+      "h": "Dies und diese (nah)",
+      "p": "Benutze 'this', wenn du über eine Sache sprichst, die dir nahe ist. Zum Beispiel einen Stift in deiner Hand. Benutze 'these', wenn du über zwei oder mehr Dinge sprichst, die dir nahe sind. Beide Wörter sind für Dinge in der Nähe deines Körpers oder direkt vor dir.",
+      "ex": [
+        {
+          "en": "This is my coffee.",
+          "mean": "Der Kaffee ist in meiner Hand oder genau hier."
+        },
+        {
+          "en": "These shoes are new.",
+          "mean": "Die Schuhe sind genau jetzt an meinen Füßen."
+        }
+      ]
+    },
+    {
+      "h": "Das und jene (fern)",
+      "p": "Benutze 'that', wenn du über eine Sache sprichst, die weit von dir entfernt ist. Zum Beispiel ein Auto unten auf der Straße. Benutze 'those', wenn du über zwei oder mehr Dinge sprichst, die weit weg sind. Beide Wörter sind für Dinge, die du nicht leicht berühren kannst.",
+      "ex": [
+        {
+          "en": "That is a big house.",
+          "mean": "Das Haus ist drüben, weit weg."
+        },
+        {
+          "en": "Look at those birds in the tree.",
+          "mean": "Die Vögel sind weit oben im Baum."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "this",
+      "mean": "eine Sache nah"
+    },
+    {
+      "en": "that",
+      "mean": "eine Sache fern"
+    },
+    {
+      "en": "these",
+      "mean": "viele Dinge nah"
+    },
+    {
+      "en": "those",
+      "mean": "viele Dinge fern"
+    },
+    {
+      "en": "near",
+      "mean": "nah bei dir"
+    },
+    {
+      "en": "far",
+      "mean": "nicht nah"
+    },
+    {
+      "en": "thing",
+      "mean": "ein Gegenstand"
+    }
+  ],
+  "tip": "Schau auf deine Hände! Wenn du es berühren kannst, benutze 'this' oder 'these'. Wenn du in die Ferne deuten musst, benutze 'that' oder 'those'.",
+  "quiz": [
+    {
+      "ask": "Wähle das richtige Wort für einen Gegenstand in deiner Nähe",
+      "en": "___ is my phone in my hand.",
+      "choices": [
+        "That",
+        "This",
+        "Those",
+        "These"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Wort für viele Gegenstände weit weg",
+      "en": "Look at ___ stars in the night sky.",
+      "choices": [
+        "this",
+        "that",
+        "those",
+        "these"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle das richtige Wort für einen Gegenstand weit weg",
+      "en": "Whose car is ___ parked down the street?",
+      "choices": [
+        "that",
+        "these",
+        "this",
+        "those"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle das richtige Wort für viele Gegenstände in deiner Nähe",
+      "en": "I like ___ apples I am holding.",
+      "choices": [
+        "that",
+        "this",
+        "those",
+        "these"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Wähle das richtige Wort für einen nahen Gegenstand",
+      "en": "Is ___ your jacket on the chair next to you?",
+      "choices": [
+        "these",
+        "this",
+        "those",
+        "that"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Wort für weit entfernte Pluralgegenstände",
+      "en": "I want to buy ___ shoes in the shop window across the street.",
+      "choices": [
+        "this",
+        "that",
+        "these",
+        "those"
+      ],
+      "answer_index": 3
+    }
+  ]
+}

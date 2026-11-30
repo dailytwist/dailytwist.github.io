@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-22",
+  "slug": "days-and-months",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "📅",
+  "title": "Tage, Monate und Jahreszeiten",
+  "summary": "Lerne, wie man auf Englisch über Tage, Monate und Jahreszeiten spricht. Übe sie, um Uhrzeiten zu nennen und Pläne zu machen.",
+  "sections": [
+    {
+      "h": "Wochentage",
+      "p": "Eine Woche hat sieben Tage. Alle Tage wie Montag und Dienstag werden großgeschrieben. Vor Wochentagen verwenden wir 'am', zum Beispiel 'am Montag'. Das Wochenende besteht aus Samstag und Sonntag.",
+      "ex": [
+        {
+          "en": "Today is Monday.",
+          "mean": "Das ist der heutige Tag."
+        },
+        {
+          "en": "I work on Tuesday.",
+          "mean": "Mein Arbeitstag ist Dienstag."
+        },
+        {
+          "en": "We rest on Sunday.",
+          "mean": "Sonntag ist ein Tag der Ruhe."
+        }
+      ]
+    },
+    {
+      "h": "Monate des Jahres",
+      "p": "Ein Jahr hat zwölf Monate. Das Jahr beginnt im Januar und endet im Dezember. Auch Monate schreiben wir groß. Vor Monaten verwenden wir 'im', wie zum Beispiel 'im Januar'.",
+      "ex": [
+        {
+          "en": "My birthday is in January.",
+          "mean": "Der Monat meiner Geburt ist Januar."
+        },
+        {
+          "en": "School starts in September.",
+          "mean": "Das Schuljahr beginnt im September."
+        }
+      ]
+    },
+    {
+      "h": "Die vier Jahreszeiten",
+      "p": "Ein Jahr hat vier Jahreszeiten: Frühling, Sommer, Herbst und Winter. Jede Jahreszeit bringt ein anderes Wetter mit sich. Vor Jahreszeiten verwenden wir 'im', wie etwa 'im Sommer'.",
+      "ex": [
+        {
+          "en": "It is hot in summer.",
+          "mean": "Das Sommerwetter ist warm."
+        },
+        {
+          "en": "It snows in winter.",
+          "mean": "Im Winter gibt es Schnee."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Monday",
+      "mean": "erster Arbeitstag"
+    },
+    {
+      "en": "Saturday",
+      "mean": "Wochenendtag"
+    },
+    {
+      "en": "January",
+      "mean": "erster Monat"
+    },
+    {
+      "en": "December",
+      "mean": "letzter Monat"
+    },
+    {
+      "en": "Spring",
+      "mean": "Jahreszeit der Blumen"
+    },
+    {
+      "en": "Summer",
+      "mean": "heiße Jahreszeit"
+    },
+    {
+      "en": "Autumn",
+      "mean": "Herbstjahreszeit"
+    },
+    {
+      "en": "Winter",
+      "mean": "kalte Jahreszeit"
+    }
+  ],
+  "tip": "Bastle dir einen Mini-Kalender für deinen Schreibtisch und trage jeden Tag ein englisches Event darauf ein.",
+  "quiz": [
+    {
+      "ask": "Wähle den richtigen Tag",
+      "en": "After Monday comes ___.",
+      "choices": [
+        "Tuesday",
+        "Sunday",
+        "Friday"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle die richtige Präposition",
+      "en": "My birthday is ___ July.",
+      "choices": [
+        "on",
+        "in",
+        "at"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle die richtige Jahreszeit",
+      "en": "The weather is very hot in ___.",
+      "choices": [
+        "winter",
+        "autumn",
+        "summer"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle den richtigen Monat",
+      "en": "The first month of the year is ___.",
+      "choices": [
+        "December",
+        "January",
+        "March"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle den richtigen Tag",
+      "en": "Saturday and Sunday are the ___.",
+      "choices": [
+        "weekdays",
+        "weekend",
+        "months"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle die richtige Präposition",
+      "en": "We have no class ___ Friday.",
+      "choices": [
+        "in",
+        "at",
+        "on"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

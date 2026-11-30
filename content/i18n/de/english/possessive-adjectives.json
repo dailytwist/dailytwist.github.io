@@ -1,0 +1,144 @@
+{
+  "date": "2026-10-22",
+  "slug": "possessive-adjectives",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🎒",
+  "title": "Possessivartikel: mein, dein, sein, ihr, unser, euer, ihr",
+  "summary": "Lerne, wie du mit Wörtern wie mein, dein und sein zeigst, wem etwas gehört. So klingt dein Englisch natürlich und klar.",
+  "sections": [
+    {
+      "h": "Was sind Possessivartikel?",
+      "p": "Possessivartikel zeigen an, wem etwas gehört. Wir stellen diese Wörter direkt vor ein Nomen. Zum Beispiel sagen wir ‚my pen‘ (mein Kuli) oder ‚your bag‘ (deine Tasche). Sie ändern sich je nachdem, wer den Gegenstand besitzt. Wir verwenden ‚my‘ für ich, ‚your‘ für du, ‚his‘ für einen Mann und ‚her‘ für eine Frau.",
+      "ex": [
+        {
+          "en": "This is my book.",
+          "mean": "Das Buch gehört mir."
+        },
+        {
+          "en": "Where is your coat?",
+          "mean": "Der Mantel gehört dir."
+        },
+        {
+          "en": "His car is red.",
+          "mean": "Das Auto gehört ihm."
+        },
+        {
+          "en": "Her name is Anna.",
+          "mean": "Der Name gehört ihr."
+        }
+      ]
+    },
+    {
+      "h": "Über Tiere, Gruppen und alle anderen sprechen",
+      "p": "Wir verwenden ‚its‘ für Tiere oder Dinge wie einen Hund oder ein Telefon. Wir verwenden ‚our‘, wenn etwas dir und mir gemeinsam gehört. Wir verwenden ‚their‘, wenn etwas einer Gruppe anderer Leute gehört. Passe das Wort immer an den Besitzer an, nicht an den Gegenstand.",
+      "ex": [
+        {
+          "en": "The dog wags its tail.",
+          "mean": "Der Schwanz gehört dem Hund."
+        },
+        {
+          "en": "This is our classroom.",
+          "mean": "Das Klassenzimmer gehört uns."
+        },
+        {
+          "en": "Their house is big.",
+          "mean": "Das Haus gehört ihnen."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "my",
+      "mean": "gehört mir"
+    },
+    {
+      "en": "your",
+      "mean": "gehört dir"
+    },
+    {
+      "en": "his",
+      "mean": "gehört einem Mann"
+    },
+    {
+      "en": "her",
+      "mean": "gehört einer Frau"
+    },
+    {
+      "en": "its",
+      "mean": "gehört einem Tier oder Ding"
+    },
+    {
+      "en": "our",
+      "mean": "gehört uns"
+    },
+    {
+      "en": "their",
+      "mean": "gehört ihnen"
+    }
+  ],
+  "tip": "Schau dir an, wem der Gegenstand gehört, um das richtige Wort auszuwählen. Denk daran: He = his, She = her, They = their!",
+  "quiz": [
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "I have a cat. ___ name is Luna.",
+      "choices": [
+        "His",
+        "Its",
+        "Her"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "You are a student. Where is ___ backpack?",
+      "choices": [
+        "your",
+        "my",
+        "our"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "John is here. This is ___ jacket.",
+      "choices": [
+        "her",
+        "their",
+        "his"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "Maria loves ___ new shoes.",
+      "choices": [
+        "its",
+        "her",
+        "his"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "We live in this city. ___ street is quiet.",
+      "choices": [
+        "their",
+        "your",
+        "our"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle das richtige Wort",
+      "en": "The children are playing with ___ toys.",
+      "choices": [
+        "their",
+        "our",
+        "its"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

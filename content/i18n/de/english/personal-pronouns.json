@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-22",
+  "slug": "personal-pronouns",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "👥",
+  "title": "Subjektpronomen: I, You, He, She, It, We, They",
+  "summary": "Lerne, wie man Subjektpronomen auf Englisch verwendet. Diese Wörter helfen uns dabei, ganz unkompliziert über Menschen, Tiere und Dinge zu sprechen.",
+  "sections": [
+    {
+      "h": "Über dich selbst und andere sprechen",
+      "p": "Wenn du von dir selbst sprichst, benutze „I“. Wenn du mit der Person vor dir sprichst, benutze „you“. Diese Wörter bilden den Anfang vieler englischer Sätze und sind für alltägliche Gespräche extrem wichtig.",
+      "ex": [
+        {
+          "en": "I am a student.",
+          "mean": "Über dich selbst sprechen"
+        },
+        {
+          "en": "You are my friend.",
+          "mean": "Mit einer Person sprechen"
+        }
+      ]
+    },
+    {
+      "h": "He, She und It",
+      "p": "Wir verwenden „he“ für einen Mann oder Jungen. Wir verwenden „she“ für eine Frau oder ein Mädchen. Wenn wir über ein einzelnes Tier oder eine Sache sprechen, verwenden wir „it“. Das macht das Sprechen und Schreiben viel einfacher.",
+      "ex": [
+        {
+          "en": "He is a teacher.",
+          "mean": "Über einen Mann sprechen"
+        },
+        {
+          "en": "She is happy.",
+          "mean": "Über eine Frau sprechen"
+        },
+        {
+          "en": "It is a big dog.",
+          "mean": "Über ein Tier sprechen"
+        }
+      ]
+    },
+    {
+      "h": "Gruppen von Menschen und Dingen",
+      "p": "Benutze „we“, wenn du Teil einer Gruppe bist. Benutze „they“, wenn du über andere Menschen, Tiere oder Dinge in einer Gruppe sprichst. Diese Pronomen helfen uns, über mehr als eine Person oder Sache gleichzeitig zu sprechen.",
+      "ex": [
+        {
+          "en": "We are happy today.",
+          "mean": "Du und andere Leute"
+        },
+        {
+          "en": "They are nice people.",
+          "mean": "Eine Gruppe von anderen Leuten"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "I",
+      "mean": "die Person, die spricht"
+    },
+    {
+      "en": "You",
+      "mean": "die Person, die zuhört"
+    },
+    {
+      "en": "He",
+      "mean": "eine männliche Person"
+    },
+    {
+      "en": "She",
+      "mean": "eine weibliche Person"
+    },
+    {
+      "en": "It",
+      "mean": "eine Sache oder ein Tier"
+    },
+    {
+      "en": "We",
+      "mean": "ich und andere"
+    },
+    {
+      "en": "They",
+      "mean": "mehr als eine Person oder Sache"
+    }
+  ],
+  "tip": "Zeige auf dich selbst für „I“ und auf deinen Freund für „you“. Wörter mit körperlichen Aktionen zu verknüpfen hilft deinem Gehirn, sie sich schneller zu merken!",
+  "quiz": [
+    {
+      "ask": "Wähle das richtige Wort für einen Mann.",
+      "en": "___ is a doctor.",
+      "choices": [
+        "She",
+        "He",
+        "It",
+        "They"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Wort für dich selbst.",
+      "en": "___ am learning English.",
+      "choices": [
+        "I",
+        "He",
+        "You",
+        "We"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle das richtige Wort für eine Frau.",
+      "en": "___ is my mother.",
+      "choices": [
+        "He",
+        "It",
+        "She",
+        "They"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Wähle das richtige Wort für eine Katze.",
+      "en": "___ is sleeping.",
+      "choices": [
+        "You",
+        "He",
+        "They",
+        "It"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Wähle das richtige Wort für dich und deinen Freund.",
+      "en": "___ are going home.",
+      "choices": [
+        "We",
+        "He",
+        "She",
+        "It"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle das richtige Wort für eine Gruppe von Menschen.",
+      "en": "___ are playing football.",
+      "choices": [
+        "I",
+        "It",
+        "They",
+        "He"
+      ],
+      "answer_index": 2
+    }
+  ]
+}
