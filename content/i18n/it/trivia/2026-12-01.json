@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-01",
+  "title": "Sfida Trivia Quotidiana dell'1 dicembre 2026",
+  "questions": [
+    {
+      "category": "Geografia",
+      "question": "Quale capitale europea è costruita su 14 isole nel punto in cui il lago Mälaren sbocca nel Mar Baltico?",
+      "options": [
+        "Helsinki",
+        "Copenhagen",
+        "Oslo",
+        "Stockholm"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Stockholm è spesso definita la 'Venezia del Nord' per via della sua fitta rete di canali e ponti.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Scienza",
+      "question": "Qual è il simbolo chimico del metallo prezioso oro?",
+      "options": [
+        "Au",
+        "Gd",
+        "Ag",
+        "Go"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Il simbolo Au deriva dalla parola latina 'aurum', che significa 'alba splendente'.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Storia",
+      "question": "Il famoso medico dell'antica Grecia Ippocrate, spesso chiamato il padre della medicina moderna, in quale secolo è vissuto?",
+      "options": [
+        "VIII secolo a.C.",
+        "I secolo d.C.",
+        "III secolo a.C.",
+        "V secolo a.C."
+      ],
+      "answer_index": 3,
+      "fun_fact": "Ippocrate ha rivoluzionato la medicina rendendola una professione autonoma, distinta dalla teurgia e dalla filosofia.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "Cinema e Pop Culture",
+      "question": "Quale iconico film di fantascienza del 1977 presenta il celebre testo scorrevole iniziale su un campo stellato prima di passare a un massiccio Star Destroyer?",
+      "options": [
+        "Star Wars",
+        "Alien",
+        "Incontri ravvicinati del terzo tipo",
+        "Blade Runner"
+      ],
+      "answer_index": 0,
+      "fun_fact": "L'iconico testo scorrevole di Star Wars è stato fortemente ispirato dai film a episodi degli anni '30 come Flash Gordon.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Cibo",
+      "question": "Quale tipo di agrume è l'ingrediente aromatizzante principale utilizzato per preparare il tradizionale liquore italiano Limoncello?",
+      "options": [
+        "Bergamotto",
+        "Limone",
+        "Cedro",
+        "Arancia amara"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Il tradizionale Limoncello si ottiene mettendo in infusione le scorze di limone in alcol neutro ad alta gradazione finché non rilasciano gli oli essenziali.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Animali",
+      "question": "Qual è il principale componente strutturale che forma le corna di un rinoceronte?",
+      "options": [
+        "Dentina",
+        "Osso",
+        "Cheratina",
+        "Cartilagine"
+      ],
+      "answer_index": 2,
+      "fun_fact": "A differenza delle corna di bovini o capre, che hanno un nucleo osseo, le corna del rinoceronte sono fatte interamente di cheratina, la stessa proteina presente nei capelli e nelle unghie umane.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Sport",
+      "question": "Nel pentathlon moderno, quale tra le seguenti discipline è stata ufficialmente sostituita dalla corsa a ostacoli dopo il ciclo olimpico del 2024?",
+      "options": [
+        "Scherma",
+        "Salto ostacoli",
+        "Tiro con la pistola",
+        "Nuoto"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Il salto ostacoli è stato rimosso dal pentathlon moderno dopo le polemiche alle Olimpiadi di Tokyo 2020 che avevano coinvolto un'atleta e un cavallo che si era rifiutato di saltare.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "Linguistica",
+      "question": "Quale termine linguistico viene usato per descrivere una parola che si pronuncia allo stesso modo di un'altra ma differisce per significato, origine o ortografia?",
+      "options": [
+        "Eteronimo",
+        "Omografo",
+        "Omonimo",
+        "Omofono"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Parole come 'l'anno' e 'lato' non sono un buon esempio, ma in inglese coppie come 'bare' e 'bear' sono classici esempi di omofoni perché suonano identici nonostante i diversi significati e ortografie.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Spazio",
+      "question": "Quale pianeta del nostro sistema solare ha la temperatura superficiale più alta, persino più di Mercurio?",
+      "options": [
+        "Saturno",
+        "Venere",
+        "Marte",
+        "Giove"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Venere sperimenta un effetto serra galoppante guidato dalla sua spessa atmosfera di anidride carbonica, mantenendo temperature superficiali intorno ai 465 gradi Celsius.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Storia",
+      "question": "L'Editto di Milano, emanato nel 313 d.C., proclamò ufficialmente quale importante politica in tutto l'Impero Romano?",
+      "options": [
+        "L'abolizione dei giochi gladiatori",
+        "La tolleranza religiosa ufficiale per i cristiani",
+        "L'adozione del cristianesimo come unica religione di Stato",
+        "La divisione dell'impero in metà orientale e occidentale"
+      ],
+      "answer_index": 1,
+      "fun_fact": "I co-imperatori Costantino e Licinio emanarono l'Editto di Milano, ponendo di fatto fine alle persecuzioni dei cristiani sponsorizzate dallo Stato nel mondo romano.",
+      "difficulty": "hard"
+    }
+  ]
+}

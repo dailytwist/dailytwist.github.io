@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-01",
+  "title": "Tägliches Quiz-Abenteuer vom 1. Dezember 2026",
+  "questions": [
+    {
+      "category": "Geografie",
+      "question": "Welche europäische Hauptstadt erstreckt sich über 14 Inseln, wo der See Mälaren in die Ostsee mündet?",
+      "options": [
+        "Helsinki",
+        "Kopenhagen",
+        "Oslo",
+        "Stockholm"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Stockholm wird wegen seines weitreichenden Netzes aus Wasserstraßen und Brücken oft als das „Venedig des Nordens“ bezeichnet.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Wissenschaft",
+      "question": "Wie lautet das chemische Symbol für das Edelmetall Gold?",
+      "options": [
+        "Au",
+        "Gd",
+        "Ag",
+        "Go"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Das Symbol Au leitet sich vom lateinischen Wort „aurum“ ab, was so viel wie „morgendliches Glänzen“ bedeutet.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Geschichte",
+      "question": "In welchem Jahrhundert lebte der berühmte antike griechische Arzt Hippokrates, der oft als Vater der modernen Medizin bezeichnet wird?",
+      "options": [
+        "8. Jahrhundert v. Chr.",
+        "1. Jahrhundert n. Chr.",
+        "3. Jahrhundert v. Chr.",
+        "5. Jahrhundert v. Chr."
+      ],
+      "answer_index": 3,
+      "fun_fact": "Hippokrates revolutionierte die Medizin, indem er sie als eigenständigen Beruf unabhängig von Religion und Philosophie etablierte.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "Film & Popkultur",
+      "question": "In welchem ikonischen Science-Fiction-Film aus dem Jahr 1977 zieht der berühmte Eröffnungstext an einem Sternenfeld vorbei, bevor zu einem riesigen Sternenzerstörer geschnitten wird?",
+      "options": [
+        "Star Wars",
+        "Alien",
+        "Unheimliche Begegnung der dritten Art",
+        "Blade Runner"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Der legendäre Vorspann von Star Wars war stark von den Serial-Filmen der 1930er Jahre wie Flash Gordon inspiriert.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Essen & Trinken",
+      "question": "Welche Zitrusfrucht ist die Hauptzutat für die Aromatisierung des traditionellen italienischen Likörs Limoncello?",
+      "options": [
+        "Bergamotte",
+        "Zitrone",
+        "Zitrone (Cedrate)",
+        "Bitterorange"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Traditioneller Limoncello wird hergestellt, indem Zitronenschalen in hochprozentigem neutralem Getreidealkohol eingelegt werden, bis sich die ätherischen Öle lösen.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Tiere",
+      "question": "Aus welchem Hauptbestandteil sind die Hörner von Nashörnern aufgebaut?",
+      "options": [
+        "Dentin",
+        "Knochen",
+        "Keratin",
+        "Knorpel"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Anders als die Hörner von Rindern oder Ziegen, die einen knöchernen Kern haben, bestehen Nashörner-Horne vollständig aus Keratin – demselben Protein, aus dem auch menschliche Haare und Fingernägel sind.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Sport",
+      "question": "Welche Disziplin des modernen Fünfkampfs wurde nach dem olympischen Zyklus 2024 offiziell durch Hindernislauf ersetzt?",
+      "options": [
+        "Fechten",
+        "Springreiten",
+        "Pistolenschießen",
+        "Schwimmen"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Das Springreiten wurde nach den kontroversen Vorfällen bei den Olympischen Spielen 2020 in Tokio, bei denen sich eine Sportlerin und ein Pferd weigerten zu springen, aus dem modernen Fünfkampf gestrichen.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "Sprache",
+      "question": "Welcher linguistische Begriff bezeichnet Wörter, die genauso ausgesprochen werden wie andere, sich aber in Bedeutung, Herkunft oder Schreibweise unterscheiden?",
+      "options": [
+        "Heteronym",
+        "Homograf",
+        "Homonym",
+        "Homophon"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Wörter wie im Englischen „bare“ und „bear“ sind klassische Beispiele für Homophone, da sie trotz unterschiedlicher Bedeutung und Schreibweise genau gleich klingen.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Weltall",
+      "question": "Welcher Planet in unserem Sonnensystem hat die höchste Oberflächentemperatur und ist sogar noch heißer als Merkur?",
+      "options": [
+        "Saturn",
+        "Venus",
+        "Mars",
+        "Jupiter"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Auf der Venus herrscht durch ihre dichte Kohlendioxidatmosphäre ein extremer Treibhauseffekt, der Oberflächentemperaturen von rund 465 Grad Celsius zur Folge hat.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Geschichte",
+      "question": "Welche wichtige Maßnahme wurde im gesamten Römischen Reich durch das 313 n. Chr. erlassene Edikt von Mailand offiziell verkündet?",
+      "options": [
+        "Die Abschaffung der Gladiatorenkämpfe",
+        "Die offizielle religiöse Toleranz für Christen",
+        "Die Annahme des Christentums als alleinige Staatsreligion",
+        "Die Teilung des Reiches in eine ost- und eine westhälftige Hälfte"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Die Kaiserkollegen Konstantin und Licinius erließen das Edikt von Mailand und machten damit den staatlich geförderten Christenverfolgungen in der römischen Welt ein Ende.",
+      "difficulty": "hard"
+    }
+  ]
+}

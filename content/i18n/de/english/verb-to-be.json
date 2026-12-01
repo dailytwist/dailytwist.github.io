@@ -1,0 +1,180 @@
+{
+  "date": "2026-10-21",
+  "slug": "verb-to-be",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🧩",
+  "title": "Das Verb „sein“: Am, Is, Are",
+  "summary": "Das Verb „to be“ (sein) ist das wichtigste Verb im Englischen. Lerne, wann man am, is und are verwendet und wie man Verneinungen und Fragen bildet.",
+  "sections": [
+    {
+      "h": "Am, is, are",
+      "p": "Verwende „am“ nur mit I. Verwende „is“ mit he, she, it sowie einer einzelnen Person oder Sache. Verwende „are“ mit you, we, they und mehreren Personen oder Sachen. Wir benutzen „to be“, um über Namen, Alter, Berufe, Gefühle, Orte und Beschreibungen zu sprechen.",
+      "ex": [
+        {
+          "en": "I am a student.",
+          "mean": "Sagen, wer du bist."
+        },
+        {
+          "en": "She is happy today.",
+          "mean": "Beschreiben, wie sich eine Frau fühlt."
+        },
+        {
+          "en": "They are at home.",
+          "mean": "Sagen, wo sich einige Leute befinden."
+        }
+      ]
+    },
+    {
+      "h": "Kurzformen",
+      "p": "Beim Sprechen und in zwanglosen Texten verbinden wir das Pronomen meistens mit dem Verb: I'm, you're, he's, she's, it's, we're, they're. Die Bedeutung ist genau dieselbe, aber es klingt natürlicher.",
+      "ex": [
+        {
+          "en": "I'm 25 years old.",
+          "mean": "Dein Alter nennen (auf Englisch verwenden wir „sein“ für das Alter)."
+        },
+        {
+          "en": "It's cold outside.",
+          "mean": "Das Wetter beschreiben."
+        },
+        {
+          "en": "We're friends.",
+          "mean": "Sagen, in welcher Beziehung wir zueinander stehen."
+        }
+      ]
+    },
+    {
+      "h": "Verneinungen",
+      "p": "Um einen Satz zu verneinen, fügst du nach am, is oder are ein „not“ hinzu. Die Kurzformen lauten „I'm not“, „isn't“ und „aren't“. Es gibt keine Kurzform wie „amn't“.",
+      "ex": [
+        {
+          "en": "I'm not tired.",
+          "mean": "Sagen, dass du dich nicht müde fühlst."
+        },
+        {
+          "en": "He isn't a doctor.",
+          "mean": "Sagen, dass ein Mann diesen Beruf nicht ausübt."
+        },
+        {
+          "en": "You aren't late.",
+          "mean": "Jiemandem sagen, dass er pünktlich angekommen ist."
+        }
+      ]
+    },
+    {
+      "h": "Fragen",
+      "p": "Um eine Frage zu stellen, setzt du am, is oder are vor das Subjekt. Antworte in Kurzantworten mit dem Verb: „Yes, I am.“ „No, she isn't.“ Verwende bei positiven Kurzantworten keine Kurzform: Sage „Yes, I am“ und nicht „Yes, I'm“.",
+      "ex": [
+        {
+          "en": "Are you ready?",
+          "mean": "Jemanden fragen, ob er vorbereitet ist."
+        },
+        {
+          "en": "Is it expensive?",
+          "mean": "Fragen, ob etwas viel kostet."
+        },
+        {
+          "en": "Yes, it is.",
+          "mean": "Eine kurze positive Antwort."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "am",
+      "mean": "sein, mit I"
+    },
+    {
+      "en": "is",
+      "mean": "sein, mit he/she/it"
+    },
+    {
+      "en": "are",
+      "mean": "sein, mit you/we/they"
+    },
+    {
+      "en": "isn't",
+      "mean": "ist nicht"
+    },
+    {
+      "en": "aren't",
+      "mean": "sind nicht"
+    },
+    {
+      "en": "happy",
+      "mean": "sich gut fühlen"
+    },
+    {
+      "en": "tired",
+      "mean": "Ruhe brauchen"
+    },
+    {
+      "en": "ready",
+      "mean": "bereit"
+    }
+  ],
+  "tip": "Merk dir das Schema I-am, he-she-it-is, you-we-they-are. Sag es dreimal wie ein kleines Lied auf, dann bleibt es im Kopf.",
+  "quiz": [
+    {
+      "ask": "Wähle das richtige Wort aus",
+      "en": "I ___ from Brazil.",
+      "choices": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle das richtige Wort aus",
+      "en": "My brothers ___ at school.",
+      "choices": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Wähle das richtige Wort aus",
+      "en": "It ___ a beautiful day.",
+      "choices": [
+        "am",
+        "are",
+        "is"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Verneine den Satz",
+      "en": "She ___ hungry.",
+      "choices": [
+        "not is",
+        "isn't",
+        "aren't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle die richtige Frage aus",
+      "en": "Which question is correct?",
+      "choices": [
+        "You are tired?",
+        "Are you tired?",
+        "Is you tired?"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Wähle die richtige Kurzantwort aus",
+      "en": "A: Are you a teacher? B: Yes, ___",
+      "choices": [
+        "I'm.",
+        "I am.",
+        "I is."
+      ],
+      "answer_index": 1
+    }
+  ]
+}

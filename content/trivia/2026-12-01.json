@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-01",
+  "title": "December 1, 2026 Daily Trivia Challenge",
+  "questions": [
+    {
+      "category": "Geography",
+      "question": "Which European capital city is built across 14 islands where Lake Mälaren flows into the Baltic Sea?",
+      "options": [
+        "Helsinki",
+        "Copenhagen",
+        "Oslo",
+        "Stockholm"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Stockholm is often referred to as the 'Venice of the North' due to its extensive network of waterways and bridges.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Science",
+      "question": "What is the chemical symbol for the precious metal gold?",
+      "options": [
+        "Au",
+        "Gd",
+        "Ag",
+        "Go"
+      ],
+      "answer_index": 0,
+      "fun_fact": "The symbol Au comes from the Latin word 'aurum', which translates to 'shining dawn'.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "History",
+      "question": "The famous ancient Greek physician Hippocrates, often called the father of modern medicine, lived during which century?",
+      "options": [
+        "8th century BCE",
+        "1st century CE",
+        "3rd century BCE",
+        "5th century BCE"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Hippocrates revolutionized medicine by establishing it as a distinct profession separate from theurgy and philosophy.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "Movies & Pop Culture",
+      "question": "Which iconic 1977 science fiction film features the famous opening crawl scrolling past a starfield before cutting to a massive Star Destroyer?",
+      "options": [
+        "Star Wars",
+        "Alien",
+        "Close Encounters of the Third Kind",
+        "Blade Runner"
+      ],
+      "answer_index": 0,
+      "fun_fact": "The iconic opening crawl of Star Wars was heavily inspired by the serial films of the 1930s like Flash Gordon.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Food",
+      "question": "What type of citrus fruit is the primary flavoring ingredient used to make the traditional Italian liqueur Limoncello?",
+      "options": [
+        "Bergamot",
+        "Lemon",
+        "Citron",
+        "Bitter Orange"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Traditional Limoncello is made by steeping lemon zests in high-proof neutral grain alcohol until the essential oils are released.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Animals",
+      "question": "What is the primary structural component that makes up the horns of a rhinoceros?",
+      "options": [
+        "Dentin",
+        "Bone",
+        "Keratin",
+        "Cartilage"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Unlike the horns of cattle or goats, which have a bony core, rhinoceros horns are made entirely of keratin, the same protein found in human hair and fingernails.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Sports",
+      "question": "In the modern pentathlon, which of the following events was officially replaced by obstacle racing following the 2024 Olympic cycle?",
+      "options": [
+        "Fencing",
+        "Show jumping",
+        "Pistol shooting",
+        "Swimming"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Show jumping was removed from the modern pentathlon after controversy at the Tokyo 2020 Olympics involving an athlete and a horse refusing to jump.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "Language",
+      "question": "What linguistic term is used to describe a word that is pronounced the same as another word but differs in meaning, origin, or spelling?",
+      "options": [
+        "Heteronym",
+        "Homograph",
+        "Homonym",
+        "Homophone"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Words like 'bare' and 'bear' are classic examples of homophones because they sound identical despite their different meanings and spellings.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Space",
+      "question": "Which planet in our solar system has the highest surface temperature, even hotter than Mercury?",
+      "options": [
+        "Saturn",
+        "Venus",
+        "Mars",
+        "Jupiter"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Venus experiences a runaway greenhouse effect driven by its thick carbon dioxide atmosphere, maintaining surface temperatures around 465 degrees Celsius.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "History",
+      "question": "The Edict of Milan, issued in 313 CE, officially proclaimed what major policy throughout the Roman Empire?",
+      "options": [
+        "The abolition of the gladiatorial games",
+        "Official religious toleration for Christians",
+        "The adoption of Christianity as the sole state religion",
+        "The division of the empire into eastern and western halves"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Co-emperors Constantine and Licinius issued the Edict of Milan, effectively ending state-sponsored persecutions of Christians in the Roman world.",
+      "difficulty": "hard"
+    }
+  ]
+}

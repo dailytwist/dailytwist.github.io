@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-01",
+  "title": "Desafío de trivia diario del 1 de diciembre de 2026",
+  "questions": [
+    {
+      "category": "Geografía",
+      "question": "¿Qué capital europea está construida sobre 14 islas donde el lago Mälaren desemboca en el mar Báltico?",
+      "options": [
+        "Helsinki",
+        "Copenhague",
+        "Oslo",
+        "Estocolmo"
+      ],
+      "answer_index": 3,
+      "fun_fact": "A Estocolmo se le suele llamar la 'Venecia del Norte' debido a su extensa red de vías fluviales y puentes.",
+      "difficulty": "media"
+    },
+    {
+      "category": "Ciencia",
+      "question": "¿Cuál es el símbolo químico del metal precioso oro?",
+      "options": [
+        "Au",
+        "Gd",
+        "Ag",
+        "Go"
+      ],
+      "answer_index": 0,
+      "fun_fact": "El símbolo Au proviene de la palabra latina 'aurum', que se traduce como 'amanecer brillante'.",
+      "difficulty": "fácil"
+    },
+    {
+      "category": "Historia",
+      "question": "¿En qué siglo vivió el famoso médico de la Antigua Grecia Hipócrates, a menudo llamado el padre de la medicina moderna?",
+      "options": [
+        "Siglo VIII a. C.",
+        "Siglo I d. C.",
+        "Siglo III a. C.",
+        "Siglo V a. C."
+      ],
+      "answer_index": 3,
+      "fun_fact": "Hipócrates revolucionó la medicina al establecerla como una profesión distinta y separada de la teurgia y la filosofía.",
+      "difficulty": "difícil"
+    },
+    {
+      "category": "Cine y cultura pop",
+      "question": "¿Qué emblemática película de ciencia ficción de 1977 presenta el famoso texto de apertura que se desplaza sobre un campoEstelar antes de cortar a un enorme Destructor Estelar?",
+      "options": [
+        "Star Wars",
+        "Alien",
+        "Encuentros en la tercera fase",
+        "Blade Runner"
+      ],
+      "answer_index": 0,
+      "fun_fact": "El icónico texto inicial de Star Wars se inspiró en gran medida en las películas por episodios de la década de 1930 como Flash Gordon.",
+      "difficulty": "fácil"
+    },
+    {
+      "category": "Gastronomía",
+      "question": "¿Qué tipo de fruta cítrica es el ingrediente aromatizante principal utilizado para elaborar el licor tradicional italiano Limoncello?",
+      "options": [
+        "Bergamota",
+        "Limón",
+        "Cidra",
+        "Naranja amarga"
+      ],
+      "answer_index": 1,
+      "fun_fact": "El Limoncello tradicional se elabora macerando pieles de limón en alcohol de grano neutro de alta graduación hasta que se liberan los aceites esenciales.",
+      "difficulty": "fácil"
+    },
+    {
+      "category": "Animales",
+      "question": "¿Cuál es el componente estructural principal que forma los cuernos de un rinoceronte?",
+      "options": [
+        "Dentina",
+        "Hueso",
+        "Queratina",
+        "Cartílago"
+      ],
+      "answer_index": 2,
+      "fun_fact": "A diferencia de los cuernos del ganado o las cabras, que tienen un núcleo óseo, los cuernos de los rinocerontes están hechos enteramente de queratina, la misma proteína presente en el pelo y las uñas humanas.",
+      "difficulty": "media"
+    },
+    {
+      "category": "Deportes",
+      "question": "En el pentatlón moderno, ¿cuál de las siguientes pruebas fue reemplazada oficialmente por las carreras de obstáculos tras el ciclo olímpico de 2024?",
+      "options": [
+        "Esgrima",
+        "Salto ecuestre",
+        "Tiro con pistola",
+        "Natación"
+      ],
+      "answer_index": 1,
+      "fun_fact": "El salto ecuestre fue eliminado del pentatlón moderno tras la polémica en los Juegos Olímpicos de Tokio 2020 en la que se vieron involucrados una atleta y un caballo que se negaba a saltar.",
+      "difficulty": "difícil"
+    },
+    {
+      "category": "Lenguaje",
+      "question": "¿Qué término lingüístico se utiliza para describir una palabra que se pronuncia igual que otra pero difiere en significado, origen o grafía?",
+      "options": [
+        "Heterónimo",
+        "Homógrafo",
+        "Homónimo",
+        "Homófono"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Palabras como 'vota' y 'bota' son ejemplos clásicos de homófonos porque suenan idénticas a pesar de sus diferentes significados y ortografías.",
+      "difficulty": "media"
+    },
+    {
+      "category": "Espacio",
+      "question": "¿Qué planeta de nuestro sistema solar tiene la temperatura superficial más alta, incluso más caliente que Mercurio?",
+      "options": [
+        "Saturno",
+        "Venus",
+        "Marte",
+        "Júpiter"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Venus experimenta un efecto invernadero desbocado impulsado por su densa atmósfera de dióxido de carbono, lo que mantiene temperaturas superficiales de alrededor de 465 grados Celsius.",
+      "difficulty": "media"
+    },
+    {
+      "category": "Historia",
+      "question": "El Edicto de Milán, promulgado en 313 d. C., proclamó oficialmente qué política importante en todo el Imperio romano?",
+      "options": [
+        "La abolición de los juegos de gladiadores",
+        "La tolerancia religiosa oficial para los cristianos",
+        "La adopción del cristianismo como la única religión del Estado",
+        "La división del imperio en mitades oriental y occidental"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Los coemperadores Constantino y Licinio promulgaron el Edicto de Milán, lo que puso fin de manera efectiva a las persecuciones de cristianos patrocinadas por el Estado en el mundo romano.",
+      "difficulty": "difícil"
+    }
+  ]
+}

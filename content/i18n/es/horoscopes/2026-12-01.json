@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-01",
+  "signs": {
+    "aries": {
+      "overview": "Diciembre empieza con una explosión de energía pura, Aries, y tu agenda se está llenando más rápido de lo que tardas en decir «viaje por carretera improvisado». Te sientes imparable, pero recuerda que hasta los cohetes espaciales necesitan una parada rápida en boxes para revisar las coordenadas. Canaliza tu entusiasmo legendario en organizar tu espacio de trabajo o en colgar por fin esa pared de cuadros para la que compraste los materiales allá por agosto. La gente se siente atraída por tu calidez magnética ahora mismo, así que dile que sí a esa invitación espontánea para tomar un café. Ve a tu ritmo: no tienes que conquistar toda la galaxia antes del almuerzo de hoy. Mantén el paso firme y la música a todo volumen.",
+      "love": "Las chispas vuelven a saltar cuando menos te lo esperas, así que aparta la vista de la pantalla del teléfono. Si ya tienes pareja, planea una noche de juegos sorpresa para romper la rutina de la semana.",
+      "career": "Tus audaces habilidades de liderazgo inspiran a todo el equipo hoy, lo que lo convierte en el momento ideal para presentar tus conceptos creativos más locos. Domina la sala.",
+      "wellness": "Cambia tu habitual entrenamiento de alta intensidad por una divertida sesión de cardio y baile en el salón de tu casa para desconectar.",
+      "lucky_number": 7,
+      "lucky_color": "Carmesí",
+      "mood": "Eléctrico"
+    },
+    "taurus": {
+      "overview": "Sumérgete en el acogedor abrazo de diciembre, Tauro, porque la comodidad es tu superpoder definitivo hoy. Mientras todos los demás corren frenéticamente intentando escapar del frío invernal, tú estás saboreando un delicioso chocolate caliente y perfeccionando el arte de no hacer absolutamente nada productivo. Déjate llevar por este antojo de placeres táctiles: hornea algo aromático, envuélvete en la manta más suave que tengas y monta una lista de reproducción de jazz melancólico. Tu naturaleza terrenal actúa como un ancla para tus amigos que se sienten abrumados por el cambio de estación. Recuerda que darte un capricho es una forma muy válida de autocuidado.",
+      "love": "Las vibraciones sensuales dominan tu vida romántica, haciendo que una cita con una cena casera sea absolutamente perfecta. Comparte tu comida reconfortante favorita.",
+      "career": "El progreso lento y constante gana la maratón de hoy, así que ignora el ritmo apresurado de tus compañeros de trabajo y céntrate en la calidad.",
+      "wellness": "Date un capricho con una lujosa ducha de vapor con eucalipto para relajar tus hombros tensos.",
+      "lucky_number": 24,
+      "lucky_color": "Verde salvia",
+      "mood": "Acogedor"
+    },
+    "gemini": {
+      "overview": "Tu mente es hoy un brillante partido de ping-pong, Géminis, que rebota entre ideas geniales, réplicas ingeniosas y diez pestañas diferentes del navegador. Diciembre abre un portal de curiosidad y estás listo para aprenderlo todo sobre todo. Canaliza esta energía mental inquieta escribiendo, escuchando podcasts o iniciando una conversación fascinante con un desconocido en la parada del autobús. Puede que descubras que una charla informal desencadena un gran avance creativo. Eso sí, asegúrate de anotar tus pensamientos antes de que salgan flotando como globos de colores en el viento invernal.",
+      "love": "La charla coqueta es tu lenguaje del amor en este momento, así que envíale a tu flechazo un mensaje descarado e inesperado. Las parejas se unirán con charlas profundas y nocturnas.",
+      "career": "La multitarea es tu fuerte, pero asegúrate de terminar realmente una tarea antes de embarcarte en tres nuevas.",
+      "wellness": "Dale a tus ojos un descanso muy necesario de las pantallas haciendo una caminata de diez minutos de desintoxicación digital al aire libre.",
+      "lucky_number": 33,
+      "lucky_color": "Amarillo",
+      "mood": "Hablador"
+    },
+    "cancer": {
+      "overview": "Diciembre llega envuelto en nostalgia, Cáncer, y tu corazón anhela el abrazo reconfortante de lugares y rostros familiares. Es posible que te encuentres recordando los inviernos de tu infancia o rebuscando en viejos álbumes de fotos con una sonrisa cariñosa. Permítete sentir toda esa calidez, pero extiende también esa profunda ternura a tu hogar actual. Reorganiza tu estantería, enciende tu vela reconfortante favorita y convierte tu casa en un auténtico santuario frente al aire fresco de la calle. Tu intuición grita alta y clara: confía en esas suaves corazonadas.",
+      "love": "La vulnerabilidad es tu superpoder hoy, abriendo la puerta a una mayor intimidad emocional. Dile a esa persona especial lo que de verdad pasa por tu cabeza.",
+      "career": "Confía en tu inteligencia emocional a la hora de moverte por la dinámica de la oficina; sabes leer el ambiente mejor que nadie.",
+      "wellness": "Tómate una reconfortante taza de té de manzanilla mientras escribes en tu diario sobre tus sentimientos actuales.",
+      "lucky_number": 12,
+      "lucky_color": "Plateado",
+      "mood": "Nostálgico"
+    },
+    "leo": {
+      "overview": "Los focos te encuentran sin esfuerzo hoy, Leo, y estás más que preparado para ofrecer un espectáculo inolvidable. Diciembre comienza con un toque teatral que se adapta a tu radiante personalidad a la perfección. Ya sea que te vistas con tu abrigo más llamativo o deslumbres a una habitación con tu risa contagiosa, eres el indiscutible sol de tu sistema solar social. Utiliza esta energía radiante para abanderar un proyecto creativo u organizar una reunión fabulosa para tus personas favoritas. Brilla con fuerza, pero recuerda compartir la calidez con tu entregado público.",
+      "love": "El romance se siente ahora mismo como una escena clásica de película de Hollywood, así que abraza el drama y los grandes gestos. Elogia a tu pareja de forma sincera.",
+      "career": "Tu talento creativo capta la atención de los que toman decisiones, así que no temas ocupar el centro del escenario.",
+      "wellness": "Haz un calentamiento vocal divertido y expresivo o canta a todo pulmón tu himno de empoderamiento favorito.",
+      "lucky_number": 5,
+      "lucky_color": "Dorado",
+      "mood": "Radiante"
+    },
+    "virgo": {
+      "overview": "Es hora de organizar el caos, Virgo, porque diciembre saca a relucir tu afición favorita: la puesta a punto gloriosa. Tienes una visión de cómo las cosas pueden funcionar mejor, de forma más inteligente y bonita, y estás listo para ponerla en marcha. Sumérgete en la tarea de ordenar tu agenda, codificar por colores tus archivos digitales o renovar tu rutina diaria con una intención alegre. Tu meticulosa atención al detalle es un superpoder, solo recuerda dejar espacio para un poco de desorden encantador. La perfección está sobrevalorada; el progreso mezclado con una sonrisa cálida es donde ocurre la verdadera magia hoy.",
+      "love": "Los actos de servicio son tu lenguaje del amor en este momento, como sorprender a tu pareja con su café matutino favorito. ¿Estás soltero? Busca a alguien que aprecie tu agudo intelecto.",
+      "career": "Tu destreza organizativa salva el día ante un puzle logístico enredado en el trabajo.",
+      "wellness": "Ordena tu mesita de noche y deja un vaso de agua fresca antes de dormir para empezar la mañana con la mente despejada.",
+      "lucky_number": 18,
+      "lucky_color": "Azul marino",
+      "mood": "Concentrado"
+    },
+    "libra": {
+      "overview": "La felicidad estética te llama, Libra, y estás listo para convertir tu vida en un precioso tablero de Pinterest. Al comenzar diciembre, tu deseo innato de equilibrio y belleza se intensifica, lo que lo convierte en el momento ideal para redecorar un rincón de tu habitación, hacer una nueva lista de reproducción o ponerte esa ropa que has estado guardando para una ocasión especial. En lo social, eres el diplomático por excelencia, alisando pequeños desacuerdos con tu gracia y encanto característicos. Disfruta de las vibraciones armoniosas y rodéate de cosas bonitas y gente encantadora.",
+      "love": "El coqueteo es una forma de arte, y hoy estás dando una clase magistral. Las parejas disfrutarán de una cena a la luz de las velas en un lugar estéticamente agradable.",
+      "career": "La colaboración es fluida y fructífera, especialmente cuando utilizas tus habilidades diplomáticas para tender puentes entre puntos de vista opuestos.",
+      "wellness": "Practica estiramientos suaves mientras escuchas música clásica o paisajes sonoros ambientales.",
+      "lucky_number": 6,
+      "lucky_color": "Rosa",
+      "mood": "Armonioso"
+    },
+    "scorpio": {
+      "overview": "Te mueves en una frecuencia de profundo misterio e intensidad magnética hoy, Escorpio. Diciembre se abre con una ola de energía transformadora que te anima a desprenderte de una vieja piel y adentrarte en una versión más audaz de ti mismo. No te interesa la cháchara superficial; quieres sumergirte de lleno en lo profundo, lo estrambótico y lo tabú. Confía en tus instintos, ya que tu radar para la autenticidad está más afilado que nunca. Ponte tus tonos oscuros y dramáticos favoritos y camina por tu día con un aura de irresistible intriga.",
+      "love": "Una pasión intensa bulle justo debajo de la superficie, creando momentos de conexión inolvidables. Sé totalmente sincero sobre tus deseos.",
+      "career": "Tu concentración láser te permite cortar el ruido corporativo y resolver un problema complejo sin esfuerzo.",
+      "wellness": "Da un paseo largo y tranquilo por el aire fresco de la tarde para despejar tu mente tan activa.",
+      "lucky_number": 8,
+      "lucky_color": "Granate",
+      "mood": "Intenso"
+    },
+    "sagittarius": {
+      "overview": "¡Feliz temporada, magnífico Arquero! El sol brilla en tu signo y diciembre arranca con una inyección masiva de tu optimismo característico, tu pasión por viajar y tus risas salvajes. Estás listo para explorar nuevos horizontes, ya sea reservar un vuelo espontáneo, probar un nuevo restaurante de comida fusión de lo más bizarro o sumergirte en un libro de filosofía. Tu entusiasmo es enormemente contagioso y la gente quiere subirse a tu tren de la aventura. Mantén el pasaporte a mano y la mente bien abierta: el universo está listo para sorprenderte con deliciosos giros argumentales.",
+      "love": "La espontaneidad es tu mejor aliada en el romance ahora mismo, así que sorprende a tu pareja con una aventura no planeada. ¿Soltero? Tu espíritu aventurero es un imán absoluto.",
+      "career": "Pensar a lo grande gana el día; deja que los demás se preocupen por la letra pequeña mientras tú trazas la gran visión.",
+      "wellness": "Sal a tomar aire fresco y haz unos minutos de respiración profunda mirando al sol.",
+      "lucky_number": 9,
+      "lucky_color": "Morado",
+      "mood": "Aventurero"
+    },
+    "capricorn": {
+      "overview": "Estás construyendo tu imperio ladrillo a ladrillo brillante, Capricornio, y diciembre trae una energía terrenal y ambiciosa que te sienta de maravilla. Mientras otros se distraen con objetos brillantes, tú tienes los ojos fijos en la cima. Este es un día brillante para planificar estrategias, establecer intenciones a largo plazo e invertir en ti mismo. Sin embargo, recuerda equilibrar tu incansable ética de trabajo con un poco de tiempo libre: hasta las cabras montesas necesitan descansar los cascos en los prados. Date un capricho clásico y de alta calidad esta noche.",
+      "love": "Las acciones hablan más que las palabras, y tu firme fiabilidad demuestra tu profunda devoción. Planifica una cita práctica pero considerada.",
+      "career": "Tu reputación profesional te precede, abriéndote puertas a nuevas y emocionantes responsabilidades y puestos de liderazgo.",
+      "wellness": "Haz algunos estiramientos para corregir la postura y liberar la tensión de estar sentado en el escritorio.",
+      "lucky_number": 4,
+      "lucky_color": "Carbón",
+      "mood": "Ambicioso"
+    },
+    "aquarius": {
+      "overview": "Tu genio excéntrico está en pleno apogeo hoy, Acuario, y el mundo por fin está alcanzando tu visión futurista. Diciembre comienza con una ola de inspiración excéntrica que te empuja a experimentar con nuevas ideas, dispositivos tecnológicos o opciones de estilo de vida poco convencionales. Prosperas cuando formas parte de una comunidad, así que contacta con tus compañeros visionarios y haz una lluvia de ideas para un proyecto colaborativo genial. No temas dejar que tu bandera de rareza ondee alto: tu perspectiva única es muy necesaria y profundamente apreciada ahora mismo.",
+      "love": "La conexión mental es tu afrodisíaco definitivo hoy; comparte tus teorías más alocadas con alguien que te entienda. ¿Soltero? Busca el amor en comunidades frikis o artísticas.",
+      "career": "Una solución fuera de lo común que propones deja a todo el mundo boquiabierto en una reunión. Déjate llevar por tu originalidad.",
+      "wellness": "Prueba un nuevo tipo de meditación guiada o una aplicación de música con ondas cerebrales para estimular tu mente curiosa.",
+      "lucky_number": 11,
+      "lucky_color": "Verde azulado",
+      "mood": "Innovador"
+    },
+    "pisces": {
+      "overview": "Entra en tu país de las maravillas de ensoñación, Piscis, porque diciembre se abre con un flujo poético e imaginativo que se siente como pura magia. Tu intuición es prácticamente psíquica en este momento, captando matices sutiles e inspiraciones artísticas por donde mires. Canaliza esta energía etérea pintando, escribiendo, soñando despierto o escuchando música ambiental mientras miras por la ventana. Los límites pueden parecer un poco difusos, así que asegúrate de proteger tu preciosa energía de las malas vibraciones. Déjate llevar por la corriente y deja que tu imaginación pinte el mundo en tonos pastel.",
+      "love": "El idealismo romántico está por las nubes, lo que convierte este momento en una época mágica para la poesía profunda o la conexión sincera. Comparte un momento tierno.",
+      "career": "Tu intuición creativa te ayuda a sortear una dinámica interpersonal complicada con gracia y profunda empatía.",
+      "wellness": "Tómate un baño largo con sales de baño relajantes para eliminar la estática energética del día.",
+      "lucky_number": 2,
+      "lucky_color": "Verde mar",
+      "mood": "Soñador"
+    }
+  }
+}
