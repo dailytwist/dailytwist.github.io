@@ -1,0 +1,168 @@
+{
+  "date": "2026-10-25",
+  "slug": "shopping",
+  "cefr": "A2",
+  "cat": "phrases",
+  "emoji": "🛍️",
+  "title": "Shopping: prezzi e taglie",
+  "summary": "Impara a chiedere i prezzi e a scegliere la taglia giusta di vestiti. Fai pratica con parole utili per andare a fare shopping.",
+  "sections": [
+    {
+      "h": "Chiedere i prezzi",
+      "p": "Quando vuoi sapere quanto costa qualcosa, puoi chiedere 'How much is this?' per un singolo articolo, o 'How much are these?' per più di un articolo. Quando paghi, il cassiere potrebbe dirti il prezzo totale. Usiamo i numeri e termini di valuta come sterline, dollari o euro per parlare dei prezzi.",
+      "ex": [
+        {
+          "en": "How much is this jacket?",
+          "mean": "Qual è il prezzo di questa giacca?"
+        },
+        {
+          "en": "How much are these shoes?",
+          "mean": "Qual è il prezzo totale di queste scarpe?"
+        },
+        {
+          "en": "It is twenty pounds.",
+          "mean": "Il prezzo è di 20 sterline."
+        }
+      ]
+    },
+    {
+      "h": "Taglie di abbigliamento",
+      "p": "I vestiti sono disponibili in diverse taglie. Le taglie più comuni usano lettere come S per piccolo, M per medio e L per grande. Se hai bisogno di una taglia più grande, puoi chiedere la XL, che significa extra large. Controlla sempre l'etichetta o chiedi a un commesso se non sei sicuro.",
+      "ex": [
+        {
+          "en": "Do you have this in a medium?",
+          "mean": "Posso avere questa camicia in taglia M?"
+        },
+        {
+          "en": "This shirt is too small for me.",
+          "mean": "Ho bisogno di una taglia più grande."
+        },
+        {
+          "en": "Where is the fitting room?",
+          "mean": "Dove posso provare questi vestiti?"
+        }
+      ]
+    },
+    {
+      "h": "Pagare gli articoli",
+      "p": "Dopo aver scelto i tuoi articoli, vai alla cassa per pagare. Di solito puoi pagare in contanti, come banconote e monete, o con una carta di plastica. Il cassiere ti chiederà se vuoi lo scontrino, ovvero il foglietto di carta che mostra ciò che hai comprato.",
+      "ex": [
+        {
+          "en": "Can I pay by card?",
+          "mean": "Posso usare la mia carta bancomat per pagare?"
+        },
+        {
+          "en": "Here is your change.",
+          "mean": "Ecco il resto in contanti."
+        },
+        {
+          "en": "Would you like a receipt?",
+          "mean": "Vuole lo scontrino della cassa?"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "How much",
+      "mean": "chiedere il prezzo"
+    },
+    {
+      "en": "Small",
+      "mean": "taglia S"
+    },
+    {
+      "en": "Medium",
+      "mean": "taglia M"
+    },
+    {
+      "en": "Large",
+      "mean": "taglia L"
+    },
+    {
+      "en": "Cash",
+      "mean": "banconote e monete"
+    },
+    {
+      "en": "Card",
+      "mean": "carta di credito o bancomat"
+    },
+    {
+      "en": "Receipt",
+      "mean": "ricevuta di acquisto"
+    },
+    {
+      "en": "Fitting room",
+      "mean": "camerino di prova"
+    }
+  ],
+  "tip": "Quando chiedi i prezzi, indica l'articolo e sorridi. Gli addetti alle vendite sono sempre felici di aiutarti a trovare la taglia giusta!",
+  "quiz": [
+    {
+      "ask": "Scegli la domanda corretta per un singolo articolo",
+      "en": "___ is this red shirt?",
+      "choices": [
+        "How much",
+        "How many",
+        "What time",
+        "Where"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la lettera della taglia corretta per medio",
+      "en": "I need a medium. Do you have size ___?",
+      "choices": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli il posto corretto per provare i vestiti",
+      "en": "Where is the ___ room?",
+      "choices": [
+        "bedroom",
+        "living",
+        "fitting",
+        "waiting"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli il modo corretto per pagare con la plastica",
+      "en": "Can I pay by ___?",
+      "choices": [
+        "paper",
+        "coin",
+        "cash",
+        "card"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Scegli la domanda corretta per due o più articoli",
+      "en": "___ much are these shoes?",
+      "choices": [
+        "How",
+        "What",
+        "Where",
+        "Which"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta per il foglietto che ricevi dopo aver pagato",
+      "en": "Would you like a ___?",
+      "choices": [
+        "ticket",
+        "receipt",
+        "book",
+        "letter"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

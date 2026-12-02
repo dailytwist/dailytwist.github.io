@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-25",
+  "slug": "object-pronouns",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🎁",
+  "title": "Pronomi complemento: Me, You, Him, Her, It, Us, Them",
+  "summary": "Impara a usare i pronomi complemento in inglese. Queste parole sostituiscono persone e cose dopo i verbi d'azione.",
+  "sections": [
+    {
+      "h": "Cosa sono i pronomi complemento?",
+      "p": "Usiamo i pronomi soggetto come I, he e she prima del verbo. Ma quando qualcuno o qualcosa riceve l'azione, usiamo i pronomi complemento come me, him e her dopo il verbo. Rendono le nostre frasi più brevi e molto più naturali.",
+      "ex": [
+        {
+          "en": "I love my dog. I feed it every day.",
+          "mean": "usiamo 'it' per sostituire 'my dog' dopo il verbo"
+        },
+        {
+          "en": "Sarah is my friend. I like her a lot.",
+          "mean": "usiamo 'her' per sostituire 'Sarah' dopo il verbo"
+        }
+      ]
+    },
+    {
+      "h": "Pronomi singolari: Me, You, Him, Her, It",
+      "p": "Usa 'me' per te stesso, 'you' per la persona che ascolta, 'him' per un maschio, 'her' per una femmina e 'it' per un animale o una cosa. Vengono sempre dopo un verbo d'azione o dopo preposizioni come with, to o for.",
+      "ex": [
+        {
+          "en": "Can you help me please?",
+          "mean": "chiedere a un'altra persona di aiutare chi parla"
+        },
+        {
+          "en": "John is nice. I work with him.",
+          "mean": "usare 'him' dopo la preposizione 'with'"
+        },
+        {
+          "en": "Where is my phone? I need it.",
+          "mean": "usare 'it' per parlare del telefono"
+        }
+      ]
+    },
+    {
+      "h": "Pronomi plurali: Us e Them",
+      "p": "Usa 'us' quando tu e altre persone ricevete l'azione. Usa 'them' quando due o più persone, animali o cose ricevono l'azione. Proprio come i pronomi singolari, questi vanno sempre dopo il verbo o la preposizione.",
+      "ex": [
+        {
+          "en": "Our teacher gives us a lot of homework.",
+          "mean": "l'insegnante dà i compiti a chi parla e ad altri"
+        },
+        {
+          "en": "Those shoes are cool. I want them.",
+          "mean": "usare 'them' per parlare di scarpe al plurale"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "me",
+      "mean": "pronome complemento per I"
+    },
+    {
+      "en": "you",
+      "mean": "pronome complemento per you"
+    },
+    {
+      "en": "him",
+      "mean": "pronome complemento per he"
+    },
+    {
+      "en": "her",
+      "mean": "pronome complemento per she"
+    },
+    {
+      "en": "it",
+      "mean": "pronome complemento per le cose"
+    },
+    {
+      "en": "us",
+      "mean": "pronome complemento per we"
+    },
+    {
+      "en": "them",
+      "mean": "pronome complemento per they"
+    }
+  ],
+  "tip": "Pensa ai pronomi complemento come ai destinatari dell'azione. Il soggetto compie l'azione e il complemento la riceve!",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "Mary is talking to ___.",
+      "choices": [
+        "he",
+        "him",
+        "they"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "I have a new cat. I love ___ very much.",
+      "choices": [
+        "it",
+        "her",
+        "us"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "Can you help ___? I cannot carry this bag.",
+      "choices": [
+        "she",
+        "they",
+        "me"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "My parents are cooking dinner for ___.",
+      "choices": [
+        "we",
+        "us",
+        "he"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "Look at those birds! Can you see ___?",
+      "choices": [
+        "them",
+        "it",
+        "him"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "Tom is my best friend. I play tennis with ___ every weekend.",
+      "choices": [
+        "she",
+        "they",
+        "him"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

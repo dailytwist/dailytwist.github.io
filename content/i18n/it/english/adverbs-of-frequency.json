@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-25",
+  "slug": "adverbs-of-frequency",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⏰",
+  "title": "Ogni quanto lo fai?",
+  "summary": "Scopri come usare parole come sempre, di solito e mai per parlare delle tue abitudini quotidiane. Vedrai dove posizionare queste parole all'interno di una frase.",
+  "sections": [
+    {
+      "h": "Cosa sono gli avverbi di frequenza?",
+      "p": "Usiamo gli avverbi di frequenza per rispondere alla domanda 'Ogni quanto fai qualcosa?'. Queste parole indicano quante volte compi un'azione. Dal 100% allo zero per cento, le parole cambiano. Mettiamo questi avverbi prima della maggior parte dei verbi comuni, come giocare, mangiare o andare. Aiutano le persone a capire molto facilmente la tua routine quotidiana e le tue abitudini durante una conversazione.",
+      "ex": [
+        {
+          "en": "I always drink coffee in the morning.",
+          "mean": "Faccio questo ogni singola mattina senza eccezioni."
+        },
+        {
+          "en": "She never eats meat.",
+          "mean": "Lei non mangia mai carne."
+        }
+      ]
+    },
+    {
+      "h": "Da sempre a mai",
+      "p": "Diamo un'occhiata alla lista, dal più frequente al meno frequente. Sempre significa cento percento delle volte. Di solito significa circa ottanta percento. Spesso significa intorno al sessanta percento. A volte significa cinquanta percento, ovvero metà delle volte. Mai significa zero percento. Conoscere questo ordine ti aiuta a parlare correttamente dei tuoi impegni e dei tuoi hobby.",
+      "ex": [
+        {
+          "en": "We usually watch TV after dinner.",
+          "mean": "Facciamo questo la maggior parte dei giorni, ma non tutti i giorni."
+        },
+        {
+          "en": "They sometimes play tennis on Saturdays.",
+          "mean": "Fanno questo alcuni sabati, ma non tutti."
+        }
+      ]
+    },
+    {
+      "h": "Dove si mette la parola?",
+      "p": "In una frase semplice, metti l'avverbio di frequenza subito prima del verbo d'azione principale. Ad esempio, di' 'Vado spesso a piedi al lavoro'. Ma ricorda il verbo 'essere', come sono, è o siamo. Quando usi il verbo 'essere', l'avverbio di frequenza va dopo il verbo. Ad esempio, di' 'Sono sempre felice' o 'Lui non è mai in ritardo'.",
+      "ex": [
+        {
+          "en": "You are often late for class.",
+          "mean": "Sei in ritardo molti giorni."
+        },
+        {
+          "en": "He rarely eats fast food.",
+          "mean": "Lui non mangia quasi mai fast food."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "always",
+      "mean": "il 100% delle volte"
+    },
+    {
+      "en": "usually",
+      "mean": "la maggior parte delle volte"
+    },
+    {
+      "en": "often",
+      "mean": "molte volte"
+    },
+    {
+      "en": "sometimes",
+      "mean": "metà delle volte"
+    },
+    {
+      "en": "never",
+      "mean": "lo 0% delle volte"
+    },
+    {
+      "en": "habit",
+      "mean": "qualcosa che fai spesso"
+    },
+    {
+      "en": "routine",
+      "mean": "la tua routine quotidiana"
+    }
+  ],
+  "tip": "Disegna una piccola scala sul tuo quaderno. Metti 'sempre' in cima e 'mai' in fondo per ricordare facilmente l'ordine!",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta per il 100 percento",
+      "en": "I ___ brush my teeth before bed.",
+      "choices": [
+        "never",
+        "sometimes",
+        "always"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta per lo 0 percento",
+      "en": "Fish can ___ fly in the sky.",
+      "choices": [
+        "never",
+        "often",
+        "usually"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la posizione corretta con il verbo 'is'",
+      "en": "Maria ___ late for work.",
+      "choices": [
+        "always is",
+        "is always",
+        "sometimes is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta per circa il 50 percento",
+      "en": "I ___ eat fruit for breakfast.",
+      "choices": [
+        "always",
+        "sometimes",
+        "never"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la posizione corretta con un verbo normale",
+      "en": "We ___ go to the park on Sundays.",
+      "choices": [
+        "often go",
+        "go often",
+        "are often"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta per circa l'80 percento",
+      "en": "He ___ drinks tea, but sometimes he drinks coffee.",
+      "choices": [
+        "never",
+        "always",
+        "usually"
+      ],
+      "answer_index": 2
+    }
+  ]
+}
