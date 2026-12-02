@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-25",
+  "slug": "prepositions-of-time",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⏰",
+  "title": "Preposizioni di tempo: In, On, At",
+  "summary": "Impara a usare correttamente 'in', 'on' e 'at' con orari e date. Parla della tua routine quotidiana e dei tuoi giorni preferiti con sicurezza.",
+  "sections": [
+    {
+      "h": "Usa AT per gli orari esatti",
+      "p": "Usiamo la parola 'at' quando parliamo di un orario preciso. Ad esempio, quando vuoi dire a che ora ti svegli, pranzi o inizi a lavorare. Ti aiuta a essere molto preciso riguardo alla tua giornata.",
+      "ex": [
+        {
+          "en": "I wake up at 7 o'clock.",
+          "mean": "Il mio esatto orario di risveglio al mattino."
+        },
+        {
+          "en": "The class starts at half past nine.",
+          "mean": "L'ora esatta in cui inizia la lezione."
+        },
+        {
+          "en": "We eat dinner at night.",
+          "mean": "Un momento specifico della giornata."
+        }
+      ]
+    },
+    {
+      "h": "Usa ON per giorni e date",
+      "p": "Usiamo la parola 'on' per i giorni della settimana, come lunedì o sabato. Usiamo 'on' anche quando parliamo di una data specifica sul calendario, come il tuo compleanno o una festività con una data.",
+      "ex": [
+        {
+          "en": "I have a test on Monday.",
+          "mean": "Un giorno specifico della settimana."
+        },
+        {
+          "en": "My birthday is on July 12th.",
+          "mean": "Una data specifica sul calendario."
+        },
+        {
+          "en": "We relax on the weekend.",
+          "mean": "Sabato e domenica."
+        }
+      ]
+    },
+    {
+      "h": "Usa IN per mesi, anni e periodi lunghi",
+      "p": "Usiamo la parola 'in' per periodi di tempo più lunghi. Questo include mesi, anni, stagioni e parti generiche della giornata come la mattina o il pomeriggio. Immagina 'in' come se fossi dentro a una grande scatola di tempo.",
+      "ex": [
+        {
+          "en": "My holiday is in June.",
+          "mean": "Un mese specifico."
+        },
+        {
+          "en": "She was born in 2005.",
+          "mean": "Un anno specifico."
+        },
+        {
+          "en": "I drink coffee in the morning.",
+          "mean": "Una parte della giornata."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "at",
+      "mean": "usato per orari esatti"
+    },
+    {
+      "en": "on",
+      "mean": "usato per giorni e date"
+    },
+    {
+      "en": "in",
+      "mean": "usato per mesi e anni"
+    },
+    {
+      "en": "clock time",
+      "mean": "ore e minuti"
+    },
+    {
+      "en": "weekend",
+      "mean": "sabato e domenica"
+    },
+    {
+      "en": "morning",
+      "mean": "prima parte della giornata"
+    },
+    {
+      "en": "birthday",
+      "mean": "giorno in cui sei nato"
+    }
+  ],
+  "tip": "Pensa a 'at' come a un puntino su un orologio, a 'on' come a una pagina di un calendario e a 'in' come a una grande scatola di tempo!",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "I sleep ___ 10 PM every night.",
+      "choices": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "Her party is ___ Saturday.",
+      "choices": [
+        "on",
+        "at",
+        "in"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "We go to the beach ___ summer.",
+      "choices": [
+        "on",
+        "at",
+        "in"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "The shop opens ___ 8 o'clock.",
+      "choices": [
+        "in",
+        "at",
+        "on"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "His birthday is ___ October.",
+      "choices": [
+        "at",
+        "on",
+        "in"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "I play football ___ the afternoon.",
+      "choices": [
+        "in",
+        "at",
+        "on"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

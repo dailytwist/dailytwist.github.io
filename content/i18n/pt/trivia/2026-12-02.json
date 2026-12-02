@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-02",
+  "title": "Desafio de Trívia Diário de Dezembro",
+  "questions": [
+    {
+      "category": "Geografia",
+      "question": "Qual país sem saída para o mar é totalmente cercado pela África do Sul?",
+      "options": [
+        "Botswana",
+        "Eswatini",
+        "Lesotho",
+        "Zimbabwe"
+      ],
+      "answer_index": 2,
+      "fun_fact": "O Lesotho é uma das únicas três nações soberanas do mundo a ser inteiramente cercada por um único outro país."
+    },
+    {
+      "category": "Ciência",
+      "question": "Qual é o símbolo químico do elemento potássio?",
+      "options": [
+        "Pt",
+        "Po",
+        "P",
+        "K"
+      ],
+      "answer_index": 3,
+      "fun_fact": "O símbolo 'K' vem de 'kalium', a palavra neolatina derivada da palavra árabe 'al-qalyah', que significa cinzas de plantas."
+    },
+    {
+      "category": "História",
+      "question": "A antiga cidade de Cartago ficava localizada perto da costa de qual país norte-africano atual?",
+      "options": [
+        "Egito",
+        "Tunísia",
+        "Marrocos",
+        "Líbia"
+      ],
+      "answer_index": 1,
+      "fun_fact": "As ruínas de Cartago ficam bem perto da capital, Túnis, na atual Tunísia."
+    },
+    {
+      "category": "Filmes e Cultura Pop",
+      "question": "Qual filme de animação e fantasia de 2001 dirigido por Hayao Miyazaki traz uma jovem chamada Chihiro que entra em um mundo espiritual mágico?",
+      "options": [
+        "Princesa Mononoke",
+        "A Viagem de Chihiro",
+        "O Castelo Animado",
+        "Meu Amigo Totoro"
+      ],
+      "answer_index": 1,
+      "fun_fact": "A Viagem de Chihiro se tornou o primeiro filme de anime a ganhar um Oscar de Melhor Filme de Animação."
+    },
+    {
+      "category": "Comida",
+      "question": "O queijo Parmigiano-Reggiano é originário principalmente de qual região da Itália?",
+      "options": [
+        "Sicília",
+        "Toscana",
+        "Campânia",
+        "Emília-Romanha"
+      ],
+      "answer_index": 3,
+      "fun_fact": "O verdadeiro Parmigiano-Reggiano só pode ser produzido em províncias específicas do norte da Itália, incluindo Parma e Reggio Emilia."
+    },
+    {
+      "category": "Animais",
+      "question": "Qual é a principal dieta de um tamanduá?",
+      "options": [
+        "Peixes e pequenos anfíbios",
+        "Frutas e néctar",
+        "Formigas e cupins",
+        "Grama e folhas"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Um tamanduá-gigante pode consumir até 30.000 formigas e cupins em um único dia usando sua língua longa e pegajosa."
+    },
+    {
+      "category": "Esportes",
+      "question": "Na pontuação padrão do tênis, qual termo é usado para indicar uma pontuação de zero?",
+      "options": [
+        "Zero",
+        "Blank",
+        "Nil",
+        "Love"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Uma teoria popular sugere que 'love' vem da palavra francesa 'l'oeuf', que significa 'ovo', porque um ovo se parece com o formato de um zero."
+    },
+    {
+      "category": "Idioma",
+      "question": "Qual termo linguístico é usado para descrever uma palavra formada a partir das letras iniciais de outras palavras, como 'NASA'?",
+      "options": [
+        "Acrônimo",
+        "Sinônimo",
+        "Homônimo",
+        "Antônimo"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Embora todos os acrônimos sejam siglas, o termo 'acrônimo' se aplica especificamente quando a abreviação é pronunciada como uma única palavra."
+    },
+    {
+      "category": "Espaço",
+      "question": "Qual corpo celeste do nosso sistema solar possui um vulcão massivo chamado Olympus Mons?",
+      "options": [
+        "Vênus",
+        "Io",
+        "Mercúrio",
+        "Marte"
+      ],
+      "answer_index": 3,
+      "fun_fact": "O Olympus Mons é um vulcão em escudo que tem aproximadamente três vezes a altura do Monte Everest."
+    },
+    {
+      "category": "Ciência",
+      "question": "Qual partícula subatômica carrega uma carga elétrica negativa?",
+      "options": [
+        "Nêutron",
+        "Próton",
+        "Elétron",
+        "Pósitron"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Descobrido por J.J. Thomson em 1897, os elétrons são partículas fundamentais que orbitam o núcleo de um átomo."
+    }
+  ]
+}

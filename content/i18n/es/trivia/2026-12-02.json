@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-02",
+  "title": "Desafío de Trivia Diario de Diciembre",
+  "questions": [
+    {
+      "category": "Geografía",
+      "question": "¿Qué país sin salida al mar está completamente rodeado por Sudáfrica?",
+      "options": [
+        "Botsuana",
+        "Esuatini",
+        "Lesoto",
+        "Zimbabue"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Lesoto es una de las tres únicas naciones soberanas en el mundo que están completamente rodeadas por un solo país."
+    },
+    {
+      "category": "Ciencia",
+      "question": "¿Cuál es el símbolo químico del elemento potasio?",
+      "options": [
+        "Pt",
+        "Po",
+        "P",
+        "K"
+      ],
+      "answer_index": 3,
+      "fun_fact": "El símbolo 'K' proviene de 'kalium', la palabra neolatina derivada de la palabra árabe 'al-qalyah', que significa cenizas de plantas."
+    },
+    {
+      "category": "Historia",
+      "question": "¿Cerca de la costa de qué país norteafricano actual se encontraba la antigua ciudad de Cartago?",
+      "options": [
+        "Egipto",
+        "Túnez",
+        "Marruecos",
+        "Libia"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Las ruinas de Cartago se encuentran a las afueras de la capital, Túnez, en el actual Túnez."
+    },
+    {
+      "category": "Películas y Cultura Popular",
+      "question": "¿Qué película de fantasía animada de 2001 dirigida por Hayao Miyazaki presenta a una joven llamada Chihiro que ingresa a un mundo de espíritus mágico?",
+      "options": [
+        "La princesa Mononoke",
+        "El viaje de Chihiro",
+        "El castillo ambulante",
+        "Mi vecino Totoro"
+      ],
+      "answer_index": 1,
+      "fun_fact": "El viaje de Chihiro se convirtió en la primera película de anime en ganar un premio Óscar a la mejor película de animación."
+    },
+    {
+      "category": "Comida",
+      "question": "¿De qué región de Italia es originario principalmente el queso Parmigiano-Reggiano?",
+      "options": [
+        "Sicilia",
+        "Toscana",
+        "Campania",
+        "Emilia-Romaña"
+      ],
+      "answer_index": 3,
+      "fun_fact": "El verdadero Parmigiano-Reggiano solo se puede producir en provincias específicas del norte de Italia, incluidas Parma y Reggio Emilia."
+    },
+    {
+      "category": "Animales",
+      "question": "¿Cuál es la dieta principal de un oso hormiguero?",
+      "options": [
+        "Peces y pequeños anfibios",
+        "Fruta y néctar",
+        "Hormigas y termitas",
+        "Hierba y hojas"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Un oso hormiguero gigante puede consumir hasta 30.000 hormigas y termitas en un solo día usando su lengua larga y pegajosa."
+    },
+    {
+      "category": "Deportes",
+      "question": "En la puntuación estándar del tenis, ¿qué término se utiliza para indicar una puntuación de cero?",
+      "options": [
+        "Cero",
+        "Blanco",
+        "Nulo",
+        "Love"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Una teoría popular sugiere que 'love' proviene de la palabra francesa 'l'oeuf', que significa 'huevo', porque un huevo se asemeja a la forma de un cero."
+    },
+    {
+      "category": "Lenguaje",
+      "question": "¿Qué término lingüístico se utiliza para describir una palabra formada a partir de las letras iniciales de otras palabras, como 'NASA'?",
+      "options": [
+        "Acrónimo",
+        "Sinónimo",
+        "Homónimo",
+        "Antónimo"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Si bien todos los acrónimos son siglas, el término 'acrónimo' se aplica específicamente cuando la abreviatura se pronuncia como una sola palabra."
+    },
+    {
+      "category": "Espacio",
+      "question": "¿Qué cuerpo celeste de nuestro sistema solar posee un enorme volcán llamado Monte Olimpo?",
+      "options": [
+        "Venus",
+        "Ío",
+        "Mercurio",
+        "Marte"
+      ],
+      "answer_index": 3,
+      "fun_fact": "El Monte Olimpo es un volcán en escudo que mide aproximadamente tres veces la altura del monte Everest."
+    },
+    {
+      "category": "Ciencia",
+      "question": "¿Qué partícula subatómica tiene carga eléctrica negativa?",
+      "options": [
+        "Neutrón",
+        "Protón",
+        "Electrón",
+        "Positrón"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Descubiertos por J.J. Thomson en 1897, los electrones son partículas fundamentales que orbitan alrededor del núcleo de un átomo."
+    }
+  ]
+}

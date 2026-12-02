@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-25",
+  "slug": "phone-calls",
+  "cefr": "A2",
+  "cat": "phrases",
+  "emoji": "📞",
+  "title": "Fare e ricevere telefonate",
+  "summary": "Impara a salutare, a chiedere di qualcuno e a chiudere una telefonata in inglese. Queste semplici frasi ti aiuteranno a parlare al telefono con sicurezza.",
+  "sections": [
+    {
+      "h": "Rispondere al telefono",
+      "p": "Quando il telefono squilla, devi salutare e dire all'altra persona chi sta parlando. Sii conciso e amichevole. Al lavoro, puoi anche dire il nome della tua azienda. Quando parli con gli amici, puoi usare parole più informali.",
+      "ex": [
+        {
+          "en": "Hello, this is Anna.",
+          "mean": "Salutare e dire il proprio nome"
+        },
+        {
+          "en": "Hi, it is John.",
+          "mean": "Un modo amichevole per dire chi sta chiamando"
+        },
+        {
+          "en": "Good morning, Hotel Plaza.",
+          "mean": "Rispondere in modo professionale al lavoro"
+        }
+      ]
+    },
+    {
+      "h": "Chiedere di qualcuno",
+      "p": "Se vuoi parlare con una persona specifica, devi chiederlo gentilmente. Usiamo verbi modali come 'can' o 'could' per sembrare educati. Puoi anche chiedere di lasciare un messaggio se la persona non c'è.",
+      "ex": [
+        {
+          "en": "Can I speak to Mr. Davis, please?",
+          "mean": "Chiedere gentilmente di parlare con qualcuno"
+        },
+        {
+          "en": "Is Sarah there, please?",
+          "mean": "Un modo più semplice per chiedere di un amico"
+        },
+        {
+          "en": "Could I leave a message?",
+          "mean": "Chiedere alla persona di riferire qualcosa in un secondo momento"
+        }
+      ]
+    },
+    {
+      "h": "Chiudere una telefonata",
+      "p": "Quando finisci di parlare, dovresti salutare educatamente. È carino ringraziare l'altra persona per il tempo o l'aiuto prima di riagganciare. Dopodiché puoi dire arrivederci.",
+      "ex": [
+        {
+          "en": "Thank you for your help. Goodbye!",
+          "mean": "Ringraziare e chiudere la chiamata"
+        },
+        {
+          "en": "Talk to you soon. Bye!",
+          "mean": "Un modo amichevole per concludere una chiacchierata con un amico"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "this is",
+      "mean": "dire il proprio nome"
+    },
+    {
+      "en": "speak to",
+      "mean": "parlare con qualcuno"
+    },
+    {
+      "en": "leave a message",
+      "mean": "inviare informazioni per dopo"
+    },
+    {
+      "en": "call back",
+      "mean": "richiamare più tardi"
+    },
+    {
+      "en": "wrong number",
+      "mean": "chiamare il numero sbagliato"
+    },
+    {
+      "en": "hold on",
+      "mean": "aspettare un momento"
+    },
+    {
+      "en": "hang up",
+      "mean": "chiudere la telefonata"
+    }
+  ],
+  "tip": "Esercitati a parlare ad alta voce al telefono davanti a uno specchio. Immagina di parlare con una persona vera per sentirti più a tuo agio.",
+  "quiz": [
+    {
+      "ask": "Scegli il modo migliore per rispondere a una telefonata a casa.",
+      "en": "Hello, ___ is Maria.",
+      "choices": [
+        "this",
+        "that",
+        "here"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola mancante per chiedere di qualcuno gentilmente.",
+      "en": "___ I speak to David, please?",
+      "choices": [
+        "Do",
+        "Can",
+        "Are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la frase corretta quando qualcuno ti chiede di aspettare.",
+      "en": "Please hold ___ a minute.",
+      "choices": [
+        "up",
+        "in",
+        "on"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli il significato corretto di 'wrong number'.",
+      "en": "You called the ___ person by mistake.",
+      "choices": [
+        "wrong",
+        "right",
+        "good"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli il modo educato per chiedere di lasciare un messaggio.",
+      "en": "Could I leave a ___?",
+      "choices": [
+        "letter",
+        "message",
+        "paper"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la frase migliore per concludere una chiamata amichevole.",
+      "en": "Talk to you ___! Bye!",
+      "choices": [
+        "later",
+        "soon",
+        "well"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

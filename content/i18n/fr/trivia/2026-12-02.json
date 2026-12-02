@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-02",
+  "title": "Défi-question quotidien de décembre",
+  "questions": [
+    {
+      "category": "Géographie",
+      "question": "Quel pays enclavé est entièrement entouré par l'Afrique du Sud ?",
+      "options": [
+        "Botswana",
+        "Eswatini",
+        "Lesotho",
+        "Zimbabwe"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Le Lesotho est l'un des trois seuls pays souverains au monde à être entièrement enclavés à l'intérieur d'un seul et même pays."
+    },
+    {
+      "category": "Science",
+      "question": "Quel est le symbole chimique de l'élément potassium ?",
+      "options": [
+        "Pt",
+        "Po",
+        "P",
+        "K"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Le symbole « K » vient de « kalium », un mot néo-latin dérivé du mot arabe « al-qalyah », qui signifie cendres de plantes."
+    },
+    {
+      "category": "Histoire",
+      "question": "L'antique cité de Carthage était située près de la côte de quel pays nord-africain actuel ?",
+      "options": [
+        "Égypte",
+        "Tunisie",
+        "Maroc",
+        "Libye"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Les ruines de Carthage se trouvent juste à côté de la capitale, Tunis, dans la Tunisie d'aujourd'hui."
+    },
+    {
+      "category": "Films et culture pop",
+      "question": "Quel film d'animation fantastique de 2001 réalisé par Hayao Miyazaki met en scène une jeune fille nommée Chihiro qui pénètre dans un monde des esprits magique ?",
+      "options": [
+        "Princesse Mononoké",
+        "Le Voyage de Chihiro",
+        "Le Château ambulant",
+        "Mon voisin Totoro"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Le Voyage de Chihiro est devenu le premier film d'animation japonais à remporter l'Oscar du meilleur film d'animation."
+    },
+    {
+      "category": "Gastronomie",
+      "question": "De quelle région d'Italie le parmesan (Parmigiano-Reggiano) est-il originellement issu ?",
+      "options": [
+        "Sicile",
+        "Toscane",
+        "Campanie",
+        "Émilie-Romagne"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Le véritable Parmigiano-Reggiano ne peut être produit que dans certaines provinces du nord de l'Italie, notamment à Parma et Reggio Emilia."
+    },
+    {
+      "category": "Animaux",
+      "question": "Quel est le régime alimentaire principal d'un fourmilier ?",
+      "options": [
+        "Poissons et petits amphibiens",
+        "Fruits et nectar",
+        "Fourmis et termites",
+        "Herbe et feuilles"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Un grand fourmilier peut avaler jusqu'à 30 000 fourmis et termites en une seule journée grâce à sa longue langue gluante."
+    },
+    {
+      "category": "Sports",
+      "question": "Au tennis, quel terme est traditionnellement utilisé pour indiquer un score de zéro ?",
+      "options": [
+        "Zero",
+        "Blank",
+        "Nil",
+        "Love"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Une théorie populaire suggère que « love » vient du mot français « l'œuf », car un œuf a la forme d'un zéro."
+    },
+    {
+      "category": "Langue",
+      "question": "Quel terme linguistique utilise-t-on pour désigner un mot formé à partir des initiales d'autres mots, comme « NASA » ?",
+      "options": [
+        "Acronyme",
+        "Synonyme",
+        "Homonyme",
+        "Antonyme"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Bien que tous les acronymes soient des sigles, le terme « acronyme » s'applique spécifiquement lorsque l'abréviation se prononce comme un mot à part entière."
+    },
+    {
+      "category": "Espace",
+      "question": "Quel corps céleste de notre système solaire abrite un immense volcan appelé Olympus Mons ?",
+      "options": [
+        "Vénus",
+        "Io",
+        "Mercure",
+        "Mars"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Olympus Mons est un volcan bouclier qui s'élève à peu près à trois fois la hauteur du mont Everest."
+    },
+    {
+      "category": "Science",
+      "question": "Quelle subatomique particule porte une charge électrique négative ?",
+      "options": [
+        "Neutron",
+        "Proton",
+        "Électron",
+        "Positron"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Découverts par J.J. Thomson en 1897, les électrons sont des particules fondamentales qui orbitent autour du noyau d'un atome."
+    }
+  ]
+}

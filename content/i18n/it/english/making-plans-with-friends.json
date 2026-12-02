@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-25",
+  "slug": "making-plans-with-friends",
+  "cefr": "A2",
+  "cat": "phrases",
+  "emoji": "🎉",
+  "title": "Invitare persone: Sì e No",
+  "summary": "In questa lezione imparerai a invitare gli amici a fare qualcosa. Eserciterai anche il modo per dire di sì o di no con educazione.",
+  "sections": [
+    {
+      "h": "Come fare un invito",
+      "p": "Quando vuoi chiedere a qualcuno di fare qualcosa insieme, usa 'Would you like to...' oppure 'Do you want to...'. Sono modi molto comuni ed educati per invitare un amico al cinema, a cena o a una festa. Sorridi sempre e sii amichevole quando lo chiedi!",
+      "ex": [
+        {
+          "en": "Would you like to come to my party?",
+          "mean": "Chiedere gentilmente a qualcuno di partecipare alla tua festa"
+        },
+        {
+          "en": "Do you want to grab a coffee tomorrow?",
+          "mean": "Chiedere a un amico di prendere un caffè insieme"
+        }
+      ]
+    },
+    {
+      "h": "Come accettare con educazione",
+      "p": "Quando qualcuno ti invita e sei libero, dovresti accettare con entusiasmo. Di' prima grazie! Puoi usare frasi come 'I'd love to' o 'That sounds great' per mostrare che sei entusiasta del loro invito.",
+      "ex": [
+        {
+          "en": "I'd love to! Thank you.",
+          "mean": "Dire di sì con entusiasmo"
+        },
+        {
+          "en": "That sounds great! What time?",
+          "mean": "Dire di sì e chiedere l'orario"
+        }
+      ]
+    },
+    {
+      "h": "Come rifiutare con educazione",
+      "p": "A volte non puoi andare. Quando devi dire di no, sii molto educato per non ferire i sentimenti del tuo amico. Inizia sempre ringraziandolo. Poi, dai una ragione semplice, come l'essere occupato, e chiedi scusa.",
+      "ex": [
+        {
+          "en": "I'm sorry, I'm busy that day.",
+          "mean": "Dire di no perché hai altri impegni"
+        },
+        {
+          "en": "Thank you, but I can't make it.",
+          "mean": "Modo educato per rifiutare un invito"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Would you like to",
+      "mean": "invito educato"
+    },
+    {
+      "en": "Do you want to",
+      "mean": "invito informale"
+    },
+    {
+      "en": "I'd love to",
+      "mean": "accettare con gioia"
+    },
+    {
+      "en": "That sounds great",
+      "mean": "mostrare entusiasmo"
+    },
+    {
+      "en": "I'm sorry",
+      "mean": "scuse educate"
+    },
+    {
+      "en": "I'm busy",
+      "mean": "avere altri impegni"
+    },
+    {
+      "en": "Thank you",
+      "mean": "mostrare gratitudine"
+    }
+  ],
+  "tip": "Di' sempre 'Grazie' prima di accettare o rifiutare un invito. Dimostra che apprezzi il fatto che il tuo amico te lo abbia chiesto!",
+  "quiz": [
+    {
+      "ask": "Scegli il modo migliore per invitare un amico.",
+      "en": "___ you like to go to the cinema tonight?",
+      "choices": [
+        "Would",
+        "Do",
+        "Are",
+        "Can"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta per completare la frase.",
+      "en": "I'd love ___! Thank you.",
+      "choices": [
+        "go",
+        "to",
+        "too",
+        "do"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Seleziona il modo educato per dire di no.",
+      "en": "I'm sorry, I'm ___ that day.",
+      "choices": [
+        "free",
+        "good",
+        "busy",
+        "nice"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la frase corretta per mostrare entusiasmo.",
+      "en": "___ sounds great!",
+      "choices": [
+        "This",
+        "It",
+        "What",
+        "That"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Completa l'invito informale.",
+      "en": "___ you want to grab lunch?",
+      "choices": [
+        "Do",
+        "Would",
+        "Are",
+        "Did"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la risposta corretta a un rifiuto.",
+      "en": "That's okay, maybe ___ time!",
+      "choices": [
+        "next",
+        "other",
+        "future",
+        "later"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

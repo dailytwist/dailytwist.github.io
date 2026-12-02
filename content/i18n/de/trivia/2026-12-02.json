@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-02",
+  "title": "Dezember-Tägliches-Trivia-Quiz",
+  "questions": [
+    {
+      "category": "Geografie",
+      "question": "Welcher Binnenstaat ist vollständig von Südafrika umschlossen?",
+      "options": [
+        "Botswana",
+        "Eswatini",
+        "Lesotho",
+        "Simbabwe"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Lesotho ist einer von weltweit nur drei souveränen Staaten, die komplett von einem einzigen anderen Land eingeschlossen sind."
+    },
+    {
+      "category": "Wissenschaft",
+      "question": "Wie lautet das chemische Symbol für das Element Kalium?",
+      "options": [
+        "Pt",
+        "Po",
+        "P",
+        "K"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Das Symbol 'K' leitet sich von 'kalium' ab, dem neulateinischen Wort, das vom arabischen Wort 'al-qalyah' für Pflanzenasche abstammt."
+    },
+    {
+      "category": "Geschichte",
+      "question": "Die antike Stadt Karthago befand sich in der Nähe der Küste welches heutigen nordafrikanischen Landes?",
+      "options": [
+        "Ägypten",
+        "Tunesien",
+        "Marokko",
+        "Libyen"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Die Ruinen von Karthago liegen direkt vor den Toren der Hauptstadt Tunis im heutigen Tunesien."
+    },
+    {
+      "category": "Filme & Popkultur",
+      "question": "Welcher von Hayao Miyazaki regierte Animationsfilm aus dem Jahr 2001 handelt von einem jungen Mädchen namens Chihiro, das in eine magische Geisterwelt gerät?",
+      "options": [
+        "Prinzessin Mononoke",
+        "Chihiros Reise ins Zauberland",
+        "Das wandelnde Schloss",
+        "Mein Nachbar Totoro"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Chihiros Reise ins Zauberland war der erste Anime-Film, der einen Oscar als Bester Animationsfilm gewann."
+    },
+    {
+      "category": "Essen",
+      "question": "Aus welcher Region Italiens stammt der Parmigiano-Reggiano-Käse ursprünglich?",
+      "options": [
+        "Sizilien",
+        "Toskana",
+        "Kampanien",
+        "Emilia-Romagna"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Echter Parmigiano-Reggiano darf nur in bestimmten norditalienischen Provinzen, einschließlich Parma und Reggio Emilia, hergestellt werden."
+    },
+    {
+      "category": "Tiere",
+      "question": "Woraus besteht die Hauptnahrung eines Ameisenbären?",
+      "options": [
+        "Fisch und kleinen Amphibien",
+        "Obst und Nektar",
+        "Ameisen und Termiten",
+        "Gras und Blättern"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Ein Großer Ameisenbär kann mit seiner langen, klebrigen Zunge an einem einzigen Tag bis zu 30.000 Ameisen und Termiten vertilgen."
+    },
+    {
+      "category": "Sport",
+      "question": "Welcher Begriff wird beim Standard-Tennis-Zählen verwendet, um einen Punktestand von Null zu bezeichnen?",
+      "options": [
+        "Zero",
+        "Blank",
+        "Nil",
+        "Love"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Einer beliebten Theorie zufolge leitet sich 'love' vom französischen Wort 'l'oeuf' für 'Ei' ab, da ein Ei die Form einer Null hat."
+    },
+    {
+      "category": "Sprache",
+      "question": "Welcher sprachwissenschaftliche Begriff wird für ein Wort verwendet, das aus den Anfangsbuchstaben anderer Wörter gebildet wird, wie zum Beispiel 'NASA'?",
+      "options": [
+        "Akronym",
+        "Synonym",
+        "Homonym",
+        "Antonym"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Während alle Akronyme Kurzwörter aus Initialen sind, gilt der Begriff 'Akronym' speziell dann, wenn die Abkürzung als ein einziges Wort ausgesprochen wird."
+    },
+    {
+      "category": "Weltraum",
+      "question": "Welcher Himmelskörper in unserem Sonnensystem besitzt einen riesigen Vulkan namens Olympus Mons?",
+      "options": [
+        "Venus",
+        "Io",
+        "Merkur",
+        "Mars"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Olympus Mons ist ein Schildvulkan, der etwa dreimal so hoch ist wie der Mount Everest."
+    },
+    {
+      "category": "Wissenschaft",
+      "question": "Welches subatomare Teilchen trägt eine negative elektrische Ladung?",
+      "options": [
+        "Neutron",
+        "Proton",
+        "Elektron",
+        "Positron"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Elektronen wurden 1897 von J.J. Thomson entdeckt und sind fundamentale Teilchen, die den Atomkern umkreisen."
+    }
+  ]
+}
