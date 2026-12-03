@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-24",
+  "slug": "was-were",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⏳",
+  "title": "Parlare del Passato: Was e Were",
+  "summary": "Impara a usare 'was' e 'were' per parlare del passato. Sarai in grado di descrivere dove eri e come ti sentivi ieri.",
+  "sections": [
+    {
+      "h": "Cos'è 'was'?",
+      "p": "'Was' è la forma al passato di 'am' e 'is'. Usiamo 'was' con parole singolari come I, he, she e it. Usa 'was' quando parli di una sola persona, un solo luogo o una sola cosa nel passato. Ad esempio, puoi parlare di dove eri ieri o di come ti sentivi la settimana scorsa.",
+      "ex": [
+        {
+          "en": "I was at home yesterday.",
+          "mean": "A casa mia il giorno prima di oggi"
+        },
+        {
+          "en": "She was happy with her gift.",
+          "mean": "Di buon umore per il suo presente"
+        },
+        {
+          "en": "The weather was cold this morning.",
+          "mean": "Temperatura bassa prima oggi"
+        }
+      ]
+    },
+    {
+      "h": "Cos'è 'were'?",
+      "p": "'Were' è la forma al passato di 'are'. Usiamo 'were' con parole plurali come we, you e they. Usa 'were' quando parli di due o più persone, luoghi o cose nel passato. Ricordati di usare sempre 'were' con la parola 'you', anche quando ti rivolgi a una sola persona.",
+      "ex": [
+        {
+          "en": "We were at the park last night.",
+          "mean": "Nel parco pubblico ieri sera"
+        },
+        {
+          "en": "You were late for the meeting.",
+          "mean": "Arrivati dopo l'orario giusto"
+        },
+        {
+          "en": "They were very tired after work.",
+          "mean": "Bisognosi di riposo dopo il lavoro"
+        }
+      ]
+    },
+    {
+      "h": "Formare le Frasi Negative",
+      "p": "Per fare una frase negativa, basta aggiungere 'not' dopo 'was' o 'were'. Spesso usiamo le forme contratte per parlare più velocemente e in modo più naturale nella conversazione di tutti i giorni. Di' 'wasn't' invece di 'was not', e di' 'weren't' invece di 'were not'.",
+      "ex": [
+        {
+          "en": "I wasn't hungry at lunch.",
+          "mean": "Non voleva mangiare cibo"
+        },
+        {
+          "en": "They weren't ready for the test.",
+          "mean": "Non si sono preparati per l'esame"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "was",
+      "mean": "passato di am e is"
+    },
+    {
+      "en": "were",
+      "mean": "passato di are"
+    },
+    {
+      "en": "wasn't",
+      "mean": "non era"
+    },
+    {
+      "en": "weren't",
+      "mean": "non erano"
+    },
+    {
+      "en": "yesterday",
+      "mean": "il giorno prima di oggi"
+    },
+    {
+      "en": "last night",
+      "mean": "ieri sera"
+    },
+    {
+      "en": "past",
+      "mean": "tempo prima di adesso"
+    }
+  ],
+  "tip": "Pensa a 'I', 'he', 'she' e 'it' come ad amici singoli a cui piace 'was'. Pensa a 'we', 'you' e 'they' come a gruppi a cui piace 'were'.",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "I ___ very tired yesterday.",
+      "choices": [
+        "were",
+        "was",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "They ___ at the supermarket last night.",
+      "choices": [
+        "were",
+        "was",
+        "are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "She ___ not happy with the service.",
+      "choices": [
+        "were",
+        "are",
+        "was"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "We ___ late because of the traffic.",
+      "choices": [
+        "was",
+        "were",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "You ___ great at the presentation yesterday.",
+      "choices": [
+        "was",
+        "is",
+        "were"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "The weather ___ nice this morning.",
+      "choices": [
+        "was",
+        "were",
+        "are"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

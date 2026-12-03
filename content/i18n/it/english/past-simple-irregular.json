@@ -1,0 +1,168 @@
+{
+  "date": "2026-10-24",
+  "slug": "past-simple-irregular",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🕒",
+  "title": "I verbi irregolari al passato semplice più comuni",
+  "summary": "Impara a parlare del passato usando i verbi irregolari più comuni. Ti eserciterai a formare frasi su ieri e sulla scorsa settimana.",
+  "sections": [
+    {
+      "h": "Cos'è un verbo irregolare?",
+      "p": "Di solito, aggiungiamo -ed per formare il passato semplice, come da play a played. Ma alcuni verbi cambiano completamente! Sono i verbi irregolari. Devi imparare le loro forme speciali al passato perché le usiamo ogni giorno in inglese. Non seguono le regole normali.",
+      "ex": [
+        {
+          "en": "I went to the store yesterday.",
+          "mean": "I travelled to the shop in the past."
+        },
+        {
+          "en": "She saw a good movie last night.",
+          "mean": "She watched a film recently."
+        }
+      ]
+    },
+    {
+      "h": "Go, Have e Do",
+      "p": "Tre dei verbi irregolari più importanti sono go, have e do. Il passato di go è went. Il passato di have è had. Il passato di do è did. Usiamo questi verbi in quasi tutte le conversazioni sulla nostra vita quotidiana.",
+      "ex": [
+        {
+          "en": "We had breakfast at eight o'clock.",
+          "mean": "We ate our morning meal earlier."
+        },
+        {
+          "en": "He did his homework after school.",
+          "mean": "He finished his schoolwork in the past."
+        }
+      ]
+    },
+    {
+      "h": "Say, Get e Make",
+      "p": "Altri verbi comunissimi sono say, get e make. Le loro forme al passato sono said, got e made. Sentirai i madrelingua usare continuamente questi verbi quando raccontano storie o parlano di ciò che è successo prima oggi.",
+      "ex": [
+        {
+          "en": "She said hello to me.",
+          "mean": "She spoke a greeting to me earlier."
+        },
+        {
+          "en": "They made a cake for the party.",
+          "mean": "They created a sweet food in the past."
+        }
+      ]
+    },
+    {
+      "h": "See, Come e Take",
+      "p": "Infine, diamo un'occhiata a see, come e take. Le forme al passato sono saw, came e took. Ricorda che queste parole non finiscono in -ed. Devi memorizzare ogni nuova forma perché sono molto diverse dal tempo presente.",
+      "ex": [
+        {
+          "en": "I saw my friend at the park.",
+          "mean": "My eyes looked at my friend earlier."
+        },
+        {
+          "en": "He took an umbrella because it rained.",
+          "mean": "He carried an umbrella with him."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "went",
+      "mean": "passato di go"
+    },
+    {
+      "en": "had",
+      "mean": "passato di have"
+    },
+    {
+      "en": "did",
+      "mean": "passato di do"
+    },
+    {
+      "en": "said",
+      "mean": "passato di say"
+    },
+    {
+      "en": "got",
+      "mean": "passato di get"
+    },
+    {
+      "en": "made",
+      "mean": "passato di make"
+    },
+    {
+      "en": "saw",
+      "mean": "passato di see"
+    },
+    {
+      "en": "came",
+      "mean": "passato di come"
+    },
+    {
+      "en": "took",
+      "mean": "passato di take"
+    }
+  ],
+  "tip": "Crea delle flashcard con il verbo al presente su un lato e la forma irregolare al passato sull'altro. Esercitati per cinque minuti ogni giorno!",
+  "quiz": [
+    {
+      "ask": "Scegli il verbo al passato corretto",
+      "en": "I ___ to the supermarket this morning.",
+      "choices": [
+        "go",
+        "went",
+        "goed"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli il verbo al passato corretto",
+      "en": "She ___ a great time at the party yesterday.",
+      "choices": [
+        "had",
+        "have",
+        "has"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli il verbo al passato corretto",
+      "en": "We ___ a delicious pizza for dinner.",
+      "choices": [
+        "maked",
+        "make",
+        "made"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli il verbo al passato corretto",
+      "en": "He ___ his keys on the table.",
+      "choices": [
+        "taked",
+        "take",
+        "took"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli il verbo al passato corretto",
+      "en": "They ___ a nice bird in the tree.",
+      "choices": [
+        "saw",
+        "seed",
+        "see"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli il verbo al passato corretto",
+      "en": "My friend ___ to my house last night.",
+      "choices": [
+        "comed",
+        "came",
+        "come"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-24",
+  "slug": "past-simple-regular",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⏳",
+  "title": "Parlare del passato: verbi regolari",
+  "summary": "Impara a parlare di cose che sono successe ieri o l'anno scorso. Userai semplici regole ortografiche per i verbi regolari.",
+  "sections": [
+    {
+      "h": "Cos'è il Past Simple?",
+      "p": "Usiamo il past simple per parlare di azioni finite nel passato. Per i verbi regolari, formare il passato è facilissimo. Basta aggiungere '-ed' alla fine del verbo. È uguale per 'I', 'you', 'he', 'she', 'we' e 'they'.",
+      "ex": [
+        {
+          "en": "I walked to the store yesterday.",
+          "mean": "In passato sono andato al negozio a piedi."
+        },
+        {
+          "en": "They played football last weekend.",
+          "mean": "In passato hanno fatto una partita a calcio."
+        }
+      ]
+    },
+    {
+      "h": "Regole ortografiche: verbi che finiscono in 'E'",
+      "p": "Alcuni verbi finiscono già con la lettera 'e'. Per questi verbi non serve aggiungere '-ed'. Devi solo aggiungere una 'd' alla fine. Questo rende la scrittura e l'ortografia molto più veloci e facili per te.",
+      "ex": [
+        {
+          "en": "She liked the new movie.",
+          "mean": "In passato le è piaciuto il film."
+        },
+        {
+          "en": "We lived in London in 2020.",
+          "mean": "La nostra casa era a Londra durante l'anno 2020."
+        }
+      ]
+    },
+    {
+      "h": "Regole ortografiche: verbi che finiscono in consonante + 'Y'",
+      "p": "Quando un verbo finisce con una consonante seguita dalla lettera 'y', cambiamo la 'y' in 'i'. Dopodiché, aggiungiamo '-ed'. Per esempio, 'study' diventa 'studied'. Ma se c'è una vocale prima della 'y', come in 'play', basta aggiungere '-ed'.",
+      "ex": [
+        {
+          "en": "He studied English last night.",
+          "mean": "Ieri sera lui ha imparato l'inglese."
+        },
+        {
+          "en": "She cried when she was sad.",
+          "mean": "In passato le sono uscite le lacrime dagli occhi."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "past simple",
+      "mean": "grammatica per azioni concluse"
+    },
+    {
+      "en": "regular verb",
+      "mean": "verbo che usa -ed"
+    },
+    {
+      "en": "yesterday",
+      "mean": "il giorno prima di oggi"
+    },
+    {
+      "en": "last night",
+      "mean": "la sera prima di oggi"
+    },
+    {
+      "en": "played",
+      "mean": "passato di play"
+    },
+    {
+      "en": "walked",
+      "mean": "passato di walk"
+    },
+    {
+      "en": "studied",
+      "mean": "passato di study"
+    },
+    {
+      "en": "lived",
+      "mean": "passato di live"
+    }
+  ],
+  "tip": "Cerca parole come 'yesterday' o 'last week'. Quando le vedi, ricordati di mettere il verbo al past simple!",
+  "quiz": [
+    {
+      "ask": "Scegli la forma corretta del past simple",
+      "en": "I ___ to music yesterday.",
+      "choices": [
+        "listen",
+        "listened",
+        "listens"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la forma corretta del past simple",
+      "en": "She ___ her friend last weekend.",
+      "choices": [
+        "visit",
+        "visits",
+        "visited"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli l'ortografia corretta",
+      "en": "They ___ in that house ten years ago.",
+      "choices": [
+        "lived",
+        "liveed",
+        "livd"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la forma corretta del past simple",
+      "en": "He ___ hard for the test last night.",
+      "choices": [
+        "studyed",
+        "studied",
+        "study"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la frase corretta",
+      "en": "Select the correct past sentence:",
+      "choices": [
+        "We cook dinner yesterday.",
+        "We cooked dinner yesterday.",
+        "We cooking dinner yesterday."
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta per riempire lo spazio vuoto",
+      "en": "The baby ___ because he was tired.",
+      "choices": [
+        "cryed",
+        "cried",
+        "cries"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

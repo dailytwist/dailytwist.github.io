@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-24",
+  "slug": "going-to-future",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🗓️",
+  "title": "Parlare del Futuro",
+  "summary": "Impara a usare 'be going to' per parlare dei tuoi progetti futuri. Imparerai anche a fare semplici previsioni sul tempo o su cose che puoi vedere.",
+  "sections": [
+    {
+      "h": "Progetti Futuri",
+      "p": "Usiamo 'be going to' seguito da un verbo d'azione per parlare di progetti che abbiamo già fatto per il futuro. Per prima cosa, cambia il verbo 'be' in 'am', 'is' o 'are' a seconda del soggetto. Poi aggiungi 'going to' e l'azione principale. Ad esempio, se hai intenzione di viaggiare la settimana prossima, dici 'I am going to travel.' Questo è molto comune per parlare di fine settimana, vacanze e riunioni.",
+      "ex": [
+        {
+          "en": "I am going to visit my grandmother this weekend.",
+          "mean": "Ho intenzione di andare a trovare mia nonna presto."
+        },
+        {
+          "en": "We are going to buy a new car tomorrow.",
+          "mean": "Abbiamo deciso e pianificato di comprare una macchina."
+        },
+        {
+          "en": "She is going to study English tonight.",
+          "mean": "Lei ha un programma di studio per questa sera."
+        }
+      ]
+    },
+    {
+      "h": "Previsioni sul Futuro",
+      "p": "Usiamo 'be going to' anche quando possiamo vedere o percepire qualcosa che sta accadendo adesso e che ci parla di un futuro molto prossimo. Guarda il cielo! Se vedi nuvole scure e pesanti, sai cosa succederà dopo. Usiamo 'is going to' o 'are going to' per descrivere questi chiari segnali intorno a noi.",
+      "ex": [
+        {
+          "en": "Look at those dark clouds! It is going to rain.",
+          "mean": "Vedo nuvole scure, quindi la pioggia sta arrivando molto presto."
+        },
+        {
+          "en": "Be careful! You are going to drop that glass.",
+          "mean": "Vedo che lo stai reggendo male."
+        }
+      ]
+    },
+    {
+      "h": "Piani Negativi",
+      "p": "Per parlare di cose che non hai intenzione di fare, basta aggiungere la parola 'not' subito dopo 'am', 'is' o 'are'. Questo crea una frase negativa. Ad esempio, 'I am not going to work on Sunday' significa che hai intenzione di stare a casa a riposare invece di lavorare.",
+      "ex": [
+        {
+          "en": "I am not going to cook dinner tonight.",
+          "mean": "Non ho intenzione di cucinare; magari ordiniamo del cibo."
+        },
+        {
+          "en": "They are not going to come to the party.",
+          "mean": "Hanno deciso di restare a casa."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "be going to",
+      "mean": "espressione per piani futuri"
+    },
+    {
+      "en": "plan",
+      "mean": "idea per il futuro"
+    },
+    {
+      "en": "prediction",
+      "mean": "indovinare il futuro"
+    },
+    {
+      "en": "tomorrow",
+      "mean": "il giorno dopo oggi"
+    },
+    {
+      "en": "tonight",
+      "mean": "questa sera"
+    },
+    {
+      "en": "weekend",
+      "mean": "sabato e domenica"
+    },
+    {
+      "en": "rain",
+      "mean": "acqua dalle nuvole"
+    }
+  ],
+  "tip": "Ricorda sempre l'ordine: Soggetto + am/is/are + going to + verbo d'azione. Non dimenticare mai il 'to'!",
+  "quiz": [
+    {
+      "ask": "Scegli la forma corretta di 'be'",
+      "en": "I ___ going to visit my friend tomorrow.",
+      "choices": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "She is going ___ buy a new dress.",
+      "choices": [
+        "to",
+        "for",
+        "at",
+        "going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Seleziona la frase di previsione corretta",
+      "en": "Look at the grey sky! It ___ going to rain.",
+      "choices": [
+        "am",
+        "be",
+        "is",
+        "are"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la forma negativa corretta",
+      "en": "We ___ going to watch TV tonight.",
+      "choices": [
+        "are not",
+        "is not",
+        "am not",
+        "not are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola interrogativa corretta",
+      "en": "___ you going to cook dinner?",
+      "choices": [
+        "Am",
+        "Is",
+        "Are",
+        "Do"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Seleziona la forma d'azione corretta",
+      "en": "They are going to ___ football on Saturday.",
+      "choices": [
+        "plays",
+        "playing",
+        "played",
+        "play"
+      ],
+      "answer_index": 3
+    }
+  ]
+}

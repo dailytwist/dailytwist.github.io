@@ -1,0 +1,168 @@
+{
+  "date": "2026-10-24",
+  "slug": "countable-uncountable",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🍎",
+  "title": "Parole sul cibo: Numerabili e non numerabili, Some e Any",
+  "summary": "Impara a parlare di cibo usando i nomi numerabili e non numerabili. Scopri quando usare correttamente 'some' e 'any'.",
+  "sections": [
+    {
+      "h": "Nomi numerabili",
+      "p": "I nomi numerabili sono cose che possiamo contare con i numeri. Possiamo usare 'a' o 'an' davanti a essi al singolare. Hanno anche una forma plurale con la 's' alla fine, come mele o banane. Per queste parole puoi chiedere 'How many?'.",
+      "ex": [
+        {
+          "en": "I have an apple in my bag.",
+          "mean": "Una mela che puoi contare."
+        },
+        {
+          "en": "Do you want two bananas?",
+          "mean": "Chiedere informazioni su un numero specifico di banane."
+        },
+        {
+          "en": "We need to buy some carrots.",
+          "mean": "Più di una carota, in forma plurale."
+        }
+      ]
+    },
+    {
+      "h": "Nomi non numerabili",
+      "p": "I nomi non numerabili sono cose che non possiamo contare con i numeri. Non hanno una forma plurale, quindi non aggiungiamo mai la 's' alla fine. Non possiamo usare 'a' o 'an' con essi. Per queste parole, come acqua, latte o riso, puoi chiedere 'How much?'.",
+      "ex": [
+        {
+          "en": "I drink water every day.",
+          "mean": "L'acqua non è numerabile, non ha il plurale."
+        },
+        {
+          "en": "Can I have some milk, please?",
+          "mean": "Chiedere una quantità non numerabile di liquido."
+        },
+        {
+          "en": "There is no rice left in the kitchen.",
+          "mean": "Il riso è una sostanza che non si conta uno per uno."
+        }
+      ]
+    },
+    {
+      "h": "Usare Some e Any",
+      "p": "Usiamo 'some' nelle frasi affermative sia per i nomi numerabili che non numerabili quando abbiamo una quantità. Usiamo 'any' nelle frasi negative con 'not' e nelle domande. 'Any' significa zero o viene usato per chiedere se qualcosa esiste.",
+      "ex": [
+        {
+          "en": "I have some bread for breakfast.",
+          "mean": "Frase affermativa con un nome non numerabile."
+        },
+        {
+          "en": "We do not have any apples.",
+          "mean": "Frase negativa che usa 'any'."
+        },
+        {
+          "en": "Do you have any questions?",
+          "mean": "Domanda che usa 'any'."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "countable",
+      "mean": "cose che puoi contare"
+    },
+    {
+      "en": "uncountable",
+      "mean": "cose che non puoi contare"
+    },
+    {
+      "en": "some",
+      "mean": "una quantità nelle frasi affermative"
+    },
+    {
+      "en": "any",
+      "mean": "usato nelle domande e nelle negative"
+    },
+    {
+      "en": "apple",
+      "mean": "un frutto numerabile"
+    },
+    {
+      "en": "water",
+      "mean": "una bevanda non numerabile"
+    },
+    {
+      "en": "bread",
+      "mean": "un cibo non numerabile"
+    },
+    {
+      "en": "banana",
+      "mean": "un frutto numerabile"
+    }
+  ],
+  "tip": "Ricorda: se puoi mettere un numero come 'one' o 'two' direttamente davanti al nome, è numerabile. Se suona strano, probabilmente è non numerabile!",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "I want to buy ___ apple.",
+      "choices": [
+        "a",
+        "an",
+        "some",
+        "any"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "Do we have ___ milk in the fridge?",
+      "choices": [
+        "some",
+        "a",
+        "any",
+        "an"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "She ate ___ rice for lunch.",
+      "choices": [
+        "a",
+        "an",
+        "any",
+        "some"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "There are not ___ oranges left.",
+      "choices": [
+        "any",
+        "some",
+        "an",
+        "a"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "He bought ___ new shoes yesterday.",
+      "choices": [
+        "any",
+        "some",
+        "water",
+        "milk"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "Is there ___ coffee in the cup?",
+      "choices": [
+        "a",
+        "an",
+        "some",
+        "any"
+      ],
+      "answer_index": 3
+    }
+  ]
+}

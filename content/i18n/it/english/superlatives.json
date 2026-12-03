@@ -1,0 +1,160 @@
+{
+  "date": "2026-10-24",
+  "slug": "superlatives",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⭐",
+  "title": "Aggettivi Superlativi: I Più Grandi e i Migliori",
+  "summary": "Impara a confrontare tre o più cose usando gli aggettivi superlativi. Scopri parole come il più grande, il più bello e il migliore.",
+  "sections": [
+    {
+      "h": "Cos'è un Superlativo?",
+      "p": "Usiamo gli aggettivi superlativi per parlare di un elemento in un gruppo che è il numero uno. Per esempio, se hai tre macchine, e una è molto, molto grande, è la macchina più grande. Di solito aggiungiamo 'il' o 'la' prima dell'aggettivo e '-issimo' o usiamo 'il più' per le parole corte come veloce, piccolo o alto.",
+      "ex": [
+        {
+          "en": "My house is the biggest on this street.",
+          "mean": "La mia casa è più grande di tutte le altre case qui."
+        },
+        {
+          "en": "Today is the coldest day of the year.",
+          "mean": "La temperatura di oggi è più bassa di qualsiasi altro giorno."
+        },
+        {
+          "en": "He is the tallest student in our class.",
+          "mean": "Nessun altro studente della classe è più alto di lui."
+        }
+      ]
+    },
+    {
+      "h": "Aggettivi Lunghi",
+      "p": "Per gli aggettivi lunghi con due o più sillabe, non aggiungiamo la desofenza. Invece, usiamo 'il più' prima dell'aggettivo. Parole come costoso, bello o pericoloso richiedono 'il più' per diventare superlativi. L'aggettivo in sé rimane esattamente lo stesso.",
+      "ex": [
+        {
+          "en": "This is the most beautiful painting in the museum.",
+          "mean": "Questo dipinto è più bello di tutti gli altri."
+        },
+        {
+          "en": "That was the most expensive meal we ever ate.",
+          "mean": "Abbiamo pagato più soldi per questo cibo rispetto a qualsiasi altro pasto."
+        },
+        {
+          "en": "Mathematics is the most difficult subject for me.",
+          "mean": "La matematica è più difficile per me rispetto a qualsiasi altra materia scolastica."
+        }
+      ]
+    },
+    {
+      "h": "Superlativi Irregolari",
+      "p": "Alcuni aggettivi molto comuni non seguono le normali regole. Devi memorizzarli! La parola 'buono' diventa 'il migliore'. La parola 'cattivo' diventa 'il peggiore'. Cambiano completamente forma, quindi devi praticarli spesso per ricordarli correttamente.",
+      "ex": [
+        {
+          "en": "Pizza is the best food in the world.",
+          "mean": "La pizza è in assoluto il mio cibo preferito."
+        },
+        {
+          "en": "Monday is the worst day of the week for me.",
+          "mean": "Il lunedì è il mio giorno meno preferito."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "superlative",
+      "mean": "la qualità più alta"
+    },
+    {
+      "en": "the biggest",
+      "mean": "il più grande per dimensioni"
+    },
+    {
+      "en": "the most beautiful",
+      "mean": "il più bello da vedere"
+    },
+    {
+      "en": "the best",
+      "mean": "massima qualità"
+    },
+    {
+      "en": "the worst",
+      "mean": "qualità più bassa"
+    },
+    {
+      "en": "expensive",
+      "mean": "costa molti soldi"
+    },
+    {
+      "en": "tallest",
+      "mean": "il più alto in altezza"
+    }
+  ],
+  "tip": "Ricordati sempre di mettere l'articolo prima del tuo aggettivo superlativo. Diciamo 'il più grande', non solo 'più grande'.",
+  "quiz": [
+    {
+      "ask": "Scegli la forma superlativa corretta",
+      "en": "Mount Everest is ___ mountain in the world.",
+      "choices": [
+        "the higher",
+        "highest",
+        "the highest",
+        "most high"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta per un aggettivo lungo",
+      "en": "That was ___ movie I have ever seen.",
+      "choices": [
+        "the most boring",
+        "the boringest",
+        "more boring",
+        "boring"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli il superlativo irregolare corretto",
+      "en": "She is ___ player on the tennis team.",
+      "choices": [
+        "the goodest",
+        "the best",
+        "best",
+        "the better"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Completa la frase con la forma corretta",
+      "en": "Yesterday was ___ day of my summer holiday.",
+      "choices": [
+        "the hot",
+        "hotter",
+        "the hottest",
+        "hottest"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la forma irregolare negativa corretta",
+      "en": "This is ___ coffee I have ever tasted.",
+      "choices": [
+        "the worst",
+        "the baddest",
+        "worst",
+        "the worse"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli il superlativo corretto per un aggettivo lungo",
+      "en": "Chemistry is ___ subject in high school.",
+      "choices": [
+        "difficult",
+        "the most difficult",
+        "the difficulter",
+        "most difficult"
+      ],
+      "answer_index": 1
+    }
+  ]
+}
