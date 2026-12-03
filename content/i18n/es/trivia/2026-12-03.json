@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-03",
+  "title": "Cuestionario de Trivia Diario del 03 de diciembre de 2026",
+  "questions": [
+    {
+      "category": "geography",
+      "question": "¿Cuál es el único país de América Central que no tiene costa en el mar Caribe?",
+      "options": [
+        "Honduras",
+        "Nicaragua",
+        "El Salvador",
+        "Guatemala"
+      ],
+      "answer_index": 2,
+      "fun_fact": "El Salvador limita por completo con el océano Pacífico al sur, y con Guatemala y Honduras al norte y al este."
+    },
+    {
+      "category": "animals",
+      "question": "¿Cuál es la dieta principal del koala?",
+      "options": [
+        "Insectos y larvas",
+        "Hojas de eucalipto",
+        "Brotes de bambú",
+        "Bellotas y corteza de árbol"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Los koalas se alimentan casi exclusivamente de hojas de eucalipto, llegando a consumir hasta un kilo de hojas al día."
+    },
+    {
+      "category": "movies & pop culture",
+      "question": "¿Qué película animada de Disney de 1994 incluye la icónica canción 'Circle of Life'?",
+      "options": [
+        "The Lion King",
+        "Pocahontas",
+        "Aladdin",
+        "Mulan"
+      ],
+      "answer_index": 0,
+      "fun_fact": "The Lion King se desarrolló originalmente bajo el título provisional de 'King of the Jungle'."
+    },
+    {
+      "category": "history",
+      "question": "¿En qué civilización antigua se originó el Código de Hammurabi, uno de los escritos decifrados de gran extensión más antiguos del mundo?",
+      "options": [
+        "La República romana",
+        "La Antigua Grecia",
+        "Babilonia",
+        "El Antiguo Egipto"
+      ],
+      "answer_index": 2,
+      "fun_fact": "El Código de Hammurabi fue inscrito en una gran estela de basalto y estableció un conjunto de normas estrictas resumidas en la frase 'ojo por ojo'."
+    },
+    {
+      "category": "science",
+      "question": "¿Cuál es el gas más abundante en la atmósfera de la Tierra?",
+      "options": [
+        "Nitrógeno",
+        "Argón",
+        "Oxígeno",
+        "Dióxido de carbono"
+      ],
+      "answer_index": 0,
+      "fun_fact": "El nitrógeno representa aproximadamente el 78 por ciento del volumen de la atmósfera seca de la Tierra."
+    },
+    {
+      "category": "space",
+      "question": "¿Cuál de las lunas de Saturno es la segunda más grande del sistema solar y cuenta con una atmósfera densa y rica en nitrógeno?",
+      "options": [
+        "Titan",
+        "Ganymede",
+        "Europa",
+        "Enceladus"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Titan es la única luna conocida en el sistema solar con una atmósfera densa y cuerpos estables de líquido en su superficie."
+    },
+    {
+      "category": "sports",
+      "question": "En el fútbol (soccer) estándar, ¿cuántos jugadores hay en el campo por un solo equipo durante el juego?",
+      "options": [
+        "11",
+        "10",
+        "9",
+        "12"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Un partido de fútbol estándar se juega con dos equipos de once jugadores cada uno, incluido el portero."
+    },
+    {
+      "category": "food",
+      "question": "¿Cuál es el licor base tradicional utilizado para preparar un cóctel clásico Moscow Mule?",
+      "options": [
+        "Vodka",
+        "Gin",
+        "Tequila",
+        "Ron"
+      ],
+      "answer_index": 0,
+      "fun_fact": "El Moscow Mule se inventó en la década de 1940 para ayudar a popularizar el vodka en los Estados Unidos y tradicionalmente se sirve en una taza de cobre."
+    },
+    {
+      "category": "language",
+      "question": "¿Qué término lingüístico se utiliza para una palabra o frase que se lee igual al revés que al derecho, como 'reconocer'?",
+      "options": [
+        "Palabra palíndroma",
+        "Homónimo",
+        "Palabra maleta",
+        "Acrónimo"
+      ],
+      "answer_index": 0,
+      "fun_fact": "El palíndromo de una sola palabra más largo comúnmente citado en español es 'reconocer'."
+    },
+    {
+      "category": "movies & pop culture",
+      "question": "¿Qué película de ciencia ficción y terror de Ridley Scott de 1979 incluyó la famosa frase promocional 'En el espacio nadie puede oír tus gritos'?",
+      "options": [
+        "Alien",
+        "Solaris",
+        "Blade Runner",
+        "The Thing"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Alien ganó el Óscar a los mejores efectos visuales por sus innovadores diseños de criaturas y miniaturas."
+    }
+  ]
+}

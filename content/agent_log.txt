@@ -1,65 +1,61 @@
+- horoscopes 2026-12-03
 ::warning::Gemini models available: gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts, gemma-4-26b-a4b-it, gemma-4-31b-it, gemini-flash-latest, gemini-flash-lite-latest, gemini-pro-latest, gemini-2.5-pro, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3-pro-image-preview, gemini-3-pro-image, nano-banana-pro-preview, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-lite-image, gemini-nano-banana-2.1, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-omni-flash-preview, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, gemini-3.1-flash-tts-preview
 ::warning::using Gemini model: gemini-3.5-flash-lite
+  saved content/horoscopes/2026-12-03.json
+- trivia 2026-12-03
+  saved content/trivia/2026-12-03.json
+  saved content/i18n/es/horoscopes/2026-12-03.json
+  saved content/i18n/es/trivia/2026-12-03.json
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/guides/birthday-may-26.json
-  saved content/i18n/pt/guides/birthday-june-3.json
-  saved content/i18n/pt/guides/birthday-may-24.json
-  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
-  saved content/i18n/it/english/will-future.json
-  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
-  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 2/4 in 20s
+  saved content/i18n/fr/horoscopes/2026-12-03.json
+  saved content/i18n/fr/trivia/2026-12-03.json
+  saved content/i18n/de/horoscopes/2026-12-03.json
+  saved content/i18n/de/trivia/2026-12-03.json
   JSON was broken, asking once more
-  saved content/i18n/it/english/at-the-hotel.json
-  saved content/i18n/it/english/possessive-s.json
-  saved content/i18n/it/english/adverbs-of-frequency.json
-  saved content/i18n/it/english/object-pronouns.json
-  saved content/i18n/it/english/shopping.json
+  saved content/i18n/pt/horoscopes/2026-12-03.json
+  saved content/i18n/pt/trivia/2026-12-03.json
+  saved content/i18n/pt/names/zahra.json
+  saved content/i18n/it/horoscopes/2026-12-03.json
+  saved content/i18n/it/trivia/2026-12-03.json
+  saved content/i18n/it/names/manuel.json
+  saved content/i18n/it/names/francesco.json
+  saved content/i18n/it/names/miguel.json
+  saved content/i18n/it/names/nizar.json
+  saved content/i18n/it/articles/oracle-vs-prophet-vs-psychic-what-is-the-difference.json
+  saved content/i18n/it/articles/famous-oracles-in-history-and-mythology-what-to-know.json
+  saved content/i18n/it/articles/leonardo-dicaprio-career-art-and-environmentalism.json
+  JSON was broken, asking once more
+  saved content/i18n/ja/horoscopes/2026-12-03.json
+  saved content/i18n/ja/trivia/2026-12-03.json
   AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
-  saved content/i18n/it/names/javier.json
-  saved content/i18n/it/names/diego.json
-  saved content/i18n/it/names/yahya.json
-  saved content/i18n/ja/articles/what-your-venus-sign-reveals-about-how-you-love.json
-  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
-  saved content/i18n/ja/guides/birthday-october-6.json
-  saved content/i18n/ja/guides/birthday-october-7.json
-  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
-  saved content/i18n/ar/articles/palm-reading-guide-heart-head-and-life-lines-explained.json
-  saved content/i18n/ar/guides/birthday-july-30.json
-  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
-  saved content/i18n/ar/guides/birthday-august-15.json
+  saved content/i18n/ja/guides/birthday-september-27.json
+  saved content/i18n/ar/horoscopes/2026-12-03.json
+  saved content/i18n/ar/trivia/2026-12-03.json
+  saved content/i18n/ar/guides/birthday-august-11.json
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/guides/birthday-may-27.json
-  saved content/i18n/pt/guides/birthday-may-18.json
-  saved content/i18n/pt/names/jamila.json
-  saved content/i18n/it/names/pablo.json
-  saved content/i18n/it/names/ziad.json
-  saved content/i18n/it/names/faris.json
-  saved content/i18n/it/names/marwan.json
-  saved content/i18n/it/names/taha.json
-  saved content/i18n/it/names/antonio.json
-  saved content/i18n/it/names/santiago.json
-  saved content/i18n/it/names/alejandro.json
-  saved content/i18n/it/names/salim.json
-  saved content/i18n/ja/guides/birthday-september-30.json
-  saved content/i18n/ja/guides/birthday-october-4.json
-  saved content/i18n/ja/guides/birthday-october-1.json
+  saved content/i18n/pt/names/beatriz.json
+  saved content/i18n/pt/names/carmen.json
+  saved content/i18n/pt/names/ana.json
+  saved content/i18n/it/pairs/capricorn-capricorn.json
+  saved content/i18n/it/pairs/capricorn-aquarius.json
+  saved content/i18n/it/pairs/capricorn-libra.json
+  saved content/i18n/it/dreams/crocodile.json
+  saved content/i18n/it/dreams/bear.json
   AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
-  saved content/i18n/ar/guides/birthday-august-7.json
-  saved content/i18n/ar/guides/birthday-august-5.json
-  saved content/i18n/ar/guides/birthday-august-12.json
-  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+  saved content/i18n/it/dreams/sun.json
+  saved content/i18n/it/dreams/horse.json
+  saved content/i18n/it/dreams/scorpion.json
+  saved content/i18n/it/dreams/shark.json
+  saved content/i18n/ja/guides/birthday-september-24.json
+  saved content/i18n/ja/guides/birthday-september-28.json
+  saved content/i18n/ja/guides/birthday-october-3.json
+  saved content/i18n/ar/guides/birthday-july-29.json
+  saved content/i18n/ar/guides/birthday-august-3.json
+  saved content/i18n/ar/guides/birthday-august-1.json
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/names/lucia.json
-  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
-  saved content/i18n/pt/names/ilham.json
-  saved content/i18n/pt/names/daniela.json
-  saved content/i18n/it/names/alessandro.json
-  saved content/i18n/it/names/badr.json
-  saved content/i18n/it/names/soufiane.json
-  saved content/i18n/it/names/joao.json
-  saved content/i18n/it/names/imran.json
-  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
-  saved content/i18n/it/names/carlos.json
-  saved content/i18n/it/names/sami.json
-  saved content/i18n/it/names/jad.json
+  saved content/i18n/pt/names/paula.json
+  saved content/i18n/pt/names/giulia.json
+  saved content/i18n/pt/names/camila.json
+  saved content/i18n/it/dreams/butterfly.json
+  saved content/i18n/it/dreams/mouse.json
 Agent finished.
