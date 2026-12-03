@@ -1701,7 +1701,7 @@ def main():
     if (HERE / "root").exists():
         shutil.copytree(HERE / "root", OUT, dirs_exist_ok=True)
     home = (OUT / "index.html").read_text(encoding="utf-8")
-    (OUT / "404.html").write_text(home.replace('<p class="kicker">', f'<p class="kicker">{e(UI_EN["not_found"])} · ', 1), encoding="utf-8")
+    (OUT / "404.html").write_text(home.replace("<head>", '<head><meta name="robots" content="noindex">', 1).replace('<p class="kicker">', f'<p class="kicker">{e(UI_EN["not_found"])} · ', 1), encoding="utf-8")
     # merged duplicates: old URL -> kept page (static redirect, hidden from Google)
     for old, new in C.get("redirects", {}).items():
         for l in LANGS:
@@ -1732,7 +1732,7 @@ def main():
     (OUT / "manifest.webmanifest").write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
     sw = (HERE / "sw.js").read_text(encoding="utf-8").replace("__VERSION__", dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M"))
     (OUT / "sw.js").write_text(sw, encoding="utf-8")
-    offline = (OUT / "index.html").read_text(encoding="utf-8")
+    offline = (OUT / "index.html").read_text(encoding="utf-8").replace("<head>", '<head><meta name="robots" content="noindex">', 1)
     start, end = offline.index("<main"), offline.index("</main>")
     (OUT / "offline.html").write_text(offline[:start] + f'<main class="wrap"><section class="hero-top" style="text-align:center;margin-top:30px">'
                                       f'<p style="font-size:3rem;margin:0">📡</p><h1>{e(UI_EN["offline_title"])}</h1><p class="lead">{e(UI_EN["offline_text"])}</p>'
