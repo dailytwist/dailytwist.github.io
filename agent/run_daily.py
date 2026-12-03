@@ -466,6 +466,52 @@ def ensure_ui(lang: str) -> None:
     save(path, have)
 
 
+LEAK_RE = re.compile(r"Traceback \(most recent call last\)|\{[a-z_]+\}|KeyError|>undefined<|>NaN<")
+
+
+def _strings(o):
+    if isinstance(o, str):
+        yield o
+    elif isinstance(o, dict):
+        for v in o.values():
+            yield from _strings(v)
+    elif isinstance(o, list):
+        for v in o:
+            yield from _strings(v)
+
+
+def leaked(out, src=None):
+    """Return the first leaked token (placeholder/error text) found in a translation that the source does not have."""
+    allowed = set()
+    if src is not None:
+        for t in _strings(src):
+            allowed.update(LEAK_RE.findall(t))
+    for t in _strings(out):
+        for m in LEAK_RE.findall(t):
+            if m not in allowed:
+                return m
+    return None
+
+
+def quarantine_bad_translations() -> None:
+    """Remove saved translations that contain leaked placeholders, so one bad file never blocks publishing.
+    The English source stays; the file is translated again on a later run."""
+    for f in I18N.glob("*/*/*.json"):
+        if f.name == "ui.json":
+            continue
+        try:
+            data = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            print(f"::warning::removing unreadable translation {f.relative_to(I18N)}")
+            f.unlink(); continue
+        src = CONTENT / f.parent.name / f.name
+        bad = leaked(data, json.loads(src.read_text(encoding="utf-8")) if src.exists() else None)
+        if bad:
+            print(f"::warning::removing bad translation {f.relative_to(I18N)} (contains {bad!r}); it will be translated again")
+            f.unlink()
+
+
+
 def translate_content(lang: str, budget: list, today: dt.date) -> None:
     jobs = []
     for kind in ("horoscopes", "trivia", "articles", "signs", "pairs", "yearly", "chinese", "numerology", "dreams", "guides", "english", "names"):
@@ -483,7 +529,12 @@ def translate_content(lang: str, budget: list, today: dt.date) -> None:
         budget[0] -= 1
         try:
             data = json.loads(f.read_text(encoding="utf-8"))
-            save(I18N / lang / kind / f.name, translate_json(data, lang))
+            out = translate_json(data, lang)
+            bad = leaked(out, data)
+            if bad:
+                print(f"::warning::translate {kind}/{f.name} -> {lang} skipped, leaked text {bad!r}; will retry next run")
+                continue
+            save(I18N / lang / kind / f.name, out)
         except Exception as ex:
             print(f"::warning::translate {kind}/{f.name} -> {lang} failed: {str(ex)[:200]}")
 
@@ -775,6 +826,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--backfill", type=int, default=0, help="also generate N previous days")
     args = ap.parse_args()
+    quarantine_bad_translations()
     today = dt.datetime.now(dt.timezone.utc).date()
 
     jobs = []
