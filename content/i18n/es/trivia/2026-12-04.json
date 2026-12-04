@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-04",
+  "title": "Quiz diario de cultura general: 04 de diciembre de 2026",
+  "questions": [
+    {
+      "category": "geografía",
+      "question": "¿Qué país africano tiene la costa más larga a lo largo del mar Mediterráneo?",
+      "options": [
+        "Egipto",
+        "Marruecos",
+        "Túnez",
+        "Libia"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Libia cuenta con aproximadamente 1.770 kilómetros de costa que bordean el mar Mediterráneo, la más larga de cualquier nación del norte de África."
+    },
+    {
+      "category": "ciencia",
+      "question": "¿Cuál es el mineral natural más duro conocido en la escala de Mohs, con una puntuación máxima de 10?",
+      "options": [
+        "Topacio",
+        "Corindón",
+        "Diamante",
+        "Cuarzo"
+      ],
+      "answer_index": 2,
+      "fun_fact": "El diamante está compuesto por átomos de carbono puro dispuestos en una estructura reticular cristalina que le otorga una dureza excepcional."
+    },
+    {
+      "category": "historia",
+      "question": "¿En qué año histórico el rey Juan de Inglaterra selló la famosa Carta Magna?",
+      "options": [
+        "1492",
+        "1776",
+        "1215",
+        "1066"
+      ],
+      "answer_index": 2,
+      "fun_fact": "La Carta Magna se acordó en Runnymede, cerca de Windsor, para limitar el poder del monarca y proteger los derechos feudales."
+    },
+    {
+      "category": "cine y cultura pop",
+      "question": "¿Qué película de acción y ciencia ficción de 1999 popularizó el efecto visual del 'tiempo bala' gracias a su innovadora cinematografía?",
+      "options": [
+        "Blade Runner",
+        "The Matrix",
+        "The Terminator",
+        "Total Recall"
+      ],
+      "answer_index": 1,
+      "fun_fact": "The Matrix utilizó una matriz de cámaras fotográficas alrededor de una escena de acción para crear la ilusión de tiempo ralentizado mientras la cámara se mueve alrededor del sujeto."
+    },
+    {
+      "category": "gastronomía",
+      "question": "¿Cuál es el ingrediente principal utilizado para hacer la pasta de miso japonesa tradicional?",
+      "options": [
+        "Cebada",
+        "Algas",
+        "Arroz",
+        "Soja"
+      ],
+      "answer_index": 3,
+      "fun_fact": "El miso se elabora tradicionalmente fermentando soja con sal y el hongo koji, a menudo combinada con arroz o cebada."
+    },
+    {
+      "category": "animales",
+      "question": "¿Cuál es la clasificación dietética principal del panda gigante?",
+      "options": [
+        "Frugívoro",
+        "Omnívoro",
+        "Carnívoro",
+        "Herbívoro"
+      ],
+      "answer_index": 0,
+      "fun_fact": "A pesar de pertenecer al orden Carnivora, la dieta del panda gigante consiste casi exclusivamente en bambú, lo que lo convierte en un folívoro especializado."
+    },
+    {
+      "category": "deportes",
+      "question": "En el golf, ¿qué término se utiliza para describir una puntuación de un golpe por debajo del par en un solo hoyo?",
+      "options": [
+        "Bogey",
+        "Birdie",
+        "Albatros",
+        "Eagle"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Un birdie significa completar un hoyo en un golpe menos que el valor de par designado para ese hoyo."
+    },
+    {
+      "category": "lenguaje",
+      "question": "¿Cuál es el término lingüístico para una figura retórica que compara directamente dos cosas diferentes diciendo que una es la otra, sin usar 'como'?",
+      "options": [
+        "Personificación",
+        "Metáfora",
+        "Simil",
+        "Hipérbole"
+      ],
+      "answer_index": 1,
+      "fun_fact": "La palabra metáfora deriva de la palabra griega metapherein, que significa 'transferir'."
+    },
+    {
+      "category": "espacio",
+      "question": "¿Qué planeta de nuestro sistema solar gira de lado, con una inclinación axial de aproximadamente 98 grados?",
+      "options": [
+        "Saturno",
+        "Neptuno",
+        "Urano",
+        "Júpiter"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Urano gira alrededor del Sol casi completamente de lado, probablemente debido a una colisión masiva con un objeto del tamaño de un planeta al principio de su historia."
+    },
+    {
+      "category": "historia",
+      "question": "¿En qué yacimiento arqueológico la antigua civilización mesoamericana de los mayas construyó la famosa pirámide escalonada conocida como El Castillo?",
+      "options": [
+        "Teotihuacán",
+        "Tikal",
+        "Machu Picchu",
+        "Chichén Itzá"
+      ],
+      "answer_index": 3,
+      "fun_fact": "El Castillo en Chichén Itzá cuenta con un total de 365 escalones, que representan los días del año solar."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-04",
+  "signs": {
+    "aries": {
+      "overview": "Der Freitag beginnt mit einer herrlich schelmischen Note, Widder, die dich dazu ermutigt, deinen gewohnten Tunnelblick gegen spontanen Spaß einzutauschen. Vielleicht organisierst du eine spontane Schreibtisch-Dance-Party oder überredest deine Kolleginnen und Kollegen, das seltsame neue Café auf der anderen Straßenseite auszuprobieren. Das Universum gibt dir die absolute Erlaubnis, die Dinge für ein paar Stunden nicht ganz so ernst zu nehmen. Umarme das Chaos, lache über deine eigenen tollpatschigen Momente und lass dein inneres Kind das Steuer übernehmen. Deine natürliche Führungskraft strahlt heute am hellsten, wenn du Menschen zum Lächeln bringst, anstatt Terminen hinterherzulaufen. Gegen Abend wird ein gemütliches Gespräch unter Sternen deine Akkus wieder komplett aufladen.",
+      "love": "Dein verspieltes Geplänkel ist heute Musik in den Ohren einer ganz bestimmten Person. Single? Das Flirten mit einer fremden Person in der Warteschlange beim Bäcker könnte zu überraschendem Knistern führen.",
+      "career": "Delegiere den langweiligen Papierkram und konzentriere dich voll und ganz auf das Brainstorming wilder, kreativer Konzepte.",
+      "wellness": "Dehne deine Oberschenkelmuskeln, während du darauf wartest, dass dein Teewasser kocht.",
+      "lucky_number": 17,
+      "lucky_color": "crimson",
+      "mood": "zesty"
+    },
+    "taurus": {
+      "overview": "Genieße heute pure Gemütlichkeit, Stier, denn das Universum liefert dir eine goldene Ausrede, um deine Sinne zu verwöhnen. Ob du dich in die weichste Decke der Welt hüllst, eine lächerliche Menge Zimtschnecken backst oder eine Schallplatte in der Dauerschleife hörst – Gemütlichkeit ist deine Superkraft. Deine legendäre Sturheit erweist sich jetzt als äußerst nützlich, da sie dir hilft, deine kostbare Freizeit eisern vor äußeren Störungen zu verteidigen. Lass die anderen herumhetzen und eine Million Dinge gleichzeitig tun, während du die Kunst der luxuriösen Pause meisterst. Der heutige Abend ist wie gemacht dafür, herzhafte Snacks zu genießen und sich in einen fesselnden Fantasy-Roman zu vertiefen.",
+      "love": "Ein selbstgekochtes Essen mit einer besonderen Person macht aus einem gewöhnlichen Freitag ein unvergessliches Date. Wenn du Single bist, gönn dir einfach dein absolut liebstes Dessert.",
+      "career": "In der Ruhe liegt die Kraft – ignoriere also die hektische Energie um dich herum und bleibe in deinem gewohnten, methodischen Rhythmus.",
+      "wellness": "Verströme etwas beruhigendes Lavendelöl, um eine Oase der Ruhe in deinem Wohnzimmer zu schaffen.",
+      "lucky_number": 24,
+      "lucky_color": "sage",
+      "mood": "cozy"
+    },
+    "gemini": {
+      "overview": "Dein scharfer Verstand läuft heute auf absoluten Hochtouren, Zwillinge, was dich zum ultimativen Chamäleon in Gesprächen macht. Du springst mit der Anmut eines koffeingeladenen Schmetterlings zwischen Themen, Gruppenchats und Tagträumen hin und her. Vergiss nur nicht, hin und da mal Luft zu holen, damit die anderen bei deinen rasanten Pingpong-Gedanken überhaupt mithalten können! Eine zufällige Begegnung in einer Buchhandlung oder einem Café um die Ecke könnte eine faszinierende Debatte über etwas wunderbar Banales entfachen. Gib deiner angeborenen Neugier nach und stelle die Fragen, die sonst niemand auszusprechen wagte. Deine ansteckende Begeisterung macht aus einem drögen Freitag ein episches Abenteuer.",
+      "love": "Tiefgründige, anregende Gespräche sind heute dein ultimatives Aphrodisiakum. Halte deine Nachrichten clever und deine Emojis geheimnisvoll.",
+      "career": "Multitasking ist dein Spielplatz, aber stelle sicher, dass du ein Projekt auch wirklich beendest, bevor du zehn neue Tabs öffnest.",
+      "wellness": "Gönn deinen Augen eine wohlverdiente Pause, indem du für fünf Minuten nach draußen gehst und die Wolken beobachtest.",
+      "lucky_number": 33,
+      "lucky_color": "yellow",
+      "mood": "chatty"
+    },
+    "cancer": {
+      "overview": "Reite heute auf dieser sanften Intuitionswelle, süßer Krebs, denn dein emotionaler Radar ist auf eine wunderbare Frequenz eingestellt. Du besitzt das einzigartige Talent, zu spüren, was andere brauchen, noch bevor sie es selbst merken – das macht dich zum ultimativen Zufluchtsort für Freunde und Kolleginnen. Hab keine Angst, dich in dein gemütliches Häuschen zurückzuziehen, wenn dir die soziale Welt zu laut wird. Gieß dir eine Riesentasse Kräutertee ein, zieh deine flauschigsten Socken an und bastle dir die ultimative Playlist für nostalgische Gefühle. Deine Vorstellungskraft ist gerade ein magischer Spielplatz – nutze sie, um dein nächstes großes, kreatives Heimprojekt zu planen.",
+      "love": "Vulnerabilität ist jetzt deine Superkraft; offen über eine kleine, alberne Angst zu sprechen, bringt dich deinem Partner oder deiner Partnerin näher. Singles finden die Romantik vielleicht ganz in ihrer Nähe.",
+      "career": "Vertraue bei einer kniffligen Aufgabe auf dein Bauchgefühl, wenn es darum geht, die passenden Teammitglieder auszuwählen.",
+      "wellness": "Gönn dir ein langes, warmes Bad mit wohltuenden Badesalzen, um die Anspannung der Woche einfach wegzuspülen.",
+      "lucky_number": 8,
+      "lucky_color": "silver",
+      "mood": "dreamy"
+    },
+    "leo": {
+      "overview": "Das Rampenlicht fleht dich geradezu an, es zu betreten, Löwe, also entstaube dein umwerfendstes Outfit und wirf dich in Pose. Das Universum hat deinen Alltag in eine Theaterbühne verwandelt, und du bist der unbestrittene Star. Deine Großzügigkeit ist legendär, was diesen Tag zu einer wunderbaren Gelegenheit macht, eine Freundin oder einen Freund mit einer aufmerksamen Kleinigkeit oder einem umwerfenden Kompliment zu überraschen. Lass deiner Kreativität freien Lauf, ohne darüber nachzudenken, ob das nun praktisch oder vernünftig ist. Der Abend lädt dazu ein, zu tanzen, als ob niemand zusieht, selbst wenn die Katze im Wohnzimmer dein einziges Publikum ist.",
+      "love": "Große romantische Gesten stehen heute hoch im Kurs, halte dich also mit Drama und Zuneigung nicht zurück. Single? Deine strahlende Ausstrahlung zieht überall Blicke auf sich.",
+      "career": "Präsentiere deine mutigste Idee mit absoluter Selbstverständlichkeit; deine ansteckende Begeisterung wird selbst die skeptischsten Kritiker überzeugen.",
+      "wellness": "Nimm für dreißig Sekunden eine Power-Pose vor dem Spiegel ein, um deine lebendige Energie sofort anzukurbeln.",
+      "lucky_number": 5,
+      "lucky_color": "gold",
+      "mood": "radiant"
+    },
+    "virgo": {
+      "overview": "Es liegt eine ganz besondere Magie darin, heute die Schreibwaren zu sortieren, Jungfrau, und das Universum weiß das. Du empfindest pure Freude dabei, dein Gewürzregal alphabetisch zu ordnen oder deine digitalen Notizen mit Farbcodes zu versehen, und mal ehrlich: Diese Zufriedenheit ist durch nichts zu übertreffen. Während andere wie hühner ohen Kopf herumrennen, bringt deine ruhige, analytische Art Ordnung in das kosmische Chaos. Unterschätze nicht die Macht deiner akribischen Detailverliebtheit – sie wird den Tag auf überraschend amüsante Weise retten. Belohne deine harte Arbeit heute Abend, indem du dich in einem Rätsel oder einem komplexen Strategiespiel verlierst.",
+      "love": "Taten sprechen heute lauter als Worte – zum Beispiel, wenn du der Person, die dir am Herzen liegt, ihren Lieblingskaffee ans Bett bringst. Singles kommen vielleicht über ein geteiltes Faible für Ordnung ins Gespräch.",
+      "career": "Das Optimieren einer umständlichen Routine schenkt dir tiefe Befriedigung und beeindruckt die Vorgesetzten.",
+      "wellness": "Praktiziere achtsames Atmen beim Aufräumen deines Arbeitsplatzes, um deine Gedanken zu erden.",
+      "lucky_number": 42,
+      "lucky_color": "navy",
+      "mood": "focused"
+    },
+    "libra": {
+      "overview": "Ästhetische Harmonie hat heute oberste Priorität für dich, Waage, und du hast es dir zur Mission gemacht, alles um dich herum wie ein cineastisches Meisterwerk aussehen zu lassen. Ob du nun zum dritten Mal in diesem Monat deine Wohnzimmermöbel umstellst oder das perfekte Moodboard zusammenstellst – dein Blick für Schönheit ist unübertroffen. Gesellschaftlich bist du der Klebstoff, der deinen Freundeskreis zusammenhält, und bügelst kleine Peinlichkeiten mühelos mit deinem gewohnten Charme aus. Gönn dir etwas optisch Atemberaubendes, wie frische Blumen oder ein schickes Törtchen mit filigranem Zuckerguss. Der Abend verlangt nach guter Musik, gedimmtem Licht und herrlicher Gesellschaft.",
+      "love": "Romantik liegt heute förmlich in der Luft, was diesen Abend perfekt macht für süße Flüsterbotschaften und Blicke, die länger hängen bleiben. Singles könnten in einem vollen Raum mit jemandem Blickkontakt herstellen.",
+      "career": "Deine diplomatischen Fähigkeiten verwandeln einen potenziellen Teamkonflikt in einen glänzenden gemeinsamen Erfolg.",
+      "wellness": "Trinke ein großes Glas Sprudelwasser mit einer frischen Zitronenscheibe, um deinen Geist zu erfrischen.",
+      "lucky_number": 6,
+      "lucky_color": "rose",
+      "mood": "harmonious"
+    },
+    "scorpio": {
+      "overview": "Deine geheimnisvolle Aura steht heute auf Stufe elf, Skorpion, was dich wunderbar magnetisch und herrlich schwer greifbar macht. Du sehnst dich nach Tiefe statt nach Smalltalk, überspringst also das Geplänkel übers Wetter und stürzt dich stattdessen mit jemandem, der es versteht, in die philosophischen Mysterien des Universums. Deine Intuition grenzt gerade an Telepathie, vertraue also auf diese Bauchgefühle bezüglich eines neuen Projekts oder einer schrägen Bekanntschaft. Das ist ein fantastischer Tag, um einem geheimen Faible nachzugehen oder sich unter dicken Decken in einen packenden Kriminalroman zu vertiefen. Steh zu deiner Intensität; sie ist dein größter Charme.",
+      "love": "Intensität trifft in deinem Liebesleben heute auf pure Leidenschaft und schlägt Funken, die fast ein kleines Feuer entfachen könnten. Single? Deine enigmatische Ausstrahlung lockt faszinierende Verehrer direkt vor deine Haustür.",
+      "career": "Das Aufdecken eines versteckten Details verschafft dir bei einem Projekt im Hintergrund einen massiven Vorteil.",
+      "wellness": "Schalte für eine Stunde deine Benachrichtigungen aus, um köstliche, erholsame Einsamkeit zu genießen.",
+      "lucky_number": 13,
+      "lucky_color": "plum",
+      "mood": "mysterious"
+    },
+    "sagittarius": {
+      "overview": "Pack gedanklich den Rucksack, Schütze, denn dein Abenteuergeist brennt darauf, aus der eintönigen Routine auszubrechen. Selbst wenn du nicht spontan in den Flieger nach Tokio steigen kannst, lässt sich doch ein neuer Stadtteil erkunden, zum ersten Mal äthiopische Küche probieren oder online etwas über antike Mythologie lernen. Dein Optimismus ist extrem ansteckend und macht selbst den Gang in den Supermarkt zu einer epischen Suche nach den besten Snacks. Lass dein lautes, fröhliches Lachen heute durch die Gänge hallen und erinnere alle daran, wie man richtig Spaß hat. Der Abend ist wie gemacht zum Sternebeobachten oder um den nächsten großen Ausflug zu planen.",
+      "love": "Spontaneität ist heute dein stärkstes romantisches Ass, überrasche deine Partnerin oder deinen Partner also mit einem ungeplanten Picknick auf dem Wohnzimmerboden. Singles kommen vielleicht mit anderen Entdeckern auf eine Wellenlänge.",
+      "career": "Das große Ganze zu sehen ist momentan deine größte Stärke, überlass die Erbsenzählerei also ruhig den anderen und male lieber mit breitem, visionärem Pinsel.",
+      "wellness": "Mach einen zügigen Spaziergang an der frischen Luft, ohne dabei einen Podcast zu hören, damit deine Gedanken einfach frei schweifen können.",
+      "lucky_number": 9,
+      "lucky_color": "turquoise",
+      "mood": "adventurous"
+    },
+    "capricorn": {
+      "overview": "Du erklimmst heute ganz leise deinen persönlichen Berg, Steinbock, und zwar mit deiner typischen Mischung aus Durchhaltewillen, Eleganz und feinem Humor. Auch wenn du hart arbeiten kannst, schubsen dich die Sterne sanft dazu an, ordentlich Entspannung einzuplanen, sobald die Sonne untergeht. Dein trockener Witz ist heute messerscharf, erwischt deine Freunde eiskalt und sorgt bei allen für beste Unterhaltung. Sei stolz auf deine Errungenschaften dieser Woche, egal wie winzig sie dir erscheinen mögen. Heute Abend dreht sich alles darum, die Lieblingshausschuhe anzuziehen und die stille Zufriedenheit einer hervorragend erledigten Arbeit zu genießen.",
+      "love": "Loyalität und unerschütterliche Unterstützung sagen heute mehr als tausend bombastische Liebesgedichte. Single? Du fühlst dich vielleicht zu jemandem hingezogen, der deinen Ehrgeiz respektiert.",
+      "career": "Deine strukturierte Herangehensweise lässt eine komplexe Aufgabe für alle zusehenden Personen wie ein absolutes Kinderspiel wirken.",
+      "wellness": "Rolle sanft mit den Schultern und strecke den Nacken, um die Schreibtischhaltung-Verspannungen der Woche zu lösen.",
+      "lucky_number": 88,
+      "lucky_color": "charcoal",
+      "mood": "accomplished"
+    },
+    "aquarius": {
+      "overview": "Dein Verstand ist heute auf eine futuristische Frequenz eingestellt und summt nur so vor wilden, originellen Ideen, die für sonst niemanden einen Sinn ergeben – bis du sie erklärst. Schlüpfe in die Rolle des verrückten Professors und experimentiere mit einem schrägen neuen Hobby, einem seltsamen Rezept oder einem futuristischen Modetrend. Du sehnst dich nach intellektueller Freiheit, lass dich also von niemandem in eine vorhersehbare Routine drängen. Der Austausch mit deiner Community oder einer exzentrischen Gruppe von Freunden wird dein Herz mit purem Glück erfüllen. Wirf heute Abend einen Blick durch ein Teleskop oder verliere dich in einem Sci-Fi-Epos.",
+      "love": "Unkonventionelle Romantik ist genau dein Ding, verlass also die ausgetretenen Pfade des klassischen Restaurant-Dates für ein nächtliches Abenteuer in der Spielhalle. Singles könnten sich über ein gemeinsames, etwas schräges Hobby verbinden.",
+      "career": "Deine innovative Herangehensweise beim Brainstorming macht aus einem eingestaubten Projekt ein aufregendes, modernes Meisterwerk.",
+      "wellness": "Trinke etwas Pfefferminztee, um deinen genialen, überaktiven Kopf vor dem Einschlafen zur Ruhe zu bringen.",
+      "lucky_number": 11,
+      "lucky_color": "electric-blue",
+      "mood": "inventive"
+    },
+    "pisces": {
+      "overview": "Der Schleier zwischen Realität und purer Fantasie ist für dich heute wunderbar durchlässig, Fische. Deine kreativen Energien sprudeln wie ein großartiges Aquarellbild, was diesen Tag ideal macht fürs Verfassen von Gedichten, Malen oder schlichtweg Tagträumen am regnerischen Fenster. Deine Empathie ist eine Superkraft, aber pass auf, dass du einen emotionalen Regenmantel überziehst, damit du nicht den Stress aller anderen aufnimmst. Hör dir etwas Ambient-Musik an, zünd feinen Räucherlauch an und lass deinen Geist auf einer Wolke künstlerischer Inspiration treiben. Der Abend lädt dazu ein, sich einem filmischen Meisterwerk hinzugeben, das dich Freudentränen weinen lässt.",
+      "love": "Tiefgreifende Romantik ruft nach dir, und eine liebevolle Nachricht könnte dein Herz vor Freude Purzelbäume schlagen lassen. Singles treffen vielleicht in einem künstlerischen oder spirituellen Umfeld auf jemanden Besonderen.",
+      "career": "Lass deine künstlerische Intuition deine kreativen Ergebnisse leiten; das Resultat wird deine Kolleginnen und Kollegen staunen lassen.",
+      "wellness": "Führe ein Traumtagebuch neben deinem Bett, um die magischen Gedanken einzufangen, die durch deinen schlafenden Kopf schwirren.",
+      "lucky_number": 7,
+      "lucky_color": "seafoam",
+      "mood": "enchanted"
+    }
+  }
+}
