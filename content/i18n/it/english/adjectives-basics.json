@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-23",
+  "slug": "adjectives-basics",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🎨",
+  "title": "Descrivere le cose: aggettivi comuni",
+  "summary": "Impara a usare gli aggettivi comuni per descrivere persone e cose. Scopri la posizione corretta in cui inserirli all'interno di una frase.",
+  "sections": [
+    {
+      "h": "Cos'è un aggettivo?",
+      "p": "Un aggettivo è una parola che descrive un nome. Un nome è una persona, un luogo o una cosa. Gli aggettivi ci danno maggiori informazioni. Ad esempio, ci parlano delle dimensioni, del colore o di come ci si sente. Parole come grande, rosso e felice sono tutti aggettivi.",
+      "ex": [
+        {
+          "en": "The car is red.",
+          "mean": "Il colore della macchina è rosso."
+        },
+        {
+          "en": "She is happy.",
+          "mean": "Il suo stato d'animo è felice."
+        }
+      ]
+    },
+    {
+      "h": "Dove si mettono gli aggettivi?",
+      "p": "In inglese, gli aggettivi di solito si mettono prima del nome. Dici prima il colore o la dimensione, e poi la cosa. Ad esempio, diciamo 'a big dog' (un cane grande), e non 'a dog big'. Questa è una regola molto importante da ricordare quando parli inglese.",
+      "ex": [
+        {
+          "en": "I have a small cat.",
+          "mean": "Il mio gatto è di piccole dimensioni."
+        },
+        {
+          "en": "He wears a blue shirt.",
+          "mean": "Il colore della sua camicia è blu."
+        }
+      ]
+    },
+    {
+      "h": "Gli aggettivi con il verbo 'To Be'",
+      "p": "Puoi anche mettere gli aggettivi dopo il verbo 'to be' (essere: am, is, are). Quando fai così, l'aggettivo descrive il soggetto all'inizio della frase. Questo è ottimo per parlare di come le cose appaiono, di come ci si sente o di come sono in questo momento.",
+      "ex": [
+        {
+          "en": "The food is hot.",
+          "mean": "La temperatura del cibo è alta."
+        },
+        {
+          "en": "They are tired.",
+          "mean": "Il loro stato fisico è stanco."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "big",
+      "mean": "di grandi dimensioni"
+    },
+    {
+      "en": "small",
+      "mean": "di piccole dimensioni"
+    },
+    {
+      "en": "happy",
+      "mean": "di buon umore"
+    },
+    {
+      "en": "sad",
+      "mean": "di cattivo umore"
+    },
+    {
+      "en": "hot",
+      "mean": "temperatura alta"
+    },
+    {
+      "en": "cold",
+      "mean": "temperatura bassa"
+    },
+    {
+      "en": "new",
+      "mean": "fatto di recente"
+    }
+  ],
+  "tip": "Disegna degli oggetti e scrivi il loro colore e la loro dimensione accanto. Collegare le parole a immagini reali aiuta il tuo cervello a ricordarle più velocemente!",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "The sun is ___ today.",
+      "choices": [
+        "hot",
+        "tall",
+        "old"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "I have a ___ car. It is blue.",
+      "choices": [
+        "fast",
+        "big",
+        "sad"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la frase corretta",
+      "en": "Where do adjectives usually go?",
+      "choices": [
+        "After the noun",
+        "Before the noun",
+        "At the end of the sentence"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "She is a ___ student. She smiles a lot.",
+      "choices": [
+        "cold",
+        "happy",
+        "heavy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "My coffee is very ___.",
+      "choices": [
+        "small",
+        "hot",
+        "sad"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la frase corretta",
+      "en": "Select the correct English sentence.",
+      "choices": [
+        "The house is big.",
+        "The big is house.",
+        "Is big the house."
+      ],
+      "answer_index": 0
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-29",
+  "slug": "collocations",
+  "cefr": "B2",
+  "cat": "vocab",
+  "emoji": "🌧️",
+  "title": "Dominando Collocations Fortes",
+  "summary": "Aprenda como certas palavras em inglês combinam naturalmente para fazer você soar mais fluente. Você vai estudar combinações úteis com chuva, decisões e riscos.",
+  "sections": [
+    {
+      "h": "O que são Collocations?",
+      "p": "Em inglês, algumas palavras adoramos andar juntas. Chamamos isso de collocations fortes. Se você usar a palavra errada, os falantes nativos vão te entender, mas vai soar um pouco estranho. Por exemplo, nós não dizemos 'big rain' ou 'do a decision'. Aprender esses pares fixos ajuda sua fala e sua escrita a soarem muito mais naturais e confiantes no nível B2.",
+      "ex": [
+        {
+          "en": "We use certain words together because it sounds natural.",
+          "mean": "Algumas palavras são parceiras no inglês."
+        },
+        {
+          "en": "Using correct collocations helps you sound like a native speaker.",
+          "mean": "Parcerias de palavras corretas fazem você soar fluente."
+        }
+      ]
+    },
+    {
+      "h": "Clima e Escolhas",
+      "p": "Vamos dar uma olhada em clima e escolhas. Quando está chovendo muito, nós nunca dizemos 'strong rain'. A collocation natural é 'heavy rain'. Além disso, quando você precisa escolher algo importante, o verbo correto não é 'do', é 'make'. Você 'make a decision'. Tente memorizar essas frases como blocos inteiros em vez de aprender as palavras separadamente.",
+      "ex": [
+        {
+          "en": "We had to stay inside because of the heavy rain.",
+          "mean": "Ficamos em casa por causa da chuva muito forte."
+        },
+        {
+          "en": "Take your time to make a decision about the job offer.",
+          "mean": "Pense bem antes de escolher."
+        }
+      ]
+    },
+    {
+      "h": "Ação e Risco",
+      "p": "Para finalizar, vamos falar sobre fazer coisas corajosas. Em inglês, nós não 'make a risk' ou 'do a risk'. Nós sempre 'take a risk'. Empresários e atletas frequentemente precisam correr riscos para ter sucesso. Aprender esses verbos com seus substantivos parceiros corretos vai impedir que você traduza diretamente do seu idioma nativo.",
+      "ex": [
+        {
+          "en": "Sometimes you need to take a risk to achieve your goals.",
+          "mean": "Você deve fazer algo arriscado para ter sucesso."
+        },
+        {
+          "en": "She was afraid to take a risk, so she stayed in her safe job.",
+          "mean": "Ela evitou o perigo e manteve seu emprego seguro."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "heavy rain",
+      "mean": "muita água caindo"
+    },
+    {
+      "en": "make a decision",
+      "mean": "escolher algo"
+    },
+    {
+      "en": "take a risk",
+      "mean": "fazer algo perigoso"
+    },
+    {
+      "en": "collocation",
+      "mean": "palavras que combinam"
+    },
+    {
+      "en": "fluent",
+      "mean": "fluido e natural"
+    },
+    {
+      "en": "native speaker",
+      "mean": "pessoa que nasceu falando inglês"
+    },
+    {
+      "en": "memorize",
+      "mean": "aprender de cor"
+    }
+  ],
+  "tip": "Não aprenda palavras sozinhas. Sempre anote a frase completa, como 'take a risk', para que o seu cérebro se lembre delas como um time.",
+  "quiz": [
+    {
+      "ask": "Escolha a collocation correta para mau tempo.",
+      "en": "We got completely wet in the ___ rain.",
+      "choices": [
+        "strong",
+        "heavy",
+        "big"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha o verbo correto para uma escolha.",
+      "en": "It is hard to ___ a decision when you have too many options.",
+      "choices": [
+        "make",
+        "do",
+        "take"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a frase correta para fazer algo corajoso.",
+      "en": "Starting a new business means you have to ___.",
+      "choices": [
+        "make a risk",
+        "do a risk",
+        "take a risk"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Selecione a frase natural em inglês.",
+      "en": "Please don't forget to ___ before Friday.",
+      "choices": [
+        "make a decision",
+        "do a decision",
+        "have a decision"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Qual adjetivo combina com 'rain' em inglês?",
+      "en": "The match was cancelled because of ___ rain.",
+      "choices": [
+        "hard",
+        "heavy",
+        "strong"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha o verbo correto para esta frase.",
+      "en": "Are you willing to ___ a risk to win the competition?",
+      "choices": [
+        "make",
+        "give",
+        "take"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

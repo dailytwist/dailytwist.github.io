@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-23",
+  "slug": "jobs",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "💼",
+  "title": "Impieghi e Lavoro",
+  "summary": "Impara a parlare del tuo lavoro in inglese. Imparerai parole utili per diverse professioni.",
+  "sections": [
+    {
+      "h": "Parlare del Proprio Lavoro",
+      "p": "Quando parliamo di lavori in inglese, usiamo il verbo 'to be' e gli articoli 'a' o 'an'. Usa 'a' prima delle parole che iniziano con consonante e 'an' prima delle vocali (a, e, i, o, u). Questo è un modo semplice e gentile per dire agli altri cosa fai tutti i giorni.",
+      "ex": [
+        {
+          "en": "I am a teacher.",
+          "mean": "Il mio lavoro è insegnare alla gente."
+        },
+        {
+          "en": "She is an engineer.",
+          "mean": "Il suo lavoro è costruire cose."
+        },
+        {
+          "en": "He is a chef.",
+          "mean": "Il suo lavoro è cucinare."
+        }
+      ]
+    },
+    {
+      "h": "Chiedere del Lavoro",
+      "p": "Per chiedere a qualcuno quale sia il suo lavoro, usiamo una domanda comunissima. Puoi chiedere 'What do you do?' oppure 'What is your job?'. Entrambe le domande sono molto educate e facili da usare quando incontri nuove persone al lavoro o in contesti sociali.",
+      "ex": [
+        {
+          "en": "What do you do?",
+          "mean": "Dimmi qual è il tuo lavoro."
+        },
+        {
+          "en": "What is your job?",
+          "mean": "Che lavoro fai?"
+        },
+        {
+          "en": "I am a student.",
+          "mean": "Studio in una scuola o università."
+        }
+      ]
+    },
+    {
+      "h": "Dove Lavori?",
+      "p": "Puoi anche dire alle persone il luogo in cui lavori. Usiamo la parola 'at' o 'in' prima del nome del posto. Questo dà più dettagli sul tuo lavoro e aiuta gli altri a capire la tua routine quotidiana.",
+      "ex": [
+        {
+          "en": "I work in an office.",
+          "mean": "Il mio posto di lavoro è un ufficio."
+        },
+        {
+          "en": "She works in a hospital.",
+          "mean": "Il suo posto di lavoro è un ospedale."
+        },
+        {
+          "en": "He works from home.",
+          "mean": "La sua casa è il suo posto di lavoro."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Teacher",
+      "mean": "persona che insegna"
+    },
+    {
+      "en": "Doctor",
+      "mean": "persona che aiuta i malati"
+    },
+    {
+      "en": "Chef",
+      "mean": "persona che cucina"
+    },
+    {
+      "en": "Engineer",
+      "mean": "persona che costruisce cose"
+    },
+    {
+      "en": "Student",
+      "mean": "persona che studia"
+    },
+    {
+      "en": "Office",
+      "mean": "luogo con scrivanie e computer"
+    },
+    {
+      "en": "Hospital",
+      "mean": "luogo per persone malate"
+    },
+    {
+      "en": "Work",
+      "mean": "fare il proprio lavoro"
+    }
+  ],
+  "tip": "Metti sempre 'a' o 'an' prima del titolo di una professione al singolare. Per esempio, di' 'I am a doctor', non 'I am doctor'.",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "I ___ a teacher.",
+      "choices": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "She is ___ engineer.",
+      "choices": [
+        "a",
+        "an",
+        "the"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la domanda corretta",
+      "en": "___ do you do?",
+      "choices": [
+        "What",
+        "Where",
+        "Who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "He works ___ a hospital.",
+      "choices": [
+        "on",
+        "at",
+        "to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la frase corretta",
+      "en": "Select the right job sentence.",
+      "choices": [
+        "I am doctor.",
+        "I am a doctor.",
+        "I a doctor am."
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "A chef works with ___.",
+      "choices": [
+        "food",
+        "computers",
+        "cars"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

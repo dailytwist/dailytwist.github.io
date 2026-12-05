@@ -1,0 +1,132 @@
+{
+  "date": "2026-10-29",
+  "slug": "idioms-business",
+  "cefr": "B2",
+  "cat": "vocab",
+  "emoji": "💼",
+  "title": "Expressões Inteligentes para Negócios",
+  "summary": "Aprenda duas expressões corporativas comuns para falar sobre concordância e estimativas. Essas frases vão ajudar você a soar mais natural nas reuniões.",
+  "sections": [
+    {
+      "h": "On the same page",
+      "p": "Quando as pessoas estão 'on the same page', elas compartilham do mesmo entendimento ou dos mesmos objetivos em relação a um projeto. Significa que todo mundo concorda e sabe o que fazer em seguida. Usamos muito essa expressão em reuniões para verificar se a equipe está na mesma sintonia antes de começar o trabalho.",
+      "ex": [
+        {
+          "en": "Let's review the schedule so we are all on the same page.",
+          "mean": "Vamos revisar o plano para garantir que todos concordem."
+        },
+        {
+          "en": "Before we start the project, I want to make sure we are on the same page.",
+          "mean": "Quero ter certeza de que estamos alinhados com o mesmo plano."
+        }
+      ]
+    },
+    {
+      "h": "Ballpark figure",
+      "p": "Uma 'ballpark figure' é uma estimativa aproximada, geral ou um número chutado. Você usa quando ainda não tem os detalhes exatos, mas quer dar uma ideia geral de custo ou prazo. Essa expressão ajuda as pessoas a entenderem a escala de algo rapidamente.",
+      "ex": [
+        {
+          "en": "Can you give me a ballpark figure for the new website design?",
+          "mean": "Você pode me dar uma estimativa de custo aproximada?"
+        },
+        {
+          "en": "I do not have the final numbers, but a ballpark figure is five thousand dollars.",
+          "mean": "Tenho um palpite aproximado de cinco mil dólares."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "on the same page",
+      "mean": "compartilhando o mesmo entendimento"
+    },
+    {
+      "en": "ballpark figure",
+      "mean": "uma estimativa de custo aproximada"
+    },
+    {
+      "en": "review",
+      "mean": "reexaminar"
+    },
+    {
+      "en": "schedule",
+      "mean": "cronograma de tarefas"
+    },
+    {
+      "en": "estimate",
+      "mean": "valor estimado por chute"
+    },
+    {
+      "en": "project",
+      "mean": "etapa de trabalho planejada"
+    },
+    {
+      "en": "cost",
+      "mean": "preço a pagar"
+    }
+  ],
+  "tip": "Imagine estar em um estádio de beisebol (ballpark) tentando adivinhar o placar, ou todo mundo lendo exatamente a mesma página de um livro junto para lembrar dessas expressões!",
+  "quiz": [
+    {
+      "ask": "Escolha a frase correta",
+      "en": "We need to talk before the meeting to ensure we are on the ___.",
+      "choices": [
+        "same page",
+        "right book",
+        "good table"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a frase correta",
+      "en": "Could you give me a ___ for how much this repair will cost?",
+      "choices": [
+        "soccer stadium number",
+        "ballpark figure",
+        "tiny calculation"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "O que significa 'on the same page'?",
+      "en": "To be on the same page means to...",
+      "choices": [
+        "read the same book",
+        "share the same understanding",
+        "write on identical paper"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "O que é uma 'ballpark figure'?",
+      "en": "A ballpark figure is...",
+      "choices": [
+        "an exact mathematical proof",
+        "a rough estimate",
+        "a ticket price"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a frase correta",
+      "en": "Which sentence uses the idioms correctly?",
+      "choices": [
+        "I gave my boss a ballpark figure because I did not know the exact price.",
+        "We are on the same page of the restaurant menu.",
+        "She wrote a ballpark figure on the whiteboard to read a story."
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Preencha a palavra que falta",
+      "en": "Let's have a quick call to make sure everyone is on the same ___.",
+      "choices": [
+        "line",
+        "chapter",
+        "page"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

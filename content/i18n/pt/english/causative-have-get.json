@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-29",
+  "slug": "causative-have-get",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "🛠️",
+  "title": "Pedir para alguém fazer algo (Have and Get Something Done)",
+  "summary": "Aprenda a usar 'have' e 'get something done' quando pagamos outras pessoas para fazerem um trabalho para nós. Você conseguirá falar sobre cortes de cabelo, consertos e serviços profissionais com facilidade.",
+  "sections": [
+    {
+      "h": "Quando usar esta gramática",
+      "p": "Usamos 'have something done' ou 'get something done' quando não fazemos algo nós mesmos. Em vez disso, pagamos ou pedimos para outra pessoa, como um profissional, fazer isso por nós. A estrutura é: sujeito + have/get + objeto + particípio passado (V3). Por exemplo, você não corta seu próprio cabelo; você deixa um cabeleireiro fazer isso.",
+      "ex": [
+        {
+          "en": "I had my hair cut yesterday.",
+          "mean": "Um cabeleireiro cortou o meu cabelo."
+        },
+        {
+          "en": "She is getting her car repaired tomorrow.",
+          "mean": "Um mecânico vai consertar o carro dela."
+        }
+      ]
+    },
+    {
+      "h": "Have vs. Get",
+      "p": "Tanto 'have something done' quanto 'get something done' significam exatamente a mesma coisa. No entanto, 'get something done' costuma ser um pouco mais informal e é muito comum no inglês falado do dia a dia. 'Have something done' pode soar um pouco mais formal ou tradicional, mas os falantes nativos usam ambos o tempo todo.",
+      "ex": [
+        {
+          "en": "We need to have our roof fixed before winter.",
+          "mean": "Precisamos de trabalhadores para consertar o nosso telhado."
+        },
+        {
+          "en": "I need to get my passport renewed soon.",
+          "mean": "Preciso que órgãos oficiais me deem um novo passaporte."
+        }
+      ]
+    },
+    {
+      "h": "Usando diferentes tempos verbais",
+      "p": "Você pode mudar o verbo 'have' ou 'get' para qualquer tempo verbal que precisar. Você pode usá-lo no passado, no futuro, com verbos modais ou no presente contínuo. Lembre-se de que a ação principal no final permanece sempre na forma de particípio passado (V3).",
+      "ex": [
+        {
+          "en": "He has his groceries delivered every week.",
+          "mean": "Um entregador traz a comida dele semanalmente."
+        },
+        {
+          "en": "They will have their house painted next month.",
+          "mean": "Pintores vão pintar a casa deles."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "have something done",
+      "mean": "providenciar um serviço"
+    },
+    {
+      "en": "get something done",
+      "mean": "pagar alguém para trabalhar"
+    },
+    {
+      "en": "past participle",
+      "mean": "terceira forma do verbo"
+    },
+    {
+      "en": "professional",
+      "mean": "trabalhador qualificado"
+    },
+    {
+      "en": "mechanic",
+      "mean": "reparador de carros"
+    },
+    {
+      "en": "hairdresser",
+      "mean": "cortador de cabelo"
+    },
+    {
+      "en": "deliver",
+      "mean": "trazer mercadorias"
+    }
+  ],
+  "tip": "Pense em um serviço pelo qual você paga todo mês, como um corte de cabelo ou uma consulta ao dentista. Crie uma frase real sobre isso usando 'I have my...' para fixar a estrutura.",
+  "quiz": [
+    {
+      "ask": "Escolha a forma correta para completar a frase",
+      "en": "I usually ___ my hair cut at the new salon downtown.",
+      "choices": [
+        "have",
+        "make",
+        "do",
+        "take"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha o particípio passado correto",
+      "en": "She is getting her laptop ___ right now because it broke.",
+      "choices": [
+        "repair",
+        "repairing",
+        "repaired",
+        "repairs"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Selecione a frase correta para esta situação: A painter painted our house yesterday.",
+      "en": "We had our house ___ yesterday.",
+      "choices": [
+        "paint",
+        "painting",
+        "to paint",
+        "painted"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Escolha a frase com verbo modal correta",
+      "en": "You should ___ your eyes tested this week.",
+      "choices": [
+        "have",
+        "has",
+        "had",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Identifique o significado correto",
+      "en": "What does 'I am having my car washed' mean?",
+      "choices": [
+        "I am washing my car by myself.",
+        "I am paying someone to wash my car.",
+        "I want to buy a new car.",
+        "My car is very clean."
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Complete o plano para o futuro",
+      "en": "They will ___ their photos printed tomorrow.",
+      "choices": [
+        "get",
+        "getting",
+        "got",
+        "gets"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

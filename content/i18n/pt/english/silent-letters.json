@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-29",
+  "slug": "silent-letters",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "🤫",
+  "title": "Letras mudas: palavras que escrevemos mas não dizemos",
+  "summary": "Descubra por que algumas palavras em inglês têm letras ocultas que nunca pronunciamos. Aprenda a identificar e pronunciar essas palavras difíceis corretamente.",
+  "sections": [
+    {
+      "h": "O 'K' e o 'W' mudos",
+      "p": "Em inglês, algumas letras se escondem dentro das palavras e não produzem som algum. Uma regra muito comum acontece quando a letra 'k' ou 'w' vem logo antes da letra 'n' no início de uma palavra. Você as escreve no papel, mas sua boca fica fechada ao lê-las. Basta lembrar de pular essas letras e ir direto para o próximo som.",
+      "ex": [
+        {
+          "en": "I need to know the answer by tomorrow.",
+          "mean": "Eu preciso entender a resposta logo."
+        },
+        {
+          "en": "Please write your name on this paper.",
+          "mean": "Coloque seu nome por escrito aqui."
+        },
+        {
+          "en": "Close the door because it is cold outside.",
+          "mean": "Feche a porta por causa da temperatura baixa."
+        }
+      ]
+    },
+    {
+      "h": "O 'B' e o 'L' mudos",
+      "p": "Outras letras espertinhas como o 'b' e o 'l' também gostam de se esconder. Quando o 'b' vem bem no final de uma palavra logo depois de 'm', geralmente não o pronunciamos. Da mesma forma, muitas vezes esquecemos de pronunciar a letra 'l' quando ela fica entre certas vogais e consoantes em palavras comuns do dia a dia. Ouça com atenção os falantes nativos para pegá-las no flagra.",
+      "ex": [
+        {
+          "en": "Can I please have a glass of water?",
+          "mean": "Posso beber um pouco de água?"
+        },
+        {
+          "en": "My little brother loves to climb trees.",
+          "mean": "Meu irmão mais novo gosta de subir em árvores."
+        },
+        {
+          "en": "Walk slowly because the floor is wet.",
+          "mean": "Vá a pé com cuidado."
+        }
+      ]
+    },
+    {
+      "h": "O 'H' mudo",
+      "p": "A letra 'h' é muito tímida em inglês. Quando ela aparece depois do 'w' em palavras interrogativas, muitas vezes não a ouvimos. Ela também se esconde silenciosamente após o 'r' no início de algumas palavras. Não deixe que essas letras silenciosas confundam você ao conversar com amigos ou colegas.",
+      "ex": [
+        {
+          "en": "What time should we meet for lunch?",
+          "mean": "A que horas vamos comer juntos?"
+        },
+        {
+          "en": "My favorite season is autumn.",
+          "mean": "A estação que eu mais gosto é o outono."
+        },
+        {
+          "en": "Where did you put my keys?",
+          "mean": "Em que lugar estão minhas chaves?"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "know",
+      "mean": "ter informação"
+    },
+    {
+      "en": "write",
+      "mean": "colocar palavras no papel"
+    },
+    {
+      "en": "comb",
+      "mean": "ferramenta para o cabelo"
+    },
+    {
+      "en": "talk",
+      "mean": "falar"
+    },
+    {
+      "en": "half",
+      "mean": "cinquenta por cento"
+    },
+    {
+      "en": "what",
+      "mean": "palavra interrogativa para coisas"
+    },
+    {
+      "en": "climb",
+      "mean": "subir"
+    },
+    {
+      "en": "answer",
+      "mean": "resposta a uma pergunta"
+    }
+  ],
+  "tip": "Quando aprender uma nova palavra em inglês, consulte um dicionário para ver se ela tem uma letra muda. Desenhe um pequeno X sobre a letra silenciosa no seu caderno para se lembrar de não dizê-la.",
+  "quiz": [
+    {
+      "ask": "Escolha a grafia correta da ação que você faz com uma caneta.",
+      "en": "I need to ___ a letter to my friend.",
+      "choices": [
+        "rite",
+        "write",
+        "writte"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra faltante correta para esta pergunta.",
+      "en": "Do you ___ where the station is?",
+      "choices": [
+        "know",
+        "now",
+        "gno"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Selecione a palavra que contém um 'b' mudo.",
+      "en": "He likes to ___ tall mountains.",
+      "choices": [
+        "walk",
+        "climb",
+        "run"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Qual letra é muda na palavra 'talk'?",
+      "en": "What is the silent letter in 'talk'?",
+      "choices": [
+        "t",
+        "a",
+        "l"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra interrogativa correta.",
+      "en": "___ is your name?",
+      "choices": [
+        "Wat",
+        "Hwat",
+        "What"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Selecione a grafia correta para a ferramenta usada no cabelo.",
+      "en": "She uses a ___ for her hair.",
+      "choices": [
+        "comb",
+        "com",
+        "cove"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

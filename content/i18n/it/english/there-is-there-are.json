@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-23",
+  "slug": "there-is-there-are",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🏠",
+  "title": "There is e There are",
+  "summary": "Impara a parlare degli oggetti in una stanza o in un luogo. Usa queste parole per indicare che qualcosa si trova lì.",
+  "sections": [
+    {
+      "h": "Cos'è 'There is'?",
+      "p": "Usiamo 'there is' per una sola cosa. Questa è la forma singolare. Spesso usiamo 'a' o 'an' subito dopo. Ad esempio, puoi parlare di una mela sul tavolo o di un gatto in giardino. È molto semplice e utilissimo nella vita di tutti i giorni.",
+      "ex": [
+        {
+          "en": "There is a book on the table.",
+          "mean": "C'è un libro sul tavolo."
+        },
+        {
+          "en": "There is an apple in the bag.",
+          "mean": "C'è una mela nella borsa."
+        }
+      ]
+    },
+    {
+      "h": "Cos'è 'There are'?",
+      "p": "Usiamo 'there are' per due o più cose. Questa è la forma plurale. Aggiungiamo una 's' alla fine del nome. Ad esempio, parliamo di due gatti, tre libri o molti amici. Usalo quando vedi più di un elemento.",
+      "ex": [
+        {
+          "en": "There are three books on the table.",
+          "mean": "Ci sono più di un libro sul tavolo."
+        },
+        {
+          "en": "There are two cats in the garden.",
+          "mean": "C'è più di un gatto fuori."
+        }
+      ]
+    },
+    {
+      "h": "Fare domande",
+      "p": "Per chiedere se c'è qualcosa, invertiamo l'ordine delle parole. Mettiamo 'Is there' o 'Are there' all'inizio della frase. Poi possiamo rispondere con 'Yes, there is' o 'No, there are not'. Questo ti aiuta a chiedere informazioni.",
+      "ex": [
+        {
+          "en": "Is there a pen?",
+          "mean": "Chiedere di una singola penna."
+        },
+        {
+          "en": "Are there any chairs?",
+          "mean": "Chiedere di più di una sedia."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "there is",
+      "mean": "per una sola cosa"
+    },
+    {
+      "en": "there are",
+      "mean": "per due o più cose"
+    },
+    {
+      "en": "singular",
+      "mean": "uno solo"
+    },
+    {
+      "en": "plural",
+      "mean": "due o più"
+    },
+    {
+      "en": "table",
+      "mean": "mobile per mangiare o lavorare"
+    },
+    {
+      "en": "apple",
+      "mean": "un frutto tondo rosso o verde"
+    },
+    {
+      "en": "chair",
+      "mean": "seduta per una sola persona"
+    }
+  ],
+  "tip": "Ricorda: 'is' è per una sola cosa (come un serpente, lungo come la lettera i), mentre 'are' è per tante cose!",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "___ a cat on the sofa.",
+      "choices": [
+        "There are",
+        "There is",
+        "Is there"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "___ three dogs in the park.",
+      "choices": [
+        "There are",
+        "There is",
+        "Is there"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "___ an apple in my bag?",
+      "choices": [
+        "There is",
+        "There are",
+        "Is there"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "___ five chairs in the kitchen.",
+      "choices": [
+        "There is",
+        "There are",
+        "Are there"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "___ a water bottle on the desk.",
+      "choices": [
+        "There is",
+        "There are",
+        "Are there"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "___ any students in the classroom?",
+      "choices": [
+        "There are",
+        "Is there",
+        "Are there"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

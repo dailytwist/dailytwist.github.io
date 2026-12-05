@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-29",
+  "slug": "business-meetings",
+  "cefr": "B2",
+  "cat": "phrases",
+  "emoji": "💼",
+  "title": "Reuniões de Negócios: Como Expressar sua Opinião",
+  "summary": "Nesta aula, você aprenderá como compartilhar suas ideias e interromper de forma educada em reuniões em inglês. Essas frases úteis ajudarão você a soar seguro e profissional.",
+  "sections": [
+    {
+      "h": "Começando a Falar",
+      "p": "Quando você quiser dar sua opinião em uma reunião, é importante começar de maneira educada. Você pode usar frases simples para mostrar que vai compartilhar seus pensamentos. Isso ajuda a chamar a atenção sem parecer rude com seus colegas de trabalho.",
+      "ex": [
+        {
+          "en": "I'd like to add something here.",
+          "mean": "Eu quero falar mais sobre este assunto."
+        },
+        {
+          "en": "From my perspective, we should focus on quality.",
+          "mean": "Na minha opinião, a qualidade é a coisa mais importante."
+        },
+        {
+          "en": "If I could jump in, I think this plan works well.",
+          "mean": "Deixe-me falar agora, eu gosto deste plano."
+        }
+      ]
+    },
+    {
+      "h": "Interrompendo com Educação",
+      "p": "Às vezes, outras pessoas estão falando e você precisa falar. Você nunca deve simplesmente gritar por cima delas. Em vez disso, use frases educadas para interromper com suavidade. Isso mantém a reunião amigável e permite que você compartilhe suas ideias.",
+      "ex": [
+        {
+          "en": "Sorry to cut in, but do we have the budget for this?",
+          "mean": "Desculpe interromper, tenho uma pergunta sobre dinheiro."
+        },
+        {
+          "en": "Can I just say something quickly?",
+          "mean": "Por favor, deixe-me falar por um momento."
+        }
+      ]
+    },
+    {
+      "h": "Pedindo Opiniões",
+      "p": "Boas reuniões incluem todo mundo. Quando você lidera uma reunião, ou quer que um colega mais calmo fale, você deve pedir a opinião dele. Isso faz a equipe trabalhar melhor junta e traz novas ideias.",
+      "ex": [
+        {
+          "en": "What are your thoughts on this, Sarah?",
+          "mean": "Sarah, me diga o que você acha disso."
+        },
+        {
+          "en": "How do you feel about this proposal?",
+          "mean": "Você gosta desta nova ideia ou não?"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "jump in",
+      "mean": "entrar em uma conversa"
+    },
+    {
+      "en": "perspective",
+      "mean": "ponto de vista pessoal"
+    },
+    {
+      "en": "cut in",
+      "mean": "interromper alguém que está falando"
+    },
+    {
+      "en": "proposal",
+      "mean": "plano sugerido"
+    },
+    {
+      "en": "budget",
+      "mean": "dinheiro disponível"
+    },
+    {
+      "en": "opinion",
+      "mean": "o que você pensa"
+    }
+  ],
+  "tip": "Pratique falar essas frases em voz alta antes da sua reunião. Quando você as souber de cor, se sentirá muito menos nervoso.",
+  "quiz": [
+    {
+      "ask": "Escolha a melhor frase para interromper educadamente",
+      "en": "___, but I have a quick question about the schedule.",
+      "choices": [
+        "Sorry to cut in",
+        "Shut up",
+        "Listen to me",
+        "Stop talking"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a melhor frase para dar a sua opinião",
+      "en": "___, we need to hire more staff.",
+      "choices": [
+        "I don't know",
+        "From my perspective",
+        "Whatever",
+        "Who cares"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a frase correta para perguntar o que alguém pensa",
+      "en": "What are your ___ on this new project?",
+      "choices": [
+        "shoes",
+        "thoughts",
+        "colors",
+        "windows"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha o verbo correto para entrar em uma conversa",
+      "en": "If I could ___ in, I have an idea.",
+      "choices": [
+        "walk",
+        "jump",
+        "run",
+        "fly"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a melhor palavra para um plano de negócios sugerido",
+      "en": "The manager liked my ___ for the new website.",
+      "choices": [
+        "proposal",
+        "problem",
+        "mistake",
+        "trouble"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a melhor palavra para o dinheiro disponível para um projeto",
+      "en": "We do not have enough ___ to finish this task.",
+      "choices": [
+        "weather",
+        "budget",
+        "paper",
+        "lunch"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

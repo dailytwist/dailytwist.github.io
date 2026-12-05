@@ -1,0 +1,148 @@
+{
+  "date": "2026-10-29",
+  "slug": "confusing-words",
+  "cefr": "B2",
+  "cat": "vocab",
+  "emoji": "✏️",
+  "title": "Palavras Confusas: Affect vs. Effect, Borrow vs. Lend, Rise vs. Raise",
+  "summary": "Domine três pares de palavras em inglês que costumam causar confusão. Melhore sua precisão na escrita e na fala.",
+  "sections": [
+    {
+      "h": "Affect vs. Effect",
+      "p": "Essas duas palavras têm sons muito parecidos, mas desempenham papéis gramaticais diferentes. 'Affect' geralmente é um verbo que significa influenciar algo ou causar uma mudança. 'Effect' geralmente é um substantivo que significa o resultado dessa mudança. Lembre-se de que 'affect' é uma palavra de ação, enquanto 'effect' é o resultado final.",
+      "ex": [
+        {
+          "en": "Lack of sleep can affect your focus at work.",
+          "mean": "Dormir pouco muda sua capacidade de concentração."
+        },
+        {
+          "en": "The new law had a positive effect on the city.",
+          "mean": "A nova regra gerou um bom resultado na cidade."
+        }
+      ]
+    },
+    {
+      "h": "Borrow vs. Lend",
+      "p": "Ambas as palavras tratam de dar e receber itens temporariamente, mas a direção é oposta. Você 'borrow' algo quando pega de outra pessoa para usar e devolver depois. Você 'lend' algo quando empresta seu item para outra pessoa por um curto período.",
+      "ex": [
+        {
+          "en": "Can I borrow your umbrella for today?",
+          "mean": "Posso pegar seu guarda-chuva emprestado e devolvê-lo mais tarde?"
+        },
+        {
+          "en": "Could you lend me ten dollars until tomorrow?",
+          "mean": "Você me empresta dez dólares agora para eu devolver amanhã?"
+        }
+      ]
+    },
+    {
+      "h": "Rise vs. Raise",
+      "p": "A principal diferença entre esses dois verbos é se eles precisam ou não de um objeto. 'Rise' acontece por si só, sem uma força externa; algo sobe sozinho. 'Raise' exige que uma pessoa ou força empurre ou levante algo para cima.",
+      "ex": [
+        {
+          "en": "Sunlight makes the temperature rise in the afternoon.",
+          "mean": "A temperatura sobe naturalmente por causa do sol."
+        },
+        {
+          "en": "Please raise your hand if you have a question.",
+          "mean": "Mova sua mão para cima no ar."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "affect",
+      "mean": "influenciar"
+    },
+    {
+      "en": "effect",
+      "mean": "um resultado"
+    },
+    {
+      "en": "borrow",
+      "mean": "pegar emprestado"
+    },
+    {
+      "en": "lend",
+      "mean": "emprestar"
+    },
+    {
+      "en": "rise",
+      "mean": "subir sozinho"
+    },
+    {
+      "en": "raise",
+      "mean": "levantar algo"
+    }
+  ],
+  "tip": "Pense na ordem alfabética: o A vem antes do E, então a Ação (Affect) geralmente acontece antes do End (resultado final - Effect). Para borrow e lend, lembre-se de que você traz as coisas de volta quando pega emprestado (borrow).",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "The bad weather will ___ our travel plans.",
+      "choices": [
+        "effect",
+        "affect",
+        "borrow",
+        "lend"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Eating healthy food has a great ___ on your energy.",
+      "choices": [
+        "effect",
+        "affect",
+        "rise",
+        "raise"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "May I ___ your pen to sign this form?",
+      "choices": [
+        "lend",
+        "raise",
+        "borrow",
+        "effect"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Could you please ___ me your car for the weekend?",
+      "choices": [
+        "borrow",
+        "lend",
+        "affect",
+        "rise"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "House prices continue to ___ every single year.",
+      "choices": [
+        "raise",
+        "affect",
+        "lend",
+        "rise"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "The company decided to ___ salaries for all workers.",
+      "choices": [
+        "rise",
+        "raise",
+        "borrow",
+        "effect"
+      ],
+      "answer_index": 1
+    }
+  ]
+}
