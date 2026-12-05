@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-29",
+  "slug": "presentations",
+  "cefr": "B2",
+  "cat": "phrases",
+  "emoji": "📊",
+  "title": "Dominando Apresentações em Inglês",
+  "summary": "Aprenda a começar, estruturar e finalizar uma apresentação em inglês como um profissional. Você descobrirá frases práticas para guiar seu público suavemente do início ao fim.",
+  "sections": [
+    {
+      "h": "Dando as Boas-Vindas ao seu Público",
+      "p": "Quando você começa uma apresentação, é importante cumprimentar quem está ouvindo com clareza e dizer sobre o que vai falar. Uma abertura forte ajuda você a se sentir confiante e chama a atenção de todo mundo logo de cara. Comece sempre com uma recepção calorosa, apresente seu tópico com clareza e explique brevemente os principais objetivos da sua fala para que as pessoas saibam o que esperar.",
+      "ex": [
+        {
+          "en": "Good morning, everyone, and welcome to my presentation.",
+          "mean": "Uma forma educada de cumprimentar todos no início."
+        },
+        {
+          "en": "Today, I am going to talk about our new marketing strategy.",
+          "mean": "Explicando o principal assunto da sua fala."
+        },
+        {
+          "en": "By the end of this session, you will understand our new plan.",
+          "mean": "Dizendo ao público o que eles vão aprender."
+        }
+      ]
+    },
+    {
+      "h": "Passando para um Novo Ponto",
+      "p": "Enquanto você fala, precisa guiar quem está ouvindo de uma ideia para a seguinte. Frases de transição funcionam como placas de trânsito, ajudando as pessoas a acompanharem seus pensamentos sem se perderem. Use essas frases sempre que terminar uma seção e quiser introduzir o próximo ponto principal, mantendo seu discurso organizado e fácil de entender.",
+      "ex": [
+        {
+          "en": "Now let us move on to the next slide.",
+          "mean": "Uma frase para mudar de assunto suavemente."
+        },
+        {
+          "en": "This brings me to my next point about our budget.",
+          "mean": "Conectando a ideia atual com a próxima."
+        },
+        {
+          "en": "Let us look at the numbers in more detail.",
+          "mean": "Convidando o público a examinar um detalhe específico."
+        }
+      ]
+    },
+    {
+      "h": "Encerrando e Abrindo para Perguntas",
+      "p": "Uma ótima conclusão deixa uma impressão duradoura no seu público. Você deve resumir sua mensagem principal com clareza e depois abrir o espaço para que as pessoas possam fazer perguntas. Agradeça sempre aos ouvintes pelo tempo e atenção antes de terminar oficialmente sua apresentação.",
+      "ex": [
+        {
+          "en": "To sum up, our main goal this year is to increase sales.",
+          "mean": "Repetindo rapidamente a ideia principal."
+        },
+        {
+          "en": "Thank you all for listening. Are there any questions?",
+          "mean": "Encerrando a fala e pedindo perguntas."
+        },
+        {
+          "en": "I would be happy to answer any questions you might have.",
+          "mean": "Uma oferta educada para ajudar com as dúvidas do público."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "welcome",
+      "mean": "cumprimentar educadamente"
+    },
+    {
+      "en": "presentation",
+      "mean": "fala formal"
+    },
+    {
+      "en": "topic",
+      "mean": "assunto da fala"
+    },
+    {
+      "en": "move on",
+      "mean": "mudar de assunto"
+    },
+    {
+      "en": "point",
+      "mean": "ideia principal"
+    },
+    {
+      "en": "sum up",
+      "mean": "concluir brevemente"
+    },
+    {
+      "en": "session",
+      "mean": "reunião ou aula"
+    },
+    {
+      "en": "audience",
+      "mean": "pessoas ouvindo"
+    }
+  ],
+  "tip": "Pratique sua apresentação em voz alta enquanto grava sua voz no celular. Ouça de volta para conferir se suas frases de transição1 soam naturais e claras.",
+  "quiz": [
+    {
+      "ask": "Escolha a melhor frase para começar sua fala",
+      "en": "Good morning, everyone, and ___ to my presentation.",
+      "choices": [
+        "welcome",
+        "hello",
+        "goodbye"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha o verbo correto para mudar de assunto",
+      "en": "Now let us ___ on to the next slide.",
+      "choices": [
+        "go",
+        "move",
+        "walk"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra certa para resumir",
+      "en": "To ___, our main goal is to increase sales.",
+      "choices": [
+        "finish",
+        "sum up",
+        "talk"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a frase correta para pedir perguntas",
+      "en": "Thank you for listening. Are there any ___?",
+      "choices": [
+        "answers",
+        "problems",
+        "questions"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta para o assunto principal",
+      "en": "Today, I am going to talk about our main ___.",
+      "choices": [
+        "topic",
+        "story",
+        "joke"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a melhor frase de transição",
+      "en": "This ___ me to my next point.",
+      "choices": [
+        "takes",
+        "brings",
+        "carries"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

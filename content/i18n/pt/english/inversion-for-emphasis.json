@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-29",
+  "slug": "inversion-for-emphasis",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "🔥",
+  "title": "Deixando seu Inglês Mais Forte com a Inversão",
+  "summary": "Descubra como começar frases com palavras negativas para soar mais dramático e expressivo. Você vai aprender maneiras naturais de enfatizar seu ponto usando estruturas como 'Never have I' e 'Not only'.",
+  "sections": [
+    {
+      "h": "Por que usar a inversão?",
+      "p": "Normalmente, as frases em inglês seguem uma ordem padrão: primeiro o sujeito, depois o verbo. Mas quando queremos que nossa mensagem soe mais forte, mais formal ou muito surpreendente, podemos colocar uma palavra negativa bem no início. Quando fazemos isso, invertemos a ordem do sujeito e do verbo auxiliar, exatamente como ao fazer uma pergunta. É uma ferramenta excelente para discursos, redações e conversas expressivas.",
+      "ex": [
+        {
+          "en": "Never have I seen such a beautiful sunset.",
+          "mean": "I have truly never seen a sunset this amazing before."
+        },
+        {
+          "en": "Rarely do we get a day off work.",
+          "mean": "We almost never get a day off."
+        }
+      ]
+    },
+    {
+      "h": "Usando Never Have I",
+      "p": "A expressão 'Never have I' é uma maneira poderosa de falar sobre suas experiências de vida. Em vez de dizer 'I have never felt so happy,' você coloca 'Never' em primeiro lugar, seguido por 'have I' e depois o verbo principal no particípio passado. Isso cria um impacto emocional imediato e prende a atenção de quem ouve na mesma hora.",
+      "ex": [
+        {
+          "en": "Never have I tasted food so delicious.",
+          "mean": "This is the best food I have ever eaten."
+        },
+        {
+          "en": "Never have I heard such terrible news.",
+          "mean": "I am deeply shocked by this very bad news."
+        }
+      ]
+    },
+    {
+      "h": "Adicionando Ideias com Not Only",
+      "p": "Quando você quer dar dois pontos fortes, pode começar com 'Not only'. Essa estrutura ajuda a conectar ideias fluentemente enquanto adiciona mais empolgação. Lembre-se de inverter o sujeito e o verbo auxiliar na primeira parte da frase, e use 'but also' na segunda parte para introduzir a informação final.",
+      "ex": [
+        {
+          "en": "Not only is she smart, but she is also very kind.",
+          "mean": "She has both great intelligence and a kind heart."
+        },
+        {
+          "en": "Not only did we miss the train, but we also lost our umbrellas.",
+          "mean": "We had two bad things happen to us at once."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Inversion",
+      "mean": "mudando a ordem normal das palavras"
+    },
+    {
+      "en": "Emphasis",
+      "mean": "fazendo algo se destacar"
+    },
+    {
+      "en": "Auxiliary verb",
+      "mean": "verbo auxiliar como have ou do"
+    },
+    {
+      "en": "Never have I",
+      "mean": "forma forte de dizer que nunca fiz algo"
+    },
+    {
+      "en": "Not only",
+      "mean": "introduzindo um ponto duplo"
+    },
+    {
+      "en": "Rarely",
+      "mean": "quase nunca"
+    },
+    {
+      "en": "Formal",
+      "mean": "estilo sério e polido"
+    }
+  ],
+  "tip": "Pense na inversão como se levantar no meio de uma multidão para fazer um anúncio importante. Comece com a palavra negativa, inverta o verbo e o sujeito, e fale com confiança!",
+  "quiz": [
+    {
+      "ask": "Escolha a frase invertida correta",
+      "en": "___ seen such a busy city before.",
+      "choices": [
+        "Never have I",
+        "I have never",
+        "Never I have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Selecione a forma verbal correta",
+      "en": "Not only ___ he late, but he also forgot his keys.",
+      "choices": [
+        "he was",
+        "did he",
+        "was"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Complete a frase para dar ênfase",
+      "en": "___ do we visit our grandparents.",
+      "choices": [
+        "Often",
+        "Rarely",
+        "Always"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a ordem correta para dar ênfase",
+      "en": "Never ___ such an amazing movie.",
+      "choices": [
+        "I have watched",
+        "watched I",
+        "have I watched"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Selecione o conectivo correto para 'not only'",
+      "en": "Not only is the food cheap, ___ it is delicious.",
+      "choices": [
+        "but also",
+        "and also",
+        "plus"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Identifique a inversão correta",
+      "en": "Seldom ___ such rude behavior.",
+      "choices": [
+        "I have seen",
+        "have I seen",
+        "did I saw"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

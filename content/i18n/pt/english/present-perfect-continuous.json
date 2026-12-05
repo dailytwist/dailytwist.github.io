@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-29",
+  "slug": "present-perfect-continuous",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "⏳",
+  "title": "Falando Sobre Ações em Andamento com o Present Perfect Continuous",
+  "summary": "Você vai aprender a usar o tempo verbal present perfect continuous. Isso ajuda você a falar sobre ações que começaram no passado e ainda estão acontecendo agora.",
+  "sections": [
+    {
+      "h": "Como Formar",
+      "p": "Para formar o present perfect continuous, use 'have' ou 'has' mais 'been' e o verbo principal com '-ing'. Use 'have been' com I, you, we e they. Use 'has been' com he, she e it. Essa estrutura conecta uma ação do passado diretamente ao momento presente.",
+      "ex": [
+        {
+          "en": "I have been waiting for the bus for twenty minutes.",
+          "mean": "Eu comecei a esperar no passado e ainda estou esperando agora."
+        },
+        {
+          "en": "She has been studying English all morning.",
+          "mean": "Os estudos dela começaram mais cedo hoje e continuam agora."
+        },
+        {
+          "en": "We have been living in this city for five years.",
+          "mean": "Nossa moradia aqui começou há cinco anos e ainda está acontecendo."
+        }
+      ]
+    },
+    {
+      "h": "Usando For e Since",
+      "p": "Costumamos usar 'for' e 'since' com esse tempo verbal. Use 'for' para falar sobre uma duração de tempo, como 'for two hours' ou 'for a long time'. Use 'since' para mostrar o ponto de partida exato da ação, como 'since Monday' ou 'since 2010'.",
+      "ex": [
+        {
+          "en": "He has been working here for six months.",
+          "mean": "Seis meses é a duração total de tempo."
+        },
+        {
+          "en": "They have been playing tennis since three o'clock.",
+          "mean": "Três horas é o horário exato em que o jogo começou."
+        }
+      ]
+    },
+    {
+      "h": "Foco na Atividade",
+      "p": "Usamos o present perfect continuous quando queremos mostrar que uma atividade é importante, está em andamento ou talvez seja até um pouco cansativa. Às vezes, você consegue ver o resultado físico da ação no presente, como estar cansado ou com as roupas molhadas de chuva.",
+      "ex": [
+        {
+          "en": "You look tired. Have you been working hard?",
+          "mean": "Vejo que você está cansado e acho que você trabalhou por muito tempo."
+        },
+        {
+          "en": "It has been raining all day.",
+          "mean": "A chuva começou mais cedo e ainda está caindo agora mesmo."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "have been",
+      "mean": "verbo auxiliar para sujeitos no plural"
+    },
+    {
+      "en": "has been",
+      "mean": "verbo auxiliar para sujeitos no singular"
+    },
+    {
+      "en": "-ing form",
+      "mean": "terminação verbal para ação contínua"
+    },
+    {
+      "en": "for",
+      "mean": "usado com um período de tempo"
+    },
+    {
+      "en": "since",
+      "mean": "usado com um ponto de partida"
+    },
+    {
+      "en": "ongoing",
+      "mean": "ainda acontecendo agora"
+    },
+    {
+      "en": "duration",
+      "mean": "quanto tempo algo dura"
+    }
+  ],
+  "tip": "Lembre-se da fórmula: subject + have/has + been + verb-ing. Pense nisso como uma ponte conectando o passado ao momento presente.",
+  "quiz": [
+    {
+      "ask": "Escolha a forma verbal correta",
+      "en": "I ___ waiting for you for an hour!",
+      "choices": [
+        "have been",
+        "has been",
+        "am being",
+        "was"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Selecione a palavra correta para o período de tempo",
+      "en": "She has been reading this book ___ three days.",
+      "choices": [
+        "since",
+        "during",
+        "for",
+        "from"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha o verbo auxiliar correto",
+      "en": "He ___ working at the company since 2019.",
+      "choices": [
+        "have been",
+        "has been",
+        "is",
+        "was been"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Selecione a palavra correta para o ponto de partida",
+      "en": "They have been living here ___ last January.",
+      "choices": [
+        "for",
+        "in",
+        "since",
+        "from"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a frase correta",
+      "en": "What ___ you doing all afternoon?",
+      "choices": [
+        "have",
+        "have been",
+        "has been",
+        "are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Selecione a forma correta para completar a pergunta",
+      "en": "How long ___ it been raining?",
+      "choices": [
+        "do",
+        "has",
+        "have",
+        "is"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

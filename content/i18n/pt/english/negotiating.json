@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-29",
+  "slug": "negotiating",
+  "cefr": "B2",
+  "cat": "phrases",
+  "emoji": "🤝",
+  "title": "Fazendo Propostas e Negociando",
+  "summary": "Aprenda a fazer propostas educadas e a chegar a um acordo em inglês. Você vai praticar frases úteis para usar no trabalho ou ao fazer compras.",
+  "sections": [
+    {
+      "h": "Fazendo uma Primeira Proposta",
+      "p": "Quando você quer começar uma negociação, precisa soar educado e confiante. Em vez de dizer à outra pessoa o que fazer, use frases suaves para sugerir sua ideia. Isso faz com que ela se sinta à vontade e mantém a conversa aberta. Palavras como 'propose' (propor) ou 'suggest' (sugerir) são muito úteis aqui.",
+      "ex": [
+        {
+          "en": "We can offer you a ten percent discount if you buy today.",
+          "mean": "We are willing to lower the price by ten percent for a quick sale."
+        },
+        {
+          "en": "I would like to propose a different solution to this problem.",
+          "mean": "Let me suggest another way to fix this issue."
+        }
+      ]
+    },
+    {
+      "h": "Chegando a um Compromisso e Fazendo Concessões",
+      "p": "Negociar é uma via de mão dupla. Se você quer que a outra pessoa aceite seus termos, geralmente precisa oferecer algo em troca. Use frases condicionais para mostrar o que acontecerá se ela aceitar sua ideia. Isso demonstra que você é flexível e está pronto para cooperar.",
+      "ex": [
+        {
+          "en": "If you agree to sign the contract today, we will include free delivery.",
+          "mean": "We give you free shipping on the condition that you sign right now."
+        },
+        {
+          "en": "We can meet you halfway on the price.",
+          "mean": "Let's agree on a price right in the middle of our two offers."
+        }
+      ]
+    },
+    {
+      "h": "Recusas Educadas",
+      "p": "Às vezes, uma oferta não é boa o suficiente e você precisa dizer não. Em inglês, recusas diretas podem soar grosseiras. Em vez disso, explique por que a oferta não funciona para você e sugira uma alternativa. Mantenha sempre seu tom calmo e profissional.",
+      "ex": [
+        {
+          "en": "That sounds fair, but our budget is a bit too tight for that amount.",
+          "mean": "I understand, but we do not have enough money to pay that much."
+        },
+        {
+          "en": "Unfortunately, those terms do not work for us.",
+          "mean": "Sadly, we cannot accept these conditions."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "propose",
+      "mean": "sugerir uma ideia"
+    },
+    {
+      "en": "discount",
+      "mean": "reduzir o preço"
+    },
+    {
+      "en": "compromise",
+      "mean": "chegar a um acordo"
+    },
+    {
+      "en": "meet you halfway",
+      "mean": "aceitar um preço intermediário"
+    },
+    {
+      "en": "terms",
+      "mean": "condições de um negócio"
+    },
+    {
+      "en": "budget",
+      "mean": "dinheiro disponível"
+    },
+    {
+      "en": "counteroffer",
+      "mean": "uma contraproposta"
+    }
+  ],
+  "tip": "Pense na negociação como uma dança. Toda vez que seu parceiro dá um passo, você responde com um movimento equilibrado para manter o ritmo.",
+  "quiz": [
+    {
+      "ask": "Escolha a melhor frase para iniciar uma proposta",
+      "en": "We ___ you a ten percent discount if you buy today.",
+      "choices": [
+        "can offer",
+        "must give",
+        "will demand",
+        "should take"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Selecione a palavra correta para um acordo de preço intermediário",
+      "en": "Let's ___ you halfway on this deal.",
+      "choices": [
+        "meet",
+        "find",
+        "bring",
+        "see"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a maneira educada de recusar termos",
+      "en": "Unfortunately, those conditions do not ___ for us.",
+      "choices": [
+        "run",
+        "work",
+        "walk",
+        "move"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Selecione a palavra que significa dinheiro disponível",
+      "en": "Our ___ is too small to pay that high price.",
+      "choices": [
+        "wallet",
+        "bank",
+        "budget",
+        "pocket"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha o verbo correto para sugerir um plano",
+      "en": "I would like to ___ a different solution.",
+      "choices": [
+        "say",
+        "propose",
+        "tell",
+        "speak"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Selecione o significado de 'terms'",
+      "en": "The ___ of the contract are very clear.",
+      "choices": [
+        "conditions",
+        "pages",
+        "words",
+        "colors"
+      ],
+      "answer_index": 0
+    }
+  ]
+}
