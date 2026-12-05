@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-23",
+  "slug": "ordering-at-a-restaurant",
+  "cefr": "A1",
+  "cat": "phrases",
+  "emoji": "☕",
+  "title": "Ordinare cibo e bevande",
+  "summary": "Impara a ordinare cibo e bevande in un bar. Esercitati a usare espressioni gentili quando parli con il cameriere.",
+  "sections": [
+    {
+      "h": "Salutare e trovare un tavolo",
+      "p": "Quando entri in un bar o in un ristorante, la prima cosa da fare è salutare il personale e dire quante persone sono con te. Puoi usare espressioni come 'Salve' e 'Vorrei' per essere molto educato. Mantieni le frasi brevi e sorridi. In questo modo sarà facile per il cameriere aiutarti a trovare un bel posto in cui sederti.",
+      "ex": [
+        {
+          "en": "Hello, a table for two, please.",
+          "mean": "Chiedere un tavolo per due persone"
+        },
+        {
+          "en": "Hi, I would like a coffee, please.",
+          "mean": "Chiedere gentilmente da bere"
+        }
+      ]
+    },
+    {
+      "h": "Chiedere il menu e ordinare",
+      "p": "Successivamente, ti andrà di dare un'occhiata alle opzioni di cibo e bevande. Puoi chiedere 'Posso avere il menu, per favore?'. Quando sai cosa desideri, inizia l'ordinazione dicendo 'Posso avere' o 'Vorrei'. Ricordati sempre di dire 'per favore' e 'grazie', perché le buone maniere sono molto importanti.",
+      "ex": [
+        {
+          "en": "Can I have the menu, please?",
+          "mean": "Chiedere di vedere la lista dei cibi"
+        },
+        {
+          "en": "I would like a sandwich, please.",
+          "mean": "Comunicare al cameriere la tua scelta di cibo"
+        },
+        {
+          "en": "Can I have a glass of water?",
+          "mean": "Chiedere dell'acqua da bere"
+        }
+      ]
+    },
+    {
+      "h": "Chiedere il conto",
+      "p": "Quando hai finito di mangiare e bere, è il momento di andare. Devi chiedere quanti soldi pagare. Puoi guardare il cameriere e chiedere il conto. Puoi anche chiedere se accettano carte di credito o se devi pagare in contanti.",
+      "ex": [
+        {
+          "en": "Can I have the bill, please?",
+          "mean": "Chiedere di pagare il cibo"
+        },
+        {
+          "en": "How much is it?",
+          "mean": "Chiedere il prezzo totale"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "menu",
+      "mean": "elenco delle pietanze"
+    },
+    {
+      "en": "table",
+      "mean": "posto a sedere"
+    },
+    {
+      "en": "water",
+      "mean": "bevanda fredda"
+    },
+    {
+      "en": "coffee",
+      "mean": "bevanda calda marrone"
+    },
+    {
+      "en": "sandwich",
+      "mean": "pane con ripieno"
+    },
+    {
+      "en": "bill",
+      "mean": "foglio con il prezzo totale"
+    },
+    {
+      "en": "please",
+      "mean": "parola gentile"
+    },
+    {
+      "en": "thank you",
+      "mean": "parole per mostrare gratitudine"
+    }
+  ],
+  "tip": "Inizia sempre le tue ordinazioni con 'Posso avere' e concludi con 'per favore'. È un modo di parlare semplicissimo e molto educato!",
+  "quiz": [
+    {
+      "ask": "Scegli la frase gentile corretta",
+      "en": "___ a table for one, please.",
+      "choices": [
+        "Hello",
+        "Goodbye",
+        "No"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta per indicare la lista dei cibi",
+      "en": "Can I have the ___, please?",
+      "choices": [
+        "pen",
+        "menu",
+        "book"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli il modo corretto per ordinare una bevanda",
+      "en": "I ___ like a tea, please.",
+      "choices": [
+        "am",
+        "do",
+        "would"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta quando hai finito di mangiare",
+      "en": "Can I have the ___, please?",
+      "choices": [
+        "bill",
+        "chair",
+        "door"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola gentile corretta",
+      "en": "A coffee, ___.",
+      "choices": [
+        "bad",
+        "please",
+        "wrong"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la domanda da fare per conoscere il prezzo",
+      "en": "___ much is it?",
+      "choices": [
+        "How",
+        "What",
+        "Where"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

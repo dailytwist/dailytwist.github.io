@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-23",
+  "slug": "house-and-rooms",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "🏠",
+  "title": "Stanze e mobili",
+  "summary": "Impara i nomi delle diverse stanze di una casa. Imparerai anche i termini più comuni per i mobili.",
+  "sections": [
+    {
+      "h": "Le stanze della casa",
+      "p": "Una casa è composta da diverse stanze. In ogni stanza facciamo cose diverse. Ad esempio, dormiamo nella camera da letto e cuciniamo in cucina. Imparare i nomi di queste stanze ti aiuta a parlare della tua casa in inglese.",
+      "ex": [
+        {
+          "en": "This is my bedroom.",
+          "mean": "Qui ci dormo."
+        },
+        {
+          "en": "The kitchen is big.",
+          "mean": "La stanza dove si cucina è grande."
+        },
+        {
+          "en": "We watch TV in the living room.",
+          "mean": "Ci sediamo qui a guardare la televisione."
+        }
+      ]
+    },
+    {
+      "h": "I mobili della camera da letto",
+      "p": "Ogni stanza ha dei mobili. I mobili sono gli oggetti che mettiamo dentro una stanza per renderla funzionale. In camera da letto abbiamo un letto per dormire e un armadio per tenere i vestiti in ordine e al sicuro.",
+      "ex": [
+        {
+          "en": "My bed is soft.",
+          "mean": "Il mio posto in cui dormire è molto accogliente."
+        },
+        {
+          "en": "The clothes are in the wardrobe.",
+          "mean": "Le mie camicie e i miei pantaloni sono dentro l'armadio."
+        }
+      ]
+    },
+    {
+      "h": "I mobili del soggiorno",
+      "p": "Il soggiorno è il luogo in cui rilassarsi con la famiglia e gli amici. Di solito abbiamo un comodo divano su cui sederci e un tavolino per il caffè o i libri. È uno spazio molto accogliente.",
+      "ex": [
+        {
+          "en": "The sofa is red.",
+          "mean": "La lunga seduta è rossa."
+        },
+        {
+          "en": "There is a table in the room.",
+          "mean": "Qui c'è un mobile con quattro gambe."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "bedroom",
+      "mean": "stanza in cui si dorme"
+    },
+    {
+      "en": "kitchen",
+      "mean": "stanza in cui si cucina"
+    },
+    {
+      "en": "living room",
+      "mean": "stanza in cui ci si rilassa"
+    },
+    {
+      "en": "bathroom",
+      "mean": "stanza in cui ci si lava"
+    },
+    {
+      "en": "bed",
+      "mean": "mobile per dormire"
+    },
+    {
+      "en": "sofa",
+      "mean": "seduta comoda"
+    },
+    {
+      "en": "table",
+      "mean": "mobile piatto con gambe"
+    },
+    {
+      "en": "wardrobe",
+      "mean": "armadio per vestiti"
+    }
+  ],
+  "tip": "Gira per casa e tocca ogni mobile. Pronuncia il suo nome in inglese ad alta voce per tre volte.",
+  "quiz": [
+    {
+      "ask": "Scegli la stanza corretta",
+      "en": "We cook food in the ___.",
+      "choices": [
+        "bedroom",
+        "kitchen",
+        "bathroom"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli il mobile corretto",
+      "en": "You sleep in a ___ at night.",
+      "choices": [
+        "bed",
+        "table",
+        "sofa"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la stanza corretta",
+      "en": "We watch television in the ___ room.",
+      "choices": [
+        "bed",
+        "living",
+        "bath"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli il mobile corretto",
+      "en": "Put your clothes in the ___.",
+      "choices": [
+        "table",
+        "lamp",
+        "wardrobe"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la stanza corretta",
+      "en": "You take a shower in the ___.",
+      "choices": [
+        "kitchen",
+        "bedroom",
+        "bathroom"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli il mobile corretto",
+      "en": "Sit on the comfortable ___ and watch TV.",
+      "choices": [
+        "sofa",
+        "bed",
+        "wardrobe"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-23",
+  "slug": "food-and-drinks",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "🍎",
+  "title": "Cibo e bevande",
+  "summary": "Impara a denominare i cibi e le bevande più comuni in inglese. Esercitati a ordinare ciò che ti piace mangiare e bere.",
+  "sections": [
+    {
+      "h": "Parlare di cibo",
+      "p": "Mangiamo cibo tutti i giorni. Quando parliamo del cibo che ci piace, usiamo parole semplici. A colazione, pranzo o cena, possiamo mangiare frutta, pane o riso. Impariamo i nomi di alcuni cibi molto popolari che le persone mangiano in tutto il mondo.",
+      "ex": [
+        {
+          "en": "I eat an apple every day.",
+          "mean": "Le mele sono un frutto sano che mangio ogni giorno."
+        },
+        {
+          "en": "Do you like bread?",
+          "mean": "Una domanda per sapere se il pane ti sembra saporito."
+        }
+      ]
+    },
+    {
+      "h": "Parlare di bevande",
+      "p": "Quando hai sete, hai bisogno di bere. L'acqua è la bevanda migliore per il tuo corpo. Molte persone bevono anche tè o caffè la mattina, e succhi freddi quando fa caldo. Impariamo a parlare di queste bevande.",
+      "ex": [
+        {
+          "en": "I want a glass of water, please.",
+          "mean": "Un modo gentile per chiedere dell'acqua."
+        },
+        {
+          "en": "She drinks tea with breakfast.",
+          "mean": "Il tè è la sua bevanda preferita del mattino."
+        }
+      ]
+    },
+    {
+      "h": "Dire cosa ti piace",
+      "p": "È facile parlare di ciò che vuoi mangiare o bere. Puoi dire 'I like' per le cose che ti piacciono, o 'I want' quando ordini da mangiare in un negozio o in un ristorante. Le parole gentili come 'please' sono molto importanti.",
+      "ex": [
+        {
+          "en": "I like bananas.",
+          "mean": "Le banane sono un frutto che mi piace mangiare."
+        },
+        {
+          "en": "Coffee, please.",
+          "mean": "Un modo breve e gentile per ordinare il caffè."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "apple",
+      "mean": "un frutto rotondo rosso o verde"
+    },
+    {
+      "en": "bread",
+      "mean": "cibo cotto fatto con la farina"
+    },
+    {
+      "en": "water",
+      "mean": "liquido trasparente che beviamo"
+    },
+    {
+      "en": "tea",
+      "mean": "una bevanda calda fatta con le foglie"
+    },
+    {
+      "en": "coffee",
+      "mean": "una bevanda calda e scura del mattino"
+    },
+    {
+      "en": "rice",
+      "mean": "piccoli chicchi bianchi o marroni"
+    },
+    {
+      "en": "milk",
+      "mean": "liquido bianco delle mucche"
+    },
+    {
+      "en": "banana",
+      "mean": "un frutto lungo, dolce e giallo"
+    }
+  ],
+  "tip": "Guarda il cibo nella tua cucina e pronuncia i loro nomi in inglese ad alta voce. Ti aiuterà a ricordarli in fretta!",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta per riempire lo spazio vuoto",
+      "en": "I drink a glass of ___ when I am thirsty.",
+      "choices": [
+        "water",
+        "bread",
+        "apple",
+        "rice"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta per riempire lo spazio vuoto",
+      "en": "An ___ is a red or green fruit.",
+      "choices": [
+        "milk",
+        "apple",
+        "coffee",
+        "tea"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta per riempire lo spazio vuoto",
+      "en": "She drinks hot ___ in the morning.",
+      "choices": [
+        "water",
+        "banana",
+        "coffee",
+        "bread"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta per riempire lo spazio vuoto",
+      "en": "A ___ is a long yellow fruit.",
+      "choices": [
+        "banana",
+        "apple",
+        "rice",
+        "water"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta per riempire lo spazio vuoto",
+      "en": "We eat white ___ with our dinner.",
+      "choices": [
+        "tea",
+        "milk",
+        "water",
+        "rice"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Scegli la parola corretta per riempire lo spazio vuoto",
+      "en": "Cats and babies like to drink ___.",
+      "choices": [
+        "bread",
+        "milk",
+        "apple",
+        "coffee"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

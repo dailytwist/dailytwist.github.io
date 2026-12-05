@@ -1,0 +1,142 @@
+{
+  "date": "2026-10-23",
+  "slug": "prepositions-of-place",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "📦",
+  "title": "Dove si trova? Le preposizioni di luogo",
+  "summary": "Impara a usare parole semplici per dire dove sono le cose. Parlerai di oggetti di tutti i giorni nella tua casa.",
+  "sections": [
+    {
+      "h": "In, On e Under",
+      "p": "Usiamo 'in' quando qualcosa si trova all'interno di uno spazio o di una scatola. Usiamo 'on' quando qualcosa tocca la superficie superiore di un tavolo o del pavimento. Usiamo 'under' quando qualcosa si trova sotto un altro oggetto, come il pavimento sotto un tavolo. Queste sono le parole più comuni per i luoghi di tutti i giorni.",
+      "ex": [
+        {
+          "en": "The pen is in the bag.",
+          "mean": "La penna è dentro la borsa."
+        },
+        {
+          "en": "The book is on the table.",
+          "mean": "Il libro tocca la parte superiore del tavolo."
+        },
+        {
+          "en": "The cat is under the chair.",
+          "mean": "Il gatto è sotto la sedia."
+        }
+      ]
+    },
+    {
+      "h": "Next To e Between",
+      "p": "Usiamo 'next to' quando qualcosa è accanto a un'altra cosa senza spazio in mezzo. Usiamo 'between' quando qualcosa si trova nel mezzo di altre due cose. Guardati intorno nella tua stanza per fare pratica con queste posizioni proprio ora.",
+      "ex": [
+        {
+          "en": "The lamp is next to the bed.",
+          "mean": "La lampada è accanto al letto."
+        },
+        {
+          "en": "The phone is between the cups.",
+          "mean": "Il telefono è in mezzo a due tazze."
+        }
+      ]
+    },
+    {
+      "h": "Behind",
+      "p": "Usiamo 'behind' quando qualcosa si trova dietro a un altro oggetto. L'oggetto davanti ne nasconde una parte. Questo ti aiuta a descrivere stanze in cui le cose sono nascoste o posizionate sul retro.",
+      "ex": [
+        {
+          "en": "The shoes are behind the door.",
+          "mean": "Le scarpe sono dietro la porta."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "in",
+      "mean": "dentro"
+    },
+    {
+      "en": "on",
+      "mean": "sopra"
+    },
+    {
+      "en": "under",
+      "mean": "sotto"
+    },
+    {
+      "en": "next to",
+      "mean": "accanto"
+    },
+    {
+      "en": "between",
+      "mean": "nel mezzo"
+    },
+    {
+      "en": "behind",
+      "mean": "dietro"
+    }
+  ],
+  "tip": "Guarda la tua scrivania in questo momento. Ad alta voce, di' dove si trovano tre cose usando 'in', 'on' o 'next to'.",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "The apple is ___ the bowl.",
+      "choices": [
+        "in",
+        "on",
+        "under"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "My keys are ___ the table.",
+      "choices": [
+        "in",
+        "on",
+        "behind"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "The rug is ___ the sofa.",
+      "choices": [
+        "in",
+        "between",
+        "under"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "The chair is ___ the desk.",
+      "choices": [
+        "next to",
+        "in",
+        "on"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "The table is ___ the two chairs.",
+      "choices": [
+        "next to",
+        "between",
+        "under"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "The dog is ___ the curtain.",
+      "choices": [
+        "on",
+        "next to",
+        "behind"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

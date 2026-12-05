@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-23",
+  "slug": "present-simple-questions",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "❓",
+  "title": "Formulare domande e frasi negative",
+  "summary": "Impara a fare domande e frasi negative con do e does. Potrai parlare delle tue abitudini quotidiane e della tua routine.",
+  "sections": [
+    {
+      "h": "Come creare frasi negative con do not e does not",
+      "p": "Quando vuoi dire di no al presente semplice, usa do not o does not prima del verbo. Usa do not (don't) con I, you, we e they. Usa does not (doesn't) con he, she e it. Ricorda che il verbo principale rimane nella forma base, senza alcuna 's' extra alla fine.",
+      "ex": [
+        {
+          "en": "I don't drink coffee in the morning.",
+          "mean": "Negare qualcosa su te stesso"
+        },
+        {
+          "en": "She doesn't work on Sundays.",
+          "mean": "Negare qualcosa su una terza persona"
+        },
+        {
+          "en": "We don't live in a big city.",
+          "mean": "Negare qualcosa su un gruppo"
+        }
+      ]
+    },
+    {
+      "h": "Come fare domande con do",
+      "p": "Per fare una domanda sulle abitudini, metti Do proprio all'inizio. Usa Do con I, you, we e they. Poi aggiungi il soggetto e il verbo. Mantieni la risposta breve e semplice con yes o no.",
+      "ex": [
+        {
+          "en": "Do you speak English?",
+          "mean": "Fare una domanda a un'altra persona"
+        },
+        {
+          "en": "Do they like pizza?",
+          "mean": "Chiedere informazioni su un gruppo"
+        },
+        {
+          "en": "Do we have time?",
+          "mean": "Chiedere informazioni su un piano condiviso"
+        }
+      ]
+    },
+    {
+      "h": "Come fare domande con does",
+      "p": "Usa Does quando fai domande su he, she o it. Metti Does all'inizio della frase. Proprio come nelle frasi negative, il verbo principale non ha bisogno della 's' perché la parola does indica già che si tratta di he, she o it.",
+      "ex": [
+        {
+          "en": "Does he play football?",
+          "mean": "Chiedere informazioni su un maschio"
+        },
+        {
+          "en": "Does she like cats?",
+          "mean": "Chiedere informazioni su una femmina"
+        },
+        {
+          "en": "Does it rain a lot here?",
+          "mean": "Chiedere com'è il tempo"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Do",
+      "mean": "ausiliare per le domande con I, you, we, they"
+    },
+    {
+      "en": "Does",
+      "mean": "ausiliare per le domande con he, she, it"
+    },
+    {
+      "en": "Don't",
+      "mean": "non (per I, you, we, they)"
+    },
+    {
+      "en": "Doesn't",
+      "mean": "non (per he, she, it)"
+    },
+    {
+      "en": "Question",
+      "mean": "frase che chiede informazioni"
+    },
+    {
+      "en": "Negative",
+      "mean": "dire di no"
+    },
+    {
+      "en": "Habit",
+      "mean": "azione abituale"
+    }
+  ],
+  "tip": "Ricorda la regola dell'aiutante: a 'He, she, it' piace sempre la lettera 's'. Quindi usa Does e Doesn't con loro!",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "___ you like music?",
+      "choices": [
+        "Does",
+        "Do",
+        "Is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "She ___ like tea.",
+      "choices": [
+        "don't",
+        "doesn't",
+        "isn't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "___ he work on Mondays?",
+      "choices": [
+        "Do",
+        "Are",
+        "Does"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "We ___ eat meat.",
+      "choices": [
+        "doesn't",
+        "don't",
+        "aren't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "___ they play tennis?",
+      "choices": [
+        "Do",
+        "Does",
+        "Are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "He ___ live in London.",
+      "choices": [
+        "don't",
+        "doesn't",
+        "not"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

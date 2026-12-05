@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-23",
+  "slug": "daily-routine",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "☀️",
+  "title": "La mia routine mattutina",
+  "summary": "Impara a parlare della tua mattina. Scopri tre importanti azioni della routine quotidiana.",
+  "sections": [
+    {
+      "h": "Svegliarsi",
+      "p": "Usiamo l'espressione 'wake up' quando smettiamo di dormire la mattina. Quando apri gli occhi e lasci il letto, ti svegli. Questa è di solito la primissima cosa che facciamo ogni singolo giorno prima di iniziare la nostra mattinata impegnata.",
+      "ex": [
+        {
+          "en": "I wake up at seven o'clock.",
+          "mean": "I miei occhi si aprono alle 7:00."
+        },
+        {
+          "en": "You wake up early on Mondays.",
+          "mean": "Smetti di dormire presto all'inizio della settimana."
+        }
+      ]
+    },
+    {
+      "h": "Vestirsi",
+      "p": "Dopo aver lasciato il letto, devi metterti i vestiti. Per questa azione diciamo 'get dressed'. Ti togli il pigiama e indossi una maglia, dei pantaloni o un vestito per la nuova giornata.",
+      "ex": [
+        {
+          "en": "I get dressed in my bedroom.",
+          "mean": "Mi metto i vestiti in camera mia."
+        },
+        {
+          "en": "She gets dressed quickly.",
+          "mean": "Lei si veste velocemente."
+        }
+      ]
+    },
+    {
+      "h": "Fare colazione",
+      "p": "La mattina il nostro corpo ha bisogno di cibo ed energia. Il primo pasto della giornata è la colazione. Usiamo l'espressione 'have breakfast' per parlare del consumo di questo pasto mattutino.",
+      "ex": [
+        {
+          "en": "We have breakfast in the kitchen.",
+          "mean": "Mangiamo il nostro cibo mattutino insieme."
+        },
+        {
+          "en": "Do you have breakfast every day?",
+          "mean": "Hai l'abitudine di mangiare la mattina?"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "wake up",
+      "mean": "smettere di dormire"
+    },
+    {
+      "en": "get dressed",
+      "mean": "mettersi i vestiti"
+    },
+    {
+      "en": "have breakfast",
+      "mean": "mangiare il pasto mattutino"
+    },
+    {
+      "en": "morning",
+      "mean": "prima parte della giornata"
+    },
+    {
+      "en": "bed",
+      "mean": "dove dormi"
+    },
+    {
+      "en": "clothes",
+      "mean": "cosa indossi"
+    },
+    {
+      "en": "food",
+      "mean": "cosa mangi"
+    }
+  ],
+  "tip": "Racconta la tua routine mattutina ad alta voce ogni giorno. Fai l'azione e pronuncia le parole in inglese nello stesso momento!",
+  "quiz": [
+    {
+      "ask": "Scegli l'azione corretta",
+      "en": "I open my eyes and stop sleeping. I ___ at seven o'clock.",
+      "choices": [
+        "get dressed",
+        "wake up",
+        "have breakfast"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli l'azione corretta",
+      "en": "Now I put on my shirt and pants. I ___.",
+      "choices": [
+        "get dressed",
+        "wake up",
+        "sleep"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli l'azione corretta",
+      "en": "I eat bread and drink coffee in the morning. I ___.",
+      "choices": [
+        "wake up",
+        "get dressed",
+        "have breakfast"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "Breakfast is the first ___ of the day.",
+      "choices": [
+        "sleep",
+        "meal",
+        "night"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la traduzione corretta",
+      "en": "What does 'wake up' mean?",
+      "choices": [
+        "stop sleeping",
+        "eat food",
+        "wear clothes"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la domanda corretta",
+      "en": "___ do you have breakfast?",
+      "choices": [
+        "Where",
+        "What time",
+        "Who"
+      ],
+      "answer_index": 1
+    }
+  ]
+}
