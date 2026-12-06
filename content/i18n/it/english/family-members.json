@@ -1,0 +1,166 @@
+{
+  "date": "2026-10-22",
+  "slug": "family-members",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "👨‍👩‍",
+  "title": "Parlare della tua famiglia",
+  "summary": "Impara a nominare i membri della tua famiglia in inglese. Esercitati a dire chi fa parte della tua famiglia usando parole semplici.",
+  "sections": [
+    {
+      "h": "Genitori e fratelli",
+      "p": "In inglese usiamo parole speciali per le persone della nostra famiglia. Tua madre e tuo padre sono i tuoi genitori. Un fratello è un ragazzo nato da tua madre e tuo padre. Una sorella è una ragazza nata da tua madre e tuo padre. Usiamo il verbo 'have' per parlare della nostra famiglia. Ad esempio, puoi dire 'I have one brother' oppure 'I have a sister'.",
+      "ex": [
+        {
+          "en": "This is my mother.",
+          "mean": "Presentare la propria madre."
+        },
+        {
+          "en": "I have one brother.",
+          "mean": "Dire di avere un fratello."
+        },
+        {
+          "en": "She is my sister.",
+          "mean": "Mostrare la propria sorella."
+        }
+      ]
+    },
+    {
+      "h": "Marito, moglie e figli",
+      "p": "Quando le persone si sposano, l'uomo è un marito e la donna è una moglie. Tuo figlio è il tuo bambino. Tua figlia è la tua bambina. Insieme, sono i tuoi figli. Puoi dire 'I have two children' per parlare di tuo figlio e tua figlia in modo semplice e chiaro.",
+      "ex": [
+        {
+          "en": "He is my husband.",
+          "mean": "Presentare il proprio marito."
+        },
+        {
+          "en": "We have a daughter.",
+          "mean": "Dire di avere una figlia."
+        },
+        {
+          "en": "This is my son.",
+          "mean": "Presentare il proprio figlio."
+        }
+      ]
+    },
+    {
+      "h": "Nonni",
+      "p": "I genitori di tua madre e i genitori di tuo padre sono i tuoi nonni. L'uomo è tuo nonno e la donna è tua nonna. Nell'inglese di tutti i giorni, molte persone li chiamano 'grandpa' e 'grandma' perché suona amichevole e caloroso. Puoi dire 'My grandparents are very nice'.",
+      "ex": [
+        {
+          "en": "This is my grandfather.",
+          "mean": "Presentare il padre di un genitore."
+        },
+        {
+          "en": "My grandmother is kind.",
+          "mean": "Descrivere la madre di un genitore."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "mother",
+      "mean": "genitore di sesso femminile"
+    },
+    {
+      "en": "father",
+      "mean": "genitore di sesso maschile"
+    },
+    {
+      "en": "brother",
+      "mean": "fratello"
+    },
+    {
+      "en": "sister",
+      "mean": "sorella"
+    },
+    {
+      "en": "husband",
+      "mean": "uomo sposato"
+    },
+    {
+      "en": "wife",
+      "mean": "donna sposata"
+    },
+    {
+      "en": "son",
+      "mean": "figlio maschio"
+    },
+    {
+      "en": "daughter",
+      "mean": "figlia femmina"
+    },
+    {
+      "en": "grandfather",
+      "mean": "padre di un genitore"
+    },
+    {
+      "en": "grandmother",
+      "mean": "madre di un genitore"
+    }
+  ],
+  "tip": "Guarda le foto della tua famiglia sul telefono. Indica ogni persona e pronuncia ad alta voce il suo nome in inglese.",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "My mother and father are my ___.",
+      "choices": [
+        "parents",
+        "brothers",
+        "children"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "A boy from your mother and father is your ___.",
+      "choices": [
+        "sister",
+        "brother",
+        "wife"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "This is my ___ . She is married to me.",
+      "choices": [
+        "husband",
+        "son",
+        "wife"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "My parent's mother is my ___.",
+      "choices": [
+        "grandmother",
+        "grandfather",
+        "daughter"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "A girl child is your ___.",
+      "choices": [
+        "son",
+        "daughter",
+        "brother"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "I ___ one sister.",
+      "choices": [
+        "has",
+        "is",
+        "have"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

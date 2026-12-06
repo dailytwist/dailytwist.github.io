@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-22",
+  "slug": "days-and-months",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "📅",
+  "title": "Giorni, mesi e stagioni",
+  "summary": "Impara a parlare di giorni, mesi e stagioni in inglese. Fai pratica usandoli per dire l'ora e fare programmi.",
+  "sections": [
+    {
+      "h": "Giorni della settimana",
+      "p": "Ci sono sette giorni in una settimana. Usiamo le lettere maiuscole per tutti i giorni come lunedì e martedì. Usiamo 'on' prima di un giorno, per esempio 'on Monday'. Il fine settimana è sabato e domenica.",
+      "ex": [
+        {
+          "en": "Today is Monday.",
+          "mean": "Questo è il giorno di oggi."
+        },
+        {
+          "en": "I work on Tuesday.",
+          "mean": "Il mio giorno lavorativo è martedì."
+        },
+        {
+          "en": "We rest on Sunday.",
+          "mean": "La domenica è un giorno di riposo."
+        }
+      ]
+    },
+    {
+      "h": "Mesi dell'anno",
+      "p": "Ci sono dodici mesi in un anno. L'anno inizia a gennaio e finisce a dicembre. Usiamo le lettere maiuscole anche per i mesi. Usiamo 'in' prima di un mese, come 'in January'.",
+      "ex": [
+        {
+          "en": "My birthday is in January.",
+          "mean": "Il mese della mia nascita è gennaio."
+        },
+        {
+          "en": "School starts in September.",
+          "mean": "L'anno scolastico inizia a settembre."
+        }
+      ]
+    },
+    {
+      "h": "Le quattro stagioni",
+      "p": "Un anno ha quattro stagioni: primavera, estate, autunno e inverno. Ogni stagione porta un tempo diverso. Usiamo 'in' prima delle stagioni, come 'in summer'.",
+      "ex": [
+        {
+          "en": "It is hot in summer.",
+          "mean": "Il clima estivo è caldo."
+        },
+        {
+          "en": "It snows in winter.",
+          "mean": "L'inverno ha la neve."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Monday",
+      "mean": "primo giorno lavorativo"
+    },
+    {
+      "en": "Saturday",
+      "mean": "giorno del fine settimana"
+    },
+    {
+      "en": "January",
+      "mean": "primo mese"
+    },
+    {
+      "en": "December",
+      "mean": "ultimo mese"
+    },
+    {
+      "en": "Spring",
+      "mean": "stagione dei fiori"
+    },
+    {
+      "en": "Summer",
+      "mean": "stagione calda"
+    },
+    {
+      "en": "Autumn",
+      "mean": "stagione autunnale"
+    },
+    {
+      "en": "Winter",
+      "mean": "stagione fredda"
+    }
+  ],
+  "tip": "Crea un mini calendario per la tua scrivania e scrivici sopra un evento in inglese ogni singolo giorno.",
+  "quiz": [
+    {
+      "ask": "Scegli il giorno corretto",
+      "en": "After Monday comes ___.",
+      "choices": [
+        "Tuesday",
+        "Sunday",
+        "Friday"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la preposizione corretta",
+      "en": "My birthday is ___ July.",
+      "choices": [
+        "on",
+        "in",
+        "at"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la stagione corretta",
+      "en": "The weather is very hot in ___.",
+      "choices": [
+        "winter",
+        "autumn",
+        "summer"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli il mese corretto",
+      "en": "The first month of the year is ___.",
+      "choices": [
+        "December",
+        "January",
+        "March"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli il giorno corretto",
+      "en": "Saturday and Sunday are the ___.",
+      "choices": [
+        "weekdays",
+        "weekend",
+        "months"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la preposizione corretta",
+      "en": "We have no class ___ Friday.",
+      "choices": [
+        "in",
+        "at",
+        "on"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

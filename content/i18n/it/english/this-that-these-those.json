@@ -1,0 +1,138 @@
+{
+  "date": "2026-10-22",
+  "slug": "this-that-these-those",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "👉",
+  "title": "This, That, These, Those",
+  "summary": "Impara a indicare cose che sono vicine a te o lontane. Imparerai anche a parlare di una sola cosa o di più cose.",
+  "sections": [
+    {
+      "h": "This e These (Vicino)",
+      "p": "Usa 'this' quando parli di una sola cosa che ti è vicina. Ad esempio, una penna in mano. Usa 'these' quando parli di due o più cose che ti sono vicine. Entrambe le parole si usano per cose vicine al tuo corpo o proprio di fronte a te.",
+      "ex": [
+        {
+          "en": "This is my coffee.",
+          "mean": "Il caffè è nella mia mano o proprio qui."
+        },
+        {
+          "en": "These shoes are new.",
+          "mean": "Le scarpe sono ai miei piedi in questo momento."
+        }
+      ]
+    },
+    {
+      "h": "That e Those (Lontano)",
+      "p": "Usa 'that' quando parli di una sola cosa lontana da te. Ad esempio, un'auto in fondo alla via. Usa 'those' quando parli di due o più cose che sono lontane. Entrambe le parole si usano per cose che non puoi toccare facilmente.",
+      "ex": [
+        {
+          "en": "That is a big house.",
+          "mean": "La casa è laggiù, molto lontano."
+        },
+        {
+          "en": "Look at those birds in the tree.",
+          "mean": "Gli uccellini sono in alto sull'albero."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "this",
+      "mean": "una cosa vicina"
+    },
+    {
+      "en": "that",
+      "mean": "una cosa lontana"
+    },
+    {
+      "en": "these",
+      "mean": "molte cose vicine"
+    },
+    {
+      "en": "those",
+      "mean": "molte cose lontane"
+    },
+    {
+      "en": "near",
+      "mean": "vicino a te"
+    },
+    {
+      "en": "far",
+      "mean": "non vicino"
+    },
+    {
+      "en": "thing",
+      "mean": "un oggetto"
+    }
+  ],
+  "tip": "Guarda le tue mani! Se puoi toccarlo, usa 'this' o 'these'. Se devi indicare qualcosa più lontano, usa 'that' o 'those'.",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta per un singolo oggetto vicino a te",
+      "en": "___ is my phone in my hand.",
+      "choices": [
+        "That",
+        "This",
+        "Those",
+        "These"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta per molti oggetti lontani da te",
+      "en": "Look at ___ stars in the night sky.",
+      "choices": [
+        "this",
+        "that",
+        "those",
+        "these"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta per un singolo oggetto lontano da te",
+      "en": "Whose car is ___ parked down the street?",
+      "choices": [
+        "that",
+        "these",
+        "this",
+        "those"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta per molti oggetti vicini a te",
+      "en": "I like ___ apples I am holding.",
+      "choices": [
+        "that",
+        "this",
+        "those",
+        "these"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Scegli la parola corretta per un oggetto vicino",
+      "en": "Is ___ your jacket on the chair next to you?",
+      "choices": [
+        "these",
+        "this",
+        "those",
+        "that"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta per oggetti plurali lontani",
+      "en": "I want to buy ___ shoes in the shop window across the street.",
+      "choices": [
+        "this",
+        "that",
+        "these",
+        "those"
+      ],
+      "answer_index": 3
+    }
+  ]
+}

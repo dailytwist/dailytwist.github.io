@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-22",
+  "slug": "articles-a-an-the",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "📚",
+  "title": "A, An e The",
+  "summary": "Impara quando usare 'a', 'an' e 'the'. Queste piccole parole ti aiutano a parlare di persone, luoghi e cose.",
+  "sections": [
+    {
+      "h": "Uso di A e An",
+      "p": "Usiamo 'a' o 'an' per indicare una sola cosa quando ne parliamo per la prima volta. Usa 'a' davanti alle parole che iniziano con un suono consonantico, come a book o a car. Usa 'an' davanti alle parole che iniziano con un suono vocalico, come an apple o an egg. Aiuta il tuo parlato a risultare scorrevole.",
+      "ex": [
+        {
+          "en": "I have a dog.",
+          "mean": "Ho un cane."
+        },
+        {
+          "en": "She eats an apple every day.",
+          "mean": "Lei mangia una mela al giorno."
+        },
+        {
+          "en": "He wants a new phone.",
+          "mean": "Lui ha bisogno di un nuovo cellulare."
+        }
+      ]
+    },
+    {
+      "h": "Uso di The",
+      "p": "Usiamo 'the' quando chi ascolta o legge sa già a quale cosa ci riferiamo. Forse ce n'è una sola, oppure ne abbiamo già parlato prima. Ad esempio, essendoci un solo sole in cielo, diciamo 'the sun'. Se compri un'auto, la prima volta sarà 'a car', ma la volta successiva diventerà 'the car'.",
+      "ex": [
+        {
+          "en": "The sun is very hot today.",
+          "mean": "Il nostro sole ora è caldo."
+        },
+        {
+          "en": "Please close the door.",
+          "mean": "Chiudi quella specifica porta."
+        },
+        {
+          "en": "I see a cat. The cat is black.",
+          "mean": "Prima menzioni un gatto, poi quel gatto specifico."
+        }
+      ]
+    },
+    {
+      "h": "Nessun Articolo",
+      "p": "A volte non usiamo alcun articolo davanti a una parola. Lo facciamo quando parliamo di cose plurali in generale, o di cose uncountable come l'acqua e il latte in generale. Ad esempio, diciamo 'I like cats' e non 'I like the cats' quando intendiamo tutti i gatti del mondo.",
+      "ex": [
+        {
+          "en": "I like music.",
+          "mean": "Mi piace la musica in generale."
+        },
+        {
+          "en": "Dogs are friendly animals.",
+          "mean": "Tutti i cani sono solitamente amichevoli."
+        },
+        {
+          "en": "She drinks water every morning.",
+          "mean": "Acqua in generale, non una bottiglia specifica."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "a",
+      "mean": "usato prima dei suoni consonantici"
+    },
+    {
+      "en": "an",
+      "mean": "usato prima dei suoni vocalici"
+    },
+    {
+      "en": "the",
+      "mean": "usato per cose specifiche"
+    },
+    {
+      "en": "consonant",
+      "mean": "lettere come b, c, d"
+    },
+    {
+      "en": "vowel",
+      "mean": "lettere a, e, i, o, u"
+    },
+    {
+      "en": "specific",
+      "mean": "una cosa esatta"
+    },
+    {
+      "en": "general",
+      "mean": "parlare di tutte le cose"
+    }
+  ],
+  "tip": "Ricorda: 'a' e 'an' si usano per una cosa nuova. 'The' si usa per qualcosa che già conosciamo.",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "I want ___ apple, please.",
+      "choices": [
+        "a",
+        "an",
+        "the"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "She has ___ new car.",
+      "choices": [
+        "a",
+        "an",
+        "the"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "Look at ___ moon tonight!",
+      "choices": [
+        "a",
+        "an",
+        "the"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "He is reading ___ book.",
+      "choices": [
+        "an",
+        "the",
+        "a"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "Pass me ___ salt, please.",
+      "choices": [
+        "the",
+        "a",
+        "an"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "She eats ___ egg for breakfast.",
+      "choices": [
+        "a",
+        "the",
+        "an"
+      ],
+      "answer_index": 2
+    }
+  ]
+}
