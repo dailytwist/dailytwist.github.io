@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-28",
+  "slug": "money-and-banking",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "💳",
+  "title": "Falando sobre Dinheiro e Bancos",
+  "summary": "Aprenda palavras úteis para gerenciar seu dinheiro no banco. Você vai praticar como falar sobre economizar, gastar e usar contas.",
+  "sections": [
+    {
+      "h": "Mantendo seu Dinheiro Seguro",
+      "p": "Quando você tem dinheiro, precisa de um lugar seguro para guardá-lo. Um banco é uma empresa que mantém seu dinheiro seguro. Você pode abrir uma conta bancária, que é o seu espaço pessoal no banco. Todo mês, você pode receber um extrato bancário. Este é um pedaço de papel ou um arquivo digital que mostra todo o dinheiro que entra e sai.",
+      "ex": [
+        {
+          "en": "I need to open a new bank account today.",
+          "mean": "Eu quero iniciar um relacionamento com um banco para guardar meu dinheiro."
+        },
+        {
+          "en": "Please check your bank statement to see where your money went.",
+          "mean": "Olhe a lista das suas movimentações de dinheiro recentes."
+        }
+      ]
+    },
+    {
+      "h": "Colocando e Retirando Dinheiro",
+      "p": "Quando você trabalha, seu empregador lhe dá dinheiro. Você pode depositar esse dinheiro na sua conta, o que significa que você o coloca lá. Quando precisa de dinheiro em espécie para comprar comida ou roupas, você pode sacar dinheiro, o que significa que você o retira da sua conta usando um caixa eletrônico ou falando com um caixa.",
+      "ex": [
+        {
+          "en": "I will deposit my paycheck into my savings account.",
+          "mean": "Vou colocar o dinheiro que ganhei no banco."
+        },
+        {
+          "en": "I need to withdraw some cash for the bus.",
+          "mean": "Eu preciso tirar dinheiro em espécie do caixa eletrônico."
+        }
+      ]
+    },
+    {
+      "h": "Economizando para o Futuro",
+      "p": "É sempre uma boa ideia guardar um pouco de dinheiro para depois. Isso se chama economizar dinheiro. Você pode colocar o dinheiro excedente em uma poupança. Às vezes, o banco te dá um dinheirinho extra como recompensa por manter seu dinheiro lá. Esse dinheiro extra se chama juros.",
+      "ex": [
+        {
+          "en": "I am trying to save money for a nice holiday.",
+          "mean": "Estou guardando meu dinheiro em vez de gastá-lo agora."
+        },
+        {
+          "en": "This account gives me a good rate of interest.",
+          "mean": "O banco me paga um dinheirinho extra por usar a conta deles."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "bank account",
+      "mean": "espaço pessoal em um banco"
+    },
+    {
+      "en": "deposit",
+      "mean": "colocar dinheiro"
+    },
+    {
+      "en": "withdraw",
+      "mean": "retirar dinheiro"
+    },
+    {
+      "en": "savings account",
+      "mean": "conta para guardar dinheiro"
+    },
+    {
+      "en": "bank statement",
+      "mean": "lista de movimentações financeiras"
+    },
+    {
+      "en": "interest",
+      "mean": "dinheiro extra do banco"
+    },
+    {
+      "en": "ATM",
+      "mean": "caixa eletrônico"
+    }
+  ],
+  "tip": "Tente etiquetar as coisas ao seu redor com palavras de banco em inglês, como escrever 'ATM' em uma foto de um caixa eletrônico para lembrar facilmente.",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I need to ___ some money out of the machine to buy lunch.",
+      "choices": [
+        "deposit",
+        "withdraw",
+        "save"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "She wants to open a new ___ at the local bank.",
+      "choices": [
+        "bank account",
+        "ATM",
+        "statement"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Every month, I look at my ___ to see my spending.",
+      "choices": [
+        "interest",
+        "cash",
+        "bank statement"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I will ___ my paycheck into the bank this afternoon.",
+      "choices": [
+        "deposit",
+        "withdraw",
+        "borrow"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "The bank pays me a little ___ on the money I keep there.",
+      "choices": [
+        "statement",
+        "interest",
+        "account"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I need to find an ___ to get some paper money.",
+      "choices": [
+        "account",
+        "interest",
+        "ATM"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

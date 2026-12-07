@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-28",
+  "slug": "linking-words",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🌉",
+  "title": "Conectando suas Ideias: Palavras de Transição",
+  "summary": "Nesta aula, você aprenderá a conectar suas frases com clareza. Vamos ver palavras que indicam motivos e ideias opostas.",
+  "sections": [
+    {
+      "h": "Mostrando Motivos: Because e So",
+      "p": "Usamos 'because' para dar o motivo de algo. Ele responde à pergunta 'por quê?'. Usamos 'so' para falar sobre o resultado de uma ação. O 'because' vem antes do motivo, enquanto o 'so' vem antes do resultado. Essas palavras tornam sua fala e sua escrita muito mais naturais.",
+      "ex": [
+        {
+          "en": "I stayed at home because it was raining.",
+          "mean": "A chuva é o motivo pelo qual fiquei em casa."
+        },
+        {
+          "en": "It was raining, so I took an umbrella.",
+          "mean": "Levar um guarda-chuva é o resultado da chuva."
+        }
+      ]
+    },
+    {
+      "h": "Contrastando Ideias: Although",
+      "p": "Usamos 'although' para mostrar um contraste inesperado entre duas ideias. Ele nos diz que algo aconteceu mesmo quando havia uma situação difícil. Geralmente, ele fica no começo ou no meio da frase.",
+      "ex": [
+        {
+          "en": "Although he was tired, he finished his homework.",
+          "mean": "Ele estava cansado, mas trabalhou mesmo assim."
+        },
+        {
+          "en": "She bought the shoes although they were expensive.",
+          "mean": "O preço era alto, mas ela ainda assim os comprou."
+        }
+      ]
+    },
+    {
+      "h": "Contrastes Formais: However e Therefore",
+      "p": "Palavras como 'however' e 'therefore' são frequentemente usadas na escrita ou em falas mais formais. 'However' é semelhante a 'although' e mostra um contraste. 'Therefore' é semelhante a 'so' e mostra um resultado direto. Normalmente, colocamos uma vírgula depois delas.",
+      "ex": [
+        {
+          "en": "The train was late. However, we arrived on time.",
+          "mean": "O atraso do trem foi um problema, mas ainda assim chegamos cedo o bastante."
+        },
+        {
+          "en": "He studied very hard; therefore, he passed the exam.",
+          "mean": "Seu trabalho duro resultou na aprovação na prova."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "because",
+      "mean": "dá um motivo"
+    },
+    {
+      "en": "so",
+      "mean": "mostra um resultado"
+    },
+    {
+      "en": "although",
+      "mean": "mostra um contraste"
+    },
+    {
+      "en": "however",
+      "mean": "no entanto ou mas"
+    },
+    {
+      "en": "therefore",
+      "mean": "por esse motivo"
+    },
+    {
+      "en": "result",
+      "mean": "o que acontece depois"
+    },
+    {
+      "en": "reason",
+      "mean": "por que algo acontece"
+    }
+  ],
+  "tip": "Tente escrever duas frases verdadeiras sobre o seu dia e depois conecte-as usando 'because' ou 'so'. A prática leva à perfeição!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra de ligação correta",
+      "en": "I wore a coat ___ it was very cold outside.",
+      "choices": [
+        "because",
+        "so",
+        "however"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra de ligação correta",
+      "en": "She missed the bus, ___ she was late for work.",
+      "choices": [
+        "although",
+        "so",
+        "because"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra de ligação correta",
+      "en": "___ the test was difficult, he got a good grade.",
+      "choices": [
+        "Therefore",
+        "Because",
+        "Although"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra de ligação correta",
+      "en": "The hotel was old. ___, it was very clean and comfortable.",
+      "choices": [
+        "However",
+        "So",
+        "Because"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra de ligação correta",
+      "en": "They practiced every day; ___, they won the match.",
+      "choices": [
+        "although",
+        "therefore",
+        "however"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a opção correta",
+      "en": "I love cooking, ___ I don't have much free time.",
+      "choices": [
+        "because",
+        "therefore",
+        "although"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

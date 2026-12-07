@@ -1,0 +1,142 @@
+{
+  "date": "2026-10-28",
+  "slug": "social-media-english",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "📱",
+  "title": "Falando Sobre Redes Sociais",
+  "summary": "Aprenda quatro palavras comuns para falar sobre a sua vida online. Pratique como postar, compartilhar, seguir e encontrar os assuntos do momento.",
+  "sections": [
+    {
+      "h": "Postar e Compartilhar",
+      "p": "Quando você coloca uma nova foto ou mensagem na internet para as pessoas verem, você posta. Se você gosta de algo que um amigo colocou online e quer que os seus amigos vejam também, você compartilha. Essas duas ações são as formas mais comuns de conversar com as pessoas nas redes sociais no dia a dia.",
+      "ex": [
+        {
+          "en": "I want to post a picture of my cat.",
+          "mean": "Eu quero colocar uma foto nova de gato na internet."
+        },
+        {
+          "en": "Please share my message with your friends.",
+          "mean": "Por favor, deixe seus amigos verem a minha mensagem também."
+        }
+      ]
+    },
+    {
+      "h": "Seguir",
+      "p": "Quando você segue alguém nas redes sociais, você escolhe ver as novas postagens dessa pessoa todos os dias. Você pode seguir seus amigos, seus músicos favoritos ou contas divertidas. As atualizações deles sempre aparecerão na sua tela principal.",
+      "ex": [
+        {
+          "en": "I follow a lot of great travel bloggers.",
+          "mean": "Eu recebo atualizações frequentes de muitas contas de viagens."
+        },
+        {
+          "en": "Do you follow me on Instagram?",
+          "mean": "Você olha o meu perfil e as minhas atualizações?"
+        }
+      ]
+    },
+    {
+      "h": "Em Alta",
+      "p": "Quando um assunto ou um vídeo está em alta, significa que muitas pessoas estão falando sobre ele ou assistindo a ele neste exato momento. É algo muito popular na internet hoje. Você pode conferir a lista de mais comentados para ver o que há de novo e emocionante.",
+      "ex": [
+        {
+          "en": "That funny video is trending today.",
+          "mean": "Todo mundo está assistindo àquele vídeo engraçado agora."
+        },
+        {
+          "en": "What topics are trending in your country?",
+          "mean": "Sobre o que as pessoas estão mais falando online?"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "post",
+      "mean": "colocar conteúdo na internet"
+    },
+    {
+      "en": "share",
+      "mean": "enviar para os outros"
+    },
+    {
+      "en": "follow",
+      "mean": "inscrever-se para receber atualizações"
+    },
+    {
+      "en": "trending",
+      "mean": "muito popular agora"
+    },
+    {
+      "en": "social media",
+      "mean": "redes online"
+    },
+    {
+      "en": "profile",
+      "mean": "página pessoal"
+    }
+  ],
+  "tip": "Pense em um aplicativo real que você usa todos os dias. Tente citar três coisas que você quer postar ou compartilhar nele hoje.",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I want to ___ a nice photo of my dinner on my profile.",
+      "choices": [
+        "follow",
+        "post",
+        "trending"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "If you like my article, please ___ it on your page.",
+      "choices": [
+        "share",
+        "follow",
+        "post"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I ___ my favorite singer to see all her new photos.",
+      "choices": [
+        "trending",
+        "share",
+        "follow"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Look at the news! This topic is ___ all over the world.",
+      "choices": [
+        "trending",
+        "post",
+        "follow"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha o significado correto",
+      "en": "What does it mean when a video is trending?",
+      "choices": [
+        "It is very old.",
+        "Many people are watching it now.",
+        "It is hard to find."
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha o significado correto",
+      "en": "What do you do when you follow someone?",
+      "choices": [
+        "You block their account.",
+        "You see their new posts.",
+        "You delete their messages."
+      ],
+      "answer_index": 1
+    }
+  ]
+}

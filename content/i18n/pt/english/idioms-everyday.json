@@ -1,0 +1,174 @@
+{
+  "date": "2026-10-28",
+  "slug": "idioms-everyday",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "🎨",
+  "title": "10 Expressões Idiomáticas do Inglês do Dia a Dia",
+  "summary": "Aprenda 10 expressões comuns em inglês que os nativos usam todos os dias. Descubra o que elas realmente significam para você soar mais natural.",
+  "sections": [
+    {
+      "h": "Cores e Emoções",
+      "p": "Os falantes de inglês costumam usar cores para falar sobre como se sentem. Quando você está triste, pode se sentir \"azul\" (feel blue). Quando recebe um presente surpresa ou uma boa notícia do nada, isso acontece completamente de surpresa. Essas expressões coloridas tornam as conversas diárias muito mais interessantes e divertidas de ouvir.",
+      "ex": [
+        {
+          "en": "I was feeling a bit blue yesterday, so I watched my favorite comedy movie.",
+          "mean": "Eu estava me sentindo meio para baixo ontem, entendi assisti ao meu filme de comédia favorito."
+        },
+        {
+          "en": "The job offer came out of the blue, and I was so happy.",
+          "mean": "A proposta de emprego surgiu do nada, e eu fiquei super feliz."
+        },
+        {
+          "en": "She passed her driving test with flying colors.",
+          "mean": "Ela passou no teste de direção com louvor e muito sucesso."
+        }
+      ]
+    },
+    {
+      "h": "Comida e Animais",
+      "p": "Comida e animais são muito populares nas expressões em inglês. Se você estiver muito nervoso antes de uma grande apresentação, pode sentir pequenas criaturas se mexendo no seu estômago. Ou, se você sem querer contar um segredo que deveria ficar escondido, acaba causando um problemão para todo mundo.",
+      "ex": [
+        {
+          "en": "I had butterflies in my stomach before going on stage.",
+          "mean": "Fiquei com frio na barriga antes de subir ao palco."
+        },
+        {
+          "en": "Who spilled the beans about the surprise party?",
+          "mean": "Quem abriu o bico sobre a festa surpresa?"
+        },
+        {
+          "en": "Let's call it a day and go home.",
+          "mean": "Vamos dar uma pausa no trabalho por hoje e ir para casa."
+        }
+      ]
+    },
+    {
+      "h": "Ação e Sucesso",
+      "p": "Para falar sobre começar uma tarefa ou enfrentar uma situação difícil, os nativos usam expressões baseadas em ações. Em vez de enrolar muito, alguém pode pedir para você ir direto ao ponto. Quando você faz algo com perfeição, você acerta o alvo em cheio.",
+      "ex": [
+        {
+          "en": "Stop beating around the bush and tell me what you think.",
+          "mean": "Para de enrolar e me diz o que você acha."
+        },
+        {
+          "en": "You hit the nail on the head with that guess.",
+          "mean": "Você acertou em cheio na resposta."
+        },
+        {
+          "en": "Under the weather, I decided to stay in bed.",
+          "mean": "Me sentindo um pouco indisposto, decidi ficar na cama."
+        },
+        {
+          "en": "Cost an arm and a leg, but the laptop is great.",
+          "mean": "Custou os olhos da cara, mas o notebook é excelente."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "feel blue",
+      "mean": "ficar triste"
+    },
+    {
+      "en": "out of the blue",
+      "mean": "do nada"
+    },
+    {
+      "en": "flying colors",
+      "mean": "grande sucesso"
+    },
+    {
+      "en": "butterflies in my stomach",
+      "mean": "ficar nervoso"
+    },
+    {
+      "en": "spill the beans",
+      "mean": "contar um segredo"
+    },
+    {
+      "en": "call it a day",
+      "mean": "parar de trabalhar"
+    },
+    {
+      "en": "beat around the bush",
+      "mean": "enrolar"
+    },
+    {
+      "en": "hit the nail on the head",
+      "mean": "estar totalmente certo"
+    },
+    {
+      "en": "under the weather",
+      "mean": "sentir-se mal"
+    },
+    {
+      "en": "cost an arm and a leg",
+      "mean": "muito caro"
+    }
+  ],
+  "tip": "Não traduza as expressões idiomáticas ao pé da letra para o seu idioma, pois elas nãofarão sentido. Em vez disso, tente aprender a frase inteira como uma única ideia.",
+  "quiz": [
+    {
+      "ask": "Escolha a expressão correta para estar triste.",
+      "en": "Lately, John has been feeling ___ because his best friend moved away.",
+      "choices": [
+        "red",
+        "blue",
+        "green"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a expressão correta para parar de trabalhar.",
+      "en": "We have worked for eight hours. Let's ___ and go home.",
+      "choices": [
+        "call it a day",
+        "spill the beans",
+        "hit the nail"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a expressão correta para revelar um segredo.",
+      "en": "Mark accidentally ___ about the holiday destination.",
+      "choices": [
+        "ate the cake",
+        "spilled the beans",
+        "beat the bush"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a expressão correta para algo muito caro.",
+      "en": "That new sports car must ___!",
+      "choices": [
+        "be very cheap",
+        "cost an arm and a leg",
+        "fly with colors"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a expressão correta para estar nervoso.",
+      "en": "I always get ___ before a job interview.",
+      "choices": [
+        "blue skies",
+        "flying colors",
+        "butterflies in my stomach"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a expressão correta para estar certo.",
+      "en": "Your explanation of the problem really ___.",
+      "choices": [
+        "hit the nail on the head",
+        "spilled the beans",
+        "felt blue"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

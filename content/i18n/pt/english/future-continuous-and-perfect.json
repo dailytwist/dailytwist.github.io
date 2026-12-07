@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-28",
+  "slug": "future-continuous-and-perfect",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "🚀",
+  "title": "Olhando para o Futuro: Future Continuous e Future Perfect",
+  "summary": "Nesta lição, você vai aprender a usar dois tempos futuros muito úteis. Você será capaz de falar sobre ações em andamento e ações concluídas no futuro.",
+  "sections": [
+    {
+      "h": "Future Continuous",
+      "p": "Use o future continuous para falar sobre uma ação que estará em andamento em um momento específico no futuro. Nós o formamos com 'will be' mais o verbo terminado em '-ing'. Imagine uma foto tirada às 20h de amanhã: o que você está fazendo nessa foto? É aí que você usa esse tempo verbal.",
+      "ex": [
+        {
+          "en": "At 8 PM tonight, I will be watching my favorite TV show.",
+          "mean": "A ação começa antes das 20h e continua depois das 20h."
+        },
+        {
+          "en": "Don't call me at noon because I will be having a team meeting.",
+          "mean": "Eu estou no meio de uma reunião exatamente naquele horário."
+        }
+      ]
+    },
+    {
+      "h": "Future Perfect",
+      "p": "Use o future perfect para falar sobre uma ação que estará concluída antes de um momento específico no futuro. Nós o formamos com 'will have' mais o particípio passado do verbo. Pense nisso como olhar para trás a partir de um ponto no futuro para dizer que algo já foi feito.",
+      "ex": [
+        {
+          "en": "By next Friday, I will have finished my big project.",
+          "mean": "O projeto está completo antes da próxima sexta-feira chegar."
+        },
+        {
+          "en": "She will have moved to a new apartment by the end of June.",
+          "mean": "O processo de mudança está concluído antes de julho."
+        }
+      ]
+    },
+    {
+      "h": "Comparando os Dois Tempos",
+      "p": "Às vezes, as pessoas confundem esses dois tempos verbais, mas eles têm significados diferentes. O future continuous foca na jornada ou no processo acontecendo em um momento futuro. O future perfect foca no resultado final alcançado por um prazo limite no futuro. Escolha o correto dependendo se você se importa com o processo ou com a linha de chegada.",
+      "ex": [
+        {
+          "en": "At 10 AM, I will be working on the report.",
+          "mean": "Eu estou no meio da escrita bem naquele momento."
+        },
+        {
+          "en": "By 10 AM, I will have sent the report.",
+          "mean": "A tarefa está completamente pronta antes das 10h."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Future continuous",
+      "mean": "ação futura em andamento"
+    },
+    {
+      "en": "Future perfect",
+      "mean": "ação futura concluída"
+    },
+    {
+      "en": "In progress",
+      "mean": "acontecendo agora mesmo"
+    },
+    {
+      "en": "Deadline",
+      "mean": "prazo limite final"
+    },
+    {
+      "en": "Past participle",
+      "mean": "terceira forma do verbo"
+    },
+    {
+      "en": "By the time",
+      "mean": "no momento ou antes dele"
+    },
+    {
+      "en": "Action",
+      "mean": "algo que você faz"
+    },
+    {
+      "en": "Result",
+      "mean": "o resultado final"
+    }
+  ],
+  "tip": "Lembre-se de 'will be' para ações que acontecem ao longo do tempo, e 'will have' para prazos em que as coisas já estão concluídas.",
+  "quiz": [
+    {
+      "ask": "Escolha a forma futura correta",
+      "en": "This time tomorrow, we ___ on a sunny beach.",
+      "choices": [
+        "will be relaxing",
+        "will have relaxed",
+        "relaxing"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a forma futura correta",
+      "en": "By next year, they ___ a new house.",
+      "choices": [
+        "will be building",
+        "will have built",
+        "build"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a forma futura correta",
+      "en": "Don't visit at 3 PM because I ___ for my exam.",
+      "choices": [
+        "will have studied",
+        "studied",
+        "will be studying"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a forma futura correta",
+      "en": "She ___ cooking dinner by the time you arrive.",
+      "choices": [
+        "will have finished",
+        "will be finishing",
+        "finishes"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a forma futura correta",
+      "en": "At midnight, most people ___ sleeping.",
+      "choices": [
+        "will have slept",
+        "will be",
+        "will be sleeping"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a forma futura correta",
+      "en": "By the end of the month, I ___ all my books.",
+      "choices": [
+        "will have read",
+        "will be reading",
+        "read"
+      ],
+      "answer_index": 0
+    }
+  ]
+}
