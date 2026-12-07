@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-28",
+  "slug": "past-perfect",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "⏳",
+  "title": "Falando Sobre o Passado: O Past Perfect",
+  "summary": "Nesta aula, você vai aprender a falar sobre uma ação que aconteceu antes de outra no passado. Isso ajuda a mostrar a ordem exata dos eventos passados.",
+  "sections": [
+    {
+      "h": "O que é o Past Perfect?",
+      "p": "Usamos o past perfect quando estamos falando do passado e queremos olhar ainda mais para trás. Ele é formado com 'had' mais o particípio passado do verbo principal. Para verbos regulares, isso termina em -ed. Para verbos irregulares, é uma forma especial como 'gone', 'seen' ou 'eaten'. Este tempo verbal ajuda quem ouve a entender qual ação do passado aconteceu primeiro.",
+      "ex": [
+        {
+          "en": "When I arrived at the station, the train had already left.",
+          "mean": "O trem partiu primeiro. Eu cheguei depois."
+        },
+        {
+          "en": "She was tired because she had worked all day.",
+          "mean": "Ela trabalhou primeiro, depois se sentiu cansada."
+        }
+      ]
+    },
+    {
+      "h": "Como Formar Frases",
+      "p": "Para fazer uma frase afirmativa, use 'had' com a terceira forma do verbo para todos os sujeitos. Para frases negativas, adicione 'not' depois de 'had' para formar 'hadn't'. Para fazer perguntas, coloque 'had' no início da frase antes do sujeito. O verbo principal sempre fica na forma de particípio passado em todos esses tipos de frase.",
+      "ex": [
+        {
+          "en": "We hadn't eaten lunch yet, so we ordered a pizza.",
+          "mean": "Nós não comemos antes de pedir comida."
+        },
+        {
+          "en": "Had you visited Paris before your trip last year?",
+          "mean": "Você foi a Paris em um momento anterior?"
+        }
+      ]
+    },
+    {
+      "h": "Usando Past Simple e Past Perfect Juntos",
+      "p": "Costumamos usar o past simple e o past perfect na mesma frase. O past simple é para a ação mais recente, e o past perfect é para a ação mais antiga. Palavras como 'when', 'before' e 'after' nos ajudam a conectar esses dois eventos perfeitamente para que quem ouve entenda a linha do tempo com clareza.",
+      "ex": [
+        {
+          "en": "After I had finished my homework, I went outside to play.",
+          "mean": "A lição de casa terminou primeiro, depois a brincadeira começou."
+        },
+        {
+          "en": "He didn't recognize her because she had changed her hair.",
+          "mean": "O cabelo dela mudou primeiro, então ele não a reconheceu depois."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "had",
+      "mean": "verbo auxiliar do passado"
+    },
+    {
+      "en": "past participle",
+      "mean": "terceira forma do verbo"
+    },
+    {
+      "en": "earlier",
+      "mean": "antes no tempo"
+    },
+    {
+      "en": "timeline",
+      "mean": "ordem dos eventos"
+    },
+    {
+      "en": "hadn't",
+      "mean": "não tinha"
+    },
+    {
+      "en": "already",
+      "mean": "antes de agora"
+    },
+    {
+      "en": "yet",
+      "mean": "até agora"
+    }
+  ],
+  "tip": "Pense no past perfect como uma máquina do tempo que te leva um passo mais fundo no passado. Sempre se pergunte: 'Qual dessas duas coisas aconteceu primeiro?'",
+  "quiz": [
+    {
+      "ask": "Escolha a forma verbal correta",
+      "en": "By the time we got to the cinema, the movie ___ started.",
+      "choices": [
+        "had",
+        "has",
+        "have",
+        "was"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a forma negativa correta",
+      "en": "She was hungry because she ___ eaten anything all day.",
+      "choices": [
+        "had",
+        "hadn't",
+        "hasn't",
+        "didn't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra interrogativa correta",
+      "en": "___ you locked the door before you left the house?",
+      "choices": [
+        "Did",
+        "Have",
+        "Had",
+        "Were"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha o particípio passado correto",
+      "en": "They ___ never seen snow before they moved to Canada.",
+      "choices": [
+        "have",
+        "had",
+        "having",
+        "has"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta para a linha do tempo",
+      "en": "I knew the city well because I ___ lived there for five years.",
+      "choices": [
+        "had",
+        "have",
+        "did",
+        "was"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a conclusão de frase correta",
+      "en": "When the teacher walked in, the students ___ stopped talking.",
+      "choices": [
+        "have",
+        "did",
+        "had",
+        "are"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

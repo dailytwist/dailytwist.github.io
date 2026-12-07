@@ -1,0 +1,180 @@
+{
+  "date": "2026-10-21",
+  "slug": "verb-to-be",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🧩",
+  "title": "Il verbo essere: Am, Is, Are",
+  "summary": "Il verbo 'to be' (essere) è il più importante in inglese. Scopri quando usare am, is e are, e come fare le frasi negative e le domande.",
+  "sections": [
+    {
+      "h": "Am, is, are",
+      "p": "Usa 'am' solo con I (io). Usa 'is' con he, she, it (lui, lei, esso) e con una sola persona o cosa. Usa 'are' con you, we, they (tu/voi, noi, essi) e con più di una persona o cosa. Usiamo il verbo 'essere' per parlare di nomi, età, lavori, stati d'animo, luoghi e descrizioni.",
+      "ex": [
+        {
+          "en": "I am a student.",
+          "mean": "Dire chi sei."
+        },
+        {
+          "en": "She is happy today.",
+          "mean": "Descrivere come si sente una donna."
+        },
+        {
+          "en": "They are at home.",
+          "mean": "Dire dove si trovano alcune persone."
+        }
+      ]
+    },
+    {
+      "h": "Forme contratte",
+      "p": "Nel parlato e nella scrittura informale, di solito uniamo il pronome e il verbo: I'm, you're, he's, she's, it's, we're, they're. Il significato è esattamente lo stesso, ma suona più naturale.",
+      "ex": [
+        {
+          "en": "I'm 25 years old.",
+          "mean": "Dire la propria età (in inglese per l'età usiamo il verbo 'essere')."
+        },
+        {
+          "en": "It's cold outside.",
+          "mean": "Descrivere il tempo atmosferico."
+        },
+        {
+          "en": "We're friends.",
+          "mean": "Dire cosa siamo l'uno per l'altro."
+        }
+      ]
+    },
+    {
+      "h": "Frasi negative",
+      "p": "Per formare una frase negativa, aggiungi 'not' dopo am, is o are. Le forme contratte sono 'I'm not', 'isn't' e 'aren't'. Non esiste la forma contratta 'amn't'.",
+      "ex": [
+        {
+          "en": "I'm not tired.",
+          "mean": "Dire che non ti senti stanco."
+        },
+        {
+          "en": "He isn't a doctor.",
+          "mean": "Dire che un uomo non fa questo lavoro."
+        },
+        {
+          "en": "You aren't late.",
+          "mean": "Dire a qualcuno che è arrivato in orario."
+        }
+      ]
+    },
+    {
+      "h": "Domande",
+      "p": "Per fare una domanda, metti am, is o are prima del soggetto. Dai risposte brevi con il verbo: 'Yes, I am.' 'No, she isn't.' Nelle risposte brevi affermative, non usare la forma contratta: di' 'Yes, I am', non 'Yes, I'm'.",
+      "ex": [
+        {
+          "en": "Are you ready?",
+          "mean": "Chiedere se qualcuno è pronto."
+        },
+        {
+          "en": "Is it expensive?",
+          "mean": "Chiedere se qualcosa costa molto."
+        },
+        {
+          "en": "Yes, it is.",
+          "mean": "Una risposta breve affermativa."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "am",
+      "mean": "essere, con I"
+    },
+    {
+      "en": "is",
+      "mean": "essere, con he/she/it"
+    },
+    {
+      "en": "are",
+      "mean": "essere, con you/we/they"
+    },
+    {
+      "en": "isn't",
+      "mean": "non è"
+    },
+    {
+      "en": "aren't",
+      "mean": "non sono / non siete / non siamo"
+    },
+    {
+      "en": "happy",
+      "mean": "sentirsi bene"
+    },
+    {
+      "en": "tired",
+      "mean": "aver bisogno di riposo"
+    },
+    {
+      "en": "ready",
+      "mean": "pronto"
+    }
+  ],
+  "tip": "Ricorda lo schema I-am, he-she-it-is, you-we-they-are. Ripetilo come una canzoncina tre volte e ti rimarrà impresso in testa.",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "I ___ from Brazil.",
+      "choices": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "My brothers ___ at school.",
+      "choices": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "It ___ a beautiful day.",
+      "choices": [
+        "am",
+        "are",
+        "is"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Rendila negativa",
+      "en": "She ___ hungry.",
+      "choices": [
+        "not is",
+        "isn't",
+        "aren't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la domanda corretta",
+      "en": "Which question is correct?",
+      "choices": [
+        "You are tired?",
+        "Are you tired?",
+        "Is you tired?"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la risposta breve corretta",
+      "en": "A: Are you a teacher? B: Yes, ___",
+      "choices": [
+        "I'm.",
+        "I am.",
+        "I is."
+      ],
+      "answer_index": 1
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-28",
+  "slug": "health-and-fitness",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "🏃",
+  "title": "Corpo Saudável, Mente Saudável",
+  "summary": "Nesta lição, você aprenderá palavras úteis para falar sobre saúde e boa forma. Você também praticará usá-las em conversas do dia a dia.",
+  "sections": [
+    {
+      "h": "Falando Sobre Exercícios",
+      "p": "Quando queremos ficar fortes e saudáveis, precisamos movimentar o corpo. Os exercícios são uma ótima maneira de se divertir e se sentir bem. Usamos expressões como 'malhar' para significar ir à academia ou praticar esportes. Outro bom hábito é 'aquecer' antes de começar para não machucar os músculos. O movimento regular nos dá mais energia para o dia a dia.",
+      "ex": [
+        {
+          "en": "I like to work out at the gym three times a week.",
+          "mean": "Eu malho na academia três vezes por semana."
+        },
+        {
+          "en": "Always warm up before you start running.",
+          "mean": "Faça alongamentos ou movimentos leves antes de correr para não se machucar."
+        }
+      ]
+    },
+    {
+      "h": "Comendo Bem",
+      "p": "A comida é o combustível do nosso corpo. Para nos mantermos saudáveis, devemos tentar ter uma 'dieta equilibrada' com muitas frutas e vegetais frescos. Beber água suficiente todos os dias também é muito importante. Às vezes, temos vontade de comer 'junk food' como hambúrgueres ou chocolate, mas devemos comer essas coisas apenas de vez em quando, não todos os dias.",
+      "ex": [
+        {
+          "en": "Eating a balanced diet helps you stay strong.",
+          "mean": "Comer a combinação certa de alimentos saudáveis mantém você forte."
+        },
+        {
+          "en": "Try to drink plenty of water during the day.",
+          "mean": "Beba bastante água ao longo do dia."
+        }
+      ]
+    },
+    {
+      "h": "Descanso e Recuperação",
+      "p": "Trabalhar duro é importante, mas o descanso é igualmente importante para a nossa saúde. Se você se sentir cansado, precisa 'entrar em forma' devagar e não forçar demais o seu corpo. Dormir bem à noite ajuda seus músculos a relaxarem e dá uma pausa ao seu cérebro, para que você acorde se sentindo revigorado e pronto.",
+      "ex": [
+        {
+          "en": "You need to rest if your muscles feel sore.",
+          "mean": "Você deve fazer uma pausa se o seu corpo doer por causa do exercício."
+        },
+        {
+          "en": "Sleeping eight hours a night is good for your health.",
+          "mean": "Dormir oito horas por noite ajuda você a se manter saudável."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "work out",
+      "mean": "exercitar"
+    },
+    {
+      "en": "warm up",
+      "mean": "preparar os músculos"
+    },
+    {
+      "en": "balanced diet",
+      "mean": "mistura saudável de alimentos"
+    },
+    {
+      "en": "junk food",
+      "mean": "lanches pouco saudáveis"
+    },
+    {
+      "en": "sore",
+      "mean": "músculos doloridos"
+    },
+    {
+      "en": "fit",
+      "mean": "saudável e forte"
+    },
+    {
+      "en": "energy",
+      "mean": "energia para fazer as coisas"
+    },
+    {
+      "en": "relax",
+      "mean": "descansar e relaxar"
+    }
+  ],
+  "tip": "Tente usar uma nova palavra sobre fitness todos os dias ao falar sobre a sua rotina. Escrever seus objetivos em um caderno também ajuda a lembrá-los melhor.",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I like to ___ at the gym after I finish my work.",
+      "choices": [
+        "sleep",
+        "work out",
+        "eat"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "You should always ___ before you start running so you don't get hurt.",
+      "choices": [
+        "warm up",
+        "sit down",
+        "give up"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Eating fruit and vegetables is part of a healthy ___.",
+      "choices": [
+        "junk food",
+        "sleep",
+        "balanced diet"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "My legs feel very ___ today because I ran a long way yesterday.",
+      "choices": [
+        "strong",
+        "sore",
+        "happy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Burgers and chips are often called ___ food.",
+      "choices": [
+        "junk",
+        "clean",
+        "green"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Drinking enough water gives you more ___ during the day.",
+      "choices": [
+        "sleep",
+        "energy",
+        "food"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-28",
+  "slug": "too-and-enough",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "⚖️",
+  "title": "Usando Too e Enough",
+  "summary": "Aprenda a usar too e enough para falar sobre quantidades e limites. Você vai praticar como descrever quando algo é mais ou menos do que você precisa.",
+  "sections": [
+    {
+      "h": "Usando Too",
+      "p": "Usamos a palavra 'too' antes de adjetivos e advérbios para significar 'mais do que queremos ou precisamos'. Ela tem um tom negativo porque algo se torna um problema. Por exemplo, se o café está too quente, você não pode tomá-lo agora. É excessivo e causa problemas.",
+      "ex": [
+        {
+          "en": "This jacket is too small for me.",
+          "mean": "A jaqueta é menor do que o tamanho que preciso."
+        },
+        {
+          "en": "The music is too loud in this room.",
+          "mean": "Há mais som do que eu quero ouvir."
+        },
+        {
+          "en": "He drove too fast on the wet road.",
+          "mean": "A velocidade dele era maior do que a segura."
+        }
+      ]
+    },
+    {
+      "h": "Usando Enough com Adjetivos",
+      "p": "Usamos 'enough' depois de adjetivos e advérbios para significar 'o quanto precisamos'. Geralmente tem um tom positivo. Repare na ordem das palavras: primeiro o adjetivo, depois 'enough'. Se algo está warm enough, está bom.",
+      "ex": [
+        {
+          "en": "Are you warm enough in that coat?",
+          "mean": "Você tem a quantidade certa de calor?"
+        },
+        {
+          "en": "This room is big enough for our meeting.",
+          "mean": "O tamanho atende às nossas necessidades."
+        },
+        {
+          "en": "She didn't run fast enough to win the race.",
+          "mean": "A velocidade dela era menor do que a quantidade exigida."
+        }
+      ]
+    },
+    {
+      "h": "Usando Enough com Substantivos",
+      "p": "Também usamos 'enough' com substantivos para indicar a quantidade correta. Mas lembre-se de que a ordem das palavras aqui é diferente! O 'enough' vem antes do substantivo. Você pode dizer 'enough money' ou 'enough time'.",
+      "ex": [
+        {
+          "en": "I have enough money to buy lunch.",
+          "mean": "Eu possuo a quantidade correta de dinheiro."
+        },
+        {
+          "en": "We don't have enough time for this game.",
+          "mean": "Falta-nos a quantidade necessária de tempo."
+        },
+        {
+          "en": "Do you have enough chairs for everyone?",
+          "mean": "O número de cadeiras é suficiente?"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "too",
+      "mean": "mais do que o necessário"
+    },
+    {
+      "en": "enough",
+      "mean": "a quantidade correta"
+    },
+    {
+      "en": "adjective",
+      "mean": "palavra que descreve"
+    },
+    {
+      "en": "noun",
+      "mean": "coisa ou pessoa"
+    },
+    {
+      "en": "loud",
+      "mean": "fazendo muito barulho"
+    },
+    {
+      "en": "safe",
+      "mean": "sem perigo"
+    },
+    {
+      "en": "possess",
+      "mean": "ter"
+    }
+  ],
+  "tip": "Lembre-se: 'Too' vai ANTES dos adjetivos (too hot), mas 'enough' vai DEPOIS dos adjetivos (hot enough) e ANTES dos substantivos (enough water).",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Put on a sweater. It is ___ cold outside today.",
+      "choices": [
+        "enough",
+        "too",
+        "to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I can't buy this phone. It is not cheap ___.",
+      "choices": [
+        "too",
+        "enough",
+        "many"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "We have ___ food for all our guests.",
+      "choices": [
+        "too",
+        "enough",
+        "to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Please turn down the TV. It is ___ loud!",
+      "choices": [
+        "enough",
+        "too",
+        "so much"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Can we go home now? I am tired ___.",
+      "choices": [
+        "too",
+        "enough",
+        "very"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "He made mistakes because he worked ___ quickly.",
+      "choices": [
+        "enough",
+        "too",
+        "many"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

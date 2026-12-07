@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-28",
+  "slug": "british-vs-american",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "🌍",
+  "title": "Palavras em Inglês Britânico vs. Americano",
+  "summary": "Descubra palavras do dia a dia que são diferentes no inglês britânico e americano. Aprenda a usar ambas corretamente na conversação.",
+  "sections": [
+    {
+      "h": "Viagens e Carros",
+      "p": "Quando você fala sobre viagens e carros, o inglês britânico e o americano usam palavras bem diferentes. Por exemplo, a área onde você guarda as malas no carro é chamada de boot no Reino Unido, mas se chama trunk nos EUA. Conhecer essas diferenças ajuda você a entender pessoas de ambos os países com facilidade.",
+      "ex": [
+        {
+          "en": "Put your heavy bags in the boot of the car.",
+          "mean": "Coloque suas malas na área de armazenamento traseira."
+        },
+        {
+          "en": "I need to fill my car with gas before our long trip.",
+          "mean": "Preciso colocar combustível no meu veículo."
+        }
+      ]
+    },
+    {
+      "h": "Pela Casa",
+      "p": "Dentro e fora de casa, as pessoas usam nomes diferentes para itens comuns. Se você quiser ir para o andar de cima em um prédio britânico, você pega o lift. Na América, as pessoas chamam exatamente a mesma máquina de elevator. O pedaço de grama logo em do lado de fora da sua porta da frente pode ser um garden no Reino Unido, mas os americanos geralmente chamam de yard.",
+      "ex": [
+        {
+          "en": "My apartment is on the fifth floor, so I always take the lift.",
+          "mean": "Eu uso a sala móvel para subir para a minha casa."
+        },
+        {
+          "en": "We like to sit outside in the garden when the weather is warm.",
+          "mean": "Nós relaxamos na grama perto de nossa casa."
+        }
+      ]
+    },
+    {
+      "h": "Compras e Roupas",
+      "p": "Comprar roupas é outra maneira divertida de ver como o inglês muda do outro lado do oceano. Quando o tempo esfria, os britânicos vestem um jumper. Os americanos usam a mesma peça de roupa quente, mas a chamam de sweater. Além disso, o dinheiro que você gasta vai para a sua carteira ou bolsa, que você pode guardar no bolso.",
+      "ex": [
+        {
+          "en": "It is cold outside today, so wear your favourite jumper.",
+          "mean": "Coloque sua blusa de lã quentinha por causa do frio."
+        },
+        {
+          "en": "I love wearing comfortable sneakers when I walk to work.",
+          "mean": "Eu gosto de usar tênis macios para caminhar."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "boot",
+      "mean": "porta-malas de carro"
+    },
+    {
+      "en": "lift",
+      "mean": "elevador"
+    },
+    {
+      "en": "flat",
+      "mean": "apartamento"
+    },
+    {
+      "en": "jumper",
+      "mean": "suéter"
+    },
+    {
+      "en": "trainer",
+      "mean": "tênis"
+    },
+    {
+      "en": "garden",
+      "mean": "quintal"
+    },
+    {
+      "en": "holiday",
+      "mean": "férias"
+    },
+    {
+      "en": "chips",
+      "mean": "batata frita"
+    }
+  ],
+  "tip": "Assista a filmes e programas de TV populares do Reino Unido e dos EUA. Preste atenção nas palavras que os personagens usam para objetos do dia a dia para lembrá-las melhor.",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra britânica correta para 'elevator'",
+      "en": "My apartment is on the top floor, so I will take the ___.",
+      "choices": [
+        "lift",
+        "elevator",
+        "escalator"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra americana para 'jumper'",
+      "en": "It is cold outside, so please put on a warm ___.",
+      "choices": [
+        "jacket",
+        "sweater",
+        "shirt"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra britânica correta para 'apartment'",
+      "en": "She lives in a small ___ near the city centre.",
+      "choices": [
+        "house",
+        "flat",
+        "room"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra americana para 'trainer' (tênis)",
+      "en": "I need to buy a new pair of comfortable ___ for running.",
+      "choices": [
+        "boots",
+        "sandals",
+        "sneakers"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra britânica correta para 'car trunk'",
+      "en": "Please put your suitcases in the ___ of the car.",
+      "choices": [
+        "boot",
+        "trunk",
+        "box"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra americana para 'holiday'",
+      "en": "We are planning a wonderful summer ___ to the beach.",
+      "choices": [
+        "break",
+        "vacation",
+        "trip"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

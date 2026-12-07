@@ -1,0 +1,176 @@
+{
+  "date": "2026-10-21",
+  "slug": "greetings-and-introductions",
+  "cefr": "A1",
+  "cat": "phrases",
+  "emoji": "👋",
+  "title": "Saluti e presentazioni in inglese",
+  "summary": "Impara a dire ciao, a presentarti e a chiedere il nome di qualcuno. Queste sono le prime frasi che userai in ogni conversazione.",
+  "sections": [
+    {
+      "h": "Salutare",
+      "p": "Usa 'Hello' in qualsiasi situazione. 'Hi' e 'Hey' sono amichevoli e informali, ideali per amici e familiari. Con persone che non conosci, o al lavoro, 'Good morning', 'Good afternoon' e 'Good evening' suonano educati. 'Good night' si usa solo per salutarsi la sera.",
+      "ex": [
+        {
+          "en": "Hi, Sam! How are you?",
+          "mean": "Un saluto amichevole a un amico."
+        },
+        {
+          "en": "Good morning, everyone.",
+          "mean": "Un saluto educato prima delle 12:00."
+        },
+        {
+          "en": "Good evening, sir.",
+          "mean": "Un saluto educato di sera."
+        }
+      ]
+    },
+    {
+      "h": "Presentarsi",
+      "p": "Per dire chi sei, usa 'My name is...' o la forma più breve 'I'm...'. Puoi aggiungere da dove vieni e cosa fai. Quando incontri qualcuno per la prima volta, di' 'Nice to meet you'. L'altra persona spesso risponde 'Nice to meet you too'.",
+      "ex": [
+        {
+          "en": "Hello, my name is Lina.",
+          "mean": "Dire il proprio nome a qualcuno."
+        },
+        {
+          "en": "I'm from Morocco.",
+          "mean": "Dire da quale paese provieni."
+        },
+        {
+          "en": "Nice to meet you!",
+          "mean": "Una frase gentile quando incontri qualcuno di nuovo."
+        }
+      ]
+    },
+    {
+      "h": "Fare domande",
+      "p": "Per saperne di più sull'altra persona, fai domande semplici. 'What's your name?' e 'Where are you from?' sono le più comuni. 'How are you?' è un saluto, quindi basta una risposta breve: 'I'm fine, thanks. And you?'",
+      "ex": [
+        {
+          "en": "What's your name?",
+          "mean": "Chiedere il nome di qualcuno."
+        },
+        {
+          "en": "Where are you from?",
+          "mean": "Chiedere da quale paese o città proviene qualcuno."
+        },
+        {
+          "en": "I'm fine, thanks. And you?",
+          "mean": "Rispondere a 'How are you?' e fare la stessa domanda."
+        }
+      ]
+    },
+    {
+      "h": "Salutarsi per andare",
+      "p": "'Goodbye' è educato e va bene ovunque. 'Bye' e 'See you!' sono informali. 'See you later' e 'See you tomorrow' sono utili quando ci si rivedrà presto. 'Have a nice day!' è un modo gentile per concludere una conversazione.",
+      "ex": [
+        {
+          "en": "Bye! See you tomorrow.",
+          "mean": "Un saluto informale quando ci si rivede il giorno dopo."
+        },
+        {
+          "en": "Have a nice day!",
+          "mean": "Un augurio amichevole quando si va via."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "hello",
+      "mean": "un saluto"
+    },
+    {
+      "en": "hi",
+      "mean": "ciao informale"
+    },
+    {
+      "en": "goodbye",
+      "mean": "una parola per andare via"
+    },
+    {
+      "en": "nice to meet you",
+      "mean": "piacere di conoscerti"
+    },
+    {
+      "en": "How are you?",
+      "mean": "una domanda di saluto"
+    },
+    {
+      "en": "I'm fine",
+      "mean": "sto bene"
+    },
+    {
+      "en": "from",
+      "mean": "origine, paese d'origine"
+    },
+    {
+      "en": "see you later",
+      "mean": "arrivederci a presto"
+    }
+  ],
+  "tip": "Esercitati a voce alta con la tua presentazione ogni giorno: il tuo nome, il tuo paese e una cosa che ti piace. In una settimana la dirai senza pensarci.",
+  "quiz": [
+    {
+      "ask": "Scegli la risposta migliore",
+      "en": "A: How are you? B: ___",
+      "choices": [
+        "I'm fine, thanks.",
+        "I'm Lina.",
+        "Nice to meet you."
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Completa la frase",
+      "en": "___ name is Omar.",
+      "choices": [
+        "I",
+        "My",
+        "Me"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli il saluto corretto per le 9:00 del mattino",
+      "en": "___, everyone!",
+      "choices": [
+        "Good night",
+        "Good evening",
+        "Good morning"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Completa la domanda",
+      "en": "Where are you ___?",
+      "choices": [
+        "from",
+        "of",
+        "to"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la risposta gentile",
+      "en": "A: Nice to meet you. B: ___",
+      "choices": [
+        "Goodbye.",
+        "Nice to meet you too.",
+        "I'm from Spain."
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Quale tra questi è informale?",
+      "en": "Choose the informal way to say goodbye.",
+      "choices": [
+        "Good evening",
+        "Goodbye, sir",
+        "See you!"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

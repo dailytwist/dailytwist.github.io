@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-28",
+  "slug": "environment",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "🌳",
+  "title": "Falando sobre Natureza e Meio Ambiente",
+  "summary": "Nesta aula, você aprenderá palavras úteis em inglês para falar sobre a natureza e o nosso planeta. Você também vai praticar o uso dessas palavras em conversas do dia a dia.",
+  "sections": [
+    {
+      "h": "Protegendo a Natureza",
+      "p": "Quando falamos sobre salvar o nosso planeta, costumamos usar palavras como 'proteger' e 'reciclar'. Proteger a natureza significa manter animais e plantas a salvo de perigos. Reciclar significa transformar coisas velhas, como papel ou plástico, em novos itens para não desperdiçá-los. Essas ações ajudam a manter nosso meio ambiente limpo e saudável para todos.",
+      "ex": [
+        {
+          "en": "We must protect local wildlife in our forests.",
+          "mean": "Precisamos manter animais e pássaros seguros."
+        },
+        {
+          "en": "I always recycle my glass and plastic bottles.",
+          "mean": "Eu coloco garrafas velhas em lixeiras especiais para fazer novas."
+        }
+      ]
+    },
+    {
+      "h": "Energia e Resíduos",
+      "p": "Todos os dias, usamos energia e geramos resíduos. Para ajudar a Terra, devemos tentar economizar energia apagando as luzes ao sair de um cômodo. Também devemos tentar reduzir o lixo plástico usando sacolas reutilizáveis quando formos fazer compras. Pequenas mudanças diárias fazem uma grande diferença para o nosso mundo.",
+      "ex": [
+        {
+          "en": "Please turn off the lights to save energy.",
+          "mean": "Pare de usar eletricidade quando não precisar dela."
+        },
+        {
+          "en": "She uses a reusable shopping bag every day.",
+          "mean": "Ela usa a mesma bolsa várias vezes em vez de comprar novas de plástico."
+        }
+      ]
+    },
+    {
+      "h": "Ar e Água Limpos",
+      "p": "Ar e água limpos são importantes para todos os seres vivos. A poluição de carros e fábricas pode sujar o ar e prejudicar nossa saúde. Plantar árvores ajuda a limpar o ar naturalmente. Também devemos manter nossos rios e oceanos limpos, não jogando lixo neles.",
+      "ex": [
+        {
+          "en": "Planting trees helps to clean our air.",
+          "mean": "Novas árvores tornam o ar melhor para respirar."
+        },
+        {
+          "en": "We need to stop plastic pollution in the ocean.",
+          "mean": "Devemos parar de colocar plástico no mar."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "environment",
+      "mean": "o mundo natural"
+    },
+    {
+      "en": "protect",
+      "mean": "manter seguro"
+    },
+    {
+      "en": "recycle",
+      "mean": "reutilizar materiais antigos"
+    },
+    {
+      "en": "pollution",
+      "mean": "ar ou água sujos"
+    },
+    {
+      "en": "save energy",
+      "mean": "usar menos eletricidade"
+    },
+    {
+      "en": "rubbish",
+      "mean": "resíduo ou lixo"
+    },
+    {
+      "en": "wildlife",
+      "mean": "animais e plantas"
+    },
+    {
+      "en": "reusable",
+      "mean": "pode ser usado novamente"
+    }
+  ],
+  "tip": "Tente etiquetar três itens no seu quarto com os nomes deles em inglês relacionados à natureza usando notas adesivas. Vê-los todos os dias ajuda você a memorizá-los mais rápido!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "We put plastic bottles in a special bin to ___ them.",
+      "choices": [
+        "waste",
+        "recycle",
+        "pollute"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Smoke from cars and factories causes air ___.",
+      "choices": [
+        "pollution",
+        "wildlife",
+        "energy"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "It is important to ___ animals and plants in the forest.",
+      "choices": [
+        "harm",
+        "drop",
+        "protect"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Turn off the lights when you leave to ___ energy.",
+      "choices": [
+        "save",
+        "burn",
+        "waste"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Please do not drop your ___ on the ground; use the bin.",
+      "choices": [
+        "nature",
+        "rubbish",
+        "air"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Using a ___ bag helps us stop buying new plastic bags.",
+      "choices": [
+        "dirty",
+        "broken",
+        "reusable"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

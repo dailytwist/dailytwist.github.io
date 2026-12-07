@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-28",
+  "slug": "so-and-such",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🌟",
+  "title": "Usando So e Such",
+  "summary": "Aprenda a usar 'so' e 'such' para deixar seu inglês mais expressivo. Você vai praticar a descrição de pessoas, lugares e coisas com muito mais emoção.",
+  "sections": [
+    {
+      "h": "Usando 'So' com Adjetivos",
+      "p": "Usamos 'so' antes de um adjetivo para intensificá-lo. Um adjetivo é uma palavra que descreve um substantivo, como 'cold' (frio), 'happy' (feliz) ou 'expensive' (caro). Você pode usar 'so' nas conversas do dia a dia para mostrar o que realmente sente sobre algo. Por exemplo, se o tempo estiver muito bom, você pode dizer que está um calor danado lá fora hoje.",
+      "ex": [
+        {
+          "en": "The coffee is so hot!",
+          "mean": "O café está muito quente."
+        },
+        {
+          "en": "She is so nice.",
+          "mean": "Ela é uma pessoa muito gentil."
+        },
+        {
+          "en": "This film is so boring.",
+          "mean": "Este filme não é interessante de jeito nenhum."
+        }
+      ]
+    },
+    {
+      "h": "Usando 'Such' com Substantivos",
+      "p": "Usamos 'such' antes de uma locução nominal que tem um adjetivo e um substantivo juntos. Se o substantivo for singular e contável, usamos 'such a' ou 'such an'. Para substantivos plurais ou incontáveis, usamos apenas 'such' sem 'a' ou 'an'. Isso ajuda a descrever as coisas de forma vívida e clara.",
+      "ex": [
+        {
+          "en": "It is such a nice day.",
+          "mean": "É um dia muito bom."
+        },
+        {
+          "en": "They are such good friends.",
+          "mean": "Eles são amigos muito bons."
+        },
+        {
+          "en": "It was such bad weather.",
+          "mean": "O tempo estava muito ruim."
+        }
+      ]
+    },
+    {
+      "h": "Comparando So e Such",
+      "p": "A principal diferença é o que vem logo após a palavra. Use 'so' quando houver apenas um adjetivo. Use 'such' quando houver um substantivo (com ou sem adjetivo). Nunca coloque 'a' ou 'an' depois de 'so', mas sempre use 'a' ou 'an' com substantivos contáveis no singular depois de 'such'.",
+      "ex": [
+        {
+          "en": "The test was so difficult.",
+          "mean": "Apenas um adjetivo vem depois de 'so'."
+        },
+        {
+          "en": "It was such a difficult test.",
+          "mean": "Uma locução nominal vem depois de 'such'."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "so",
+      "mean": "usado antes de um adjetivo"
+    },
+    {
+      "en": "such",
+      "mean": "usado antes de um substantivo"
+    },
+    {
+      "en": "adjective",
+      "mean": "uma palavra que descreve algo"
+    },
+    {
+      "en": "noun",
+      "mean": "uma pessoa, lugar ou coisa"
+    },
+    {
+      "en": "expressive",
+      "mean": "mostrando sentimento forte"
+    },
+    {
+      "en": "countable",
+      "mean": "coisas que você pode contar"
+    },
+    {
+      "en": "uncountable",
+      "mean": "coisas que você não pode contar"
+    }
+  ],
+  "tip": "Lembre-se desta regra simples: o 'So' anda só com o adjetivo, mas o 'Such' precisa de um substantivo de mãos dadas!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "The cake is ___ delicious!",
+      "choices": [
+        "such",
+        "so",
+        "such a"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "It is ___ beautiful day.",
+      "choices": [
+        "such a",
+        "so",
+        "such"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "They are ___ friendly people.",
+      "choices": [
+        "so",
+        "such a",
+        "such"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "His car is ___ fast.",
+      "choices": [
+        "such",
+        "such a",
+        "so"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "We had ___ great time at the party.",
+      "choices": [
+        "so",
+        "such a",
+        "such"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "The music is ___ loud!",
+      "choices": [
+        "such",
+        "such an",
+        "so"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

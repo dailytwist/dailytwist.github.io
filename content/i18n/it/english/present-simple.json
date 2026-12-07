@@ -1,0 +1,176 @@
+{
+  "date": "2026-10-21",
+  "slug": "present-simple",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🔁",
+  "title": "Present Simple: Abitudini e Fatti",
+  "summary": "Usa il present simple per parlare di ciò che fai ogni giorno e di cose che sono sempre vere. Impara l'importante regola della -s per he, she e it.",
+  "sections": [
+    {
+      "h": "Quando si usa?",
+      "p": "Usiamo il present simple per le abitudini (cose che facciamo continuamente), le routine e i fatti che sono sempre veri. Parole come every day, always, usually e on Mondays spesso accompagnano questo tempo verbale.",
+      "ex": [
+        {
+          "en": "I drink coffee every morning.",
+          "mean": "Un'abitudine quotidiana."
+        },
+        {
+          "en": "Water boils at 100 degrees.",
+          "mean": "Un fatto scientifico."
+        },
+        {
+          "en": "We play football on Sundays.",
+          "mean": "Una routine settimanale."
+        }
+      ]
+    },
+    {
+      "h": "La regola della -s",
+      "p": "Con he, she e it, aggiungi -s al verbo: he works, she lives, it rains. Per i verbi che terminano in -ch, -sh, -s, -x o -o, aggiungi -es: watches, goes. Con consonante + y, la y diventa -ies: study diventa studies. 'Have' diventa 'has'.",
+      "ex": [
+        {
+          "en": "She works in a bank.",
+          "mean": "Indicare dove lavora una donna."
+        },
+        {
+          "en": "He watches TV after dinner.",
+          "mean": "Un'abitudine serale di un uomo."
+        },
+        {
+          "en": "My sister studies English.",
+          "mean": "Cosa impara una sorella."
+        }
+      ]
+    },
+    {
+      "h": "Frasi negative",
+      "p": "Usa don't (do not) con I, you, we e they. Usa doesn't (does not) con he, she e it. Dopo don't o doesn't, il verbo non ha la -s.",
+      "ex": [
+        {
+          "en": "I don't eat meat.",
+          "mean": "Dire che non mangi mai carne."
+        },
+        {
+          "en": "He doesn't like rain.",
+          "mean": "Dire che a un uomo non piace la pioggia."
+        }
+      ]
+    },
+    {
+      "h": "Domande",
+      "p": "Inizia la domanda con Do o Does. Anche in questo caso, il verbo principale non ha la -s. Nelle risposte brevi si usa do, don't, does o doesn't.",
+      "ex": [
+        {
+          "en": "Do you speak French?",
+          "mean": "Chiedere quali lingue parla qualcuno."
+        },
+        {
+          "en": "Does she live here?",
+          "mean": "Chiedere dove abita una donna."
+        },
+        {
+          "en": "No, she doesn't.",
+          "mean": "Una risposta breve negativa."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "every day",
+      "mean": "ogni giorno"
+    },
+    {
+      "en": "usually",
+      "mean": "il più delle volte"
+    },
+    {
+      "en": "always",
+      "mean": "tutto il tempo"
+    },
+    {
+      "en": "never",
+      "mean": "mai"
+    },
+    {
+      "en": "work",
+      "mean": "fare un lavoro"
+    },
+    {
+      "en": "live",
+      "mean": "avere la propria casa"
+    },
+    {
+      "en": "don't",
+      "mean": "non"
+    },
+    {
+      "en": "doesn't",
+      "mean": "non"
+    }
+  ],
+  "tip": "Ogni volta che usi he, she o it, immagina un piccolo serpente che fa 'sss' alla fine del verbo: she work-s, he play-s.",
+  "quiz": [
+    {
+      "ask": "Scegli la forma corretta",
+      "en": "She ___ in Madrid.",
+      "choices": [
+        "live",
+        "lives",
+        "living"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la forma corretta",
+      "en": "They ___ tea in the evening.",
+      "choices": [
+        "drinks",
+        "drinking",
+        "drink"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Rendila negativa",
+      "en": "He ___ like coffee.",
+      "choices": [
+        "don't",
+        "doesn't",
+        "not"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Completa la domanda",
+      "en": "___ you play the guitar?",
+      "choices": [
+        "Do",
+        "Does",
+        "Are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli l'ortografia corretta",
+      "en": "My father ___ the news every night.",
+      "choices": [
+        "watchs",
+        "watches",
+        "watch"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la domanda corretta",
+      "en": "Which question is correct?",
+      "choices": [
+        "Does she works here?",
+        "Do she work here?",
+        "Does she work here?"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

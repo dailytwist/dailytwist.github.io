@@ -1,0 +1,142 @@
+{
+  "date": "2026-10-28",
+  "slug": "third-conditional",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "🕰️",
+  "title": "Falando Sobre Arrependimentos",
+  "summary": "Aprenda a usar o third conditional para falar sobre erros do passado e oportunidades perdidas. Descubra como imaginar um passado diferente em inglês.",
+  "sections": [
+    {
+      "h": "O que é o Third Conditional?",
+      "p": "Usamos o third conditional para falar sobre coisas no passado que não aconteceram. Imaginamos um passado diferente e pensamos no resultado. Como o passado não pode mudar, costumamos usar essa gramática para expressar arrependimento. Construímos essa estrutura de frase usando 'if' mais o passado perfeito, seguido de 'would have' e um verbo no particípio.",
+      "ex": [
+        {
+          "en": "If I had studied harder, I would have passed the test.",
+          "mean": "I was lazy, so I failed the test and now I am sad about it."
+        },
+        {
+          "en": "If we had left earlier, we would have caught the train.",
+          "mean": "We were late, so we missed the train."
+        }
+      ]
+    },
+    {
+      "h": "Como Formar as Frases",
+      "p": "A frase tem duas partes. A parte com 'if' usa 'had' mais um verbo no particípio. A parte do resultado usa 'would have' mais um verbo no particípio. Você pode mudar a ordem das duas partes sem alterar o significado. Apenas lembre-se de que não usamos vírgula quando a parte do 'if' vem no meio da frase.",
+      "ex": [
+        {
+          "en": "She would have bought the car if she had saved enough money.",
+          "mean": "She did not save enough money, so she did not buy the car."
+        },
+        {
+          "en": "If you had called me, I would have helped you.",
+          "mean": "You did not call me, so I did not help you."
+        }
+      ]
+    },
+    {
+      "h": "Expressando Arrependimentos",
+      "p": "Quando olhamos para trás em nossas vidas, muitas vezes gostaríamos de ter feito escolhas diferentes. O third conditional é a ferramenta perfeita para isso. Ele nos ajuda a explicar o que deu errado e como o desfecho poderia ter sido totalmente diferente. É muito útil para conversas profundas com amigos ou familiares sobre escolhas de vida.",
+      "ex": [
+        {
+          "en": "If I had known about the job, I would have applied.",
+          "mean": "I regret missing the chance because I did not know the news."
+        },
+        {
+          "en": "I would not have said those words if I had thought carefully.",
+          "mean": "I regret speaking without thinking first."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "third conditional",
+      "mean": "gramática para arrependimentos do passado"
+    },
+    {
+      "en": "regret",
+      "mean": "tristeza sobre escolhas passadas"
+    },
+    {
+      "en": "past perfect",
+      "mean": "had mais verbo no passado"
+    },
+    {
+      "en": "past participle",
+      "mean": "a terceira forma do verbo"
+    },
+    {
+      "en": "outcome",
+      "mean": "o resultado final"
+    },
+    {
+      "en": "missed chance",
+      "mean": "oportunidade perdida"
+    }
+  ],
+  "tip": "Pense em um erro real que você cometeu na semana passada. Crie uma frase no third conditional sobre isso para conectar a gramática à sua própria vida.",
+  "quiz": [
+    {
+      "ask": "Escolha a forma correta para a parte do passado",
+      "en": "If I ___ the map, we would not have gotten lost.",
+      "choices": [
+        "had brought",
+        "brought",
+        "have brought"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a frase de resultado correta",
+      "en": "If she had seen the sign, she ___ stopped.",
+      "choices": [
+        "will have",
+        "would have",
+        "had"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a forma verbal correta",
+      "en": "If they had practiced, they would have ___ the game.",
+      "choices": [
+        "win",
+        "won",
+        "winning"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta para a lacuna",
+      "en": "I would have gone to the party if you ___ invited me.",
+      "choices": [
+        "have",
+        "did",
+        "had"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha o significado correto",
+      "en": "What does 'If I had studied, I would have passed' mean?",
+      "choices": [
+        "I studied and passed",
+        "I did not study and failed",
+        "I am studying right now"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a frase correta",
+      "en": "Which sentence is grammatically correct?",
+      "choices": [
+        "If it had rained, we would stayed home.",
+        "If it had rained, we would have stayed home.",
+        "If it rained, we would have stayed home."
+      ],
+      "answer_index": 1
+    }
+  ]
+}

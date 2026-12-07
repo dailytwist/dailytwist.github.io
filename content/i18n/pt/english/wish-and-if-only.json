@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-28",
+  "slug": "wish-and-if-only",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "💭",
+  "title": "Falando Sobre Arrependimentos: Wish e If Only",
+  "summary": "Aprenda a usar wish e if only para falar sobre coisas que você quer mudar. Domine a expressão de arrependimentos sobre o presente e o passado.",
+  "sections": [
+    {
+      "h": "Desejos para o Presente",
+      "p": "Usamos wish ou if only com o passado simples para falar sobre coisas que queremos mudar agora, mas não podemos. Embora usemos um verbo no passado, estamos falando sobre o momento presente. Isso é muito útil para expressar um forte desejo por uma realidade diferente hoje.",
+      "ex": [
+        {
+          "en": "I wish I had more free time.",
+          "mean": "Eu não tenho tempo livre suficiente agora, e fico triste com isso."
+        },
+        {
+          "en": "If only I lived closer to the beach.",
+          "mean": "Eu moro longe da praia agora, mas queria muito morar perto dela."
+        },
+        {
+          "en": "She wishes she could speak French.",
+          "mean": "Ela não sabe falar francês agora, mas queria saber."
+        }
+      ]
+    },
+    {
+      "h": "Arrependimentos Sobre o Passado",
+      "p": "Quando queremos falar sobre erros que cometemos no passado, usamos wish ou if only com o passado perfeito (had + particípio passado). Essa estrutura nos ajuda a olhar para ontem ou para o ano passado e imaginar um resultado diferente, mesmo não podendo mudar a história.",
+      "ex": [
+        {
+          "en": "I wish I had studied harder for the exam.",
+          "mean": "Eu não estudei muito antes e agora me arrependo da minha nota baixa."
+        },
+        {
+          "en": "If only we had left the house earlier.",
+          "mean": "Nós saímos tarde e, por causa disso, perdemos o trem."
+        }
+      ]
+    },
+    {
+      "h": "Hábitos Irritantes com Could e Would",
+      "p": "Também usamos wish ou if only com would para reclamar dos hábitos irritantes de outra pessoa ou para desejar que uma situação mude. Para falar sobre a nossa própria capacidade de mudar algo no futuro, usamos could.",
+      "ex": [
+        {
+          "en": "I wish you would stop making that loud noise.",
+          "mean": "Você está fazendo barulho agora e eu quero que você pare."
+        },
+        {
+          "en": "If only it would stop raining.",
+          "mean": "Está chovendo agora e eu quero que a chuva pare logo."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "wish",
+      "mean": "querer algo diferente"
+    },
+    {
+      "en": "if only",
+      "mean": "uma forma mais forte de dizer wish"
+    },
+    {
+      "en": "regret",
+      "mean": "triste com ações do passado"
+    },
+    {
+      "en": "past simple",
+      "mean": "tempo verbal para desejos no presente"
+    },
+    {
+      "en": "past perfect",
+      "mean": "had mais particípio passado"
+    },
+    {
+      "en": "annoying habit",
+      "mean": "comportamento irritante repetido"
+    },
+    {
+      "en": "reality",
+      "mean": "como as coisas realmente são"
+    }
+  ],
+  "tip": "Lembre-se de que, para desejos no presente, você deve voltar um tempo verbal para o passado. Pense nisso como desejar uma realidade alternativa!",
+  "quiz": [
+    {
+      "ask": "Escolha a forma correta para um desejo no presente",
+      "en": "I wish I ___ a bigger apartment.",
+      "choices": [
+        "have",
+        "had",
+        "will have",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a forma correta para um arrependimento no passado",
+      "en": "If only I ___ my phone at home yesterday.",
+      "choices": [
+        "didn't leave",
+        "hadn't left",
+        "haven't left",
+        "wouldn't leave"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Selecione a melhor opção para completar a frase",
+      "en": "She wishes she ___ drive a car, but she is too young.",
+      "choices": [
+        "can",
+        "could",
+        "will",
+        "would"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a frase correta para uma reclamação de comportamento",
+      "en": "I wish you ___ leave your muddy shoes by the door.",
+      "choices": [
+        "won't",
+        "don't",
+        "wouldn't",
+        "haven't"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Selecione a opção correta",
+      "en": "If only the weather ___ nicer tomorrow.",
+      "choices": [
+        "is",
+        "were",
+        "has been",
+        "will be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Complete a frase de arrependimento no passado",
+      "en": "He wishes he ___ the truth to his parents.",
+      "choices": [
+        "told",
+        "had told",
+        "tells",
+        "would tell"
+      ],
+      "answer_index": 1
+    }
+  ]
+}
