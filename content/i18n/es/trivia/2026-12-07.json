@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-07",
+  "title": "Desafío de Trivia Diario del 7 de diciembre de 2026",
+  "questions": [
+    {
+      "category": "geografía",
+      "question": "¿Qué país europeo comparte fronteras terrestres con el mayor número de otras naciones?",
+      "options": [
+        "Francia",
+        "Alemania",
+        "Austria",
+        "Rusia"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Alemania comparte sus fronteras con nueve países europeos diferentes, empatando con Austria como el que más tiene en Europa Central."
+    },
+    {
+      "category": "ciencia",
+      "question": "¿Cuál es la central energética de la célula, responsable de generar la mayor parte de la energía química necesaria para impulsar las reacciones bioquímicas?",
+      "options": [
+        "Aparato de Golgi",
+        "Retículo endoplasmático",
+        "Mitocondria",
+        "Ribosoma"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Las mitocondrias poseen su propio ADN independiente, que es distinto al ADN nuclear de la célula huésped."
+    },
+    {
+      "category": "historia",
+      "question": "¿A lo largo de qué costa fuertemente fortificada de una región francesa tuvieron lugar los históricos desembarcos del Día D en la Segunda Guerra Mundial?",
+      "options": [
+        "Provenza",
+        "Bretaña",
+        "Normandía",
+        "Aquitania"
+      ],
+      "answer_index": 2,
+      "fun_fact": "La Operación Neptuno, la fase naval de los desembarcos de Normandía, sigue siendo la mayor invasión anfibia de la historia militar."
+    },
+    {
+      "category": "cine y cultura pop",
+      "question": "¿Qué película clásica de aventuras y ciencia ficción de 1993 dirigida por Steven Spielberg presentó al público un parque temático poblado por dinosaurios resucitados?",
+      "options": [
+        "Jurassic Park",
+        "Independence Day",
+        "Terminator 2",
+        "El mundo perdido"
+      ],
+      "answer_index": 0,
+      "fun_fact": "A pesar de que los dinosaurios del título son famosos por sus rugidos, el icónico rugido del T. rex en la película fue en realidad una combinación del chillido de un elefante bebé, el gruñido de un caimán y el soplo de un tigre."
+    },
+    {
+      "category": "gastronomía",
+      "question": "¿Cuál es el ingrediente principal de la polenta tradicional italiana?",
+      "options": [
+        "Harina de maíz",
+        "Harina de garbanzo",
+        "Harina de trigo",
+        "Arroz molido"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Originalmente, la polenta se hacía con varios granos ricos en almidón como el farro, la harina de castaña o el mijo, antes de que el maíz fuera introducido en Europa desde América."
+    },
+    {
+      "category": "animales",
+      "question": "¿Qué característica física única usan los camellos para almacenar grasa, la cual puede metabolizarse para obtener energía cuando escasean la comida y el agua?",
+      "options": [
+        "Lóbulos hepáticos",
+        "Jorobas",
+        "Almohadillas en las patas",
+        "Cámaras estomacales"
+      ],
+      "answer_index": 1,
+      "fun_fact": "La joroba de un camello no almacena agua como se cree comúnmente, sino un denso tejido adiposo (grasa), lo que ayuda a mantener fresco el resto de su cuerpo."
+    },
+    {
+      "category": "deportes",
+      "question": "En el tenis, ¿qué término se utiliza para indicar una puntuación de cero?",
+      "options": [
+        "Nil",
+        "Love",
+        "Duck",
+        "Zero"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Se cree popularmente que el término 'love' en el tenis proviene de la palabra francesa 'l'oeuf', que significa 'huevo', simbolizando un cero porque un huevo se parece al número cero."
+    },
+    {
+      "category": "idioma",
+      "question": "¿Qué término lingüístico se utiliza para describir una palabra formada a partir de las letras iniciales de otras palabras, como 'NASA' o 'Láser'?",
+      "options": [
+        "Homónimo",
+        "Palabra maleta",
+        "Sinónimo",
+        "Acrónimo"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Aunque todos los acrónimos son abreviaturas, un acrónimo específicamente debe poder pronunciarse como una sola palabra en lugar de deletrearse letra por letra."
+    },
+    {
+      "category": "espacio",
+      "question": "¿Qué telescopio espacial, lanzado en diciembre de 2021, es el mayor telescopio óptico en el espacio y observa el universo principalmente en el espectro infrarrojo?",
+      "options": [
+        "Telescopio Espacial James Webb",
+        "Telescopio Espacial Hubble",
+        "Telescopio Espacial Kepler",
+        "Telescopio Espacial Spitzer"
+      ],
+      "answer_index": 0,
+      "fun_fact": "El Telescopio Espacial James Webb opera en el segundo punto de Lagrange Sol-Tierra (L2), a aproximadamente 1,5 millones de kilómetros de la Tierra."
+    },
+    {
+      "category": "historia",
+      "question": "¿Qué imperio histórico utilizó la antigua ciudad de Persépolis como su capital ceremonial?",
+      "options": [
+        "Imperio bizantino",
+        "Imperio otomano",
+        "Imperio romano",
+        "Imperio aqueménida"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Persépolis fue finalmente incendiada y saqueada por las fuerzas invasoras de Alejandro Magno en el 330 a. C."
+    }
+  ]
+}

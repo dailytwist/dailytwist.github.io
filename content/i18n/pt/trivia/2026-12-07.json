@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-07",
+  "title": "Desafio de Trivia Diário de 7 de dezembro de 2026",
+  "questions": [
+    {
+      "category": "geografia",
+      "question": "Qual país europeu faz fronteira terrestre com o maior número de outras nações?",
+      "options": [
+        "França",
+        "Alemanha",
+        "Áustria",
+        "Rússia"
+      ],
+      "answer_index": 1,
+      "fun_fact": "A Alemanha faz fronteira com nove países europeus diferentes, empatando com a Áustria como o maior número na Europa Central."
+    },
+    {
+      "category": "ciência",
+      "question": "Qual é a central energética da célula, responsável por gerar a maior parte da energia química necessária para alimentar as reações bioquímicas?",
+      "options": [
+        "Aparelho de Golgi",
+        "Retículo endoplasmático",
+        "Mitocôndria",
+        "Ribossomo"
+      ],
+      "answer_index": 2,
+      "fun_fact": "As mitocôndrias possuem seu próprio DNA independente, que é diferente do DNA nuclear da célula hospedeira."
+    },
+    {
+      "category": "história",
+      "question": "Os históricos desembarques do Dia D na Segunda Guerra Mundial ocorreram ao longo da costa fortemente fortificada de qual região francesa?",
+      "options": [
+        "Provença",
+        "Bretanha",
+        "Normandia",
+        "Aquitânia"
+      ],
+      "answer_index": 2,
+      "fun_fact": "A Operação Netuno, a fase naval dos desembarques na Normandia, continua sendo a maior invasão anfíbia da história militar."
+    },
+    {
+      "category": "filmes e cultura pop",
+      "question": "Qual clássico filme de aventura e ficção científica de 1993 dirigido por Steven Spielberg apresentou ao público um parque temático povoado por dinossauros ressuscitados?",
+      "options": [
+        "Jurassic Park",
+        "Independence Day",
+        "O Exterminador do Futuro 2",
+        "O Mundo Perdido"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Apesar de os dinossauros do título serem famosos por seus rugidos, o icônico rugido do T. rex no filme foi na verdade uma combinação do ganido de um filhote de elefante, do roncado de um jacaré e do sopro de um tigre."
+    },
+    {
+      "category": "culinária",
+      "question": "Qual é o ingrediente principal da polenta italiana tradicional?",
+      "options": [
+        "Fubá",
+        "Farinha de grão-de-bico",
+        "Farinha de trigo",
+        "Arroz moído"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Originalmente, a polenta era feita de vários grãos ricos em amido, como espelta, farinha de castanha ou milho miúdo, antes de o milho ser introduzido na Europa vindo das Américas."
+    },
+    {
+      "category": "animais",
+      "question": "Que característica física única os camelos usam para armazenar gordura, que pode ser metabolizada como energia quando falta comida e água?",
+      "options": [
+        "Lobos hepáticos",
+        "Corcovas",
+        "Almofadas nas patas",
+        "Câmaras estomacais"
+      ],
+      "answer_index": 1,
+      "fun_fact": "A corcova de um camelo não armazena água como muitos acreditam, mas sim tecido adiposo denso (gordura), o que ajuda a manter o resto do corpo fresco."
+    },
+    {
+      "category": "esportes",
+      "question": "No tênis, qual termo é usado para indicar uma pontuação de zero?",
+      "options": [
+        "Nil",
+        "Love",
+        "Duck",
+        "Zero"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Acredita-se amplamente que o termo 'love' no tênis venha da palavra francesa 'l'oeuf', que significa 'ovo', simbolizando o zero porque um ovo se parece com o número zero."
+    },
+    {
+      "category": "idioma",
+      "question": "Qual termo linguístico é usado para descrever uma palavra formada a partir das letras iniciais de outras palavras, como 'NASA' ou 'Scuba'?",
+      "options": [
+        "Homônimo",
+        "Portmanteau",
+        "Sinônimo",
+        "Acrônimo"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Embora todos os acrônimos sejam abreviações, um acrônimo especificamente precisa ser pronunciável como uma única palavra, em vez de ser apenas soletrado letra por letra."
+    },
+    {
+      "category": "espaço",
+      "question": "Qual telescópio espacial, lançado em dezembro de 2021, é o maior telescópio óptico no espaço e observa o universo principalmente no espectro infravermelho?",
+      "options": [
+        "Telescópio Espacial James Webb",
+        "Telescópio Espacial Hubble",
+        "Telescópio Espacial Kepler",
+        "Telescópio Espacial Spitzer"
+      ],
+      "answer_index": 0,
+      "fun_fact": "O Telescópio Espacial James Webb opera no segundo ponto de Lagrange Sol-Terra (L2), a cerca de 1,5 milhão de quilômetros de distância da Terra."
+    },
+    {
+      "category": "história",
+      "question": "A antiga cidade de Persépolis serviu como a capital cerimonial de qual império histórico?",
+      "options": [
+        "Império Bizantino",
+        "Império Otomano",
+        "Império Romano",
+        "Império Aquemênida"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Persépolis acabou sendo incendiada e saqueada pelas forças invasoras de Alexandre, o Grande, em 330 AEC."
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-07",
+  "title": "Sfida Trivia Quotidiana del 7 dicembre 2026",
+  "questions": [
+    {
+      "category": "geografia",
+      "question": "Quale Paese europeo confina via terra con il maggior numero di altre nazioni?",
+      "options": [
+        "Francia",
+        "Germania",
+        "Austria",
+        "Russia"
+      ],
+      "answer_index": 1,
+      "fun_fact": "La Germania confina con ben nove Paesi europei diversi, condividendo il primato in Europa Centrale con l'Austria."
+    },
+    {
+      "category": "scienza",
+      "question": "Qual è la centrale energetica della cellula, responsabile della generazione della maggior parte dell'energia chimica necessaria per alimentare le reazioni biochimiche?",
+      "options": [
+        "Apparato di Golgi",
+        "Reticolo endoplasmatico",
+        "Mitocondrio",
+        "Ribosoma"
+      ],
+      "answer_index": 2,
+      "fun_fact": "I mitocondri possiedono un proprio DNA indipendente che è distinto dal DNA nucleare della cellula ospite."
+    },
+    {
+      "category": "storia",
+      "question": "I celebri sbarchi del D-Day durante la seconda guerra mondiale si sono svolti lungo la costa fortemente fortificata di quale regione francese?",
+      "options": [
+        "Provenza",
+        "Bretagna",
+        "Normandia",
+        "Aquitania"
+      ],
+      "answer_index": 2,
+      "fun_fact": "L'Operazione Nettuno, la fase navale degli sbarchi in Normandia, rimane la più grande invasione anfibia della storia militare."
+    },
+    {
+      "category": "cinema e pop culture",
+      "question": "Quale classico film d'avventura fantascientifica del 1993 diretto da Steven Spielberg ha fatto conoscere al pubblico un parco a tema popolato da dinosauri riportati in vita?",
+      "options": [
+        "Jurassic Park",
+        "Independence Day",
+        "Terminator 2",
+        "Il mondo perduto"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Nonostante i dinosauri del titolo siano famosi per i loro ruggiti, l'iconico ruggito del T. rex nel film era in realtà una combinazione del verso di un cucciolo di elefante, del grugnito di un alligatore e del soffio di una tigre."
+    },
+    {
+      "category": "cucina",
+      "question": "Qual è l'ingrediente principale della tradizionale polenta italiana?",
+      "options": [
+        "Farina di mais",
+        "Farina di ceci",
+        "Farina di frumento",
+        "Riso macinato"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Originariamente la polenta veniva preparata con vari cereali amidacei come farro, farina di castagne o miglio, prima che il mais venisse introdotto in Europa dalle Americhe."
+    },
+    {
+      "category": "animali",
+      "question": "Quale caratteristica fisica unica usano i cammelli per immagazzinare il grasso, che può essere trasformato in energia quando cibo e acqua scarseggiano?",
+      "options": [
+        "Lobi epatici",
+        "Gobbe",
+        "Cuscinetti sotto le zampe",
+        "Camere dello stomaco"
+      ],
+      "answer_index": 1,
+      "fun_fact": "La gobba del cammello non immagazzina acqua come si crede comunemente, bensì denso tessuto adiposo (grasso), che aiuta a mantenere fresco il resto del corpo."
+    },
+    {
+      "category": "sport",
+      "question": "Nel tennis, quale termine viene usato per indicare un punteggio di zero?",
+      "options": [
+        "Nil",
+        "Love",
+        "Duck",
+        "Zero"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Si ritiene comunemente che il termine 'love' nel tennis derivi dalla parola francese 'l'oeuf', che significa 'uovo', a simboleggiare lo zero poiché un uovo ha la forma del numero zero."
+    },
+    {
+      "category": "linguistica",
+      "question": "Quale termine linguistico viene usato per descrivere una parola formata dalle lettere iniziali di altre parole, come 'NASA' o 'Scuba'?",
+      "options": [
+        "Omonimo",
+        "Parola macedonia",
+        "Sinonimo",
+        "Acronimo"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Sebbene tutti gli acronimi siano abbreviazioni, un acronimo deve specificamente poter essere pronunciato come un'unica parola anziché essere semplicemente sillabato lettera per lettera."
+    },
+    {
+      "category": "spazio",
+      "question": "Quale telescopio spaziale, lanciato nel dicembre 2021, è il più grande telescopio ottico nello spazio e osserva l'universo principalmente nello spettro infrarosso?",
+      "options": [
+        "Telescopio Spaziale James Webb",
+        "Telescopio Spaziale Hubble",
+        "Telescopio Spaziale Kepler",
+        "Telescopio Spaziale Spitzer"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Il Telescopio Spaziale James Webb opera nel secondo punto lagrangiano Sole-Terra (L2), a circa 1,5 milioni di chilometri di distanza dalla Terra."
+    },
+    {
+      "category": "storia",
+      "question": "L'antica città di Persepoli è servita da capitale cerimoniale di quale impero storico?",
+      "options": [
+        "Impero Bizantino",
+        "Impero Ottomano",
+        "Impero Romano",
+        "Impero Achemenide"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Persepoli fu infine data alle fiamme e saccheggiata dalle forze d'invasione di Alessandro Magno nel 330 a.C."
+    }
+  ]
+}

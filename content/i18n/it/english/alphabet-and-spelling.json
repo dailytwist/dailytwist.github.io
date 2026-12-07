@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-22",
+  "slug": "alphabet-and-spelling",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "🔤",
+  "title": "L'alfabeto inglese e lo spelling",
+  "summary": "In questa lezione imparerai i nomi delle lettere inglesi. Imparerai anche come fare lo spelling del tuo nome.",
+  "sections": [
+    {
+      "h": "L'alfabeto inglese",
+      "p": "L'alfabeto inglese è composto da ventisei lettere. Ci sono cinque vocali (A, E, I, O, U) e ventuno consonanti. Ogni lettera ha un nome speciale. Quando ti chiedono il nome in inglese, spesso devi farlo a voce alta lettera per lettera affinché possano scriverlo correttamente.",
+      "ex": [
+        {
+          "en": "A, B, C, D, E are the first five letters.",
+          "mean": "L'inizio dell'alfabeto."
+        },
+        {
+          "en": "My name is Anna. A-N-N-A.",
+          "mean": "Come pronunciare e fare lo spelling di un nome."
+        }
+      ]
+    },
+    {
+      "h": "Come fare lo spelling del tuo nome",
+      "p": "Quando qualcuno chiede 'How do you spell your name?', pronunci ogni singola lettera una alla volta. Ascolta attentamente i nomi delle lettere. Ad esempio, la lettera 'I' si pronuncia 'ai', e la lettera 'Y' si pronuncia 'uai'. Esercitati a pronunciare il tuo nome lentamente.",
+      "ex": [
+        {
+          "en": "How do you spell that?",
+          "mean": "Dimmi le lettere, per favore."
+        },
+        {
+          "en": "It is J-O-H-N.",
+          "mean": "Lo spelling del nome John."
+        }
+      ]
+    },
+    {
+      "h": "Domande utili",
+      "p": "Nella vita di tutti i giorni, le persone hanno spesso bisogno di aiuto con lo spelling. Puoi chiedere a qualcuno di ripetere le lettere se parla troppo velocemente. Le formule di cortesia ti aiutano a comunicare chiaramente quando incontri nuovi amici, fai il check-in in un hotel o parli al telefono.",
+      "ex": [
+        {
+          "en": "Can you spell that, please?",
+          "mean": "Dammi le lettere, per favore."
+        },
+        {
+          "en": "Could you repeat that slowly?",
+          "mean": "Dillo di nuovo con più calma."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "alphabet",
+      "mean": "tutte le lettere dalla A alla Z"
+    },
+    {
+      "en": "letter",
+      "mean": "A, B, C, ecc."
+    },
+    {
+      "en": "spell",
+      "mean": "dire le lettere in ordine"
+    },
+    {
+      "en": "name",
+      "mean": "come ti chiami"
+    },
+    {
+      "en": "vowel",
+      "mean": "A, E, I, O, U"
+    },
+    {
+      "en": "consonant",
+      "mean": "altre lettere"
+    },
+    {
+      "en": "ask",
+      "mean": "volere sapere"
+    },
+    {
+      "en": "repeat",
+      "mean": "dire di nuovo"
+    }
+  ],
+  "tip": "Esercitati a fare lo spelling del tuo nome e dei nomi dei tuoi amici ogni giorno. Pronuncia le lettere ad alta voce per ricordare i loro suoni.",
+  "quiz": [
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "How do you ___ your name?",
+      "choices": [
+        "spell",
+        "read",
+        "write"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "There are twenty-six letters in the English ___.",
+      "choices": [
+        "book",
+        "alphabet",
+        "number"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la lettera corretta",
+      "en": "Which of these is a vowel?",
+      "choices": [
+        "B",
+        "Z",
+        "A"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Scegli la domanda corretta",
+      "en": "When you do not understand, you say: 'Can you ___ that, please?'",
+      "choices": [
+        "spell",
+        "sing",
+        "run"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Scegli il significato corretto",
+      "en": "What does 'repeat' mean?",
+      "choices": [
+        "go home",
+        "say again",
+        "write down"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Scegli la parola corretta",
+      "en": "My ___ is Maria.",
+      "choices": [
+        "pen",
+        "table",
+        "name"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

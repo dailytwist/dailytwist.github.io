@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-07",
+  "title": "Défi Culture G du 7 décembre 2026",
+  "questions": [
+    {
+      "category": "géographie",
+      "question": "Quel pays européen partage des frontières terrestres avec le plus grand nombre d'autres nations ?",
+      "options": [
+        "La France",
+        "L'Allemagne",
+        "L'Autriche",
+        "La Russie"
+      ],
+      "answer_index": 1,
+      "fun_fact": "L'Allemagne partage ses frontières avec neuf pays européens différents, à égalité avec l'Autriche pour le plus grand nombre en Europe centrale."
+    },
+    {
+      "category": "science",
+      "question": "Quel est l'organite cellulaire surnommé la centrale énergétique de la cellule, responsable de la production de la majeure partie de l'énergie chimique nécessaire aux réactions biochimiques ?",
+      "options": [
+        "L'appareil de Golgi",
+        "Le réticulum endoplasmique",
+        "La mitochondrie",
+        "Le ribosome"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Les mitochondries possèdent leur propre ADN indépendant, distinct de l'ADN nucléaire de la cellule hôte."
+    },
+    {
+      "category": "histoire",
+      "question": "Les débarquements historiques du Jour J pendant la Seconde Guerre mondiale ont eu lieu le long de la côte lourdement fortifiée de quelle région française ?",
+      "options": [
+        "La Provence",
+        "La Bretagne",
+        "La Normandie",
+        "L'Aquitaine"
+      ],
+      "answer_index": 2,
+      "fun_fact": "L'opération Neptune, la phase navale du débarquement de Normandie, demeure la plus grande invasion amphibie de l'histoire militaire."
+    },
+    {
+      "category": "cinéma & pop culture",
+      "question": "Quel film d'aventure et de science-fiction classique de 1993 réalisé par Steven Spielberg a présenté au public un parc d'attractions peuplé de dinosaures ressuscités ?",
+      "options": [
+        "Jurassic Park",
+        "Independence Day",
+        "Terminator 2",
+        "Le Monde perdu"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Bien que les dinosaures du film soient célèbres pour leurs rugissements, le rugissement emblématique du T. rex était en fait un mélange de couinement de bébé éléphant, de grognement d'alligator et de souffle de tigre."
+    },
+    {
+      "category": "gastronomie",
+      "question": "Quel est l'ingrédient principal de la polenta italienne traditionnelle ?",
+      "options": [
+        "De la semoule de maïs",
+        "De la farine de pois chiches",
+        "De la farine de blé",
+        "De la poudre de riz"
+      ],
+      "answer_index": 0,
+      "fun_fact": "À l'origine, la polenta était préparée à partir de diverses céréales riches en amidon comme le farro, la farine de châtaigne ou le mil, avant que le maïs ne soit introduit en Europe depuis les Amériques."
+    },
+    {
+      "category": "animaux",
+      "question": "Quelle caractéristique physique unique les chameaux utilisent-ils pour stocker de la graisse, qui peut être transformée en énergie lorsque la nourriture et l'eau se font rares ?",
+      "options": [
+        "Des lobes hépatiques",
+        "Des bosses",
+        "Des coussinets sous les pieds",
+        "Des poches stomacales"
+      ],
+      "answer_index": 1,
+      "fun_fact": "La bosse du chameau ne stocke pas d'eau comme on le croit souvent, mais plutôt un tissu adipeux dense (de la graisse), ce qui aide à garder le reste de leur corps au frais."
+    },
+    {
+      "category": "sport",
+      "question": "Au tennis, quel terme utilise-t-on pour désigner un score de zéro ?",
+      "options": [
+        "Néant",
+        "Love",
+        "Canard",
+        "Zéro"
+      ],
+      "answer_index": 1,
+      "fun_fact": "On pense généralement que le terme 'love' au tennis vient du mot français 'l'oeuf', symbolisant un zéro car un œuf ressemble au chiffre zéro."
+    },
+    {
+      "category": "langue",
+      "question": "Quel terme linguistique utilise-t-on pour décrire un mot formé à partir des initiales d'autres mots, tel que 'OTAN' ou 'SIDA' ?",
+      "options": [
+        "Un homonyme",
+        "Un mot-valise",
+        "Un synonyme",
+        "Un acronyme"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Bien que tous les acronymes soient des abréviations, un acronyme doit spécifiquement pouvoir se prononcer comme un mot à part entière et non pas être simplement épelé lettre par lettre."
+    },
+    {
+      "category": "espace",
+      "question": "Quel télescope spatial, lancé en décembre 2021, est le plus grand télescope optique jamais envoyé dans l'espace et observe l'univers principalement dans le spectre infrarouge ?",
+      "options": [
+        "Le télescope spatial James Webb",
+        "Le télescope spatial Hubble",
+        "Le télescope spatial Kepler",
+        "Le télescope spatial Spitzer"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Le télescope spatial James Webb opère au deuxième point de Lagrange Soleil-Terre (L2), à environ 1,5 million de kilomètres de la Terre."
+    },
+    {
+      "category": "histoire",
+      "question": "L'antique cité de Persépolis a servi de capitale cérémonielle à quel empire historique ?",
+      "options": [
+        "L'Empire byzantin",
+        "L'Empire ottoman",
+        "L'Empire romain",
+        "L'Empire achéménide"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Persépolis a finalement été incendiée et pillée par les forces d'invasion d'Alexandre le Grand en 330 avant notre ère."
+    }
+  ]
+}
