@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-27",
+  "slug": "giving-opinions",
+  "cefr": "B1",
+  "cat": "phrases",
+  "emoji": "🗣️",
+  "title": "Compartilhando Seus Pensamentos: Como Concordar e Discordar",
+  "summary": "Nesta lição, você aprenderá como compartilhar suas opiniões pessoais em inglês. Você também praticará como concordar e discordar de outras pessoas de maneira educada.",
+  "sections": [
+    {
+      "h": "Dando sua opinião",
+      "p": "Quando você quiser compartilhar o que pensa em inglês, é útil usar frases especiais no início da sua frase. Isso avisa as outras pessoas que você está compartilhando sua ideia pessoal, e não um fato absoluto. Usar frases como 'I think' ou 'In my opinion' faz sua fala soar natural e educada.",
+      "ex": [
+        {
+          "en": "I think this movie is really exciting.",
+          "mean": "Minha ideia pessoal é que este filme é bom."
+        },
+        {
+          "en": "In my opinion, we should leave early.",
+          "mean": "Acredito que ir cedo seja a melhor escolha."
+        },
+        {
+          "en": "From my point of view, English is fun to learn.",
+          "mean": "Eu vejo dessa forma: aprender inglês é divertido."
+        }
+      ]
+    },
+    {
+      "h": "Concordando educadamente",
+      "p": "Quando alguém compartilha uma opinião e você sente exatamente a mesma coisa, você pode demonstrar seu apoio usando frases de concordância. Dizer 'I totally agree' é muito comum. Você também pode usar frases mais curtas como 'That is so true' para mostrar que está ouvindo e compartilha exatamente do mesmo sentimento.",
+      "ex": [
+        {
+          "en": "I totally agree with you.",
+          "mean": "Eu tenho exatamente o mesmo pensamento que você."
+        },
+        {
+          "en": "That is so true.",
+          "mean": "O que você acabou de dizer está correto."
+        },
+        {
+          "en": "I feel the same way.",
+          "mean": "Meus sentimentos combinam completamente com os seus."
+        }
+      ]
+    },
+    {
+      "h": "Discordando educadamente",
+      "p": "Tudo bem ter uma opinião diferente dos seus amigos! No entanto, em inglês, costumamos suavizar a nossa discordância para não parecermos grosseiros. Em vez de dizer 'You are wrong', começamos com frases educadas como 'I see your point, but...' ou 'I am not sure about that.'",
+      "ex": [
+        {
+          "en": "I see your point, but I prefer the blue one.",
+          "mean": "Eu entendo a sua ideia, mas eu gosto da outra."
+        },
+        {
+          "en": "I am not sure I agree with that.",
+          "mean": "Eu provavelmente penso de forma diferente."
+        },
+        {
+          "en": "Well, actually, I think it is quite cheap.",
+          "mean": "Na verdade, minha opinião é que o preço está baixo."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "In my opinion",
+      "mean": "o que eu acredito"
+    },
+    {
+      "en": "I think",
+      "mean": "minha ideia é"
+    },
+    {
+      "en": "I totally agree",
+      "mean": "eu penso o mesmo"
+    },
+    {
+      "en": "That is true",
+      "mean": "isso está correto"
+    },
+    {
+      "en": "I see your point",
+      "mean": "eu entendo você"
+    },
+    {
+      "en": "Polite",
+      "mean": "agradável e respeitoso"
+    },
+    {
+      "en": "Opinion",
+      "mean": "uma crença pessoal"
+    }
+  ],
+  "tip": "Quando for discordar, comece sempre dizendo algo legal como 'I see your point.' Isso mantém a conversa amigável e agradável!",
+  "quiz": [
+    {
+      "ask": "Escolha a melhor frase para iniciar sua opinião",
+      "en": "___ this restaurant is the best in town.",
+      "choices": [
+        "I think",
+        "I disagree",
+        "True"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a frase para demonstrar concordância total",
+      "en": "A: It is a lovely day! B: ___",
+      "choices": [
+        "I see your point, but no",
+        "I totally agree with you",
+        "I am not sure"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a maneira educada de discordar",
+      "en": "___, but I like rainy days better.",
+      "choices": [
+        "You are totally wrong",
+        "I see your point",
+        "I hate you"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Selecione a palavra faltante correta",
+      "en": "In my ___, cooking at home is better.",
+      "choices": [
+        "opinion",
+        "think",
+        "agree"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a melhor resposta para concordar",
+      "en": "A: English grammar is useful. B: ___",
+      "choices": [
+        "That is so true",
+        "I have no idea",
+        "No, it is bad"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a frase correta para ter uma ideia diferente",
+      "en": "___ I think we need more time.",
+      "choices": [
+        "I totally agree",
+        "Well, actually",
+        "That is true"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

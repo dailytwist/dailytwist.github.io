@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-27",
+  "slug": "reported-speech",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🗣️",
+  "title": "Como Contar o que os Outros Disseram",
+  "summary": "Aprenda a contar para alguém o que outra pessoa disse. Isso é muito útil para compartilhar notícias e histórias.",
+  "sections": [
+    {
+      "h": "O que é o Discurso Indireto?",
+      "p": "Às vezes queremos contar a um amigo o que outra pessoa disse. Chamamos isso de discurso indireto. Costumamos usar a palavra 'que' (ou omiti-la) após o verbo 'disse'. Por exemplo, se a Anna diz 'Estou cansada', você pode dizer ao Mark mais tarde: 'A Anna disse que está cansada.' Note como os pronomes mudam para combinar com a pessoa.",
+      "ex": [
+        {
+          "en": "He said that he likes pizza.",
+          "mean": "Ele me disse antes: 'Eu gosto de pizza.'"
+        },
+        {
+          "en": "She said that she is busy today.",
+          "mean": "Ela me disse antes: 'Estou ocupada hoje.'"
+        },
+        {
+          "en": "They said that they love this city.",
+          "mean": "Eles nos disseram antes: 'Nós amamos esta cidade.'"
+        }
+      ]
+    },
+    {
+      "h": "Mudando os Pronomes",
+      "p": "Quando você repete as palavras de alguém, geralmente precisa mudar os pronomes. Se um homem diz 'Eu tenho um carro', você diz 'Ele disse que tem um carro'. Se uma mulher diz 'Meu cachorro é grande', você diz 'Ela disse que o cachorro dela é grande'. Pense sempre em quem está falando e com quem você está falando.",
+      "ex": [
+        {
+          "en": "John said that his phone is broken.",
+          "mean": "As palavras exatas do John foram: 'Meu celular está quebrado.'"
+        },
+        {
+          "en": "Maria said that her brother is a doctor.",
+          "mean": "As palavras exatas da Maria foram: 'Meu irmão é médico.'"
+        }
+      ]
+    },
+    {
+      "h": "Omitindo o 'That'",
+      "p": "No inglês falado, costumamos omitir a palavra 'that'. É totalmente correto dizer 'He said he was tired' sem o 'that'. Ambas as formas têm exatamente o mesmo significado, mas omitir o 'that' faz o seu inglês soar um pouco mais natural e rápido quando você está batendo papo com amigos.",
+      "ex": [
+        {
+          "en": "She said she wanted a coffee.",
+          "mean": "O mesmo que 'She said that she wanted a coffee.'"
+        },
+        {
+          "en": "Tom said he forgot his keys.",
+          "mean": "O mesmo que 'Tom said that he forgot his keys.'"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "reported speech",
+      "mean": "compartilhar as palavras de alguém"
+    },
+    {
+      "en": "he said that",
+      "mean": "relatar as palavras de um homem"
+    },
+    {
+      "en": "she said that",
+      "mean": "relatar as palavras de uma mulher"
+    },
+    {
+      "en": "pronoun",
+      "mean": "palavras como ele, ela, eles"
+    },
+    {
+      "en": "exact words",
+      "mean": "o que foi realmente dito"
+    },
+    {
+      "en": "drop",
+      "mean": "omitir uma palavra"
+    },
+    {
+      "en": "natural",
+      "mean": "como os falantes nativos falam"
+    }
+  ],
+  "tip": "Ao transformar discurso direto em discurso indireto, verifique sempre os pronomes. Pergunte a si mesmo: 'Quem está falando agora?'",
+  "quiz": [
+    {
+      "ask": "Escolha o discurso indireto correto",
+      "en": "Anna: 'I live in London.' -> Anna said ___ she lives in London.",
+      "choices": [
+        "that",
+        "what",
+        "if",
+        "to"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha o pronome correto",
+      "en": "Tom: 'I am hungry.' -> Tom said that ___ is hungry.",
+      "choices": [
+        "she",
+        "he",
+        "they",
+        "we"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a forma verbal correta",
+      "en": "Maria: 'I like apples.' -> Maria said that she ___ apples.",
+      "choices": [
+        "liked",
+        "like",
+        " liking",
+        "likes"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Escolha o pronome correto",
+      "en": "David: 'My car is red.' -> David said that ___ car is red.",
+      "choices": [
+        "her",
+        "my",
+        "his",
+        "your"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha se você pode omitir o 'that'",
+      "en": "Can we say 'He said he was tired' without 'that'?",
+      "choices": [
+        "No, it is always wrong",
+        "Yes, it is very natural",
+        "Only in writing",
+        "Only with questions"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a frase indireta correta",
+      "en": "Sophie: 'We are happy.' -> Sophie said that ___ are happy.",
+      "choices": [
+        "he",
+        "she",
+        "they",
+        "I"
+      ],
+      "answer_index": 2
+    }
+  ]
+}
