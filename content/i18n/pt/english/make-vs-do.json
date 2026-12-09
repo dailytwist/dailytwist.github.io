@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-27",
+  "slug": "make-vs-do",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "🛠️",
+  "title": "Dominando Make e Do",
+  "summary": "Aprenda as regras simples para usar 'make' e 'do' corretamente. Pratique colocações comuns do dia a dia para soar mais natural.",
+  "sections": [
+    {
+      "h": "Quando usar DO",
+      "p": "Geralmente usamos 'do' para atividades gerais, trabalhos e tarefas. Pense em ações em que você está ocupado fazendo algo, mas geralmente não cria um novo objeto físico. Por exemplo, we do housework (fazemos o serviço doméstico), do homework (fazemos o dever de casa) e do business (fazemos negócios).",
+      "ex": [
+        {
+          "en": "I need to do my homework before I watch TV.",
+          "mean": "completar minhas tarefas escolares"
+        },
+        {
+          "en": "Can you do me a favor and help me?",
+          "mean": "me ajudar com algo"
+        },
+        {
+          "en": "She likes to do yoga in the morning.",
+          "mean": "praticar ioga como exercício"
+        }
+      ]
+    },
+    {
+      "h": "Quando usar MAKE",
+      "p": "Geralmente usamos 'make' quando criamos, construímos ou produzimos algo novo. Depois de terminar, você tem um resultado físico que pode tocar, comer ou ver. Por exemplo, we make dinner (fazemos o jantar), make a cake (fazemos um bolo) e make a plan (fazemos um plano).",
+      "ex": [
+        {
+          "en": "I want to make a cake for your birthday.",
+          "mean": "assar um bolo novo"
+        },
+        {
+          "en": "Please make sure you lock the door.",
+          "mean": "ter certeza sobre algo"
+        },
+        {
+          "en": "He likes to make coffee in the morning.",
+          "mean": "preparar café quente"
+        }
+      ]
+    },
+    {
+      "h": "Expressões Comuns",
+      "p": "Algumas frases com 'make' e 'do' não seguem regras rígidas. Você só precisa aprendê-las como pares fixos. Por exemplo, dizemos 'make a mistake' (cometer um erro) porque criamos um erro, mas dizemos 'do the laundry' (lavar a roupa) porque é uma tarefa doméstica.",
+      "ex": [
+        {
+          "en": "Try not to make any mistakes on the test.",
+          "mean": "evitar errar as coisas"
+        },
+        {
+          "en": "I always do the laundry on Sundays.",
+          "mean": "lavar todas as roupas sujas"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "make a decision",
+      "mean": "escolher algo"
+    },
+    {
+      "en": "do your best",
+      "mean": "tentar o máximo possível"
+    },
+    {
+      "en": "make a phone call",
+      "mean": "ligar para alguém"
+    },
+    {
+      "en": "do the shopping",
+      "mean": "comprar comida e itens"
+    },
+    {
+      "en": "make a mistake",
+      "mean": "fazer algo errado"
+    },
+    {
+      "en": "do housework",
+      "mean": "limpar a casa"
+    },
+    {
+      "en": "make plans",
+      "mean": "organizar o futuro"
+    }
+  ],
+  "tip": "Pergunte a si mesmo: Algo novo foi criado? Se sim, use 'make'. É uma tarefa geral ou afazer? Se sim, use 'do'.",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I need to ___ a phone call to my boss.",
+      "choices": [
+        "do",
+        "make",
+        "take"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "She always tries to ___ her best at work.",
+      "choices": [
+        "make",
+        "have",
+        "do"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Can you help me ___ dinner tonight?",
+      "choices": [
+        "make",
+        "do",
+        "cook up"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I hate to ___ the washing up after a big meal.",
+      "choices": [
+        "make",
+        "do",
+        "clean"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "We need to ___ a decision about our holiday.",
+      "choices": [
+        "do",
+        "have",
+        "make"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "He forgot to ___ his homework yesterday.",
+      "choices": [
+        "do",
+        "make",
+        "write"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

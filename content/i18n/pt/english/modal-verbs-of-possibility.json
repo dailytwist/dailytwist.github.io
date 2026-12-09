@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-27",
+  "slug": "modal-verbs-of-possibility",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🔮",
+  "title": "Adivinhando e Sabendo: Might, May, Could, Must, Can't",
+  "summary": "Nesta lição, você aprenderá a usar verbos especiais para falar sobre o quão certo você está sobre algo. Essas palavras ajudam a adivinhar se as coisas são verdadeiras agora ou no futuro.",
+  "sections": [
+    {
+      "h": "Certeza de que é verdade: Must",
+      "p": "Usamos 'must' quando temos quase 100 por cento de certeza de que algo é verdade. Temos um motivo muito bom para a nossa ideia. Por exemplo, se alguém entra de uma chuva forte com um casaco molhado, sabemos que essa pessoa se molhou lá fora.",
+      "ex": [
+        {
+          "en": "She must be tired after working for ten hours.",
+          "mean": "Tenho quase certeza de que ela está cansada por causa do seu longo dia de trabalho."
+        },
+        {
+          "en": "Your keys must be in your bag.",
+          "mean": "Tenho muita certeza de que suas chaves estão dentro da sua bolsa com base no lugar onde você as deixou."
+        }
+      ]
+    },
+    {
+      "h": "Talvez seja verdade: Might, May, Could",
+      "p": "Usamos 'might', 'may' e 'could' quando achamos que algo é possível, mas não temos certeza. É uma chance de cinquenta por cento. Talvez aconteça e talvez não. Não há muita diferença entre 'might' e 'may', mas 'could' às vezes passa a sensação de um pouco menos de certeza.",
+      "ex": [
+        {
+          "en": "I might go to the party, but I haven't decided yet.",
+          "mean": "É possível que eu vá, mas não tenho certeza."
+        },
+        {
+          "en": "Take an umbrella because it may rain later.",
+          "mean": "Há chance de chuva hoje."
+        },
+        {
+          "en": "We could visit Italy for our next holiday.",
+          "mean": "Visitar a Itália é um plano possível para as nossas férias."
+        }
+      ]
+    },
+    {
+      "h": "Certeza de que NÃO é verdade: Can't",
+      "p": "Usamos 'can't' quando temos quase 100 por cento de certeza de que algo é impossível. Os fatos não combinam com a ideia. Por exemplo, se uma pessoa acabou de comer uma refeição enorme, ela não está com fome agora.",
+      "ex": [
+        {
+          "en": "That can't be true! You are joking.",
+          "mean": "Tenho quase certeza de que isso é falso porque parece impossível."
+        },
+        {
+          "en": "He can't be hungry; he just ate two big pizzas.",
+          "mean": "É impossível que ele esteja com fome agora mesmo."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "possibility",
+      "mean": "algo que pode acontecer"
+    },
+    {
+      "en": "certain",
+      "mean": "completamente certo"
+    },
+    {
+      "en": "impossible",
+      "mean": "não pode ser verdade"
+    },
+    {
+      "en": "guess",
+      "mean": "uma ideia sem prova completa"
+    },
+    {
+      "en": "fact",
+      "mean": "informação verdadeira"
+    },
+    {
+      "en": "sure",
+      "mean": "confiante"
+    },
+    {
+      "en": "maybe",
+      "mean": "talvez"
+    }
+  ],
+  "tip": "Pense nessas palavras como uma escada de certeza. 'Must' está no topo (com certeza sim), 'might', 'may' e 'could' estão no meio (talvez) e 'can't' está na base (com certeza não).",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Look at the dark clouds! It ___ rain this afternoon.",
+      "choices": [
+        "must",
+        "might",
+        "can't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "He has lived in Spain for ten years. He ___ speak some Spanish.",
+      "choices": [
+        "must",
+        "can't",
+        "might not"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "That phone is only five dollars? It ___ be real, it is too cheap!",
+      "choices": [
+        "must",
+        "could",
+        "can't"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I am not sure what to do tonight. I ___ stay at home and watch a movie.",
+      "choices": [
+        "could",
+        "must",
+        "can't"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "She isn't answering her phone. She ___ be busy at work.",
+      "choices": [
+        "can't",
+        "may",
+        "must not"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "They just ate breakfast an hour ago. They ___ be hungry again already.",
+      "choices": [
+        "must",
+        "might",
+        "can't"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

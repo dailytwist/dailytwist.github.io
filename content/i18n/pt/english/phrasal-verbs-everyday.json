@@ -1,0 +1,188 @@
+{
+  "date": "2026-10-27",
+  "slug": "phrasal-verbs-everyday",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "🚀",
+  "title": "15 Phrasal Verbs do Dia a Dia",
+  "summary": "Aprenda 15 phrasal verbs comuns que os nativos usam todos os dias. Melhore sua fluência em inglês com exemplos simples.",
+  "sections": [
+    {
+      "h": "Rotinas Matinais",
+      "p": "Os phrasal verbs combinam um verbo com uma pequena palavra, como up ou out. Eles mudam completamente o significado do verbo principal. Quando você começa o dia, precisa sair da cama, parar de dormir e vestir suas roupas. Essas ações cotidianas usam phrasal verbs simples que você vai ouvir o tempo todo em conversas informais.",
+      "ex": [
+        {
+          "en": "I usually get up at seven o'clock in the morning.",
+          "mean": "Sair da cama depois de dormir"
+        },
+        {
+          "en": "Please wake up, it is time for breakfast.",
+          "mean": "Parar de dormir e abrir os olhos"
+        },
+        {
+          "en": "Hurry up and put on your jacket!",
+          "mean": "Vestir-se rapidamente"
+        }
+      ]
+    },
+    {
+      "h": "Encontrando e Dando",
+      "p": "Quando você perde algo pela casa, precisa procurar até achar. Às vezes, as tarefas são difíceis demais e as pessoas querem desistir. No entanto, é importante continuar firme e nunca descer do salto! Aprender essas expressões úteis vai ajudar você a falar sobre problemas do dia a dia e conquistas.",
+      "ex": [
+        {
+          "en": "I am looking for my keys in the living room.",
+          "mean": "Procurar algo que você perdeu"
+        },
+        {
+          "en": "Never give up when learning a new language.",
+          "mean": "Desistir porque algo está difícil"
+        },
+        {
+          "en": "Please turn off the lights before you leave.",
+          "mean": "Desligar uma máquina ou luz"
+        }
+      ]
+    },
+    {
+      "h": "Casa e Amigos",
+      "p": "Costumamos usar phrasal verbs ao falar sobre nossas casas e nossa vida social. Você pode precisar cuidar de um pet, anotar um número de telefone ou jogar um papel velho no lixo. Essas expressões naturais deixam seu inglês muito mais fluído e com cara de nativo.",
+      "ex": [
+        {
+          "en": "Can you look after my cat this weekend?",
+          "mean": "Cuidar de alguém ou de algo"
+        },
+        {
+          "en": "Write down your new address on this paper.",
+          "mean": "Registrar informações com uma caneta"
+        },
+        {
+          "en": "Throw away that old box in the kitchen.",
+          "mean": "Jogar o lixo na lixeira"
+        }
+      ]
+    },
+    {
+      "h": "Encontros e Conferências",
+      "p": "Para finalizar, vamos ver verbos para eventos sociais e informações. Você pode dar de cara com um velho amigo no supermercado por acaso, ou preencher um formulário com seus dados pessoais. Conhecer esses últimos phrasal verbs completa o seu vocabulário básico do dia a dia.",
+      "ex": [
+        {
+          "en": "I ran into my teacher at the shop yesterday.",
+          "mean": "Encontrar alguém por acaso"
+        },
+        {
+          "en": "Please fill out this form with your name.",
+          "mean": "Completar um documento com informações"
+        },
+        {
+          "en": "Turn on the TV to watch the news.",
+          "mean": "Ligar uma máquina ou luz"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "get up",
+      "mean": "sair da cama"
+    },
+    {
+      "en": "wake up",
+      "mean": "parar de dormir"
+    },
+    {
+      "en": "put on",
+      "mean": "vestir-se"
+    },
+    {
+      "en": "look for",
+      "mean": "procurar por"
+    },
+    {
+      "en": "give up",
+      "mean": "parar de tentar"
+    },
+    {
+      "en": "turn off",
+      "mean": "desligar um aparelho"
+    },
+    {
+      "en": "look after",
+      "mean": "cuidar de"
+    },
+    {
+      "en": "write down",
+      "mean": "registrar no papel"
+    },
+    {
+      "en": "throw away",
+      "mean": "colocar na lixeira"
+    },
+    {
+      "en": "run into",
+      "mean": "encontrar por acaso"
+    }
+  ],
+  "tip": "Não decore essas palavras isoladas. Aprenda cada phrasal verb com uma frase real sobre a sua própria rotina diária.",
+  "quiz": [
+    {
+      "ask": "Escolha o phrasal verb correto",
+      "en": "I need to ___ my keys because I cannot find them anywhere.",
+      "choices": [
+        "look for",
+        "give up",
+        "get up"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha o phrasal verb correto",
+      "en": "Please ___ your warm coat because it is very cold outside.",
+      "choices": [
+        "turn off",
+        "put on",
+        "throw away"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha o phrasal verb correto",
+      "en": "Do not ___! You can learn English if you practice every day.",
+      "choices": [
+        "look after",
+        "wake up",
+        "give up"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha o phrasal verb correto",
+      "en": "Can you ___ the lights when you leave the room?",
+      "choices": [
+        "turn off",
+        "run into",
+        "write down"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha o phrasal verb correto",
+      "en": "I want to ___ my dog while I am at work.",
+      "choices": [
+        "fill out",
+        "look after",
+        "get up"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha o phrasal verb correto",
+      "en": "Please ___ this information on a piece of paper.",
+      "choices": [
+        "throw away",
+        "put on",
+        "write down"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

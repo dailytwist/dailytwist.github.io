@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-27",
+  "slug": "gerunds-and-infinitives",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🎯",
+  "title": "Verbos com -ing ou To",
+  "summary": "Aprenda a usar dois verbos juntos em inglês. Você vai descobrir quando usar a forma -ing e quando usar to.",
+  "sections": [
+    {
+      "h": "Verbos seguidos por -ing",
+      "p": "Às vezes, quando você usa dois verbos juntos, o segundo verbo precisa terminar em -ing. Nós geralmente fazemos isso depois de verbos que falam sobre gostos, desgostos ou sobre terminar uma ação. Por exemplo, você gosta de fazer algo (enjoy doing) ou termina de fazer seu trabalho (finish doing). Lembre-se de que o primeiro verbo muda para o passado ou presente, mas o segundo verbo sempre mantém o -ing.",
+      "ex": [
+        {
+          "en": "I enjoy cooking dinner for my family.",
+          "mean": "I like the action of cooking."
+        },
+        {
+          "en": "She finished cleaning her room.",
+          "mean": "She is done with cleaning."
+        },
+        {
+          "en": "Do you mind waiting a few minutes?",
+          "mean": "Are you okay to wait?"
+        }
+      ]
+    },
+    {
+      "h": "Verbos seguidos por to + infinitivo",
+      "p": "Outras vezes, o segundo verbo precisa vir depois da palavra 'to'. Nós frequentemente usamos esse padrão após verbos que falam sobre planos, desejos ou expectativas para o futuro. Por exemplo, você quer comprar algo (want to buy) ou espera viajar em breve (hope to travel). A palavra 'to' conecta os dois verbos de forma natural.",
+      "ex": [
+        {
+          "en": "I want to learn Spanish this year.",
+          "mean": "It is my goal to study Spanish."
+        },
+        {
+          "en": "We hope to visit Japan next summer.",
+          "mean": "We plan on going there."
+        },
+        {
+          "en": "He needs to buy a new phone.",
+          "mean": "It is necessary for him to get one."
+        }
+      ]
+    },
+    {
+      "h": "Verbos que aceitam ambos",
+      "p": "Boas notícias! Alguns verbos podem vir acompanhados de -ing ou de to quase sem nenhuma mudança no significado. Verbos como start, begin e love são bem flexíveis. Você pode dizer 'I love swimming' ou 'I love to swim'. Ambas as frases estão totalmente corretas e significam exatamente a mesma coisa.",
+      "ex": [
+        {
+          "en": "It started raining outside.",
+          "mean": "The rain began."
+        },
+        {
+          "en": "It started to rain outside.",
+          "mean": "The rain began, same meaning."
+        },
+        {
+          "en": "She likes reading books.",
+          "mean": "She enjoys books."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "enjoy",
+      "mean": "gostar de fazer algo"
+    },
+    {
+      "en": "finish",
+      "mean": "completar uma ação"
+    },
+    {
+      "en": "want",
+      "mean": "ter o desejo de"
+    },
+    {
+      "en": "hope",
+      "mean": "desejar para o futuro"
+    },
+    {
+      "en": "decide",
+      "mean": "fazer uma escolha"
+    },
+    {
+      "en": "mind",
+      "mean": "se incomodar com"
+    },
+    {
+      "en": "plan",
+      "mean": "se preparar para fazer"
+    }
+  ],
+  "tip": "Quando você aprender um verbo novo, aprenda sempre o que vem depois dele. Faça uma lista dos verbos que pedem -ing e dos verbos que pedem to.",
+  "quiz": [
+    {
+      "ask": "Escolha a forma correta",
+      "en": "I enjoy ___ football with my friends on Saturdays.",
+      "choices": [
+        "to play",
+        "playing",
+        "play"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a forma correta",
+      "en": "She wants ___ a new car next month.",
+      "choices": [
+        "buying",
+        "buy",
+        "to buy"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a forma correta",
+      "en": "They hope ___ their grandparents during the holidays.",
+      "choices": [
+        "to visit",
+        "visiting",
+        "visit"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a forma correta",
+      "en": "Please stop ___ so much noise while I am working.",
+      "choices": [
+        "to make",
+        "making",
+        "make"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a forma correta",
+      "en": "We decided ___ at home because it was raining.",
+      "choices": [
+        "staying",
+        "stay",
+        "to stay"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a forma correta",
+      "en": "Do you mind ___ the window, please?",
+      "choices": [
+        "closing",
+        "to close",
+        "close"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

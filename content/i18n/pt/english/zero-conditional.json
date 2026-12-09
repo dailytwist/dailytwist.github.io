@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-27",
+  "slug": "zero-conditional",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "☀️",
+  "title": "Falando Sobre Fatos: A Zero Conditional",
+  "summary": "Nesta aula, você vai aprender a falar sobre fatos reais e coisas que são sempre verdadeiras. Você vai praticar o uso de uma gramática simples para conectar uma causa ao seu resultado.",
+  "sections": [
+    {
+      "h": "O que é a Zero Conditional?",
+      "p": "Usamos a zero conditional para falar sobre verdades gerais, fatos científicos ou coisas que sempre acontecem quando você faz algo. Por exemplo, se você esquenta o gelo, ele derrete. Ambas as partes da frase usam o presente do indicativo (present simple) porque o resultado é sempre verdadeiro.",
+      "ex": [
+        {
+          "en": "If you mix blue and yellow, you get green.",
+          "mean": "Combinar essas duas cores sempre cria o verde."
+        },
+        {
+          "en": "Plants die if they do not get enough water.",
+          "mean": "A falta de água sempre faz as plantas morrerem."
+        }
+      ]
+    },
+    {
+      "h": "Como Construir a Frase",
+      "p": "Uma frase na zero conditional tem duas partes: a oração com 'if' e a oração principal. Você pode começar com 'if' ou colocar a oração principal primeiro. O sentido continua o mesmo. Note que, quando o 'if' está no meio, não usamos vírgula.",
+      "ex": [
+        {
+          "en": "If you touch fire, you burn your finger.",
+          "mean": "Encostar no fogo sempre resulta em queimadura."
+        },
+        {
+          "en": "You burn your finger if you touch fire.",
+          "mean": "O resultado vem primeiro, mas a regra é a mesma."
+        }
+      ]
+    },
+    {
+      "h": "Usando 'When' em Vez de 'If'",
+      "p": "Nas frases de zero conditional, você frequentemente pode usar a palavra 'when' (quando) em vez de 'if' (se). Fazemos isso quando temos 100% de certeza de que a ação vai acontecer. Isso ajuda seu inglês a soar muito natural ao descrever rotinas diárias ou leis da natureza.",
+      "ex": [
+        {
+          "en": "When it rains, the grass gets wet.",
+          "mean": "Toda vez que a chuva cai, a grama fica molhada."
+        },
+        {
+          "en": "I feel tired when I sleep less than six hours.",
+          "mean": "Dormir pouco sempre me faz sentir cansado."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "zero conditional",
+      "mean": "gramática para fatos reais"
+    },
+    {
+      "en": "general truth",
+      "mean": "algo sempre verdadeiro"
+    },
+    {
+      "en": "present simple",
+      "mean": "tempo verbal base"
+    },
+    {
+      "en": "result",
+      "mean": "o que acontece em seguida"
+    },
+    {
+      "en": "clause",
+      "mean": "parte de uma frase"
+    },
+    {
+      "en": "scientific fact",
+      "mean": "regra da natureza comprovada"
+    },
+    {
+      "en": "comma",
+      "mean": "sinal de pontuação ,"
+    }
+  ],
+  "tip": "Lembre-se de que ambas as partes da frase usam o presente do indicativo porque você está falando sobre fatos, e não sobre possibilidades futuras.",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta para completar o fato.",
+      "en": "If you heat water to 100 degrees, it ___.",
+      "choices": [
+        "boil",
+        "boils",
+        "boiled",
+        "boiling"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha o verbo correto para esta verdade científica.",
+      "en": "Ice melts if you ___ it in the sun.",
+      "choices": [
+        "put",
+        "puts",
+        "putting",
+        "will put"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Selecione a palavra correta para iniciar esta frase.",
+      "en": "___ you mix red and white, you get pink.",
+      "choices": [
+        "When",
+        "Will",
+        "Did",
+        "Would"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Encontre o resultado correto para esta condição.",
+      "en": "If my dog sees the mailman, he ___.",
+      "choices": [
+        "bark",
+        "barking",
+        "barks",
+        "barked"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a estrutura de frase correta.",
+      "en": "Dogs ___ if they are hungry.",
+      "choices": [
+        "whine",
+        "whines",
+        "whined",
+        "is whine"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Complete o fato natural.",
+      "en": "Plants grow fast if they ___ a lot of sunlight.",
+      "choices": [
+        "gets",
+        "getting",
+        "got",
+        "get"
+      ],
+      "answer_index": 3
+    }
+  ]
+}

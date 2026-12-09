@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-27",
+  "slug": "writing-emails",
+  "cefr": "B1",
+  "cat": "phrases",
+  "emoji": "✉️",
+  "title": "Como Escrever E-mails Formais e Informais Claros",
+  "summary": "Aprenda a escrever ótimos e-mails para amigos e para o ambiente de trabalho. Você vai praticar o uso das palavras certas para cada situação.",
+  "sections": [
+    {
+      "h": "Quando Usar o Estilo Formal e Informal",
+      "p": "Em inglês, mudamos nossa forma de escrever dependendo de quem vai ler. E-mails informais são para amigos e familiares. Você pode usar frases curtas e saudações amigáveis. E-mails formais são para chefes, professores ou empresas. Você deve ser educado e usar frases completas. Escolher o estilo certo demonstra respeito e ajuda o leitor a entender você rapidamente.",
+      "ex": [
+        {
+          "en": "Dear Mr. Davis, I am writing to ask about the job.",
+          "mean": "Um começo educado e profissional para um e-mail de negócios."
+        },
+        {
+          "en": "Hi Sarah, hope you are having a great week!",
+          "mean": "Um começo amigável e caloroso para um e-mail pessoal."
+        }
+      ]
+    },
+    {
+      "h": "Saudações e Aberturas",
+      "p": "O começo do seu e-mail define o tom. Para um e-mail formal, use 'Dear' seguido pelo título da pessoa e o sobrenome. Se você não souber o nome dela, use 'Dear Sir or Madam'. Para um e-mail informal, você pode apenas dizer 'Hi' ou 'Hello' com o primeiro nome da pessoa. Sempre declare o motivo de estar escrevendo logo após a saudação.",
+      "ex": [
+        {
+          "en": "Dear Dr. Smith, thank you for your message.",
+          "mean": "Saudação formal para alguém com um título."
+        },
+        {
+          "en": "Hey Tom, thanks for getting back to me!",
+          "mean": "Saudação informal para um amigo ou colega próximo."
+        }
+      ]
+    },
+    {
+      "h": "Despedidas e Fechamentos",
+      "p": "A forma como você termina seu e-mail é tão importante quanto como você o começa. E-mails formais precisam de um encerramento profissional como 'Sincerely' ou 'Best regards', seguido pelo seu nome completo. E-mails informais podem terminar com frases descontraídas como 'Best', 'Cheers' ou 'Talk soon', seguidas apenas pelo seu primeiro nome.",
+      "ex": [
+        {
+          "en": "Best regards, Maria Garcia",
+          "mean": "Maneira profissional de terminar um e-mail de trabalho."
+        },
+        {
+          "en": "See you soon, Leo",
+          "mean": "Maneira amigável e casual de terminar um e-mail para um amigo."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "formal",
+      "mean": "sério e profissional"
+    },
+    {
+      "en": "informal",
+      "mean": "descontraído e amigável"
+    },
+    {
+      "en": "greeting",
+      "mean": "olá no início"
+    },
+    {
+      "en": "sign-off",
+      "mean": "frase de encerramento"
+    },
+    {
+      "en": "sincerely",
+      "mean": "palavra de fechamento formal"
+    },
+    {
+      "en": "cheers",
+      "mean": "despedida casual"
+    },
+    {
+      "en": "subject line",
+      "mean": "título do assunto do e-mail"
+    }
+  ],
+  "tip": "Pense no seu leitor antes de escrever. Se você usaria um terno para encontrá-lo, use um e-mail formal!",
+  "quiz": [
+    {
+      "ask": "Escolha a melhor saudação para um chefe",
+      "en": "___ Mr. Johnson, I have a question about the schedule.",
+      "choices": [
+        "Dear",
+        "Hey",
+        "What's up"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a despedida informal correta",
+      "en": "___ , Anna",
+      "choices": [
+        "Sincerely",
+        "Best regards",
+        "Cheers"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Qual tipo de e-mail usa frases curtas e amigáveis?",
+      "en": "Is this email formal or informal: 'Hi Mark, let's grab lunch tomorrow!'?",
+      "choices": [
+        "Informal",
+        "Formal",
+        "Academic"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha o encerramento formal correto",
+      "en": "___ , David Brown",
+      "choices": [
+        "Talk soon",
+        "Best regards",
+        "See ya"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta quando você não sabe o nome",
+      "en": "Dear ___ or Madam,",
+      "choices": [
+        "Man",
+        "Sir",
+        "Friend"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Selecione a melhor linha de assunto para uma candidatura a emprego",
+      "en": "Email topic: ___",
+      "choices": [
+        "Hey look at this",
+        "Job Application - Anna Smith",
+        "Lunch today"
+      ],
+      "answer_index": 1
+    }
+  ]
+}
