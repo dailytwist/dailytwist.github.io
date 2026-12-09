@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-27",
+  "slug": "small-talk",
+  "cefr": "B1",
+  "cat": "phrases",
+  "emoji": "💬",
+  "title": "Dominando a Arte da Conversa Fiada",
+  "summary": "Aprenda a puxar assunto de forma amigável com novas pessoas. Descubra perguntas fáceis para manter o papo fluindo naturalmente.",
+  "sections": [
+    {
+      "h": "Iniciando uma Conversa",
+      "p": "Quando você quiser puxar assunto com alguém em uma festa ou no ponto de ônibus, precisa de uma boa frase de abertura. O jeito mais fácil de começar é falando sobre o lugar, o clima ou um evento em que vocês dois estão. Mantenha a voz amigável e sorria! Depois de cumprimentar, faça uma pergunta aberta para que a outra pessoa possa falar com facilidade.",
+      "ex": [
+        {
+          "en": "Nice weather today, isn't it?",
+          "mean": "Um jeito clássico e seguro de começar a falar quando o sol está brilhando."
+        },
+        {
+          "en": "Is this your first time at this event?",
+          "mean": "Uma ótima pergunta para fazer a alguém em uma festa ou conferência."
+        }
+      ]
+    },
+    {
+      "h": "Mantendo o Papo Rolando",
+      "p": "Depois da primeira frase, é importante mostrar que você está ouvindo. Faça perguntas complementares sobre o que a pessoa acabou de dizer. Palavras como 'sério?' ou 'que legal!' mostram que você se importa. Tente encontrar algo que ambos gostem, como comida, filmes ou hobbies, para conversar por mais alguns minutos.",
+      "ex": [
+        {
+          "en": "What do you like to do in your free time?",
+          "mean": "Um jeito fácil de descobrir os hobbies de alguém."
+        },
+        {
+          "en": "Have you seen any good movies lately?",
+          "mean": "Um tema divertido sobre o qual quase todo mundo consegue falar."
+        }
+      ]
+    },
+    {
+      "h": "Encerrando com Educação",
+      "p": "Conversas fiadas costumam ser curtas. Quando for hora de ir embora, termine o papo educadamente. Dê um motivo bacana para sair, como pegar uma bebida ou pegar um ônibus. Sempre sorria, diga que foi ótimo conhecer a pessoa e deseje a ela um restante de dia maravilhoso.",
+      "ex": [
+        {
+          "en": "It was really nice talking to you!",
+          "mean": "Um jeito caloroso e educado de mostrar que você curtiu a conversa."
+        },
+        {
+          "en": "I need to grab a drink, but let's talk again soon.",
+          "mean": "Uma desculpa casual para encerrar a conversa."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Small talk",
+      "mean": "conversa amigável e casual"
+    },
+    {
+      "en": "Opening line",
+      "mean": "primeira frase para começar a falar"
+    },
+    {
+      "en": "Weather",
+      "mean": "sol, chuva, vento, temperatura"
+    },
+    {
+      "en": "Follow-up",
+      "mean": "próxima pergunta ou ação"
+    },
+    {
+      "en": "Hobbies",
+      "mean": "coisas divertidas que você faz"
+    },
+    {
+      "en": "Polite",
+      "mean": "ter bons modos"
+    },
+    {
+      "en": "Grab a drink",
+      "mean": "pegar algo para beber"
+    }
+  ],
+  "tip": "Pense na conversa fiada como um jogo de pega-pega com bola. Você diz algo e depois espera a outra pessoa devolver jogando a resposta!",
+  "quiz": [
+    {
+      "ask": "Escolha o melhor jeito de começar uma conversa.",
+      "en": "___ weather today, isn't it?",
+      "choices": [
+        "Bad",
+        "Nice",
+        "Angry"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a melhor pergunta complementar sobre hobbies.",
+      "en": "What do you like to do in your ___?",
+      "choices": [
+        "work",
+        "office",
+        "free time"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra que falta para uma despedida educada.",
+      "en": "It was really nice ___ to you!",
+      "choices": [
+        "talking",
+        "saying",
+        "speaking"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Como se chama uma conversa casual com um desconhecido?",
+      "en": "We are just making ___.",
+      "choices": [
+        "big talk",
+        "small talk",
+        "loud talk"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a melhor reação para uma boa notícia durante um papo.",
+      "en": "___ that's very interesting!",
+      "choices": [
+        "Oh,",
+        "No,",
+        "Why,"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha uma boa desculpa para encerrar uma conversa.",
+      "en": "I need to ___ a drink.",
+      "choices": [
+        "take",
+        "grab",
+        "hold"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

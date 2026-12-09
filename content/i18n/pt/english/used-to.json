@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-27",
+  "slug": "used-to",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🕰️",
+  "title": "Falando sobre o Passado com Used To",
+  "summary": "Aprenda a falar sobre coisas que você fazia com frequência no passado, mas que não faz mais. Pratique o uso desta gramática para compartilhar histórias da sua infância.",
+  "sections": [
+    {
+      "h": "O que é 'used to'?",
+      "p": "Usamos 'used to' para falar sobre hábitos do passado ou coisas que eram verdade antigamente, mas que agora mudaram. Por exemplo, se você comia chocolate todo dia quando era criança, mas nunca come agora, você pode dizer 'I used to eat chocolate.' Isso nos ajuda a descrever diferenças na vida entre antes e agora de um jeito bem simples.",
+      "ex": [
+        {
+          "en": "I used to live in a small town.",
+          "mean": "Eu morava em uma cidade pequena no passado, mas moro em outro lugar agora."
+        },
+        {
+          "en": "She used to have long hair.",
+          "mean": "No passado, o cabelo dela era comprido. Agora o cabelo dela é curto."
+        }
+      ]
+    },
+    {
+      "h": "Criando frases negativas",
+      "p": "Quando queremos dizer que algo não era verdade no passado, usamos 'didn't use to'. Note que 'used' vira 'use' por causa do auxiliar 'did'. Esse é um erro comum, então lembre-se: 'didn't use to', e não 'didn't used to'. É ótimo para falar sobre coisas que você nunca fazia quando era criança.",
+      "ex": [
+        {
+          "en": "I didn't use to like vegetables.",
+          "mean": "No passado, eu não gostava de vegetais."
+        },
+        {
+          "en": "He didn't use to play video games.",
+          "mean": "No passado, jogar videogame não era hábito dele."
+        }
+      ]
+    },
+    {
+      "h": "Fazendo perguntas",
+      "p": "Para perguntar sobre os hábitos passados de alguém, começamos a pergunta com 'Did' e usamos 'use to'. Por exemplo, 'Did you use to play outside?' Esse é um jeito divertido de puxar assunto com amigos sobre como era a vida quando vocês dois eram muito mais jovens.",
+      "ex": [
+        {
+          "en": "Did you use to have a bicycle?",
+          "mean": "Era seu hábito ter uma bicicleta no passado?"
+        },
+        {
+          "en": "Where did you use to work?",
+          "mean": "Qual era o seu local de trabalho habitual no passado?"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "used to",
+      "mean": "hábitos do passado que já terminaram"
+    },
+    {
+      "en": "habit",
+      "mean": "rotina regular"
+    },
+    {
+      "en": "childhood",
+      "mean": "quando você era jovem"
+    },
+    {
+      "en": "change",
+      "mean": "tornar-se diferente"
+    },
+    {
+      "en": "didn't use to",
+      "mean": "hábito negativo do passado"
+    },
+    {
+      "en": "past",
+      "mean": "antes de agora"
+    },
+    {
+      "en": "now",
+      "mean": "no momento presente"
+    }
+  ],
+  "tip": "Pense em uma coisa que você fazia todo dia há dez anos, mas que nunca faz hoje. Diga em voz alta usando 'I used to...'.",
+  "quiz": [
+    {
+      "ask": "Escolha a forma correta para o hábito passado",
+      "en": "I ___ play tennis every weekend, but I stopped.",
+      "choices": [
+        "use to",
+        "used to",
+        "using to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a forma negativa correta",
+      "en": "She ___ drink coffee, but now she loves it.",
+      "choices": [
+        "didn't use to",
+        "didn't used to",
+        "not use to"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a forma de pergunta correta",
+      "en": "___ you use to live in Spain?",
+      "choices": [
+        "Did",
+        "Do",
+        "Were"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para a lacuna",
+      "en": "We didn't ___ to have a television.",
+      "choices": [
+        "used",
+        "use",
+        "using"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Identifique o significado de 'I used to walk to school.'",
+      "en": "What does this sentence mean?",
+      "choices": [
+        "I am walking to school right now.",
+        "I walk to school every tomorrow.",
+        "I walked to school regularly in the past."
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a melhor resposta",
+      "en": "Did he use to have a cat? - Yes, he ___.",
+      "choices": [
+        "did",
+        "used",
+        "had"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

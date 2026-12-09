@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-27",
+  "slug": "relative-clauses",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🔗",
+  "title": "Conectando Ideias com Orações Relativas",
+  "summary": "Nesta lição, você aprenderá a conectar duas ideias em uma frase fluida. Usaremos who, which, that e where para dar mais informações sobre pessoas, coisas e lugares.",
+  "sections": [
+    {
+      "h": "Falando sobre Pessoas: Who e That",
+      "p": "Quando você quiser falar sobre uma pessoa, pode usar 'who' ou 'that'. Elas substituem palavras como he, she ou they. Isso ajuda a descrever alguém sem precisar começar uma nova frase. Por exemplo, em vez de dizer 'She is a teacher. She helps me a lot,' você pode dizer 'She is a teacher who helps me a lot.' Tanto 'who' quanto 'that' estão corretos para pessoas.",
+      "ex": [
+        {
+          "en": "I have a friend who speaks four languages.",
+          "mean": "Eu conheço uma pessoa, e essa pessoa fala quatro idiomas."
+        },
+        {
+          "en": "She is the doctor that cured my cough.",
+          "mean": "Ela é a profissional da saúde específica que me curou."
+        }
+      ]
+    },
+    {
+      "h": "Falando sobre Coisas: Which e That",
+      "p": "Quando você quiser falar sobre objetos, animais ou ideias, usa 'which' ou 'that'. Elas dão mais detalhes ao ouvinte sobre alguma coisa. Por exemplo, em vez de dizer 'I bought a car. It is electric,' você pode dizer 'I bought a car which is electric.' Você também pode usar 'that' para coisas, o que torna a conversa muito fácil e natural.",
+      "ex": [
+        {
+          "en": "This is the phone which I bought yesterday.",
+          "mean": "Aqui está o dispositivo móvel que comprei recentemente."
+        },
+        {
+          "en": "I love books that have happy endings.",
+          "mean": "Prefiro ler histórias onde tudo acaba bem."
+        }
+      ]
+    },
+    {
+      "h": "Falando sobre Lugares: Where",
+      "p": "Quando você quiser falar sobre um local, usa a palavra 'where'. Ela conecta o lugar ao que acontece nele. Por exemplo, em vez de dizer 'This is the restaurant. We ate dinner there,' você pode combiná-las: 'This is the restaurant where we ate dinner.' Isso poupa tempo e faz o seu inglês soar muito mais natural e flufluente.",
+      "ex": [
+        {
+          "en": "That is the hotel where we stayed last summer.",
+          "mean": "Aquele edifício é a nossa acomodação de férias do passado."
+        },
+        {
+          "en": "Show me the park where you play football.",
+          "mean": "Aponte a área externa para o seu jogo de esporte."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "relative clause",
+      "mean": "uma parte descritiva de uma frase"
+    },
+    {
+      "en": "connect",
+      "mean": "unir"
+    },
+    {
+      "en": "describe",
+      "mean": "explicar como alguém é"
+    },
+    {
+      "en": "location",
+      "mean": "um lugar específico"
+    },
+    {
+      "en": "smooth",
+      "mean": "natural e fluida"
+    },
+    {
+      "en": "replace",
+      "mean": "fazer o papel de"
+    },
+    {
+      "en": "fluent",
+      "mean": "falar com facilidade e destreza"
+    }
+  ],
+  "tip": "Pense nas orações relativas como uma ponte. Elas conectam duas frases curtas em uma só, longa e bonita!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "She is the artist ___ painted this amazing picture.",
+      "choices": [
+        "which",
+        "who",
+        "where"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I lost the keys ___ opened the front door.",
+      "choices": [
+        "that",
+        "who",
+        "where"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "This is the cafe ___ we drink coffee every morning.",
+      "choices": [
+        "who",
+        "which",
+        "where"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "He has a dog ___ can do cool tricks.",
+      "choices": [
+        "who",
+        "which",
+        "where"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Is this the town ___ you grew up as a child?",
+      "choices": [
+        "where",
+        "that",
+        "who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I met a man ___ works at the airport.",
+      "choices": [
+        "which",
+        "where",
+        "who"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

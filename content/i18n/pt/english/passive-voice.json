@@ -1,0 +1,142 @@
+{
+  "date": "2026-10-27",
+  "slug": "passive-voice",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🔄",
+  "title": "Foco na Ação: Voz Passiva no Presente e no Passado",
+  "summary": "Aprenda a usar a voz passiva nos tempos presente e passado. Descubra como falar sobre ações quando quem as pratica não é importante.",
+  "sections": [
+    {
+      "h": "Quando Usar a Voz Passiva",
+      "p": "Às vezes, nos importamos mais com o objeto ou com a ação do que com a pessoa que a realiza. Por exemplo, se o seu carro for roubado, você se importa com o carro, não com o ladrão. Quando construímos uma frase na passiva, o objeto se torna o novo sujeito da frase. Usamos o verbo to be mais a terceira forma do verbo principal, chamada de particípio passado.",
+      "ex": [
+        {
+          "en": "Coffee is grown in Colombia.",
+          "mean": "People grow coffee in Colombia."
+        },
+        {
+          "en": "English is spoken all over the world.",
+          "mean": "People speak English everywhere."
+        }
+      ]
+    },
+    {
+      "h": "Voz Passiva no Presente",
+      "p": "Para formar a voz passiva no presente, use am, is ou are mais o particípio passado. Use este tempo verbal para falar sobre fatos gerais, hábitos ou coisas que acontecem regularmente. Pense em produtos que você compra ou regras no seu local de trabalho. O foco é sempre em quem recebe a ação agora ou em geral.",
+      "ex": [
+        {
+          "en": "My car is washed every weekend.",
+          "mean": "Someone washes my car every weekend."
+        },
+        {
+          "en": "New employees are trained on Mondays.",
+          "mean": "The company trains new employees on Mondays."
+        }
+      ]
+    },
+    {
+      "h": "Voz Passiva no Passado",
+      "p": "Para formar a voz passiva no passado, use was ou were mais o particípio passado. Use este tempo verbal para falar sobre ações concluídas no passado quando a pessoa que realizou a ação é desconhecida, óbvia ou não é importante. Esta forma é muito comum em notícias e na história.",
+      "ex": [
+        {
+          "en": "The window was broken yesterday.",
+          "mean": "Someone broke the window yesterday."
+        },
+        {
+          "en": "These photos were taken in Paris.",
+          "mean": "Someone took these photos in Paris."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "passive voice",
+      "mean": "forma gramatical com foco no objeto"
+    },
+    {
+      "en": "past participle",
+      "mean": "terceira forma de um verbo"
+    },
+    {
+      "en": "is grown",
+      "mean": "passiva no presente para itens no singular"
+    },
+    {
+      "en": "are made",
+      "mean": "passiva no presente para itens no plural"
+    },
+    {
+      "en": "was built",
+      "mean": "passiva no passado para itens no singular"
+    },
+    {
+      "en": "were invited",
+      "mean": "passiva no passado para pessoas no plural"
+    }
+  ],
+  "tip": "Sempre se pergunte: 'Quem faz a ação?' Se a resposta não for importante, use a voz passiva com a forma correta do verbo to be.",
+  "quiz": [
+    {
+      "ask": "Escolha a forma correta da voz passiva no presente",
+      "en": "This book ___ in 2020.",
+      "choices": [
+        "is written",
+        "was written",
+        "wrote"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a forma correta da voz passiva no passado",
+      "en": "Many houses ___ by the storm last night.",
+      "choices": [
+        "were damaged",
+        "are damaged",
+        "damaged"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para a lacuna",
+      "en": "Spanish ___ in many countries.",
+      "choices": [
+        "is spoken",
+        "speaks",
+        "spoke"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a forma correta da voz passiva no passado",
+      "en": "My phone ___ from my bag at the party.",
+      "choices": [
+        "is stolen",
+        "was stolen",
+        "stole"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a forma correta da voz passiva no presente",
+      "en": "Letters ___ delivered every morning.",
+      "choices": [
+        "is",
+        "was",
+        "are"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a frase passiva correta",
+      "en": "The cake was ___ by the chef.",
+      "choices": [
+        "bake",
+        "baking",
+        "baked"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

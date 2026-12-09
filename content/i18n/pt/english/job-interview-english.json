@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-27",
+  "slug": "job-interview-english",
+  "cefr": "B1",
+  "cat": "phrases",
+  "emoji": "💼",
+  "title": "Como Responder a Perguntas Comuns em Entrevistas de Emprego",
+  "summary": "Aprenda a responder a três perguntas comuns em entrevistas de emprego. Você vai praticar como falar sobre suas habilidades e objetivos.",
+  "sections": [
+    {
+      "h": "Fale sobre você",
+      "p": "Esta costuma ser a primeira pergunta em uma entrevista. Os recrutadores querem um breve resumo da sua trajetória profissional. Fale sobre o seu emprego atual, sua experiência anterior e o porquê de estar ali hoje. Mantenha sua resposta em menos de dois minutos. Concentre-se no trabalho, e não na sua vida pessoal.",
+      "ex": [
+        {
+          "en": "I have worked as a customer service agent for three years.",
+          "mean": "Tenho três anos de experiência ajudando clientes."
+        },
+        {
+          "en": "In my last job, I managed a team of five people.",
+          "mean": "Anteriormente, liderei uma equipe de cinco funcionários."
+        },
+        {
+          "en": "I am looking for a new challenge in marketing.",
+          "mean": "Quero um novo emprego onde eu possa trabalhar com marketing."
+        }
+      ]
+    },
+    {
+      "h": "Quais são os seus pontos fortes?",
+      "p": "Quando os recrutadores perguntam sobre seus pontos fortes, eles querem saber o que você faz de melhor. Escolha duas ou três habilidades positivas que combinem com a vaga. Dê sempre um exemplo rápido para provar que a sua qualidade é real.",
+      "ex": [
+        {
+          "en": "I am very organized and I never miss a deadline.",
+          "mean": "Planejo bem o meu trabalho e sempre termino no prazo."
+        },
+        {
+          "en": "My greatest strength is problem-solving.",
+          "mean": "Sou muito bom em encontrar soluções para problemas difíceis."
+        },
+        {
+          "en": "I communicate well with different types of people.",
+          "mean": "Tenho facilidade para conversar e trabalhar com qualquer pessoa."
+        }
+      ]
+    },
+    {
+      "h": "Por que você quer este emprego?",
+      "p": "As empresas querem contratar pessoas que realmente se importam com o negócio delas. Pesquise sobre a empresa antes da entrevista. Explique como os seus objetivos se alinham aos da empresa e por que você está animado para trabalhar lá.",
+      "ex": [
+        {
+          "en": "I love your company's focus on green technology.",
+          "mean": "Gosto do fato de a sua empresa se importar com o meio ambiente."
+        },
+        {
+          "en": "This role is a great match for my skills.",
+          "mean": "Minhas habilidades são perfeitas para esta vaga."
+        },
+        {
+          "en": "I want to grow my career with your team.",
+          "mean": "Quero aprender e evoluir trabalhando aqui."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "strength",
+      "mean": "uma boa habilidade"
+    },
+    {
+      "en": "experience",
+      "mean": "conhecimento de trabalhos anteriores"
+    },
+    {
+      "en": "deadline",
+      "mean": "prazo de entrega final"
+    },
+    {
+      "en": "role",
+      "mean": "cargo"
+    },
+    {
+      "en": "goal",
+      "mean": "o que você quer alcançar"
+    },
+    {
+      "en": "skill",
+      "mean": "capacidade de fazer algo"
+    },
+    {
+      "en": "interview",
+      "mean": "reunião para uma vaga"
+    },
+    {
+      "en": "current",
+      "mean": "acontecendo agora"
+    }
+  ],
+  "tip": "Pratique suas respostas em voz alta na frente do espelho. Gravar sua voz no celular ajuda a falar com mais calma e clareza.",
+  "quiz": [
+    {
+      "ask": "Escolha a melhor resposta para 'Fale sobre você'",
+      "en": "I have worked as a ___ for three years.",
+      "choices": [
+        "chef",
+        "happily",
+        "yesterday"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para uma boa habilidade",
+      "en": "My greatest ___ is problem-solving.",
+      "choices": [
+        "weak",
+        "strength",
+        "tired"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta para prazo de entrega",
+      "en": "I always finish my work before the ___.",
+      "choices": [
+        "deadline",
+        "start",
+        "lunch"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a frase correta para o motivo de querer a vaga",
+      "en": "I want to ___ my career with your team.",
+      "choices": [
+        "stop",
+        "lose",
+        "grow"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a melhor maneira de falar sobre trabalhos passados",
+      "en": "In my last job, I ___ a team of five.",
+      "choices": [
+        "managed",
+        "fly",
+        "eating"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para um cargo",
+      "en": "This ___ is a great match for my skills.",
+      "choices": [
+        "table",
+        "role",
+        "shoe"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

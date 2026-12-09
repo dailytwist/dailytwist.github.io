@@ -1,0 +1,142 @@
+{
+  "date": "2026-10-27",
+  "slug": "second-conditional",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "✨",
+  "title": "Sonhe Alto: O Segundo Condicional",
+  "summary": "Aprenda a falar sobre situações imaginárias no presente ou no futuro. Pratique o uso de 'if' com o passado e 'would'.",
+  "sections": [
+    {
+      "h": "Quando usar",
+      "p": "Usamos o segundo condicional para falar sobre coisas que não são reais agora. São apenas sonhos, imaginações ou situações muito improváveis. Por exemplo, você não é rico hoje, mas pode imaginar o que faria se de repente ganhasse muito dinheiro.",
+      "ex": [
+        {
+          "en": "If I had a million dollars, I would buy a big house.",
+          "mean": "Eu não tenho um milhão de dólares agora, então isso é apenas imaginação."
+        },
+        {
+          "en": "If I lived in Spain, I would speak Spanish every day.",
+          "mean": "Eu não moro na Espanha agora."
+        }
+      ]
+    },
+    {
+      "h": "Como montar a frase",
+      "p": "A frase tem duas partes. A primeira parte usa 'if' mais um verbo no passado (como had, lived, went). A segunda parte usa 'would' mais o verbo na forma base (como buy, speak, go). Você pode colocar a parte do 'if' primeiro ou segundo; o significado continua o mesmo.",
+      "ex": [
+        {
+          "en": "If I had more time, I would learn the guitar.",
+          "mean": "Verbo no passado 'had' na primeira parte, 'would learn' na segunda parte."
+        },
+        {
+          "en": "I would travel the world if I had a magic plane.",
+          "mean": "Você também pode começar com 'would' e colocar o 'if' no meio."
+        }
+      ]
+    },
+    {
+      "h": "Fazendo perguntas",
+      "p": "Para perguntar a alguém sobre uma situação imaginária, comece com 'What would you do if...?'. Esta é uma forma fantástica de puxar conversas divertidas com amigos e descobrir mais sobre a personalidade e os sonhos deles.",
+      "ex": [
+        {
+          "en": "What would you do if you saw a bear?",
+          "mean": "Perguntando sobre uma situação perigosa imaginária."
+        },
+        {
+          "en": "Would you change your job if you could?",
+          "mean": "Perguntando se eles querem um trabalho diferente em uma situação imaginária."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "imaginary",
+      "mean": "não real"
+    },
+    {
+      "en": "unlikely",
+      "mean": "provavelmente não vai acontecer"
+    },
+    {
+      "en": "past tense",
+      "mean": "forma verbal para o passado"
+    },
+    {
+      "en": "would",
+      "mean": "usado para resultados imaginários"
+    },
+    {
+      "en": "dream",
+      "mean": "desejo imaginado"
+    },
+    {
+      "en": "situation",
+      "mean": "condição ou estado"
+    }
+  ],
+  "tip": "Pense no segundo condicional como o seu superpoder para sonhar acordado. Sempre combine 'if + verbo no passado' com 'would + verbo na forma base'.",
+  "quiz": [
+    {
+      "ask": "Escolha o verbo correto para a lacuna",
+      "en": "If I ___ a car, I would drive to work.",
+      "choices": [
+        "have",
+        "had",
+        "would have"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha o verbo correto para a lacuna",
+      "en": "She would travel more if she ___ more free time.",
+      "choices": [
+        "has",
+        "would have",
+        "had"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha o verbo correto para a lacuna",
+      "en": "What would you do if you ___ the lottery?",
+      "choices": [
+        "win",
+        "won",
+        "would win"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha as palavras corretas para a lacuna",
+      "en": "If I were you, I ___ take that job.",
+      "choices": [
+        "will",
+        "can",
+        "would"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a frase correta",
+      "en": "Which sentence is correct?",
+      "choices": [
+        "If I lived in Paris, I would eat croissants.",
+        "If I live in Paris, I would eat croissants.",
+        "If I would live in Paris, I eat croissants."
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha o verbo correto para a lacuna",
+      "en": "If he spoke English, he ___ get a better job.",
+      "choices": [
+        "will",
+        "would",
+        "can"
+      ],
+      "answer_index": 1
+    }
+  ]
+}
