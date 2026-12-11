@@ -1,0 +1,148 @@
+{
+  "date": "2026-10-29",
+  "slug": "confusing-words",
+  "cefr": "B2",
+  "cat": "vocab",
+  "emoji": "✏️",
+  "title": "كلمات مربكة: Affect في مقابل Effect، و Borrow في مقابل Lend، و Rise في مقابل Raise",
+  "summary": "أتقن ثلاثة أزواج من الكلمات الإنجليزية التي غالباً ما يحدث الخلط بينها. وحسّن دقتك في الكتابة والتحدث.",
+  "sections": [
+    {
+      "h": "Affect في مقابل Effect",
+      "p": "يبدو هاتان الكلمتان متشابهتين جداً في النطق، لكن لهما أدوار نحوية مختلفة. 'Affect' هي عادةً فعل يعني يؤثر على شيء ما أو يسبب تغييراً. أما 'Effect' فهي عادةً اسم يعني نتيجة ذلك التغيير. تذكر أن 'Affect' هي كلمة تعبر عن فعل، بينما 'Effect' هي النتيجة النهائية.",
+      "ex": [
+        {
+          "en": "Lack of sleep can affect your focus at work.",
+          "mean": "قلة النوم تؤثر على قدرتك على التركيز."
+        },
+        {
+          "en": "The new law had a positive effect on the city.",
+          "mean": "أحدثت القاعدة الجديدة نتيجة جيدة في البلدة."
+        }
+      ]
+    },
+    {
+      "h": "Borrow في مقابل Lend",
+      "p": "تدور هاتان الكلمتان حول إعطاء الأغراض وأخذها بشكل مؤقت، لكن الاتجاه متعاكس. أنت 'تستعير' (borrow) شيئاً عندما تأخذه من شخص آخر لاستخدامه وإرجاع لاحقاً. وأنت 'تعير' (lend) شيئاً عندما تمنح غرضك لشخص آخر لفترة قصيرة.",
+      "ex": [
+        {
+          "en": "Can I borrow your umbrella for today?",
+          "mean": "هل يمكنني أخذ مظلتك وإعادتها لاحقاً؟"
+        },
+        {
+          "en": "Could you lend me ten dollars until tomorrow?",
+          "mean": "هل ستعطيني عشرة دولار الآن وسأقوم بإرجاعها غداً؟"
+        }
+      ]
+    },
+    {
+      "h": "Rise في مقابل Raise",
+      "p": "الفرق الرئيسي بين هذين الفعلين هو ما إذا كانا بحاجة إلى مفعول به أم لا. 'Rise' تحدث من تلقاء نفسها دون قوة خارجية؛ أي أن شيئاً ما يرتفع بمفرده. أما 'Raise' فتتطلب شخصاً أو قوة لدفع أو رفع شيء آخر إلى الأعلى.",
+      "ex": [
+        {
+          "en": "Sunlight makes the temperature rise in the afternoon.",
+          "mean": "ترتفع درجة الحرارة بشكل طبيعي بسبب الشمس."
+        },
+        {
+          "en": "Please raise your hand if you have a question.",
+          "mean": "حرّك يدك إلى أعلى في الهواء."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "affect",
+      "mean": "يؤثر"
+    },
+    {
+      "en": "effect",
+      "mean": "نتيجة"
+    },
+    {
+      "en": "borrow",
+      "mean": "يستعير مؤقتاً"
+    },
+    {
+      "en": "lend",
+      "mean": "يعير مؤقتاً"
+    },
+    {
+      "en": "rise",
+      "mean": "يرتفع بمفرده"
+    },
+    {
+      "en": "raise",
+      "mean": "يرفع شيئاً ما"
+    }
+  ],
+  "tip": "فكر في الترتيب الأبجدي: حرف A يأتي قبل E، لذا فإن الفعل (Affect) يحدث عادةً قبل النتيجة النهائية (Effect). أما بالنسبة لـ borrow و lend، فتذكر أنك تحضر الأشياء معك عند الاقتراض.",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "The bad weather will ___ our travel plans.",
+      "choices": [
+        "effect",
+        "affect",
+        "borrow",
+        "lend"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Eating healthy food has a great ___ on your energy.",
+      "choices": [
+        "effect",
+        "affect",
+        "rise",
+        "raise"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "May I ___ your pen to sign this form?",
+      "choices": [
+        "lend",
+        "raise",
+        "borrow",
+        "effect"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Could you please ___ me your car for the weekend?",
+      "choices": [
+        "borrow",
+        "lend",
+        "affect",
+        "rise"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "House prices continue to ___ every single year.",
+      "choices": [
+        "raise",
+        "affect",
+        "lend",
+        "rise"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "The company decided to ___ salaries for all workers.",
+      "choices": [
+        "rise",
+        "raise",
+        "borrow",
+        "effect"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

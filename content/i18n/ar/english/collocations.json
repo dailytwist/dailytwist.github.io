@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-29",
+  "slug": "collocations",
+  "cefr": "B2",
+  "cat": "vocab",
+  "emoji": "🌧️",
+  "title": "إتقان المتلازمات اللفظية القوية",
+  "summary": "تعلم كيف تتآلف كلمات إنجليزية معينة بشكل طبيعي تبدو معه أكثر طلاقة. ستدرس تركيبة مفيدة مع المطر، والقرارات، والمخاطر.",
+  "sections": [
+    {
+      "h": "ما هي المتلازمات اللفظية؟",
+      "p": "في اللغة الإنجليزية، بعض الكلمات تفضل الارتباط ببعضها البعض. نسمي هذه المتلازمات اللفظية القوية. إذا استخدمت الكلمة الخطأ، سيفهمك المتحدثون الأصليون، لكن الأمر سيتبدوا غريباً بعض الشيء. على سبيل المثال، نحن لا نقول 'مطر كبير' أو 'اصنع قراراً'. تعلم هذه الأزواج الثابتة يساعد حديثك وكتابتك على الظهور بمظهر أكثر طبيعية وثقة في مستوى B2.",
+      "ex": [
+        {
+          "en": "We use certain words together because it sounds natural.",
+          "mean": "بعض الكلمات شريكات في اللغة الإنجليزية."
+        },
+        {
+          "en": "Using correct collocations helps you sound like a native speaker.",
+          "mean": "شراكات الكلمات الصحيحة تجعلك تبدو طلقاً."
+        }
+      ]
+    },
+    {
+      "h": "الطقس والخيارات",
+      "p": "دعنا نظرة على الطقس والخيارات. عندما تمطر بغزارة، لا نقول أبداً 'مطر قوي'. المتلازمة اللفظية الطبيعية هي 'مطر غزير'. وأيضاً، عندما تحتاج لاختيار شيء مهم، فالفعلم الصحيح ليس 'يفعل'، بل هو 'يصنع'. أنت 'تتخذ قراراً' (تصنع قراراً). حاول حفظ هذه العبارات ككتل كاملة بدلاً من تعلم الكلمات بشكل منفصل.",
+      "ex": [
+        {
+          "en": "We had to stay inside because of the heavy rain.",
+          "mean": "بقينا في الداخل بسبب المطر السيئ للغاية."
+        },
+        {
+          "en": "Take your time to make a decision about the job offer.",
+          "mean": "فكر بعناية قبل أن تختار."
+        }
+      ]
+    },
+    {
+      "h": "الفعل والمخاطرة",
+      "p": "أخيراً، دعنا نتحدث عن القيام بأمور شجاعة. في اللغة الإنجليزية، نحن لا 'نصنع مخاطرة' أو 'نفعل مخاطرة'. نحن دائماً 'نخاطر' (نأخذ مخاطرة). غالباً ما يضطر أصحاب الأعمال والرياضيون إلى تحمل المخاطر لكي ينجحوا. تعلم هذه الأفعال مع أسمائها الشريكة الصحيحة سيمنعك من الترجمة الحرفية من لغتك الأم.",
+      "ex": [
+        {
+          "en": "Sometimes you need to take a risk to achieve your goals.",
+          "mean": "يجب أن تفعل شيئاً محفوفاً بالمخاطر لكي تنجح."
+        },
+        {
+          "en": "She was afraid to take a risk, so she stayed in her safe job.",
+          "mean": "تجنبت الخطر واحتفظت بوظيفتها الآمنة."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "heavy rain",
+      "mean": "الكثير من المياه المتساقطة"
+    },
+    {
+      "en": "make a decision",
+      "mean": "أن تختار شيئاً"
+    },
+    {
+      "en": "take a risk",
+      "mean": "فعل شيء خطير"
+    },
+    {
+      "en": "collocation",
+      "mean": "كلمات تتماسك معاً"
+    },
+    {
+      "en": "fluent",
+      "mean": "سلس وطبيعي"
+    },
+    {
+      "en": "native speaker",
+      "mean": "شخص ولد متحدثاً بالإنجليزية"
+    },
+    {
+      "en": "memorize",
+      "mean": "يحفظ غيباً"
+    }
+  ],
+  "tip": "لا تتعلم الكلمات بمفردها. اكتب دائماً العبارة كاملة، مثل 'يخاطر' (يأخذ مخاطرة)، لكي يتذكرها عقلك كفريق واحد.",
+  "quiz": [
+    {
+      "ask": "اختر المتلازمة اللفظية الصحيحة للطقس السيئ.",
+      "en": "We got completely wet in the ___ rain.",
+      "choices": [
+        "strong",
+        "heavy",
+        "big"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الفعل الصحيح لاتخاذ قرار.",
+      "en": "It is hard to ___ a decision when you have too many options.",
+      "choices": [
+        "make",
+        "do",
+        "take"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر العبارة الصحيحة للقيام بشيء شجاع.",
+      "en": "Starting a new business means you have to ___.",
+      "choices": [
+        "make a risk",
+        "do a risk",
+        "take a risk"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "حدد العبارة الإنجليزية الطبيعية.",
+      "en": "Please don't forget to ___ before Friday.",
+      "choices": [
+        "make a decision",
+        "do a decision",
+        "have a decision"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "أي صفة تتماشى مع كلمة 'rain' في الإنجليزية؟",
+      "en": "The match was cancelled because of ___ rain.",
+      "choices": [
+        "hard",
+        "heavy",
+        "strong"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الفعل الصحيح لهذه العبارة.",
+      "en": "Are you willing to ___ a risk to win the competition?",
+      "choices": [
+        "make",
+        "give",
+        "take"
+      ],
+      "answer_index": 2
+    }
+  ]
+}
