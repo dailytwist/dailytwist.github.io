@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-26",
+  "slug": "polite-requests",
+  "cefr": "A2",
+  "cat": "phrases",
+  "emoji": "🙋",
+  "title": "Pedindo com Educação: Could, Would e May",
+  "summary": "Aprenda a pedir as coisas de forma educada em inglês. Você vai usar could, would e may no dia a dia.",
+  "sections": [
+    {
+      "h": "Usando o 'Could' para Pedidos Educados",
+      "p": "Usamos 'could' para pedir algo de maneira educada. É mais suave e gentil do que dizer 'can'. Você pode usar isso ao falar com pessoas que não conhece muito bem, ou em lojas e restaurantes. É muito comum e útil para a vida diária.",
+      "ex": [
+        {
+          "en": "Could you help me, please?",
+          "mean": "Por favor, me ajude."
+        },
+        {
+          "en": "Could I have the menu?",
+          "mean": "Me traga o cardápio, por favor."
+        }
+      ]
+    },
+    {
+      "h": "Usando o 'Would' para Ofertas e Desejos",
+      "p": "Usamos 'would' para fazer perguntas educadas sobre o que alguém quer. Frequentemente dizemos 'Would you like...?' (Gostaria de...?) quando oferecemos comida, bebida ou ajuda a um amigo ou cliente. É uma maneira muito educada e amigável de falar.",
+      "ex": [
+        {
+          "en": "Would you like a cup of tea?",
+          "mean": "Você quer chá?"
+        },
+        {
+          "en": "Would you open the window?",
+          "mean": "Por favor, abra a janela."
+        }
+      ]
+    },
+    {
+      "h": "Usando o 'May' para Permissão Formal",
+      "p": "Usamos 'may' quando queremos pedir permissão de maneira muito educada ou formal. É ótimo para escritórios, hotéis ou ao falar com professores e chefes. Soa um pouco mais sério do que 'could', mas as pessoas usam todos os dias.",
+      "ex": [
+        {
+          "en": "May I use your phone?",
+          "mean": "Posso usar o seu telefone?"
+        },
+        {
+          "en": "May I come in?",
+          "mean": "Posso entrar na sala?"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Could",
+      "mean": "passado educado de can"
+    },
+    {
+      "en": "Would",
+      "mean": "usado para ofertas educadas"
+    },
+    {
+      "en": "May",
+      "mean": "permissão muito educada"
+    },
+    {
+      "en": "Please",
+      "mean": "palavra para educação"
+    },
+    {
+      "en": "Permission",
+      "mean": "dizer sim para fazer algo"
+    },
+    {
+      "en": "Offer",
+      "mean": "oferecer ajuda ou comida"
+    },
+    {
+      "en": "Formal",
+      "mean": "sério e correto"
+    }
+  ],
+  "tip": "Pense no 'May' como vestir um terno elegante para uma reunião especial, e no 'Could' e 'Would' como as suas roupas casuais e amigáveis do dia a dia!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra educada correta",
+      "en": "___ you help me carry this heavy bag, please?",
+      "choices": [
+        "Could",
+        "Do",
+        "Are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a melhor oferta educada",
+      "en": "___ you like some water?",
+      "choices": [
+        "Do",
+        "Would",
+        "Can"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra formal para pedir permissão",
+      "en": "___ I leave the room now?",
+      "choices": [
+        "Must",
+        "Will",
+        "May"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Complete a pergunta educada",
+      "en": "Could I ___ the bill, please?",
+      "choices": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Selecione o início correto para uma oferta educada",
+      "en": "Would you like ___ coffee?",
+      "choices": [
+        "an",
+        "a",
+        "some"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha o pedido educado correto",
+      "en": "___ you please tell me the time?",
+      "choices": [
+        "Would",
+        "Could",
+        "Both are correct"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

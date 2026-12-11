@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-26",
+  "slug": "sports",
+  "cefr": "A2",
+  "cat": "vocab",
+  "emoji": "⚽",
+  "title": "Play, Go, Do: Esportes",
+  "summary": "Aprenda a usar play, go e do com diferentes esportes. Você vai praticar a construção de frases corretas sobre passatempos.",
+  "sections": [
+    {
+      "h": "Quando usar PLAY",
+      "p": "Usamos o verbo play para esportes coletivos e jogos com bola. Esses esportes geralmente têm um vencedor, uma bola e uma equipe. Por exemplo, você joga futebol com os amigos no fim de semana. Você também joga tênis, basquete e videogame.",
+      "ex": [
+        {
+          "en": "I play football on Saturdays.",
+          "mean": "Eu participo de uma partida de futebol todo sábado."
+        },
+        {
+          "en": "Do you play tennis?",
+          "mean": "Você é jogador(a) de tênis?"
+        }
+      ]
+    },
+    {
+      "h": "Quando usar GO",
+      "p": "Usamos o verbo go para atividades que terminam em -ing. Geralmente são esportes que você pratica ao ar livre ou que exigem muita movimentação, e você costuma fazê-los sozinho(a) ou em pequenos grupos. Por exemplo, você vai nadar (go swimming), correr (go running) e andar de bicicleta (go cycling).",
+      "ex": [
+        {
+          "en": "She likes to go swimming in summer.",
+          "mean": "Ela gosta de nadar quando o tempo está quente."
+        },
+        {
+          "en": "Let's go running this morning.",
+          "mean": "Eu quero que a gente corra junto hoje."
+        }
+      ]
+    },
+    {
+      "h": "Quando usar DO",
+      "p": "Usamos o verbo do para exercícios individuais e artes marciais. São atividades de condicionamento físico ou esportes que não usam bola e geralmente não terminam em -ing. Por exemplo, você faz ioga (do yoga), caratê (do karate) e ginástica (do gymnastics) para se manter forte e saudável.",
+      "ex": [
+        {
+          "en": "I do yoga every morning.",
+          "mean": "Eu pratico ioga diariamente para me sentir relaxado(a)."
+        },
+        {
+          "en": "He does judo at the school club.",
+          "mean": "Ele pratica judô com a escola."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "play",
+      "mean": "usado para esportes com bola"
+    },
+    {
+      "en": "go",
+      "mean": "usado para atividades com -ing"
+    },
+    {
+      "en": "do",
+      "mean": "usado para condicionamento físico e artes marciais"
+    },
+    {
+      "en": "football",
+      "mean": "esporte coletivo com uma bola redonda"
+    },
+    {
+      "en": "swimming",
+      "mean": "mover-se através da água"
+    },
+    {
+      "en": "yoga",
+      "mean": "exercício de alongamento e relaxamento"
+    },
+    {
+      "en": "basketball",
+      "mean": "esporte com uma cesta e uma bola"
+    }
+  ],
+  "tip": "Lembre-se: esportes com bola = play, palavras com -ing = go, e academia/artes marciais = do. Diga as regras em voz alta três vezes!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I want to ___ basketball with my friends.",
+      "choices": [
+        "go",
+        "play",
+        "do"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "My brother likes to ___ swimming every weekend.",
+      "choices": [
+        "go",
+        "play",
+        "do"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Do you ___ yoga to relax?",
+      "choices": [
+        "play",
+        "go",
+        "do"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "They ___ tennis on Tuesday evenings.",
+      "choices": [
+        "play",
+        "go",
+        "make"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Let's ___ running in the park.",
+      "choices": [
+        "do",
+        "play",
+        "go"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "She wants to ___ karate after school.",
+      "choices": [
+        "play",
+        "do",
+        "go"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

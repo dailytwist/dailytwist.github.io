@@ -1,0 +1,132 @@
+{
+  "date": "2026-10-29",
+  "slug": "idioms-business",
+  "cefr": "B2",
+  "cat": "vocab",
+  "emoji": "💼",
+  "title": "مصطلحات تجارية ذكية",
+  "summary": "تعلم تعبيرين تجاريين شائعين للتعبير عن الاتفاق والتقديرات التقريبية. ستساعدك هذه العبارات على التحدث بشكل طبيعي في الاجتماعات.",
+  "sections": [
+    {
+      "h": "على وئام تام",
+      "p": "عندما يكون الأشخاص على وئام تام، فإنهم يتشاركون الفهم أو الأهداف ذاتها بشأن مشروع معين. وهذا يعني أن الجميع متفقون ويدركون الخطوة التالية التي يجب اتخاذها. غالباً ما نستخدم هذا التعبير في الاجتماعات للتحقق مما إذا كان الفريق يحمل نفس الرؤية قبل البدء في العمل.",
+      "ex": [
+        {
+          "en": "Let's review the schedule so we are all on the same page.",
+          "mean": "دعنا نراجع الخطة لكي نكون جميعاً متفقين."
+        },
+        {
+          "en": "Before we start the project, I want to make sure we are on the same page.",
+          "mean": "أريد التأكد من أننا نتشارك نفس الخطة."
+        }
+      ]
+    },
+    {
+      "h": "رقم تقريبي",
+      "p": "الرقم التقريبي هو تقدير عام ومبدئي أو تخمين لسعر ما. تستخدمه عندما لا تتوفر لديك التفاصيل الدقيقة بعد، ولكنك تريد إعطاء تصور عام عن التكلفة أو الوقت. يساعد الرقم التقريبي الأشخاص على استيعاب حجم أي أمر بسرعة.",
+      "ex": [
+        {
+          "en": "Can you give me a ballpark figure for the new website design?",
+          "mean": "هل يمكنك إعطائي تقديراً تقريبياً للتكلفة؟"
+        },
+        {
+          "en": "I do not have the final numbers, but a ballpark figure is five thousand dollars.",
+          "mean": "لدي تخمين تقريبي بخمسة آلاف دولار."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "on the same page",
+      "mean": "مشاركة الفهم ذاته"
+    },
+    {
+      "en": "ballpark figure",
+      "mean": "تقدير تقريبي للتكلفة"
+    },
+    {
+      "en": "review",
+      "mean": "مراجعة مرة أخرى"
+    },
+    {
+      "en": "schedule",
+      "mean": "الجدول الزمني للمهام"
+    },
+    {
+      "en": "estimate",
+      "mean": "مبلغ تخميني"
+    },
+    {
+      "en": "project",
+      "mean": "قطعة عمل مخططة"
+    },
+    {
+      "en": "cost",
+      "mean": "السعر الواجب دفعه"
+    }
+  ],
+  "tip": "تخيل أنك تقف في ملعب بيسبول محاولاً تخمين النتيجة، أو أنكم جميعاً تقرؤون نفس الصفحة في كتاب معاً لتتذكر هذين التعبيرين!",
+  "quiz": [
+    {
+      "ask": "اختر العبارة الصحيحة",
+      "en": "We need to talk before the meeting to ensure we are on the ___.",
+      "choices": [
+        "same page",
+        "right book",
+        "good table"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر العبارة الصحيحة",
+      "en": "Could you give me a ___ for how much this repair will cost?",
+      "choices": [
+        "soccer stadium number",
+        "ballpark figure",
+        "tiny calculation"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "ما ماذا تعني عبارة 'on the same page'؟",
+      "en": "To be on the same page means to...",
+      "choices": [
+        "read the same book",
+        "share the same understanding",
+        "write on identical paper"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "ما هو 'ballpark figure'؟",
+      "en": "A ballpark figure is...",
+      "choices": [
+        "an exact mathematical proof",
+        "a rough estimate",
+        "a ticket price"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الجملة الصحيحة",
+      "en": "Which sentence uses the idioms correctly?",
+      "choices": [
+        "I gave my boss a ballpark figure because I did not know the exact price.",
+        "We are on the same page of the restaurant menu.",
+        "She wrote a ballpark figure on the whiteboard to read a story."
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "املأ الكلمة الناقصة",
+      "en": "Let's have a quick call to make sure everyone is on the same ___.",
+      "choices": [
+        "line",
+        "chapter",
+        "page"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

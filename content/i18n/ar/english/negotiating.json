@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-29",
+  "slug": "negotiating",
+  "cefr": "B2",
+  "cat": "phrases",
+  "emoji": "🤝",
+  "title": "تقديم العروض والتفاوض",
+  "summary": "تعلم كيفية تقديم عروض مؤدبة والوصول إلى اتفاق باللغة الإنجليزية. ستدرب على عبارات مفيدة للاستخدام في العمل أو عند التسوق.",
+  "sections": [
+    {
+      "h": "تقديم العرض الأول",
+      "p": "عندما تريد بدء مفاوضات، تحتاج إلى أن تبدو مؤدباً وواثقاً من نفسك. بدلاً من إخبار الطرف الآخر بما يجب عليه فعله، استخدم عبارات لطيفة لاقتراح فكرتك. هذا يجعلهم يشعرون بالارتياح ويحافظ على استمرار المحادثة. كلمات مثل \"أقترح\" أو \"أوصي\" مفيدة للغاية هنا.",
+      "ex": [
+        {
+          "en": "We can offer you a ten percent discount if you buy today.",
+          "mean": "نحن مستعدون لتخفيض السعر بنسبة عشرة بالمائة مقابل إتمام البيع سريعاً."
+        },
+        {
+          "en": "I would like to propose a different solution to this problem.",
+          "mean": "دعني أقترح طريقة أخرى لحل هذه المشكلة."
+        }
+      ]
+    },
+    {
+      "h": "تقديم التنازلات والمقايضة",
+      "p": "التفاوض يدور برمته حول الأخذ والعطاء. إذا كنت تريد من الطرف الآخر الموافقة على شروطك، فعليك عادةً تقديم شيء بالمقابل. استخدم العبارات الشرطية لتوضح ما سيحدث إذا وافقوا على فكرتك. هذا يظهر أنك مرن ومستعد للتعاون.",
+      "ex": [
+        {
+          "en": "If you agree to sign the contract today, we will include free delivery.",
+          "mean": "منحك شحناً مجانياً شريطة أن توقّع الآن."
+        },
+        {
+          "en": "We can meet you halfway on the price.",
+          "mean": "دعنا نتفق على سعر يقع تماماً في المنتصف بين عرضينا."
+        }
+      ]
+    },
+    {
+      "h": "الرفض بلطف",
+      "p": "أحياناً لا يكون العرض جيداً بما يكفي، وتحتاج إلى قول لا. في اللغة الإنجليزية، يمكن أن تبدو الرفض المباشر فظاً. بدلاً من ذلك، اشرح سبب عدم ملاءمة العرض لك واقترح بديلاً. حافظ دائماً على هدوء نبرتك واحترافيتها.",
+      "ex": [
+        {
+          "en": "That sounds fair, but our budget is a bit too tight for that amount.",
+          "mean": "أنا متفهم، لكن ليس لدينا ما يكفي من المال لدفع هذا المبلغ."
+        },
+        {
+          "en": "Unfortunately, those terms do not work for us.",
+          "mean": "للأسف، لا يمكننا قبول هذه الشروط."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "propose",
+      "mean": "اقتراح فكرة"
+    },
+    {
+      "en": "discount",
+      "mean": "خفض السعر"
+    },
+    {
+      "en": "compromise",
+      "mean": "الوصول إلى اتفاق"
+    },
+    {
+      "en": "meet you halfway",
+      "mean": "قبول سعر وسطي"
+    },
+    {
+      "en": "terms",
+      "mean": "شروط الصفقة"
+    },
+    {
+      "en": "budget",
+      "mean": "المال المتاح"
+    },
+    {
+      "en": "counteroffer",
+      "mean": "عرض مقابل"
+    }
+  ],
+  "tip": "فكر في التفاوض على أنه رقصة. في كل مرة يخطو شريكك خطوة، ترد عليه بحركة متوازنة للحفاظ على استمرار الإيقاع.",
+  "quiz": [
+    {
+      "ask": "اختر العبارة الأفضل لبدء عرض",
+      "en": "We ___ you a ten percent discount if you buy today.",
+      "choices": [
+        "can offer",
+        "must give",
+        "will demand",
+        "should take"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "حدد الكلمة الصحيحة لاتفاق السعر الوسطي",
+      "en": "Let's ___ you halfway on this deal.",
+      "choices": [
+        "meet",
+        "find",
+        "bring",
+        "see"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الطريقة المؤدبة لرفض الشروط",
+      "en": "Unfortunately, those conditions do not ___ for us.",
+      "choices": [
+        "run",
+        "work",
+        "walk",
+        "move"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "حدد الكلمة التي تعني المال المتاح",
+      "en": "Our ___ is too small to pay that high price.",
+      "choices": [
+        "wallet",
+        "bank",
+        "budget",
+        "pocket"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الفعل الصحيح لاقتراح خططة",
+      "en": "I would like to ___ a different solution.",
+      "choices": [
+        "say",
+        "propose",
+        "tell",
+        "speak"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "حدد معنى كلمة 'terms'",
+      "en": "The ___ of the contract are very clear.",
+      "choices": [
+        "conditions",
+        "pages",
+        "words",
+        "colors"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

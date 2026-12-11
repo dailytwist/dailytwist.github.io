@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-29",
+  "slug": "business-meetings",
+  "cefr": "B2",
+  "cat": "phrases",
+  "emoji": "💼",
+  "title": "اجتماعات العمل: المشاركة بالرأي",
+  "summary": "في هذا الدرس، ستتعلم كيف تشارك أفكارك وتنقاش الآخرين بأدب أثناء الاجتماعات باللغة الإنجليزية. ستساعدك هذه العبارات المفيدة على تبدو واثقاً ومحترفاً.",
+  "sections": [
+    {
+      "h": "الرغبة في التحدث",
+      "p": "عندما تريد أبداء رأيك في اجتماع، من المهم أن تبدأ بطريقة مهذبة. يمكنك استخدام عبارات بسيطة لتظهر أنك ستشارك أفكارك. يساعدك هذا في لفت الانتباه دون أن تبدو فظاً مع زملائك في العمل.",
+      "ex": [
+        {
+          "en": "I'd like to add something here.",
+          "mean": "أريد أن أقول المزيد حول هذا الموضوع."
+        },
+        {
+          "en": "From my perspective, we should focus on quality.",
+          "mean": "في رأيي، الجودة هي أهم شيء."
+        },
+        {
+          "en": "If I could jump in, I think this plan works well.",
+          "mean": "دعني أتحدث الآن، أنا أعجبني هذه الخطة."
+        }
+      ]
+    },
+    {
+      "h": "المقاطعة بأدب",
+      "p": "في بعض الأحيان يتحدث أشخاص آخرون وتحتاج إلى الكلام. يجب ألا تقاطعهم بصوت عالٍ أبداً. بدلاً من ذلك، استخدم عبارات مهذبة للمقاطعة برفق. هذا يحافظ على ودية الاجتماع ويتيح لك مشاركة أفكارك.",
+      "ex": [
+        {
+          "en": "Sorry to cut in, but do we have the budget for this?",
+          "mean": "عذراً للمقاطعة، لدي سؤال حول المال."
+        },
+        {
+          "en": "Can I just say something quickly?",
+          "mean": "من فضلك دعني أتحدث لبرهة."
+        }
+      ]
+    },
+    {
+      "h": "طلب آراء الآخرين",
+      "p": "الاجتماعات الجيدة تشمل الجميع. عندما ترأس اجتماعاً، أو تريد من زميل هادئ في العمل أن يتحدث، يجب أن تسأله عن رأيه. هذا يجعل الفريق يعمل بشكل أفضل معاً ويجلب أفكاراً جديدة.",
+      "ex": [
+        {
+          "en": "What are your thoughts on this, Sarah?",
+          "mean": "سارة، أخبريني برأيك في هذا الأمر."
+        },
+        {
+          "en": "How do you feel about this proposal?",
+          "mean": "هل تحب هذه الفكرة الجديدة أم لا؟"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "jump in",
+      "mean": "الانضمام إلى محادثة"
+    },
+    {
+      "en": "perspective",
+      "mean": "وجهة نظر شخصية"
+    },
+    {
+      "en": "cut in",
+      "mean": "مقاطعة شخص يتحدث"
+    },
+    {
+      "en": "proposal",
+      "mean": "خطة مقترحة"
+    },
+    {
+      "en": "budget",
+      "mean": "المال المتاح"
+    },
+    {
+      "en": "opinion",
+      "mean": "ما تدور به في ذهنك"
+    }
+  ],
+  "tip": "تدرب على نطق هذه العبارات بصوت عالٍ قبل اجتماعك. عندما تحفظها عن ظهر قلب، ستشعر بتوتر أقل بكثير.",
+  "quiz": [
+    {
+      "ask": "اختر العبارة الأفضل للمقاطعة بأدب",
+      "en": "___, but I have a quick question about the schedule.",
+      "choices": [
+        "Sorry to cut in",
+        "Shut up",
+        "Listen to me",
+        "Stop talking"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر العبارة الأفضل لإبداء رأيك",
+      "en": "___, we need to hire more staff.",
+      "choices": [
+        "I don't know",
+        "From my perspective",
+        "Whatever",
+        "Who cares"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر العبارة الصحيحة لسؤال شخص عن رأيه",
+      "en": "What are your ___ on this new project?",
+      "choices": [
+        "shoes",
+        "thoughts",
+        "colors",
+        "windows"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الفعل الصحيح للانضمام إلى محادثة",
+      "en": "If I could ___ in, I have an idea.",
+      "choices": [
+        "walk",
+        "jump",
+        "run",
+        "fly"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الأفضل لخطة عمل مقترحة",
+      "en": "The manager liked my ___ for the new website.",
+      "choices": [
+        "proposal",
+        "problem",
+        "mistake",
+        "trouble"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الأفضل للمال المتاح لمشروع ما",
+      "en": "We do not have enough ___ to finish this task.",
+      "choices": [
+        "weather",
+        "budget",
+        "paper",
+        "lunch"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

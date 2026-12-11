@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-26",
+  "slug": "past-continuous",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⏳",
+  "title": "Falando sobre o Passado: Past Continuous",
+  "summary": "Aprenda a falar sobre ações que estavam acontecendo em um momento específico no passado. Isso ajuda a contar histórias melhores sobre o seu dia.",
+  "sections": [
+    {
+      "h": "O que é o Past Continuous?",
+      "p": "Usamos o past continuous para falar sobre uma ação que estava em progresso em um momento específico no passado. Para formar esse tempo verbal, usamos o passado do verbo 'to be' (was ou were) mais o verbo principal com '-ing' no final. Use 'was' com I, he, she e it. Use 'were' com you, we e they.",
+      "ex": [
+        {
+          "en": "I was sleeping at 10 PM last night.",
+          "mean": "Às 22h de ontem, minha ação de dormir estava em andamento."
+        },
+        {
+          "en": "They were watching a movie at that time.",
+          "mean": " Naquele momento no passado, eles estavam no meio de um filme."
+        }
+      ]
+    },
+    {
+      "h": "Fazendo Perguntas",
+      "p": "Para fazer uma pergunta no past continuous, invertemos a ordem das palavras. Colocamos 'Was' ou 'Were' primeiro, depois o sujeito (como you ou he) e, em seguida, o verbo com '-ing'. Isso é muito útil quando você quer saber o que alguém estava fazendo ontem.",
+      "ex": [
+        {
+          "en": "What were you doing at 8 o'clock?",
+          "mean": "Quero saber qual era a sua ação naquele momento do passado."
+        },
+        {
+          "en": "Was she working late yesterday?",
+          "mean": "Ela estava com a ação de trabalhar até tarde acontecendo ontem?"
+        }
+      ]
+    },
+    {
+      "h": "Formas Negativas",
+      "p": "Para dizer o que você NÃO estava fazendo no passado, basta adicionar 'not' depois de 'was' ou 'were'. Você também pode usar as formas abreviadas 'wasn't' ou 'weren't'. Isso ajuda a corrigir mal-entendidos ou explicar suas ações passadas com clareza.",
+      "ex": [
+        {
+          "en": "I was not listening to music.",
+          "mean": "Minha ação naquele momento não incluía ouvir música."
+        },
+        {
+          "en": "They weren't paying attention.",
+          "mean": "Eles não estavam olhando nem ouvindo naquele instante."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "was",
+      "mean": "passado de 'is' (I/he/she/it)"
+    },
+    {
+      "en": "were",
+      "mean": "passado de 'are' (you/we/they)"
+    },
+    {
+      "en": "-ing form",
+      "mean": "terminação do verbo para tempos contínuos"
+    },
+    {
+      "en": "in progress",
+      "mean": "acontecendo agora ou naquele momento"
+    },
+    {
+      "en": "at that time",
+      "mean": "em um momento específico"
+    },
+    {
+      "en": "wasn't",
+      "mean": "não era / estava"
+    },
+    {
+      "en": "weren't",
+      "mean": "não eram / estavam"
+    }
+  ],
+  "tip": "Lembre-se sempre das duas partes: was/were + verbo com -ing. Pense no 'was/were' como o ajudante e no '-ing' como o motor da ação!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I ___ reading a book when you called.",
+      "choices": [
+        "were",
+        "was",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "They ___ playing football at 4 PM.",
+      "choices": [
+        "was",
+        "is",
+        "were"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "What ___ you doing last night?",
+      "choices": [
+        "were",
+        "was",
+        "did"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "She wasn't ___ TV; she was studying.",
+      "choices": [
+        "watch",
+        "watched",
+        "watching"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "___ it raining when you went outside?",
+      "choices": [
+        "Was",
+        "Were",
+        "Did"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "We ___ sleeping when the phone rang.",
+      "choices": [
+        "wasn't",
+        "weren't",
+        "aren't"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

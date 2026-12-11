@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-29",
+  "slug": "inversion-for-emphasis",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "🔥",
+  "title": "جعل لغتك الإنجليزية أقوى باستخدام التقديم والتأخير (Inversion)",
+  "summary": "اكتشف كيف تبدأ الجمل بكلمات منفية لتשدو أكثر درامية وعاطفية. ستتعلم طرقاً طبيعية للتأكيد على فكرتك باستخدام تراكيب مثل 'Never have I' و 'Not only'.",
+  "sections": [
+    {
+      "h": "لماذا تستخدم التقديم والتأخير؟",
+      "p": "عادةً، تتبع الجمل الإنجليزية ترتيباً قياسياً: الفاعل أولاً، ثم الفعل. ولكن عندما نريد أن نجعل رسالتنا تبدو أقوى، وأكثر رسمية، أو مفاجئة للغاية، يمكننا وضع كلمة منفية في المقدمة تماماً. عندما نفعل ذلك، نقغير ترتيب الفاعل والفعل المساعد، تماماً كما لو كنا نكون سؤالاً. إنها أداة رائعة للخطابات، والكتابة، والمحادثات المعبرة.",
+      "ex": [
+        {
+          "en": "Never have I seen such a beautiful sunset.",
+          "mean": "لم أرى حقاً غروب شمس بهذه الروعة من قبل."
+        },
+        {
+          "en": "Rarely do we get a day off work.",
+          "mean": "نحن نكاد لا نحصل على يوم إجازة أبداً."
+        }
+      ]
+    },
+    {
+      "h": "استخدام Never Have I",
+      "p": "عبارة 'Never have I' هي طريقة قوية للحديث عن تجارب حياتك. بدلاً من أن تقول 'I have never felt so happy'، تضع 'Never' أولاً، يتبعها 'have I' ثم الفعل الرئيسي في صيغة التصريف الثالث. هذا يخلق تأثيراً عاطفياً فورياً ويجذب انتباه المستمع على الفور.",
+      "ex": [
+        {
+          "en": "Never have I tasted food so delicious.",
+          "mean": "هذا أفضل طعام أكلته قط."
+        },
+        {
+          "en": "Never have I heard such terrible news.",
+          "mean": "أنا مصدوم بعمق من هذه الأخبار السيئة للغاية."
+        }
+      ]
+    },
+    {
+      "h": "إضافة أفكار باستخدام Not Only",
+      "p": "عندما تريد تقديم نقطتين قويتين، يمكنك البدء بـ 'Not only'. يساعدك هذا التركيب على ربط الأفكار بسلاسة مع إضافة المزيد من الحماسة. تذكر أن تقلب الفاعل والفعل المساعد في الجزء الأول من الجملة، واستخدم 'but also' في الجزء الثاني لتقديم المعلومة الأخيرة.",
+      "ex": [
+        {
+          "en": "Not only is she smart, but she is also very kind.",
+          "mean": "تتمتع بذكاء كبير وقلب طيب معاً."
+        },
+        {
+          "en": "Not only did we miss the train, but we also lost our umbrellas.",
+          "mean": "حدث لنا أمران سيئان في نفس الوقت."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Inversion",
+      "mean": "تغيير ترتيب الكلمات العادي"
+    },
+    {
+      "en": "Emphasis",
+      "mean": "جعل الشيء يبرز ويلفت الانتباه"
+    },
+    {
+      "en": "Auxiliary verb",
+      "mean": "فعل مساعد مثل have أو do"
+    },
+    {
+      "en": "Never have I",
+      "mean": "طريقة قوية لقول أنا لم أفعل"
+    },
+    {
+      "en": "Not only",
+      "mean": "تقديم نقطة مزدوجة"
+    },
+    {
+      "en": "Rarely",
+      "mean": "نادراً جداً أو يكاد لا يحدث"
+    },
+    {
+      "en": "Formal",
+      "mean": "أسلوب جاد ومؤدب"
+    }
+  ],
+  "tip": "فكر في التقديم والتأخير تماماً كمن يقف وسط حشد ليلقي إعلاناً هاماً. ابدأ بالكلمة المنفية، واقلب الفعل والفاعل، وتحدث بثقة!",
+  "quiz": [
+    {
+      "ask": "اختر الجملة الصحيحة ذات التقديم والتأخير",
+      "en": "___ seen such a busy city before.",
+      "choices": [
+        "Never have I",
+        "I have never",
+        "Never I have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر صيغة الفعل المناسبة",
+      "en": "Not only ___ he late, but he also forgot his keys.",
+      "choices": [
+        "he was",
+        "did he",
+        "was"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "أكمل العبارة بغرض التأكيد",
+      "en": "___ do we visit our grandparents.",
+      "choices": [
+        "Often",
+        "Rarely",
+        "Always"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر ترتيب السؤال الصحيح بغرض التأكيد",
+      "en": "Never ___ such an amazing movie.",
+      "choices": [
+        "I have watched",
+        "watched I",
+        "have I watched"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر أداة الربط المناسبة لـ 'not only'",
+      "en": "Not only is the food cheap, ___ it is delicious.",
+      "choices": [
+        "but also",
+        "and also",
+        "plus"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "حدد تركيب التقديم والتأخير الصحيح",
+      "en": "Seldom ___ such rude behavior.",
+      "choices": [
+        "I have seen",
+        "have I seen",
+        "did I saw"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-26",
+  "slug": "feelings-and-emotions",
+  "cefr": "A2",
+  "cat": "vocab",
+  "emoji": "😊",
+  "title": "Como você está se sentindo hoje?",
+  "summary": "Aprenda a falar sobre seus sentimentos e emoções em inglês. Faça e responda perguntas simples sobre como você e outras pessoas se sentem.",
+  "sections": [
+    {
+      "h": "Falando Sobre Você",
+      "p": "Para dizer como você está se sentindo agora, use o verbo 'to be' (am, is, are) com uma palavra que indique emoção. Por exemplo, 'I am happy' (Eu estou feliz) ou 'I am tired' (Eu estou cansado). Quando quiser falar sobre o passado, use 'was' ou 'were' em vez disso. Essas frases ajudam seus amigos e familiares a entenderem o seu humor todos os dias.",
+      "ex": [
+        {
+          "en": "I am happy today.",
+          "mean": "Eu me sinto bem agora."
+        },
+        {
+          "en": "She is sad because it is raining.",
+          "mean": "Ela não está feliz por causa da chuva."
+        },
+        {
+          "en": "We were tired after work.",
+          "mean": "Nós estávamos sem energia ontem depois de trabalhar."
+        }
+      ]
+    },
+    {
+      "h": "Perguntando Sobre Sentimentos",
+      "p": "Quer saber como alguém está se sentindo? É só perguntar 'How are you?' (Como você está?) ou 'How do you feel?' (Como você se sente?). Para perguntar sobre outra pessoa, use 'How is he?' (Como ele está?) ou 'How is she?' (Como ela está?). As pessoas usam essas perguntas educadas todos os dias quando encontram amigos, familiares ou colegas de trabalho.",
+      "ex": [
+        {
+          "en": "How are you today?",
+          "mean": "Me diga como você está se sentindo agora."
+        },
+        {
+          "en": "How does he feel?",
+          "mean": "Qual é a emoção dele?"
+        },
+        {
+          "en": "Are you okay?",
+          "mean": "Você se sente bem?"
+        }
+      ]
+    },
+    {
+      "h": "Palavras Comuns de Emoção",
+      "p": "Existem muitas palavras úteis para descrever diferentes estados de espírito. Algumas palavras são positivas, como 'happy' (feliz) e 'excited' (empolgado). Outras palavras mostram sentimentos negativos, como 'angry' (bravo) ou 'sad' (triste). Você também pode descrever seu corpo, como se sentir 'tired' (cansado) quando precisa dormir ou 'thirsty' (com sede) quando precisa de água.",
+      "ex": [
+        {
+          "en": "He is angry with the noise.",
+          "mean": "Ele está bravo por causa do barulho alto."
+        },
+        {
+          "en": "I am excited for the trip.",
+          "mean": "Eu me sinto muito feliz por ir de férias."
+        },
+        {
+          "en": "They are hungry now.",
+          "mean": "Eles querem comer comida."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "happy",
+      "mean": "sentindo-se bem"
+    },
+    {
+      "en": "sad",
+      "mean": "para baixo"
+    },
+    {
+      "en": "tired",
+      "mean": "precisando de sono"
+    },
+    {
+      "en": "angry",
+      "mean": "sentindo-se bravo"
+    },
+    {
+      "en": "excited",
+      "mean": "muito feliz"
+    },
+    {
+      "en": "hungry",
+      "mean": "querendo comida"
+    },
+    {
+      "en": "thirsty",
+      "mean": "querendo água"
+    },
+    {
+      "en": "worried",
+      "mean": "sentindo-se nervoso"
+    }
+  ],
+  "tip": "Desenhe carinhas de emoji simples no seu caderno com as palavras em inglês ao lado delas. Olhar para figuras ajuda seu cérebro a lembrar das emoções mais rápido.",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I ran for one hour, so now I am ___.",
+      "choices": [
+        "happy",
+        "tired",
+        "angry"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a pergunta correta",
+      "en": "___ are you feeling today?",
+      "choices": [
+        "How",
+        "What",
+        "Who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "She has no food and her stomach hurts. She is ___.",
+      "choices": [
+        "thirsty",
+        "excited",
+        "hungry"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha o verbo correto",
+      "en": "Yesterday, we ___ very happy at the party.",
+      "choices": [
+        "are",
+        "were",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "He got a new job and a big smile. He is ___.",
+      "choices": [
+        "sad",
+        "worried",
+        "happy"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a resposta correta",
+      "en": "A: How are you? B: I ___ fine, thank you.",
+      "choices": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

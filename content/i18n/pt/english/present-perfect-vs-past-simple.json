@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-26",
+  "slug": "present-perfect-vs-past-simple",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "⏱️",
+  "title": "Present Perfect vs Past Simple",
+  "summary": "Aprenda a escolher entre o passado simples (past simple) e o presente perfeito (present perfect). Você vai conseguir falar sobre suas experiências de vida e ações passadas concluídas com facilidade.",
+  "sections": [
+    {
+      "h": "Past Simple: Tempo Concluído",
+      "p": "Use o passado simples quando falar sobre uma ação que aconteceu em um momento específico no passado. O tempo geralmente é mencionado, como ontem, semana passada ou em 2010. A ação terminou completamente, e nos importa mais quando ela aconteceu do que o resultado no presente.",
+      "ex": [
+        {
+          "en": "I visited Paris last year.",
+          "mean": "A viagem aconteceu em um momento específico no passado e já terminou."
+        },
+        {
+          "en": "She bought a new car yesterday.",
+          "mean": "A ação aconteceu em um momento conhecido no passado."
+        }
+      ]
+    },
+    {
+      "h": "Present Perfect: Experiência de Vida",
+      "p": "Use o presente perfeito para falar sobre experiências na sua vida sem dizer exatamente quando elas aconteceram. Usamos have ou has mais um verbo no particípio passado. O horário exato não importa, mas a experiência é importante para você agora.",
+      "ex": [
+        {
+          "en": "I have visited Paris three times.",
+          "mean": "Esta é uma experiência de vida até o momento, as datas exatas não importam."
+        },
+        {
+          "en": "She has lost her keys.",
+          "mean": "Uma ação passada que tem conexão com o momento presente."
+        }
+      ]
+    },
+    {
+      "h": "Palavras de Tempo para Ajudar Você",
+      "p": "Certas palavras podem ajudar você a escolher o tempo verbal correto. Palavras como yesterday (ontem), ago (atrás) e last (último) apontam para o passado simples. Palavras como ever (alguma vez), never (nunca), already (já), yet (ainda), just (acabou de), since (desde) e for (por/durante) geralmente apontam para o presente perfeito porque conectam o passado ao presente.",
+      "ex": [
+        {
+          "en": "Have you ever eaten sushi?",
+          "mean": "Perguntando sobre qualquer momento da sua vida até o presente momento."
+        },
+        {
+          "en": "I haven't finished my homework yet.",
+          "mean": "Uma ação que não está completa até este exato momento."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "past simple",
+      "mean": "tempo verbal do passado concluído"
+    },
+    {
+      "en": "present perfect",
+      "mean": "passado conectado ao presente"
+    },
+    {
+      "en": "experience",
+      "mean": "algo que você fez"
+    },
+    {
+      "en": "yesterday",
+      "mean": "o dia anterior a hoje"
+    },
+    {
+      "en": "ever",
+      "mean": "em qualquer momento da vida"
+    },
+    {
+      "en": "never",
+      "mean": "em nenhum momento"
+    },
+    {
+      "en": "yet",
+      "mean": "até agora"
+    },
+    {
+      "en": "already",
+      "mean": "antes do esperado"
+    }
+  ],
+  "tip": "Pergunte a si mesmo: 'Me importa saber quando isso aconteceu?' Se sim, use o passado simples. Se só importa que isso aconteceu na sua vida, use o presente perfeito.",
+  "quiz": [
+    {
+      "ask": "Escolha a forma verbal correta",
+      "en": "I ___ to Spain in 2018.",
+      "choices": [
+        "have gone",
+        "went",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a forma verbal correta",
+      "en": "She ___ never seen snow in her life.",
+      "choices": [
+        "has",
+        "did",
+        "was"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra de tempo correta",
+      "en": "Have you ___ eaten Mexican food?",
+      "choices": [
+        "yesterday",
+        "ago",
+        "ever"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a forma verbal correta",
+      "en": "They ___ a great movie last night.",
+      "choices": [
+        "saw",
+        "have seen",
+        "see"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a frase correta",
+      "en": "Which sentence is correct for an unfinished action up to now?",
+      "choices": [
+        "I didn't eat breakfast yet.",
+        "I haven't eaten breakfast yet.",
+        "I don't eat breakfast yet."
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a forma verbal correta",
+      "en": "He ___ lived in this city for five years.",
+      "choices": [
+        "did",
+        "has",
+        "had"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

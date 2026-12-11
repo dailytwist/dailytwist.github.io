@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-26",
+  "slug": "transport-and-travel",
+  "cefr": "A2",
+  "cat": "vocab",
+  "emoji": "✈️",
+  "title": "Viagens e Transporte",
+  "summary": "Aprenda a falar sobre deslocamentos em inglês. Você vai descobrir novas palavras sobre veículos e viagens.",
+  "sections": [
+    {
+      "h": "Indo de Carro e Ônibus",
+      "p": "Usamos palavras diferentes quando viajamos pelas estradas. Um carro é para famílias pequenas. Um ônibus é maior e transporta muitas pessoas. Um táxi é um carro que você paga para te levar a algum lugar.",
+      "ex": [
+        {
+          "en": "I go to work by bus every morning.",
+          "mean": "I use a bus to travel to my job daily."
+        },
+        {
+          "en": "Let us take a taxi to the hotel.",
+          "mean": "We should hire a car to drive us to our place to stay."
+        },
+        {
+          "en": "My father drives a red car.",
+          "mean": "He operates a small vehicle of a red color."
+        }
+      ]
+    },
+    {
+      "h": "Trens e Estações",
+      "p": "Os trens se movem sobre trilhos de metal. Eles são ótimos para viajar para outras vilas e cidades. Você vai a uma estação de trem para comprar uma passagem e esperar o seu trem.",
+      "ex": [
+        {
+          "en": "The train leaves at nine o'clock.",
+          "mean": "The railway vehicle departs at 9:00."
+        },
+        {
+          "en": "We need to buy our tickets now.",
+          "mean": "We must purchase our travel passes immediately."
+        }
+      ]
+    },
+    {
+      "h": "Voando pelo Céu",
+      "p": "Quando você quer visitar outro país distante, você vai ao aeroporto. Um avião voa no céu e te leva para o outro lado do mundo muito rápido.",
+      "ex": [
+        {
+          "en": "She works at the airport.",
+          "mean": "Her job is located where airplanes land and take off."
+        },
+        {
+          "en": "I am flying to Spain tomorrow.",
+          "mean": "I am taking an airplane to Spain on the next day."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "car",
+      "mean": "veículo rodoviário"
+    },
+    {
+      "en": "bus",
+      "mean": "grande veículo de passageiros"
+    },
+    {
+      "en": "taxi",
+      "mean": "carro alugado pago"
+    },
+    {
+      "en": "train",
+      "mean": "transporte ferroviário"
+    },
+    {
+      "en": "ticket",
+      "mean": "passe de viagem"
+    },
+    {
+      "en": "station",
+      "mean": "lugar para pegar trens"
+    },
+    {
+      "en": "airport",
+      "mean": "lugar para aviões"
+    },
+    {
+      "en": "airplane",
+      "mean": "veículo voador"
+    }
+  ],
+  "tip": "Desenhe pequenos desenhos ao lado das suas novas palavras de transporte para ajudar seu cérebro a lembrá-las mais rápido!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "We wait for the train at the train ___.",
+      "choices": [
+        "station",
+        "car",
+        "airport"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I need to buy a ___ before I get on the bus.",
+      "choices": [
+        "taxi",
+        "ticket",
+        "road"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "An ___ flies high in the sky.",
+      "choices": [
+        "car",
+        "bus",
+        "airplane"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "My family has a small blue ___ to drive to the shop.",
+      "choices": [
+        "car",
+        "station",
+        "ticket"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "We take a ___ when we need a quick ride in the city.",
+      "choices": [
+        "train",
+        "taxi",
+        "airport"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Planes take off and land at the ___.",
+      "choices": [
+        "bus stop",
+        "station",
+        "airport"
+      ],
+      "answer_index": 2
+    }
+  ]
+}
