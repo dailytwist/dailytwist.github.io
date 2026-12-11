@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-11",
+  "title": "Quiz de Conhecimentos Gerais Diário de 11 de dezembro de 2026",
+  "questions": [
+    {
+      "category": "Geografia",
+      "question": "Qual dos Grandes Lagos está localizado inteiramente dentro das fronteiras dos Estados Unidos?",
+      "options": [
+        "Lago Michigan",
+        "Lago Superior",
+        "Lago Huron",
+        "Lago Ontário"
+      ],
+      "answer_index": 0,
+      "fun_fact": "O Lago Michigan é o único dos Grandes Lagos que não faz fronteira com o Canadá.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Ciência",
+      "question": "Qual é o nome popular do composto químico bicarbonato de sódio?",
+      "options": [
+        "Vinagre",
+        "Bicarbonato de sódio",
+        "Sal de cozinha",
+        "Água sanitária"
+      ],
+      "answer_index": 1,
+      "fun_fact": "O bicarbonato de sódio é muito usado na culinária como agente de crescimento porque reage com ácidos produzindo gás carbônico.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Animais",
+      "question": "Como é comumente chamada um grupo de corvos?",
+      "options": [
+        "Uma alcateia",
+        "Um cardume",
+        "Uma matilha",
+        "Um bando"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Os corvos são aves extremamente inteligentes, conhecidas por suas estruturas sociais complexas e capacidade de resolver problemas.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "História",
+      "question": "O famoso complexo de palácios antigos conhecido como Cidade Proibida está localizado em qual cidade?",
+      "options": [
+        "Pequim",
+        "Quioto",
+        "Bangcoc",
+        "Xi'an"
+      ],
+      "answer_index": 0,
+      "fun_fact": "A Cidade Proibida serviu como palácio imperial chinês desde a dinastia Ming até o fim da dinastia Qing.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Filmes & Cultura Pop",
+      "question": "Qual filme de ficção científica de 1982 dirigido por Ridley Scott traz Harrison Ford caçando androides fugitivos conhecidos como 'replicantes'?",
+      "options": [
+        "Alien",
+        "O Vingador do Futuro",
+        "Blade Runner",
+        "O Exterminador do Futuro"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Blade Runner é baseado no romance de Philip K. Dick de 1968 'Androides Sonham com Ovelhas Elétricas?'.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Comida",
+      "question": "Que tipo específico de fortificação é utilizado na produção do vinho do Porto?",
+      "options": [
+        "Adição de aguardente vínica neutra durante a fermentação",
+        "Fervura do suco de uva para concentrar os açúcares",
+        "Congelamento do vinho para remover o teor de água",
+        "Infusão do vinho com lascas de carvalho e mel"
+      ],
+      "answer_index": 0,
+      "fun_fact": "O vinho do Porto é um vinho fortificado português originário exclusivamente do Vale do Douro, no norte de Portugal.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Idioma",
+      "question": "Qual termo é usado na linguística para uma palavra que soa igual a outra, mas tem significado e grafia diferentes?",
+      "options": [
+        "Sigla",
+        "Homófono",
+        "Homógrafo",
+        "Sinônimo"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Exemplos de homófonos em inglês incluem pares como 'flower' e 'flour', ou 'bare' e 'bear'.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Espaço",
+      "question": "Qual das luas galileanas de Júpiter é o corpo com maior atividade vulcânica do sistema solar?",
+      "options": [
+        "Ganimedes",
+        "Europa",
+        "Calisto",
+        "Io"
+      ],
+      "answer_index": 3,
+      "fun_fact": "A intensa atividade vulcânica de Io é impulsionada pelo aquecimento de maré resultante de sua ressonância orbital com Júpiter e outras luas.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "Esportes",
+      "question": "Em que ano foram realizadas os primeiros Jogos Olímpicos modernos?",
+      "options": [
+        "1896",
+        "1888",
+        "1912",
+        "1900"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Os primeiros Jogos Olímpicos modernos foram realizados em Atenas, na Grécia, revivendo a antiga tradição olímpica.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "Ciência",
+      "question": "Qual é o elemento químico de número atômico 1, sendo o mais leve e abundante do universo?",
+      "options": [
+        "Lítio",
+        "Hidrogênio",
+        "Hélio",
+        "Carbono"
+      ],
+      "answer_index": 1,
+      "fun_fact": "O hidrogênio compõe cerca de 75% de toda a massa elemental do universo.",
+      "difficulty": "hard"
+    }
+  ]
+}

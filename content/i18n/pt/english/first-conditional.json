@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-26",
+  "slug": "first-conditional",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🔮",
+  "title": "Falando Sobre o Futuro: O First Conditional",
+  "summary": "Você vai aprender a falar sobre situações futuras possíveis e seus resultados. Isso te ajuda a fazer planos e promessas no inglês do dia a dia.",
+  "sections": [
+    {
+      "h": "O que é o First Conditional?",
+      "p": "Usamos o first conditional para falar sobre uma situação real e possível no futuro e o que vai acontecer como resultado. Por exemplo, se o tempo estiver bom amanhã, nós iremos ao parque. A frase tem duas partes: a parte do 'if' (se) com um verbo no presente, e a parte do resultado com 'will' mais o verbo na forma base.",
+      "ex": [
+        {
+          "en": "If it rains, I will stay at home.",
+          "mean": "Se a chuva acontecer, meu plano é ficar em casa."
+        },
+        {
+          "en": "If you study hard, you will pass the test.",
+          "mean": "Estudar leva a passar na prova."
+        }
+      ]
+    },
+    {
+      "h": "Ordem da Frase",
+      "p": "Você pode mudar a ordem da frase sem alterar o significado. Quando a oração com o 'if' vem primeiro, você deve usar uma vírgula no meio. Quando a oração do resultado vem primeiro, você não precisa de vírgula. Ambas as formas são muito comuns e naturais no inglês falado e escrito.",
+      "ex": [
+        {
+          "en": "If I wake up early, I will make coffee.",
+          "mean": "A parte do 'if' vem primeiro, então usamos uma vírgula."
+        },
+        {
+          "en": "I will make coffee if I wake up early.",
+          "mean": "A parte do resultado vem primeiro, então nenhuma vírgula é necessária."
+        }
+      ]
+    },
+    {
+      "h": "Fazendo Frases Negativas",
+      "p": "Você também pode fazer frases negativas no first conditional. Você pode deixar a parte do 'if' negativa usando 'don't' ou 'doesn't', ou a parte do resultado negativa usando 'won't'. Isso é muito útil quando você quer falar sobre coisas que talvez não aconteçam.",
+      "ex": [
+        {
+          "en": "If you don't hurry, we will miss the bus.",
+          "mean": "Não se apressar resulta em perder o ônibus."
+        },
+        {
+          "en": "If I am tired tonight, I won't go to the party.",
+          "mean": "Estar cansado significa que eu vou ficar em casa."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "first conditional",
+      "mean": "gramática para resultados futuros"
+    },
+    {
+      "en": "if",
+      "mean": "caso"
+    },
+    {
+      "en": "will",
+      "mean": "usado para resultados futuros"
+    },
+    {
+      "en": "won't",
+      "mean": "não vai"
+    },
+    {
+      "en": "result",
+      "mean": "o que acontece em seguida"
+    },
+    {
+      "en": "present tense",
+      "mean": "forma verbal para o agora"
+    },
+    {
+      "en": "comma",
+      "mean": "sinal de pontuação (,)"
+    }
+  ],
+  "tip": "Lembre-se da fórmula: 'If + presente, will + verbo'. Nunca coloque 'will' logo depois da palavra 'if'.",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta para completar a frase",
+      "en": "If it ___ sunny tomorrow, we will go to the beach.",
+      "choices": [
+        "is",
+        "will be",
+        "be"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para completar a frase",
+      "en": "I will call you if I ___ any news.",
+      "choices": [
+        "will get",
+        "got",
+        "get"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a frase correta para completar a frase",
+      "en": "If you don't eat breakfast, you ___ hungry later.",
+      "choices": [
+        "are",
+        "will be",
+        "were"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta para completar a frase",
+      "en": "She will buy a new phone if she ___ enough money.",
+      "choices": [
+        "saves",
+        "will save",
+        "save"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a frase correta para completar a frase",
+      "en": "If they miss the train, they ___ take a taxi.",
+      "choices": [
+        "take",
+        "took",
+        "will"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a frase correta",
+      "en": "Which sentence is grammatically correct?",
+      "choices": [
+        "If I will see him, I will say hello.",
+        "If I see him, I will say hello.",
+        "If I see him, I say hello tomorrow."
+      ],
+      "answer_index": 1
+    }
+  ]
+}

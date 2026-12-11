@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-26",
+  "slug": "for-and-since",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "⏱️",
+  "title": "Usando For e Since",
+  "summary": "Aprenda a falar sobre o tempo usando o presente perfeito. Você vai praticar o uso correto de for e since em conversas do dia a dia.",
+  "sections": [
+    {
+      "h": "O que é o Present Perfect?",
+      "p": "Usamos o tempo verbal presente perfeito para falar sobre ações que começaram no passado e continuam até agora. Para formar esse tempo, usamos have ou has mais a terceira forma do verbo, chamada de particípio passado. Isso nos ajuda a conectar eventos passados ao nosso momento presente.",
+      "ex": [
+        {
+          "en": "I have lived in this city for three years.",
+          "mean": "Eu me mudei para cá há três anos e ainda moro aqui."
+        },
+        {
+          "en": "She has worked here since 2020.",
+          "mean": "Ela começou a trabalhar aqui em 2020 e ainda trabalha aqui."
+        }
+      ]
+    },
+    {
+      "h": "Quando usar o FOR",
+      "p": "Usamos a palavra 'for' quando queremos falar sobre a duração do tempo. Isso significa um período de tempo, como segundos, minutos, horas, dias, semanas, meses ou anos. Você sempre coloca um número e uma unidade de tempo depois de 'for'.",
+      "ex": [
+        {
+          "en": "They have been married for ten years.",
+          "mean": "Dez anos é a duração total do casamento deles."
+        },
+        {
+          "en": "We have waited for the bus for twenty minutes.",
+          "mean": "Vinte minutos é o tempo que passamos esperando."
+        }
+      ]
+    },
+    {
+      "h": "Quando usar o SINCE",
+      "p": "Usamos a palavra 'since' quando queremos falar sobre um ponto de partida específico no tempo. Esse é o momento exato em que a ação começou, como um horário no relógio, um dia da semana, um ano ou um evento no passado.",
+      "ex": [
+        {
+          "en": "I have known him since Monday.",
+          "mean": "Segunda-feira é o dia específico em que nossa amizade começou."
+        },
+        {
+          "en": "He has played guitar since he was a child.",
+          "mean": "Ser criança é o ponto de partida exato em que ele começou a tocar violão."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "present perfect",
+      "mean": "tempo verbal do passado até agora"
+    },
+    {
+      "en": "for",
+      "mean": "usado com um período de tempo"
+    },
+    {
+      "en": "since",
+      "mean": "usado com um ponto de partida"
+    },
+    {
+      "en": "duration",
+      "mean": "quanto tempo algo dura"
+    },
+    {
+      "en": "past participle",
+      "mean": "terceira forma de um verbo"
+    },
+    {
+      "en": "period of time",
+      "mean": "duração do tempo"
+    },
+    {
+      "en": "starting point",
+      "mean": "quando algo começa"
+    }
+  ],
+  "tip": "Lembre-se: 'For' indica duração (três anos), mas 'Since' indica um ponto de partida (2020). Pense em 'F' para 'For' e 'Foque' na duração!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I have studied English ___ two years.",
+      "choices": [
+        "since",
+        "for",
+        "at",
+        "in"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "She has lived in London ___ 2015.",
+      "choices": [
+        "since",
+        "for",
+        "during",
+        "from"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "They have been friends ___ a long time.",
+      "choices": [
+        "since",
+        "from",
+        "for",
+        "until"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "He has worked at the cafe ___ last Tuesday.",
+      "choices": [
+        "for",
+        "in",
+        "on",
+        "since"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "We have waited here ___ forty minutes.",
+      "choices": [
+        "since",
+        "for",
+        "by",
+        "until"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "My brother has played the piano ___ he was six years old.",
+      "choices": [
+        "for",
+        "since",
+        "at",
+        "during"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

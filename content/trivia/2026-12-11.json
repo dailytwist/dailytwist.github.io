@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-11",
+  "title": "December 11, 2026 Daily Trivia Quiz",
+  "questions": [
+    {
+      "category": "Geography",
+      "question": "Which of the Great Lakes is located entirely within the borders of the United States?",
+      "options": [
+        "Lake Michigan",
+        "Lake Superior",
+        "Lake Huron",
+        "Lake Ontario"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Lake Michigan is the only Great Lake that does not share a border with Canada.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Science",
+      "question": "What is the common name for the chemical compound sodium bicarbonate?",
+      "options": [
+        "Vinegar",
+        "Baking soda",
+        "Table salt",
+        "Bleach"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Sodium bicarbonate is widely used in baking as a leavening agent because it reacts with acids to produce carbon dioxide gas.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "Animals",
+      "question": "What is a group of crows commonly referred to as?",
+      "options": [
+        "A pride",
+        "A school",
+        "A pack",
+        "A murder"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Crows are highly intelligent birds known for their complex social structures and problem-solving abilities.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "History",
+      "question": "The famous ancient palace complex known as the Forbidden City is located in which city?",
+      "options": [
+        "Beijing",
+        "Kyoto",
+        "Bangkok",
+        "Xi'an"
+      ],
+      "answer_index": 0,
+      "fun_fact": "The Forbidden City served as the Chinese imperial palace from the Ming dynasty to the end of the Qing dynasty.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Movies & Pop Culture",
+      "question": "Which 1982 science fiction film directed by Ridley Scott features Harrison Ford hunting fugitive androids known as 'replicants'?",
+      "options": [
+        "Alien",
+        "Total Recall",
+        "Blade Runner",
+        "The Terminator"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Blade Runner is based on Philip K. Dick's 1968 novel 'Do Androids Dream of Electric Sheep?'.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Food",
+      "question": "What distinct type of fortification is used in the production of port wine?",
+      "options": [
+        "Adding neutral grape spirit during fermentation",
+        "Boiling the grape juice to concentrate sugars",
+        "Freezing the wine to remove water content",
+        "Infusing the wine with oak chips and honey"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Port wine is a Portuguese fortified wine originating exclusively from the Douro Valley in northern Portugal.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Language",
+      "question": "What term is used in linguistics for a word that sounds the same as another but has a different meaning and spelling?",
+      "options": [
+        "Acronym",
+        "Homophone",
+        "Homograph",
+        "Synonym"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Examples of homophones include pairs like 'flower' and 'flour', or 'bare' and 'bear'.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "Space",
+      "question": "Which of Jupiter's Galilean moons is the most volcanically active body in the solar system?",
+      "options": [
+        "Ganymede",
+        "Europa",
+        "Callisto",
+        "Io"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Io's intense volcanic activity is driven by tidal heating resulting from its orbital resonance with Jupiter and other moons.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "Sports",
+      "question": "In what year were the first modern Olympic Games held?",
+      "options": [
+        "1896",
+        "1888",
+        "1912",
+        "1900"
+      ],
+      "answer_index": 0,
+      "fun_fact": "The first modern Olympic Games were held in Athens, Greece, reviving the ancient Olympic tradition.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "Science",
+      "question": "What is the chemical element with the atomic number 1, the lightest and most abundant chemical element in the universe?",
+      "options": [
+        "Lithium",
+        "Hydrogen",
+        "Helium",
+        "Carbon"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Hydrogen makes up roughly 75 percent of all elemental mass in the universe.",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-26",
+  "slug": "present-perfect",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "✈️",
+  "title": "Experiências de Vida e Notícias Recentes: Ever, Already, Yet, Just",
+  "summary": "Nesta lição, você aprenderá a falar sobre experiências de vida e ações recentes usando o presente perfeito. Vamos ver quatro palavras especiais: ever, already, yet e just.",
+  "sections": [
+    {
+      "h": "Falando Sobre Experiências de Vida com 'Ever'",
+      "p": "Usamos 'ever' em perguntas para falar sobre experiências de vida até o momento. Significa 'em algum momento da sua vida'. Colocamos 'ever' antes do verbo principal, logo após o sujeito. A resposta geralmente é no presente perfeito com 'have' ou 'has', e frequentemente usamos 'never' para dizer que não.",
+      "ex": [
+        {
+          "en": "Have you ever eaten sushi?",
+          "mean": "Em toda a sua vida, você já comeu sushi pelo menos uma vez?"
+        },
+        {
+          "en": "She has never traveled to another country.",
+          "mean": "Em nenhum momento da vida dela, ela foi para o exterior."
+        }
+      ]
+    },
+    {
+      "h": "Mostrando Rapidez com 'Already' e 'Just'",
+      "p": "Usamos 'already' para dizer que algo aconteceu antes do que esperávamos. Usamos 'just' para falar sobre uma ação que terminou há pouquíssimo tempo. Ambas as palavras geralmente ficam entre 'have' e o verbo principal da ação.",
+      "ex": [
+        {
+          "en": "I have already finished my homework.",
+          "mean": "Eu terminei isso antes do esperado."
+        },
+        {
+          "en": "He has just left the office.",
+          "mean": "Ele saiu há um minuto ou dois."
+        }
+      ]
+    },
+    {
+      "h": "Esperando por Coisas com 'Yet'",
+      "p": "Usamos 'yet' em perguntas e frases negativas para falar sobre algo que esperamos que aconteça logo, mas que ainda não aconteceu até agora. O 'yet' sempre fica bem no final da frase.",
+      "ex": [
+        {
+          "en": "Have you cooked dinner yet?",
+          "mean": "Estou esperando o jantar, já está pronto?"
+        },
+        {
+          "en": "They haven't arrived yet.",
+          "mean": "Eles não estão aqui agora, mas esperamos que cheguem logo."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "ever",
+      "mean": "em qualquer momento"
+    },
+    {
+      "en": "never",
+      "mean": "em nenhum momento"
+    },
+    {
+      "en": "already",
+      "mean": "antes do esperado"
+    },
+    {
+      "en": "just",
+      "mean": "há pouco tempo"
+    },
+    {
+      "en": "yet",
+      "mean": "até agora"
+    },
+    {
+      "en": "present perfect",
+      "mean": "have mais verbo no particípio"
+    },
+    {
+      "en": "experience",
+      "mean": "algo que você faz"
+    }
+  ],
+  "tip": "Lembre-se de que o 'yet' adora ficar no final de frases negativas e perguntas, enquanto o 'just' e o 'already' gostam de ficar confortavelmente no meio, bem pertinho do 'have'!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta para a lacuna",
+      "en": "Have you ___ seen a kangaroo?",
+      "choices": [
+        "ever",
+        "yet",
+        "just",
+        "already"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para a lacuna",
+      "en": "I don't need a coffee, thanks. I have ___ had one.",
+      "choices": [
+        "yet",
+        "ever",
+        "already",
+        "never"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta para a lacuna",
+      "en": "Where is Mark? He has ___ stepped out of the room.",
+      "choices": [
+        "yet",
+        "ever",
+        "just",
+        "never"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta para a lacuna",
+      "en": "Has the bus arrived ___?",
+      "choices": [
+        "already",
+        "just",
+        "ever",
+        "yet"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Escolha a palavra correta para a lacuna",
+      "en": "We haven't decided where to go on holiday ___.",
+      "choices": [
+        "yet",
+        "already",
+        "just",
+        "ever"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para a lacuna",
+      "en": "She has ___ been to Paris, and she wants to go again.",
+      "choices": [
+        "yet",
+        "already",
+        "ever",
+        "just"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

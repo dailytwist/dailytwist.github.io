@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-26",
+  "slug": "technology-words",
+  "cefr": "A2",
+  "cat": "vocab",
+  "emoji": "📱",
+  "title": "Palavras de Tecnologia do Dia a Dia",
+  "summary": "Aprenda quatro palavras comuns de tecnologia que usamos todos os dias. Pratique como falar sobre seu celular, aplicativos, carregador e senha.",
+  "sections": [
+    {
+      "h": "Celular e Aplicativo",
+      "p": "Um celular é um aparelho que usamos para ligar para amigos e enviar mensagens. Um aplicativo é um pequeno programa no seu celular. Você pode usar aplicativos para jogar, ouvir música ou tirar fotos. Usamos celulares e aplicativos todos os dias para nos manter conectados.",
+      "ex": [
+        {
+          "en": "I need to buy a new phone.",
+          "mean": "Eu quero comprar um telefone diferente."
+        },
+        {
+          "en": "Can you download this app?",
+          "mean": "Por favor, instale este programa no seu celular."
+        }
+      ]
+    },
+    {
+      "h": "Carregador",
+      "p": "Um carregador é um cabo ou dispositivo que fornece energia para o seu celular. Quando a bateria do seu celular está fraca, você precisa de um carregador para fazê-lo funcionar novamente. Você o conecta à tomada e ao seu celular.",
+      "ex": [
+        {
+          "en": "My phone battery is dead. Where is my charger?",
+          "mean": "Meu celular está sem carga. Eu preciso do cabo para carregá-lo."
+        },
+        {
+          "en": "Do you have an iPhone charger?",
+          "mean": "Posso pegar um cabo emprestado para o meu telefone Apple?"
+        }
+      ]
+    },
+    {
+      "h": "Senha",
+      "p": "Uma senha é uma palavra secreta ou números. Você usa uma senha para desbloquear seu celular ou entrar em um aplicativo. Ela mantém suas informações pessoais protegidas de outras pessoas para que elas não possam ver suas mensagens.",
+      "ex": [
+        {
+          "en": "Type your password to unlock the screen.",
+          "mean": "Digite sua palavra secreta para ver seu celular."
+        },
+        {
+          "en": "I forgot my password.",
+          "mean": "Eu não consigo lembrar meus números secretos."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "phone",
+      "mean": "dispositivo móvel"
+    },
+    {
+      "en": "app",
+      "mean": "programa de celular"
+    },
+    {
+      "en": "charger",
+      "mean": "cabo de energia da bateria"
+    },
+    {
+      "en": "password",
+      "mean": "palavra secreta"
+    },
+    {
+      "en": "battery",
+      "mean": "energia do celular"
+    },
+    {
+      "en": "download",
+      "mean": "baixar um aplicativo"
+    },
+    {
+      "en": "unlock",
+      "mean": "desbloquear a tela"
+    }
+  ],
+  "tip": "Escreva suas palavras de tecnologia em notas adesivas e cole-as no seu celular ou no carregador do computador para memorizá-las mais rápido!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I use my ___ to call my mother every Sunday.",
+      "choices": [
+        "charger",
+        "phone",
+        "password",
+        "app"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "My battery is at 2%. Where is my ___?",
+      "choices": [
+        "charger",
+        "password",
+        "app",
+        "phone"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "You need to type your ___ to open this secure app.",
+      "choices": [
+        "phone",
+        "charger",
+        "password",
+        "battery"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I want to download a new fitness ___ to count my steps.",
+      "choices": [
+        "password",
+        "charger",
+        "phone",
+        "app"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Keep your ___ a secret so no one can open your device.",
+      "choices": [
+        "password",
+        "app",
+        "phone",
+        "charger"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "This small ___ helps me edit my photos easily.",
+      "choices": [
+        "charger",
+        "app",
+        "password",
+        "battery"
+      ],
+      "answer_index": 1
+    }
+  ]
+}
