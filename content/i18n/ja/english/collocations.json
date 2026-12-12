@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-29",
+  "slug": "collocations",
+  "cefr": "B2",
+  "cat": "vocab",
+  "emoji": "🌧️",
+  "title": "強いコロケーションをマスターする",
+  "summary": "英語の単語同士の自然な組み合わせを学び、より流暢に話せるようになりましょう。「雨」「決断」「リスク」に関する便利な表現を学習します。",
+  "sections": [
+    {
+      "h": "コロケーションとは？",
+      "p": "英語では、特定の単語同士が仲良くセットで使われます。これを「強いコロケーション」と呼びます。間違った単語を使うと、意味は通じますが、ネイティブには少し違和感を与えてしまいます。例えば、「big rain（大雨）」や「do a decision（決断をする）」とは言いません。こういった決まったペアを学ぶことで、B2レベルのスピーキングやライティングが、より自然で自信に満ちたものになります。",
+      "ex": [
+        {
+          "en": "We use certain words together because it sounds natural.",
+          "mean": "英語には相性の良い単語の組み合わせがあります。"
+        },
+        {
+          "en": "Using correct collocations helps you sound like a native speaker.",
+          "mean": "正しい単語の組み合わせを使うと、流暢に聞こえます。"
+        }
+      ]
+    },
+    {
+      "h": "天気と選択",
+      "p": "天気と選択を表す表現を見てみましょう。雨が激しく降っているとき、「strong rain」とは絶対に言いません。自然なコロケーションは「heavy rain（大雨）」です。また、重要な何かを選ぶ必要があるとき、正しい動詞は「do」ではなく「make」です。「make a decision（決断を下す）」と言います。単語をバラバラに覚えるのではなく、フレーズ全体のかたまりとして覚えるようにしましょう。",
+      "ex": [
+        {
+          "en": "We had to stay inside because of the heavy rain.",
+          "mean": "私たちは非常に激しい雨のため、屋内で過ごした。"
+        },
+        {
+          "en": "Take your time to make a decision about the job offer.",
+          "mean": "選ぶ前によく考えなさい。"
+        }
+      ]
+    },
+    {
+      "h": "行動とリスク",
+      "p": "最後に、勇気ある行動についてお話ししましょう。英語では、「make a risk」や「do a risk」とは言わず、常に「take a risk（リスクを冒す）」と言います。ビジネスオーナーやアスリートは、成功するためにリスクを冒さなければならないことがよくあります。名詞とセットになる正しい動詞を学ぶことで、母国語からの直訳を防ぐことができます。",
+      "ex": [
+        {
+          "en": "Sometimes you need to take a risk to achieve your goals.",
+          "mean": "成功するためには、危険を冒さなければならない。"
+        },
+        {
+          "en": "She was afraid to take a risk, so she stayed in her safe job.",
+          "mean": "彼女は危険を避け、安全な仕事を維持した。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "heavy rain",
+      "mean": "大量の水が落ちること"
+    },
+    {
+      "en": "make a decision",
+      "mean": "何かを選ぶこと"
+    },
+    {
+      "en": "take a risk",
+      "mean": "危険なことをする"
+    },
+    {
+      "en": "collocation",
+      "mean": "相性の良い単語"
+    },
+    {
+      "en": "fluent",
+      "mean": "滑らかで自然な"
+    },
+    {
+      "en": "native speaker",
+      "mean": "英語を母語として生まれた人"
+    },
+    {
+      "en": "memorize",
+      "mean": "暗記する"
+    }
+  ],
+  "tip": "単語を単体で覚えようとしてはいけません。「take a risk」のように必ずフレーズ全体で書き留めて、脳がチームとして覚えられるようにしましょう。",
+  "quiz": [
+    {
+      "ask": "悪天候を表す正しいコロケーションを選んでください。",
+      "en": "We got completely wet in the ___ rain.",
+      "choices": [
+        "strong",
+        "heavy",
+        "big"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "選択を表す正しい動詞を選んでください。",
+      "en": "It is hard to ___ a decision when you have too many options.",
+      "choices": [
+        "make",
+        "do",
+        "take"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "勇気ある行動を表す正しいフレーズを選んでください。",
+      "en": "Starting a new business means you have to ___.",
+      "choices": [
+        "make a risk",
+        "do a risk",
+        "take a risk"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "自然な英語のフレーズを選んでください。",
+      "en": "Please don't forget to ___ before Friday.",
+      "choices": [
+        "make a decision",
+        "do a decision",
+        "have a decision"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "英語で「rain」と一緒に使われる形容詞はどれですか？",
+      "en": "The match was cancelled because of ___ rain.",
+      "choices": [
+        "hard",
+        "heavy",
+        "strong"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "このフレーズに適した動詞を選んでください。",
+      "en": "Are you willing to ___ a risk to win the competition?",
+      "choices": [
+        "make",
+        "give",
+        "take"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "date": "2026-10-29",
+  "slug": "confusing-words",
+  "cefr": "B2",
+  "cat": "vocab",
+  "emoji": "✏️",
+  "title": "紛らわしい英単語：AffectとEffect、BorrowとLend、RiseとRaiseの違い",
+  "summary": "よく混同される3組の英単語をマスターして、ライティングとスピーキングの正確性を高めましょう。",
+  "sections": [
+    {
+      "h": "Affect vs. Effect",
+      "p": "この2つの単語は響きがとても似ていますが、文法上の役割が異なります。「Affect」は通常、何かに影響を与えたり変化を引き起こしたりする「動詞」です。「Effect」は通常、その変化の「結果」を表す「名詞」です。「Affect」はアクション（動作）、そして「Effect」は最終的な結果と覚えておきましょう。",
+      "ex": [
+        {
+          "en": "Lack of sleep can affect your focus at work.",
+          "mean": "睡眠不足は集中力に影響を与える。"
+        },
+        {
+          "en": "The new law had a positive effect on the city.",
+          "mean": "その新しい規則は町に良い結果をもたらした。"
+        }
+      ]
+    },
+    {
+      "h": "Borrow vs. Lend",
+      "p": "どちらも一時的な物の貸し借りに関する言葉ですが、方向が逆になります。誰かから物を受け取り、使った後に返す場合は「borrow（借りる）」を使います。誰かに自分の物を一時的に貸し出す場合は「lend（貸す）」を使います。",
+      "ex": [
+        {
+          "en": "Can I borrow your umbrella for today?",
+          "mean": "あなたの傘を借りて、あとで返してもいいですか？"
+        },
+        {
+          "en": "Could you lend me ten dollars until tomorrow?",
+          "mean": "明日返すから、今10ドル貸してくれない？"
+        }
+      ]
+    },
+    {
+      "h": "Rise vs. Raise",
+      "p": "この2つの動詞の大きな違いは、目的語が必要かどうかです。「Rise」は外部からの力なしに自然に起こるもので、何かが勝手に上に向かって上がります。「Raise」は、人や力が何かを上へ押し上げたり持ち上げたりすることを必要とします。",
+      "ex": [
+        {
+          "en": "Sunlight makes the temperature rise in the afternoon.",
+          "mean": "太陽のせいで、気温が自然に上がる。"
+        },
+        {
+          "en": "Please raise your hand if you have a question.",
+          "mean": "手を空に持ち上げなさい。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "affect",
+      "mean": "影響を与える"
+    },
+    {
+      "en": "effect",
+      "mean": "結果"
+    },
+    {
+      "en": "borrow",
+      "mean": "一時的に借りる"
+    },
+    {
+      "en": "lend",
+      "mean": "一時的に貸す"
+    },
+    {
+      "en": "rise",
+      "mean": "自然に上がる"
+    },
+    {
+      "en": "raise",
+      "mean": "持ち上げる"
+    }
+  ],
+  "tip": "アルファベット順で考えてみましょう：AはEよりも先に来るので、アクション（Affect）は通常、最終結果（Effect）の前に起こります。borrowとlendについては、borrow（借りる）のときは物を持ち帰る（bring）と覚えておくと便利です。",
+  "quiz": [
+    {
+      "ask": "正しい単語を選びなさい",
+      "en": "The bad weather will ___ our travel plans.",
+      "choices": [
+        "effect",
+        "affect",
+        "borrow",
+        "lend"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選びなさい",
+      "en": "Eating healthy food has a great ___ on your energy.",
+      "choices": [
+        "effect",
+        "affect",
+        "rise",
+        "raise"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選びなさい",
+      "en": "May I ___ your pen to sign this form?",
+      "choices": [
+        "lend",
+        "raise",
+        "borrow",
+        "effect"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選びなさい",
+      "en": "Could you please ___ me your car for the weekend?",
+      "choices": [
+        "borrow",
+        "lend",
+        "affect",
+        "rise"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選びなさい",
+      "en": "House prices continue to ___ every single year.",
+      "choices": [
+        "raise",
+        "affect",
+        "lend",
+        "rise"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "正しい単語を選びなさい",
+      "en": "The company decided to ___ salaries for all workers.",
+      "choices": [
+        "rise",
+        "raise",
+        "borrow",
+        "effect"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

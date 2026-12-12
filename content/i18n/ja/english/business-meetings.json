@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-29",
+  "slug": "business-meetings",
+  "cefr": "B2",
+  "cat": "phrases",
+  "emoji": "💼",
+  "title": "ビジネス会議：意見を言う",
+  "summary": "このレッスンでは、英語の会議で自分のアイデアを伝えたり、丁寧なタイミングで発言を遮ったりする方法を学びます。これらの便利なフレーズを使うことで、自信とプロフェッショナルな印象を与えることができます。",
+  "sections": [
+    {
+      "h": "発言の切り出し方",
+      "p": "会議で自分の意見を述べたいときは、丁寧な表現から始めることが大切です。簡単なフレーズを使って、今から自分の考えを伝えることを示しましょう。これにより、同僚に失礼な印象を与えずに注目を集めることができます。",
+      "ex": [
+        {
+          "en": "I'd like to add something here.",
+          "mean": "この件について、もう少し詳しくお話ししたいです。"
+        },
+        {
+          "en": "From my perspective, we should focus on quality.",
+          "mean": "私の意見としては、品質が最も重要だと思います。"
+        },
+        {
+          "en": "If I could jump in, I think this plan works well.",
+          "mean": "私に話させてください、この計画は気に入っています。"
+        }
+      ]
+    },
+    {
+      "h": "丁寧な割り込み方",
+      "p": "他の人が話している最中に発言しなければならないこともあります。その際、相手の声を遮るように大声を出すのは避けましょう。代わりに、丁寧なフレーズを使って穏やかに割り込みます。こうすることで会議の雰囲気を和やかに保ちつつ、自分のアイデアを共有できます。",
+      "ex": [
+        {
+          "en": "Sorry to cut in, but do we have the budget for this?",
+          "mean": "お話の途中ですみませんが、予算について質問があります。"
+        },
+        {
+          "en": "Can I just say something quickly?",
+          "mean": "少しだけお時間をいただけますでしょうか。"
+        }
+      ]
+    },
+    {
+      "h": "意見を求める",
+      "p": "良い会議には全員の参加が欠かせません。会議を進行しているときや、静かな同僚に発言してほしいときは、相手の考えを尋ねましょう。これによりチームワークが向上し、新しいアイデアが生まれやすくなります。",
+      "ex": [
+        {
+          "en": "What are your thoughts on this, Sarah?",
+          "mean": "サラさん、この件についてどう思いますか？"
+        },
+        {
+          "en": "How do you feel about this proposal?",
+          "mean": "この新しいアイデアについてどう感じますか？"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "jump in",
+      "mean": "会話に加わる"
+    },
+    {
+      "en": "perspective",
+      "mean": "個人の見解"
+    },
+    {
+      "en": "cut in",
+      "mean": "人の話を遮る"
+    },
+    {
+      "en": "proposal",
+      "mean": "提案された計画"
+    },
+    {
+      "en": "budget",
+      "mean": "使えるお金"
+    },
+    {
+      "en": "opinion",
+      "mean": "あなたの考え"
+    }
+  ],
+  "tip": "会議の前に、これらのフレーズを声に出して練習してみましょう。しっかり覚えれば、緊張がぐっと和らぎますよ。",
+  "quiz": [
+    {
+      "ask": "失礼なく話を遮るための最適なフレーズを選んでください",
+      "en": "___, but I have a quick question about the schedule.",
+      "choices": [
+        "Sorry to cut in",
+        "Shut up",
+        "Listen to me",
+        "Stop talking"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "自分の意見を述べるための最適なフレーズを選んでください",
+      "en": "___, we need to hire more staff.",
+      "choices": [
+        "I don't know",
+        "From my perspective",
+        "Whatever",
+        "Who cares"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "相手の意見を尋ねるための正しいフレーズを選んでください",
+      "en": "What are your ___ on this new project?",
+      "choices": [
+        "shoes",
+        "thoughts",
+        "colors",
+        "windows"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "会話に加わるための正しい動詞を選んでください",
+      "en": "If I could ___ in, I have an idea.",
+      "choices": [
+        "walk",
+        "jump",
+        "run",
+        "fly"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "提案された事業計画を表すのに最も適した言葉を選んでください",
+      "en": "The manager liked my ___ for the new website.",
+      "choices": [
+        "proposal",
+        "problem",
+        "mistake",
+        "trouble"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "プロジェクトに利用可能な資金を表すのに最も適した言葉を選んでください",
+      "en": "We do not have enough ___ to finish this task.",
+      "choices": [
+        "weather",
+        "budget",
+        "paper",
+        "lunch"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

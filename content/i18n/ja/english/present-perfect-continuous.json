@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-29",
+  "slug": "present-perfect-continuous",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "⏳",
+  "title": "現在完了進行形を使って継続中の動作について話す",
+  "summary": "現在完了進行形の使い方を学びましょう。過去に始まって今も続いている動作について話すときに役立ちます。",
+  "sections": [
+    {
+      "h": "作り方",
+      "p": "現在完了進行形を作るには、「have」または「has」に「been」を続け、動詞の原形に「-ing」を付けます。I、you、we、theyには「have been」を使います。he、she、itには「has been」を使います。この形を使うことで、過去の動作を現在の状況に直接結びつけることができます。",
+      "ex": [
+        {
+          "en": "I have been waiting for the bus for twenty minutes.",
+          "mean": "過去に待ち始めて、今も待ち続けています。"
+        },
+        {
+          "en": "She has been studying English all morning.",
+          "mean": "彼女の勉強は今日早くに始まり、今も続いています。"
+        },
+        {
+          "en": "We have been living in this city for five years.",
+          "mean": "私たちがここに住み始めたのは5年前で、今も住んでいます。"
+        }
+      ]
+    },
+    {
+      "h": "forとsinceの使い方",
+      "p": "この時制では、「for」や「since」をよく一緒に使います。「for」は「for two hours（2時間）」や「for a long time（長い間）」のように、時間の長さを表すときに使います。「since」は「since Monday（月曜日から）」や「since 2010（2010年から）」のように、動作が始まった正確な起点を示します。",
+      "ex": [
+        {
+          "en": "He has been working here for six months.",
+          "mean": "半年というのは経過したトータルの時間です。"
+        },
+        {
+          "en": "They have been playing tennis since three o'clock.",
+          "mean": "3時というのは試合が始まった正確な時間です。"
+        }
+      ]
+    },
+    {
+      "h": "活動そのものに焦点を当てる",
+      "p": "現在完了進行形は、ある活動が重要であること、継続していること、あるいは少し疲れるようなことであることを示したいときに使います。疲れている様子や、雨で服が濡れているといった、その動作による物理的な結果が現在に現れていることもあります。",
+      "ex": [
+        {
+          "en": "You look tired. Have you been working hard?",
+          "mean": "疲れているようですね。長い間働いていたのだと思います。"
+        },
+        {
+          "en": "It has been raining all day.",
+          "mean": "雨はさきほどから降り始め、今もまさに降り続いています。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "have been",
+      "mean": "複数形の主語に使われる助動詞"
+    },
+    {
+      "en": "has been",
+      "mean": "単数形の主語に使われる助動詞"
+    },
+    {
+      "en": "-ing form",
+      "mean": "継続している動作を表す語尾"
+    },
+    {
+      "en": "for",
+      "mean": "期間と一緒に使われる"
+    },
+    {
+      "en": "since",
+      "mean": "起算点と一緒に使われる"
+    },
+    {
+      "en": "ongoing",
+      "mean": "現在も続いている"
+    },
+    {
+      "en": "duration",
+      "mean": "何かが続く時間"
+    }
+  ],
+  "tip": "公式を覚えましょう：主語 ＋ have/has ＋ been ＋ 動詞-ing。過去から現在へとをつなぐ橋のようなものだとイメージしてください。",
+  "quiz": [
+    {
+      "ask": "正しい動詞の形を選んでください",
+      "en": "I ___ waiting for you for an hour!",
+      "choices": [
+        "have been",
+        "has been",
+        "am being",
+        "was"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "期間を表す正しい単語を選んでください",
+      "en": "She has been reading this book ___ three days.",
+      "choices": [
+        "since",
+        "during",
+        "for",
+        "from"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい助動詞を選んでください",
+      "en": "He ___ working at the company since 2019.",
+      "choices": [
+        "have been",
+        "has been",
+        "is",
+        "was been"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "起点を表す正しい単語を選んでください",
+      "en": "They have been living here ___ last January.",
+      "choices": [
+        "for",
+        "in",
+        "since",
+        "from"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい文を選んでください",
+      "en": "What ___ you doing all afternoon?",
+      "choices": [
+        "have",
+        "have been",
+        "has been",
+        "are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "質問を完成させるための正しい形を選んでください",
+      "en": "How long ___ it been raining?",
+      "choices": [
+        "do",
+        "has",
+        "have",
+        "is"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

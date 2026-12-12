@@ -1,0 +1,132 @@
+{
+  "date": "2026-10-29",
+  "slug": "idioms-business",
+  "cefr": "B2",
+  "cat": "vocab",
+  "emoji": "💼",
+  "title": "知的なビジネス慣用句",
+  "summary": "合意や見積もりについて話すときに使える、よくある2つのビジネス表現を学びましょう。これらのフレーズを使えば、会議でより自然な表現ができるようになります。",
+  "sections": [
+    {
+      "h": "On the same page（認識が一致している）",
+      "p": "人々が「on the same page」の状態にあるとき、それはプロジェクトに対する認識や目標が共有されていることを意味します。全員が同意しており、次に何をすべきかを把握している状態を表します。仕事に取りかかる前に、チームの認識が一致しているか確認するため、会議でよくこのフレーズを使います。",
+      "ex": [
+        {
+          "en": "Let's review the schedule so we are all on the same page.",
+          "mean": "全員が納得できるよう、計画を確認しましょう。"
+        },
+        {
+          "en": "Before we start the project, I want to make sure we are on the same page.",
+          "mean": "同じ計画を共有できているか確認したいです。"
+        }
+      ]
+    },
+    {
+      "h": "Ballpark figure（だいたいの数字）",
+      "p": "「ballpark figure」とは、大まかな概算や推測の数字のことです。正確な詳細はまだ分からないものの、コストや時間の目安を大まかに伝えたいときに使います。だいたいの数字を出すことで、物事の規模感を素早く相手に理解してもらうことができます。",
+      "ex": [
+        {
+          "en": "Can you give me a ballpark figure for the new website design?",
+          "mean": "おおよその見積もりを出していただけますか？"
+        },
+        {
+          "en": "I do not have the final numbers, but a ballpark figure is five thousand dollars.",
+          "mean": "ざっくりとした推測ですが、5,000ドルくらいです。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "on the same page",
+      "mean": "認識を共有していること"
+    },
+    {
+      "en": "ballpark figure",
+      "mean": "大まかな費用見積もり"
+    },
+    {
+      "en": "review",
+      "mean": "見直す"
+    },
+    {
+      "en": "schedule",
+      "mean": "タスクのスケジュール"
+    },
+    {
+      "en": "estimate",
+      "mean": "推測の金額"
+    },
+    {
+      "en": "project",
+      "mean": "計画された作業"
+    },
+    {
+      "en": "cost",
+      "mean": "支払うべき価格"
+    }
+  ],
+  "tip": "野球場（ballpark）のスタンドに立ってスコアを推測しようとしているところや、本の中のまったく同じページをみんなで一緒に読んでこれらの慣用句を覚えているところを想像してみましょう！",
+  "quiz": [
+    {
+      "ask": "正しいフレーズを選んでください",
+      "en": "We need to talk before the meeting to ensure we are on the ___.",
+      "choices": [
+        "same page",
+        "right book",
+        "good table"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しいフレーズを選んでください",
+      "en": "Could you give me a ___ for how much this repair will cost?",
+      "choices": [
+        "soccer stadium number",
+        "ballpark figure",
+        "tiny calculation"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "「on the same page」はどういう意味ですか？",
+      "en": "To be on the same page means to...",
+      "choices": [
+        "read the same book",
+        "share the same understanding",
+        "write on identical paper"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "「ballpark figure」とは何ですか？",
+      "en": "A ballpark figure is...",
+      "choices": [
+        "an exact mathematical proof",
+        "a rough estimate",
+        "a ticket price"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい文を選んでください",
+      "en": "Which sentence uses the idioms correctly?",
+      "choices": [
+        "I gave my boss a ballpark figure because I did not know the exact price.",
+        "We are on the same page of the restaurant menu.",
+        "She wrote a ballpark figure on the whiteboard to read a story."
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "空欄に入る言葉を埋めてください",
+      "en": "Let's have a quick call to make sure everyone is on the same ___.",
+      "choices": [
+        "line",
+        "chapter",
+        "page"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-29",
+  "slug": "silent-letters",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "🤫",
+  "title": "サイレントレター：書くけれど発音しない文字",
+  "summary": "英語の単語になぜ発音されない隠れた文字があるのかを発見しましょう。厄介な単語を見分けて正しく発音する方法を学びます。",
+  "sections": [
+    {
+      "h": "サイレント「K」と「W」",
+      "p": "英語では、単語の中にこっそり隠れて音を出さない文字があります。よくあるルールとして、単語の頭で「k」や「w」が「n」の直前に来るときが挙げられます。紙に書くときは文字を書きますが、読むときは口を閉じたままにします。これらの文字は飛ばして、次の音へ一気に進むことを覚えておきましょう。",
+      "ex": [
+        {
+          "en": "I need to know the answer by tomorrow.",
+          "mean": "早めに答えを把握する必要があります。"
+        },
+        {
+          "en": "Please write your name on this paper.",
+          "mean": "ここに名前を書き込んでください。"
+        },
+        {
+          "en": "Close the door because it is cold outside.",
+          "mean": "気温が低いのでドアを閉めてください。"
+        }
+      ]
+    },
+    {
+      "h": "サイレント「B」と「L」",
+      "p": "「b」や「l」のような他のこっそり屋さんも隠れるのが好きです。「b」が単語の最後尾で「m」のすぐ後ろに来る場合、通常は発音しません。同様に、日常的な単語の中で特定の母音と子音の間にある「l」も、つい発音し忘れてしまいがちです。ネイティブスピーカーの話し方を注意深く聞いて、聞き取ってみましょう。",
+      "ex": [
+        {
+          "en": "Can I please have a glass of water?",
+          "mean": "お水を少しいただいてもよろしいですか？"
+        },
+        {
+          "en": "My little brother loves to climb trees.",
+          "mean": "私の弟は木に登るのが好きです。"
+        },
+        {
+          "en": "Walk slowly because the floor is wet.",
+          "mean": "気をつけて歩いて行きなさい。"
+        }
+      ]
+    },
+    {
+      "h": "サイレント「H」",
+      "p": "英語の「h」はとても恥ずかしがり屋です。疑問詞の中で「w」のあとに現れるとき、多くの場合その音は聞こえません。また、一部の単語の頭で「r」のあとにひっそり隠れることもあります。友達や同僚と話すときに、こうした物静かな文字に惑わされないようにしましょう。",
+      "ex": [
+        {
+          "en": "What time should we meet for lunch?",
+          "mean": "何時に一緒に食事をしますか？"
+        },
+        {
+          "en": "My favorite season is autumn.",
+          "mean": "私の好きな季節は秋です。"
+        },
+        {
+          "en": "Where did you put my keys?",
+          "mean": "私の鍵はどこにありますか？"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "know",
+      "mean": "情報を持っている"
+    },
+    {
+      "en": "write",
+      "mean": "紙に文字を書く"
+    },
+    {
+      "en": "comb",
+      "mean": "髪をとく道具"
+    },
+    {
+      "en": "talk",
+      "mean": "話す"
+    },
+    {
+      "en": "half",
+      "mean": "50パーセント"
+    },
+    {
+      "en": "what",
+      "mean": "ものを尋ねる疑問詞"
+    },
+    {
+      "en": "climb",
+      "mean": "上へ行く"
+    },
+    {
+      "en": "answer",
+      "mean": "質問に対する返事"
+    }
+  ],
+  "tip": "新しい英単語を学ぶときは、辞書で発音しない文字が含まれていないか確認しましょう。ノートに書くときは発音しない文字の上に小さなバツ印を書いて、読まないように意識づけましょう。",
+  "quiz": [
+    {
+      "ask": "ペンで行う動作の正しいスペルを選んでください。",
+      "en": "I need to ___ a letter to my friend.",
+      "choices": [
+        "rite",
+        "write",
+        "writte"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "この質問に当てはまる正しい穴埋めの単語を選んでください。",
+      "en": "Do you ___ where the station is?",
+      "choices": [
+        "know",
+        "now",
+        "gno"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "サイレント「b」が含まれる単語を選んでください。",
+      "en": "He likes to ___ tall mountains.",
+      "choices": [
+        "walk",
+        "climb",
+        "run"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "「talk」という単語で発音しない文字はどれですか？",
+      "en": "What is the silent letter in 'talk'?",
+      "choices": [
+        "t",
+        "a",
+        "l"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい疑問詞を選んでください。",
+      "en": "___ is your name?",
+      "choices": [
+        "Wat",
+        "Hwat",
+        "What"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "髪に使う道具の正しいスペルを選んでください。",
+      "en": "She uses a ___ for her hair.",
+      "choices": [
+        "comb",
+        "com",
+        "cove"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

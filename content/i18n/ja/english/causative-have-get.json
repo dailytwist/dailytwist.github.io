@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-29",
+  "slug": "causative-have-get",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "🛠️",
+  "title": "誰かに何かをしてもらう表現",
+  "summary": "他人に作業をお願いして何かをしてもらうときの「have / get something done」の使い方を学びましょう。髪を切ってもらう、修理してもらう、専門的なサービスを受けるといった日常の話題がスムーズに話せるようになります。",
+  "sections": [
+    {
+      "h": "この文法を使う場面",
+      "p": "自分で何かをするのではなく、専門家などの他人に依頼したりお金を払ってやってもらうときに「have something done」や「get something done」を使います。基本の形は「主語 ＋ have/get ＋ 目的語 ＋ 過去分詞（V3）」です。例えば、自分で自分の髪を切るのではなく、美容師さんに切ってもらうような場合です。",
+      "ex": [
+        {
+          "en": "I had my hair cut yesterday.",
+          "mean": "美容師さんに髪を切ってもらった。"
+        },
+        {
+          "en": "She is getting her car repaired tomorrow.",
+          "mean": "整備士さんに彼女の車を直してもらう予定だ。"
+        }
+      ]
+    },
+    {
+      "h": "have と get の違い",
+      "p": "「have something done」も「get something done」も意味はまったく同じです。ただ、「get something done」のほうが少しだけカジュアルで、日常会話で非常によく使われます。「have something done」はややフォーマルまたは伝統的な響きがありますが、ネイティブスピーカーはどちらも日常的に使い分けています。",
+      "ex": [
+        {
+          "en": "We need to have our roof fixed before winter.",
+          "mean": "屋根を修理してもらう必要がある。"
+        },
+        {
+          "en": "I need to get my passport renewed soon.",
+          "mean": "新しいパスポートを発行してもらわなきゃいけない。"
+        }
+      ]
+    },
+    {
+      "h": "時制を変えて使ってみよう",
+      "p": "「have」や「get」の部分は、必要な時制に自由に変えることができます。過去形、未来形、助動詞を使う場合や、現在進行形にも対応可能です。ただし、文末にあるメインの動作は必ず「過去分詞（V3）」の形になるので注意してください。",
+      "ex": [
+        {
+          "en": "He has his groceries delivered every week.",
+          "mean": "毎週、配達員に料理を届けてもらっている。"
+        },
+        {
+          "en": "They will have their house painted next month.",
+          "mean": "業者に家を塗装してもらう予定だ。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "have something done",
+      "mean": "サービスを手配する"
+    },
+    {
+      "en": "get something done",
+      "mean": "誰かにお金を払って仕事を頼む"
+    },
+    {
+      "en": "past participle",
+      "mean": "動詞の過去分詞形"
+    },
+    {
+      "en": "professional",
+      "mean": "訓練を受けた専門家"
+    },
+    {
+      "en": "mechanic",
+      "mean": "自動車の修理工"
+    },
+    {
+      "en": "hairdresser",
+      "mean": "美容師、理容師"
+    },
+    {
+      "en": "deliver",
+      "mean": "商品を届ける"
+    }
+  ],
+  "tip": "髪のカットや歯の定期検診など、毎月お金を払って受けているサービスを思い浮かべてみてください。「I have my...」を使って実際の文を作ってみると、パターンがしっかり身につきます。",
+  "quiz": [
+    {
+      "ask": "文を完成させるための正しい形を選んでください",
+      "en": "I usually ___ my hair cut at the new salon downtown.",
+      "choices": [
+        "have",
+        "make",
+        "do",
+        "take"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい過去分詞を選んでください",
+      "en": "She is getting her laptop ___ right now because it broke.",
+      "choices": [
+        "repair",
+        "repairing",
+        "repaired",
+        "repairs"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "「昨日は塗装業者に家を塗ってもらった」という状況を表す正しい文を選んでください",
+      "en": "We had our house ___ yesterday.",
+      "choices": [
+        "paint",
+        "painting",
+        "to paint",
+        "painted"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "正しい助動詞の文を選んでください",
+      "en": "You should ___ your eyes tested this week.",
+      "choices": [
+        "have",
+        "has",
+        "had",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい意味を選んでください",
+      "en": "What does 'I am having my car washed' mean?",
+      "choices": [
+        "I am washing my car by myself.",
+        "I am paying someone to wash my car.",
+        "I want to buy a new car.",
+        "My car is very clean."
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "未来の予定を表す文を完成させてください",
+      "en": "They will ___ their photos printed tomorrow.",
+      "choices": [
+        "get",
+        "getting",
+        "got",
+        "gets"
+      ],
+      "answer_index": 0
+    }
+  ]
+}
