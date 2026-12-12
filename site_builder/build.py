@@ -1009,6 +1009,7 @@ var c=document.querySelector('[data-mysign]');if(c)c.href=a.getAttribute('href')
   <h2>❤️ {e(T(lang, 'love'))}</h2><p>{e(g['love'])}</p>
   <h2>💼 {e(T(lang, 'career'))}</h2><p>{e(g['career'])}</p>
   <h2>🤝 {e(T(lang, 'friendship'))}</h2><p>{e(g['friendship'])}</p>
+  {"".join(f'<h2>{e(x["h"])}</h2>' + "".join(f"<p>{e(p)}</p>" for p in x["p"]) for x in g.get("deep", []))}
   <h2>💞 {e(T(lang, 'best_matches'))}</h2><div class="chips">{match(g['best'])}</div>
   <h3>🌗 {e(T(lang, 'hard_matches'))}</h3><div class="chips">{match(g['hard'])}</div>
   {f'<h2>💕 {e(T(lang, "compat_guides"))}</h2><div class="chips">{guides}</div>' if guides else ''}
