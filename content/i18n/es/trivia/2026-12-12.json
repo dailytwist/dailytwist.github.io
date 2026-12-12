@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-12",
+  "title": "Desafío de Trivia Diario: 12 de diciembre de 2026",
+  "questions": [
+    {
+      "category": "geografía",
+      "question": "¿Qué país presume de tener la línea de costa más larga del mundo entero?",
+      "options": [
+        "Indonesia",
+        "Rusia",
+        "Canadá",
+        "Australia"
+      ],
+      "answer_index": 2,
+      "fun_fact": "La costa de Canadá se extiende por más de 202.000 kilómetros y baña tres océanos diferentes."
+    },
+    {
+      "category": "ciencia",
+      "question": "¿Cuál es la central energética de la célula encargada de generar la mayor parte de la energía química necesaria?",
+      "options": [
+        "Ribosoma",
+        "Aparato de Golgi",
+        "Mitocondria",
+        "Núcleo"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Las mitocondrias contienen su propio ADN distintivo, independiente del resto de la célula."
+    },
+    {
+      "category": "historia",
+      "question": "¿Cerca de cuál de las siguientes ciudades actuales estaba ubicada la antigua ciudad de Cartago?",
+      "options": [
+        "Túnez",
+        "Argel",
+        "El Cairo",
+        "Trípoli"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Las ruinas de Cartago se encuentran a poca distancia al noreste de la capital tunecina, Túnez."
+    },
+    {
+      "category": "cine y cultura pop",
+      "question": "¿Qué película épica de romance y catástrofes de 1997 dirigida por James Cameron se convirtió en la primera en recaudar más de mil millones de dólares a nivel mundial?",
+      "options": [
+        "Jurassic Park",
+        "Star Wars: Episode I",
+        "Independence Day",
+        "Titanic"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Titanic mantuvo el récord como la película más taquillera del mundo durante doce años."
+    },
+    {
+      "category": "gastronomía",
+      "question": "¿Cuál es el licor principal que se utiliza para preparar un cóctel tradicional Dark 'n' Stormy?",
+      "options": [
+        "Ginebra",
+        "Ron oscuro",
+        "Vodka",
+        "Tequila"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Para mantener su marca registrada, un verdadero Dark 'n' Stormy debe llevar específicamente ron Gosling's Black Seal y cerveza de jengibre."
+    },
+    {
+      "category": "animales",
+      "question": "¿Cómo se le llama a un grupo de flamencos?",
+      "options": [
+        "Una manada",
+        "Una bandada",
+        "Una flamboyancia",
+        "Una colonia"
+      ],
+      "answer_index": 2,
+      "fun_fact": "El término 'flamboyancia' describe a la perfección las vibrantes plumas rosadas y el llamativo comportamiento social de estas aves."
+    },
+    {
+      "category": "deportes",
+      "question": "En los bolos, ¿qué término se utiliza cuando un jugador anota tres chuzas (strikes) consecutivas?",
+      "options": [
+        "Un triplete",
+        "Un águila",
+        "Un strikeout",
+        "Un pavo"
+      ],
+      "answer_index": 3,
+      "fun_fact": "La tradición de llamar 'pavo' a tres strikes consecutivos se remonta a las promociones del Día de Acción de Gracias en la industria de los bolos."
+    },
+    {
+      "category": "lenguaje",
+      "question": "En lingüística, ¿qué término se utiliza para una palabra formada a partir de las letras iniciales de otras palabras, que se pronuncia como una sola palabra, como 'NASA'?",
+      "options": [
+        "Acrónimo",
+        "Palabra maleta",
+        "Homónimo",
+        "Sinónimo"
+      ],
+      "answer_index": 0,
+      "fun_fact": "A diferencia de las siglas, donde cada letra se pronuncia individualmente (como FBI), los acrónimos se pronuncian fonéticamente como palabras completas."
+    },
+    {
+      "category": "espacio",
+      "question": "¿Qué planeta de nuestro sistema solar tiene las temperaturas superficiales más extremas, a pesar de no ser el más cercano al Sol?",
+      "options": [
+        "Júpiter",
+        "Mercurio",
+        "Venus",
+        "Marte"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Venus experimenta un efecto invernadero desbocado impulsado por su densa atmósfera de dióxido de carbono, lo que mantiene temperaturas superficiales de unos 465 grados Celsius."
+    },
+    {
+      "category": "historia",
+      "question": "¿En qué año se firmó el famoso Tratado de Versalles, que puso fin oficialmente a la Primera Guerra Mundial?",
+      "options": [
+        "1919",
+        "1921",
+        "1916",
+        "1918"
+      ],
+      "answer_index": 0,
+      "fun_fact": "El tratado se firmó exactamente cinco años después del asesinato del archiduque Francisco Fernando, el hecho que desencadenó la guerra."
+    }
+  ]
+}

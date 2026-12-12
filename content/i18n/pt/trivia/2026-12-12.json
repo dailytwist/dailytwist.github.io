@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-12",
+  "title": "Desafio de Trivia Diário: 12 de dezembro de 2026",
+  "questions": [
+    {
+      "category": "geografia",
+      "question": "Qual país ostenta a maior linha de costa total do mundo?",
+      "options": [
+        "Indonésia",
+        "Rússia",
+        "Canadá",
+        "Austrália"
+      ],
+      "answer_index": 2,
+      "fun_fact": "A costa do Canadá se estende por mais de 202.000 quilômetros, fazendo fronteira com três oceanos diferentes."
+    },
+    {
+      "category": "ciência",
+      "question": "Qual é a central energética da célula responsável por gerar a maior parte da energia química necessária?",
+      "options": [
+        "Ribossomo",
+        "Aparelho de Golgi",
+        "Mitocôndria",
+        "Núcleo"
+      ],
+      "answer_index": 2,
+      "fun_fact": "As mitocôndrias contêm seu próprio DNA distinto, separado do resto da célula."
+    },
+    {
+      "category": "história",
+      "question": "A antiga cidade de Cartago ficava famosa por estar localizada perto de qual cidade moderna?",
+      "options": [
+        "Túnis",
+        "Argel",
+        "Cairo",
+        "Trípoli"
+      ],
+      "answer_index": 0,
+      "fun_fact": "As ruínas de Cartago ficam a uma curta distância a nordeste da capital tunisiana, Túnis."
+    },
+    {
+      "category": "filmes e cultura pop",
+      "question": "Qual filme épico de romance e catástrofe de 1997 dirigido por James Cameron se tornou o primeiro a arrecadar mais de US$ 1 bilhão em todo o mundo?",
+      "options": [
+        "Jurassic Park",
+        "Star Wars: Episode I",
+        "Independence Day",
+        "Titanic"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Titanic manteve o recorde de filme de maior bilheteria globalmente por doze anos."
+    },
+    {
+      "category": "culinária",
+      "question": "Qual é a bebida alcoólica principal usada para fazer o coquetel tradicional Dark 'n' Stormy?",
+      "options": [
+        "Gin",
+        "Rum escuro",
+        "Vodka",
+        "Tequila"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Um verdadeiro Dark 'n' Stormy deve usar especificamente o rum Gosling's Black Seal e cerveja de gengibre para ter marca registrada."
+    },
+    {
+      "category": "animais",
+      "question": "Como se chama um grupo de flamingos?",
+      "options": [
+        "Uma alcateia",
+        "Um bando",
+        "Uma extravagância",
+        "Uma colônia"
+      ],
+      "answer_index": 2,
+      "fun_fact": "O termo 'extravagância' descreve perfeitamente as penas rosa-choque e o impressionante comportamento social dessas aves."
+    },
+    {
+      "category": "esportes",
+      "question": "No boliche, qual termo é usado quando um jogador pontua três strikes consecutivos?",
+      "options": [
+        "Um hat-trick",
+        "Um eagle",
+        "Um strikeout",
+        "Um peru"
+      ],
+      "answer_index": 3,
+      "fun_fact": "A tradição de chamar três strikes consecutivos de 'peru' remonta às promoções de Ação de Graças americanas na indústria do boliche."
+    },
+    {
+      "category": "idioma",
+      "question": "Qual termo é usado na linguística para uma palavra formada pelas letras iniciais de outras palavras, pronunciada como uma única palavra, como 'NASA'?",
+      "options": [
+        "Acrônimo",
+        "Portmanteau",
+        "Homônimo",
+        "Sinônimo"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Diferente das siglas em que cada letra é pronunciada individualmente (como FBI), os acrônimos são pronunciados foneticamente como palavras completas."
+    },
+    {
+      "category": "espaço",
+      "question": "Qual planeta do nosso sistema solar tem as temperaturas de superfície mais extremas, apesar de não ser o mais próximo do Sol?",
+      "options": [
+        "Júpiter",
+        "Mercúrio",
+        "Vênus",
+        "Marte"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Vênus tem um efeito estufa descontrolado impulsionado por sua espessa atmosfera de dióxido de carbono, mantendo temperaturas de superfície em torno de 465 graus Celsius."
+    },
+    {
+      "category": "história",
+      "question": "O famoso Tratado de Versalhes, que encerrou oficialmente a Primeira Guerra Mundial, foi assinado em que ano?",
+      "options": [
+        "1919",
+        "1921",
+        "1916",
+        "1918"
+      ],
+      "answer_index": 0,
+      "fun_fact": "O tratado foi assinado exatamente cinco anos após o assassinato do arquiduque Francisco Ferdinando, que havia desencadeado a guerra."
+    }
+  ]
+}
