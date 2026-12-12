@@ -407,6 +407,8 @@ def is_thin(lang, path):
     pg = PAGES.get((lang, path))
     if path == "search/" or path.startswith(HIDDEN_SECTIONS):
         return True
+    if path.startswith("horoscope/archive/") or (path.startswith("trivia/") and path.count("/") >= 2):
+        return True  # dated daily archives (hundreds of same-template pages per language) read as mass-produced content; evergreen pages stay indexed (AdSense fix, Dec 2026)
     if path.count("/") >= 2 and (path.startswith("birthday/") or (path.startswith("prayer-times/") and lang != "ar")):
         return True  # 366 near-identical birthday pages / city pages per language read as mass-produced content  # search results page has no content of its own
     if not pg or pg.get("canonical") or path.count("/") < 2 or pg.get("keep_index"):
