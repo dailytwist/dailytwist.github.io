@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-29",
+  "slug": "pronunciation-th-sound",
+  "cefr": "A2",
+  "cat": "vocab",
+  "emoji": "👅",
+  "title": "「TH」の発音をマスターしよう",
+  "summary": "このレッスンでは、英語の「th」の発音のコツを学びます。また、発音が似ている単語の練習を通じて、スピーキング力を高めていきましょう。",
+  "sections": [
+    {
+      "h": "「TH」の発音のコツ",
+      "p": "「th」の音を出すには、舌の先を上下の歯で軽く挟みます。そして、口から優しく息を吹き出します。「think」のような単語を発音するときは、声帯を震わせないようにしましょう。ご機嫌な猫のように、空気が「スーッ」と柔らかく抜ける音を意識します。舌の力を抜き、少しだけ歯の間から覗かせるのがポイントです。",
+      "ex": [
+        {
+          "en": "I think this is a good idea.",
+          "mean": "I believe this is a good plan."
+        },
+        {
+          "en": "Thank you for your help.",
+          "mean": "I am grateful for your assistance."
+        },
+        {
+          "en": "My birthday is in three days.",
+          "mean": "I turn a year older in 72 hours."
+        }
+      ]
+    },
+    {
+      "h": "有声音の「TH」",
+      "p": "「th」の音でも、声を使う場合があります。舌を歯で挟んだまま、喉でハチの羽音のように「ブーン」と音を鳴らします。喉に手を当てると、ブルブルと震えているのが分かります。「this」「that」「they」といった単語には、この声を使う音が使われています。",
+      "ex": [
+        {
+          "en": "This is my favorite book.",
+          "mean": "Here is the book I like best."
+        },
+        {
+          "en": "They are going to the store.",
+          "mean": "Those people are walking to the shop."
+        },
+        {
+          "en": "Brother, can you help me?",
+          "mean": "Male sibling, please assist me."
+        }
+      ]
+    },
+    {
+      "h": "ミニマル・ペア（最小対立ペア）って何？",
+      "p": "ミニマル・ペアとは、発音がそっくりなのに、たった一つの音が違うだけで全く別の意味になってしまう2つの単語のことです。例えば、「think」と「sink」はとてもよく似ています。「think」で舌を歯の間に出さないと、「sink」と言っていると勘違いされてしまうかもしれません。こうしたペアを練習すると、発音がぐっとクリアになりますよ。",
+      "ex": [
+        {
+          "en": "I need to think about it.",
+          "mean": "I need to consider the situation."
+        },
+        {
+          "en": "The boat will sink in the water.",
+          "mean": "The boat will go down to the bottom."
+        },
+        {
+          "en": "I want a thin slice of pizza.",
+          "mean": "I want a very narrow piece of pizza."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "tongue",
+      "mean": "口の中にある筋肉"
+    },
+    {
+      "en": "teeth",
+      "mean": "硬い白い骨"
+    },
+    {
+      "en": "breath",
+      "mean": "吸い込む空気"
+    },
+    {
+      "en": "voice",
+      "mean": "のどから出る音"
+    },
+    {
+      "en": "minimal pair",
+      "mean": "似た意味の言葉"
+    },
+    {
+      "en": "practice",
+      "mean": "もう一度やる"
+    },
+    {
+      "en": "clear",
+      "mean": "わかりやすい"
+    }
+  ],
+  "tip": "練習する時は、自分の目の前に小さな鏡を置いてね。「th」の発音をする時に、歯の間にちゃんと舌が見えているか確認しよう！",
+  "quiz": [
+    {
+      "ask": "空欄に入る正しい単語を選んでください",
+      "en": "I need to ___ about my new job.",
+      "choices": [
+        "sink",
+        "think",
+        "wink"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでください",
+      "en": "Can you give me ___ pen over there?",
+      "choices": [
+        "that",
+        "fat",
+        "cat"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでください",
+      "en": "My brother has a very ___ pencil.",
+      "choices": [
+        "sin",
+        "tin",
+        "thin"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでください",
+      "en": "___ are my best friends.",
+      "choices": [
+        "Day",
+        "They",
+        "Say"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでください",
+      "en": "Today is my ___ birthday.",
+      "choices": [
+        "third",
+        "bird",
+        "word"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでください",
+      "en": "Please put your tongue between your ___.",
+      "choices": [
+        "feet",
+        "hands",
+        "teeth"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

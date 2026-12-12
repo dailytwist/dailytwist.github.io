@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-29",
+  "slug": "presentations",
+  "cefr": "B2",
+  "cat": "phrases",
+  "emoji": "📊",
+  "title": "英語プレゼンテーションの極意",
+  "summary": "プロのように英語のプレゼンテーションを始め、組み立て、そして見事に締めくくる方法を学びましょう。聴き手を最初から最後までスムーズに導くための、実践的なフレーズが満載です。",
+  "sections": [
+    {
+      "h": "聴衆を歓迎する",
+      "p": "プレゼンテーションを始めるときは、参加者にハッキリと挨拶をし、これから何について話すのかを伝えることが大切です。力強いオープニングは自信につながり、一瞬で全員の注目を集めることができます。まずは温かく迎え入れ、トピックを明確に紹介し、話の主な目的を簡単に説明して、聞き手が心構えできるようにしましょう。",
+      "ex": [
+        {
+          "en": "Good morning, everyone, and welcome to my presentation.",
+          "mean": "始まりの挨拶として使える丁寧な表現。"
+        },
+        {
+          "en": "Today, I am going to talk about our new marketing strategy.",
+          "mean": "プレゼンのメインテーマを説明する。"
+        },
+        {
+          "en": "By the end of this session, you will understand our new plan.",
+          "mean": "何が学べるのかを聴衆に伝える。"
+        }
+      ]
+    },
+    {
+      "h": "新しい話題へ移る",
+      "p": "スピーチの最中は、聞き手を一つのアイデアから次のアイデアへと導く必要があります。つなぎのフレーズは道路標識のようなもので、聞き手が迷子にならずに思考についてこられるよう手助けしてくれます。一つのセクションが終わり、次のメインポイントを紹介したいときはいつでもこれらのフレーズを使い、スピーチを整理されて理解しやすいものに保ちましょう。",
+      "ex": [
+        {
+          "en": "Now let us move on to the next slide.",
+          "mean": "話題をスムーズに切り替えるためのフレーズ。"
+        },
+        {
+          "en": "This brings me to my next point about our budget.",
+          "mean": "現在のアイデアを次のアイデアにつなげる。"
+        },
+        {
+          "en": "Let us look at the numbers in more detail.",
+          "mean": "特定の詳細に注目するよう聴衆を促す。"
+        }
+      ]
+    },
+    {
+      "h": "締めくくりと質疑応答",
+      "p": "素晴らしい結論は、聴衆の心にいつまでも残る印象を与えます。メインメッセージを分かりやすく要約し、質問を受け付けられるようにフロアを開放しましょう。プレゼンを正式に終える前に、貴重な時間を割いて聞いてくれた聴衆に必ず感謝の気持ちを伝えてください。",
+      "ex": [
+        {
+          "en": "To sum up, our main goal this year is to increase sales.",
+          "mean": "メインのアイデアを手短に繰り返す。"
+        },
+        {
+          "en": "Thank you all for listening. Are there any questions?",
+          "mean": "話を締めくくり、質問を募る。"
+        },
+        {
+          "en": "I would be happy to answer any questions you might have.",
+          "mean": "聴衆からの質問に丁寧に応じる姿勢を示す。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "welcome",
+      "mean": "丁寧にあいさつする"
+    },
+    {
+      "en": "presentation",
+      "mean": "改まった会話"
+    },
+    {
+      "en": "topic",
+      "mean": "話の話題"
+    },
+    {
+      "en": "move on",
+      "mean": "話題を変える"
+    },
+    {
+      "en": "point",
+      "mean": "主な要点"
+    },
+    {
+      "en": "sum up",
+      "mean": "手短に締めくくる"
+    },
+    {
+      "en": "session",
+      "mean": "会議や授業"
+    },
+    {
+      "en": "audience",
+      "mean": "聴衆の人々"
+    }
+  ],
+  "tip": "スマホで自分の声を録音しながら、プレゼンの練習を声に出してしてみましょう。トランジションのフレーズが自然で聞き取りやすいか、あとで聞いて確認してみてください。",
+  "quiz": [
+    {
+      "ask": "スピーチの始めに使うのに最もふさわしいフレーズを選んでください",
+      "en": "Good morning, everyone, and ___ to my presentation.",
+      "choices": [
+        "welcome",
+        "hello",
+        "goodbye"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "話題を変えるときに使う正しい動詞を選んでください",
+      "en": "Now let us ___ on to the next slide.",
+      "choices": [
+        "go",
+        "move",
+        "walk"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "要約するときに使う適切な単語を選んでください",
+      "en": "To ___, our main goal is to increase sales.",
+      "choices": [
+        "finish",
+        "sum up",
+        "talk"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "質問を促すための正しいフレーズを選んでください",
+      "en": "Thank you for listening. Are there any ___?",
+      "choices": [
+        "answers",
+        "problems",
+        "questions"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "主な話題を表す正しい単語を選んでください",
+      "en": "Today, I am going to talk about our main ___.",
+      "choices": [
+        "topic",
+        "story",
+        "joke"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "最も自然なつなぎ言葉（移行フレーズ）を選んでください",
+      "en": "This ___ me to my next point.",
+      "choices": [
+        "takes",
+        "brings",
+        "carries"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

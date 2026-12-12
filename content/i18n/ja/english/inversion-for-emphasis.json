@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-29",
+  "slug": "inversion-for-emphasis",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "🔥",
+  "title": "倒置法で英語をもっとレベルアップしよう",
+  "summary": "文頭に否定の言葉を置いて、よりドラマチックで感情豊かな表現にする方法を発見しましょう。「Never have I」や「Not only」といった構造を使って、自分の主張を自然に強調する方法が学べます。",
+  "sections": [
+    {
+      "h": "なぜ倒置法を使うの？",
+      "p": "通常、英語の文は「主語、その後に動詞」という標準的な順番に従います。しかし、メッセージをより力強く、フォーマルに、あるいは非常に驚きに満ちたものにしたいときには、文の最前線に否定の言葉を置くことができます。これを行うと、まるで疑問文を作るときのように、主語と助動詞の語順が入れ替わります。スピーチやライティング、そして表現力豊かな会話において、素晴らしい武器となります。",
+      "ex": [
+        {
+          "en": "Never have I seen such a beautiful sunset.",
+          "mean": "これほど素晴らしい夕日は、本当に今までに見たことがない。"
+        },
+        {
+          "en": "Rarely do we get a day off work.",
+          "mean": "私たちが休みをもらえることはめったにない。"
+        }
+      ]
+    },
+    {
+      "h": "「Never have I」を使ってみよう",
+      "p": "「Never have I」というフレーズは、自分の人生経験について語るための強力な方法です。「I have never felt so happy（こんなに幸せだと感じたことはない）」と言う代わりに、最初に「Never」を置き、その後に「have I」、そして過去分詞形のメインの動詞続けます。これにより、瞬時に感情的なインパクトが生まれ、聞き手の注意を一気に引きつけることができます。",
+      "ex": [
+        {
+          "en": "Never have I tasted food so delicious.",
+          "mean": "これは今まで食べた中で一番おいしい食べ物だ。"
+        },
+        {
+          "en": "Never have I heard such terrible news.",
+          "mean": "私はこの非常に悪いニュースに深くショックを受けている。"
+        }
+      ]
+    },
+    {
+      "h": "「Not only」で情報を付け加えよう",
+      "p": "2つの強力なポイントを伝えたいときは、「Not only」から文を始めることができます。この構造を使うことで、ワクワク感をプラスしながらアイデアをスムーズにつなぐことができます。文の前半では主語と助動詞を倒置し、後半では「but also」を使って最後の情報を紹介することを覚えておきましょう。",
+      "ex": [
+        {
+          "en": "Not only is she smart, but she is also very kind.",
+          "mean": "彼女は非常に頭が良く、同時に優しい心の持ち主でもある。"
+        },
+        {
+          "en": "Not only did we miss the train, but we also lost our umbrellas.",
+          "mean": "私たちは一度に2つの不運な出来事に見舞われた。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Inversion",
+      "mean": "通常の語順を変えること"
+    },
+    {
+      "en": "Emphasis",
+      "mean": "何かを際立たせること"
+    },
+    {
+      "en": "Auxiliary verb",
+      "mean": "haveやdoのような助けとなる動詞"
+    },
+    {
+      "en": "Never have I",
+      "mean": "「〜したことがない」と言うための強い表現"
+    },
+    {
+      "en": "Not only",
+      "mean": "2つのポイントを導入すること"
+    },
+    {
+      "en": "Rarely",
+      "mean": "めったに〜ない"
+    },
+    {
+      "en": "Formal",
+      "mean": "真面目で丁寧な文体"
+    }
+  ],
+  "tip": "倒置法は、重要な発表をするために人混みの中で立ち上がるようなものだと考えてみてください。否定の言葉から始め、動詞と主語をひっくり返し、自信を持って話しましょう！",
+  "quiz": [
+    {
+      "ask": "正しい倒置文を選んでください",
+      "en": "___ seen such a busy city before.",
+      "choices": [
+        "Never have I",
+        "I have never",
+        "Never I have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい動詞の形を選択してください",
+      "en": "Not only ___ he late, but he also forgot his keys.",
+      "choices": [
+        "he was",
+        "did he",
+        "was"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "強調のためのフレーズを完成させてください",
+      "en": "___ do we visit our grandparents.",
+      "choices": [
+        "Often",
+        "Rarely",
+        "Always"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "強調のための正しい疑問文の語順を選んでください",
+      "en": "Never ___ such an amazing movie.",
+      "choices": [
+        "I have watched",
+        "watched I",
+        "have I watched"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "「not only」に対応する正しい接続詞を選択してください",
+      "en": "Not only is the food cheap, ___ it is delicious.",
+      "choices": [
+        "but also",
+        "and also",
+        "plus"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい倒置を見極めてください",
+      "en": "Seldom ___ such rude behavior.",
+      "choices": [
+        "I have seen",
+        "have I seen",
+        "did I saw"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

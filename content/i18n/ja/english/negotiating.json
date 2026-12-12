@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-29",
+  "slug": "negotiating",
+  "cefr": "B2",
+  "cat": "phrases",
+  "emoji": "🤝",
+  "title": "提案と交渉のやり方",
+  "summary": "英語で丁寧な提案をし、合意に至る方法を学びます。仕事や買い物で使える便利なフレーズを練習しましょう。",
+  "sections": [
+    {
+      "h": "最初の提案をする",
+      "p": "交渉を始めたいときは、丁寧かつ自信に満ちた印象を与える必要があります。相手に指示するのではなく、柔らかい表現を使って自分のアイデアを提案しましょう。そうすることで相手も安心し、会話を前向きに進めることができます。「propose（提案する）」や「suggest（示唆する）」といった言葉がとても役立ちます。",
+      "ex": [
+        {
+          "en": "We can offer you a ten percent discount if you buy today.",
+          "mean": "迅速なご成約をいただけるのであれば、価格を10％お引きいたします。"
+        },
+        {
+          "en": "I would like to propose a different solution to this problem.",
+          "mean": "この問題を解決する別の方法をご提案させてください。"
+        }
+      ]
+    },
+    {
+      "h": "妥協と駆け引き",
+      "p": "交渉とは、まさに「ギブアンドテイク」です。相手に自分の条件をのんでもらいたいなら、通常はこちらからも何か見返りを提示する必要があります。条件を表す表現を使って、相手が提案を受け入れた場合にどうなるかを示しましょう。これにより、柔軟性があり協力的な姿勢をアピールできます。",
+      "ex": [
+        {
+          "en": "If you agree to sign the contract today, we will include free delivery.",
+          "mean": "今すぐご契約いただけるという条件で、送料無料にさせていただきます。"
+        },
+        {
+          "en": "We can meet you halfway on the price.",
+          "mean": "お互いの提示額のちょうど中間の価格で合意としましょう。"
+        }
+      ]
+    },
+    {
+      "h": "丁寧な断り方",
+      "p": "時には提示された条件が不十分で、断らなければならないこともあります。英語でストレートに断ると、失礼な印象を与えかねません。その代わり、なぜその条件では難しいのかを説明し、代替案を提案しましょう。常に落ち着いたプロらしい口調を心がけてください。",
+      "ex": [
+        {
+          "en": "That sounds fair, but our budget is a bit too tight for that amount.",
+          "mean": "お気持ちは分かりますが、そこまでの金額をお支払いする予算がございません。"
+        },
+        {
+          "en": "Unfortunately, those terms do not work for us.",
+          "mean": "大変残念ながら、これらの条件はお受けいたしかねます。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "propose",
+      "mean": "アイデアを提案する"
+    },
+    {
+      "en": "discount",
+      "mean": "価格を下げる"
+    },
+    {
+      "en": "compromise",
+      "mean": "合意に達する"
+    },
+    {
+      "en": "meet you halfway",
+      "mean": "中間価格で合意する"
+    },
+    {
+      "en": "terms",
+      "mean": "取引の条件"
+    },
+    {
+      "en": "budget",
+      "mean": "使える予算"
+    },
+    {
+      "en": "counteroffer",
+      "mean": "対案"
+    }
+  ],
+  "tip": "交渉はダンスのようなものだと考えてみましょう。相手が一歩踏み出したら、リズムを崩さないようにこちらもバランスよくステップを踏み返します。",
+  "quiz": [
+    {
+      "ask": "提案を切り出すのに最も適したフレーズを選んでください",
+      "en": "We ___ you a ten percent discount if you buy today.",
+      "choices": [
+        "can offer",
+        "must give",
+        "will demand",
+        "should take"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "中間価格での合意を表す正しい単語を選んでください",
+      "en": "Let's ___ you halfway on this deal.",
+      "choices": [
+        "meet",
+        "find",
+        "bring",
+        "see"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "提示された条件をやんわりと断る表現を選んでください",
+      "en": "Unfortunately, those conditions do not ___ for us.",
+      "choices": [
+        "run",
+        "work",
+        "walk",
+        "move"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "「利用可能な資金」を意味する単語を選んでください",
+      "en": "Our ___ is too small to pay that high price.",
+      "choices": [
+        "wallet",
+        "bank",
+        "budget",
+        "pocket"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "計画を提案するための正しい動詞を選んでください",
+      "en": "I would like to ___ a different solution.",
+      "choices": [
+        "say",
+        "propose",
+        "tell",
+        "speak"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "「terms」の意味を選んでください",
+      "en": "The ___ of the contract are very clear.",
+      "choices": [
+        "conditions",
+        "pages",
+        "words",
+        "colors"
+      ],
+      "answer_index": 0
+    }
+  ]
+}
