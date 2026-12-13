@@ -1,72 +1,66 @@
 ::warning::Gemini models available: gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts, gemma-4-26b-a4b-it, gemma-4-31b-it, gemini-flash-latest, gemini-flash-lite-latest, gemini-pro-latest, gemini-2.5-pro, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3-pro-image-preview, gemini-3-pro-image, nano-banana-pro-preview, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-lite-image, gemini-nano-banana-2.1, gemini-nano-banana-3, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-omni-flash-preview, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5
 ::warning::using Gemini model: gemini-3.5-flash-lite
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/english/at-the-airport.json
-  saved content/i18n/pt/english/will-future.json
-  saved content/i18n/pt/english/phone-calls.json
+  saved content/i18n/pt/names/imran.json
+  saved content/i18n/pt/names/joao.json
+  saved content/i18n/pt/names/antonio.json
+  JSON was broken, asking once more
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
-  saved content/i18n/ja/names/rim.json
-  saved content/i18n/ja/names/jana.json
-  saved content/i18n/ja/names/isabella.json
-  saved content/i18n/ar/english/common-mistakes.json
-  saved content/i18n/ar/english/british-vs-american.json
-  JSON was broken, asking once more
-  saved content/i18n/ar/english/social-media-english.json
+  saved content/i18n/ja/articles/sagittarius-personality-strengths-weaknesses-explained.json
+  saved content/i18n/ja/dreams/river.json
+  saved content/i18n/ja/dreams/toilet.json
+  saved content/i18n/ar/names/emma.json
+  saved content/i18n/ar/names/kenji.json
+  saved content/i18n/ar/names/jonas.json
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/english/at-the-doctor.json
+  saved content/i18n/pt/names/alejandro.json
+  saved content/i18n/pt/names/taha.json
+  saved content/i18n/pt/names/salim.json
   JSON was broken, asking once more
-  saved content/i18n/pt/english/at-the-hotel.json
-  saved content/i18n/pt/english/prepositions-of-time.json
-  JSON was broken, asking once more
-  JSON was broken, asking once more
-  JSON was broken, asking once more
+::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: Expecting ',' delimiter: line 27 column 238 (char 3102)
+  saved content/i18n/ja/dreams/lightning.json
+  saved content/i18n/ja/dreams/hospital.json
+  saved content/i18n/ja/dreams/desert.json
+  saved content/i18n/ar/names/finn.json
+  saved content/i18n/ar/names/leon.json
+  saved content/i18n/ar/names/hiroshi.json
+::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
+  saved content/i18n/pt/names/soufiane.json
+  saved content/i18n/pt/names/carlos.json
+  saved content/i18n/pt/names/pablo.json
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
   JSON was broken, asking once more
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
-  saved content/i18n/ja/names/safae.json
-  saved content/i18n/ja/names/chloe.json
-  saved content/i18n/ja/names/camille.json
-  saved content/i18n/ar/english/third-conditional.json
-  saved content/i18n/ar/english/health-and-fitness.json
-  saved content/i18n/ar/english/say-tell-speak-talk.json
+  saved content/i18n/ja/dreams/illness.json
+  saved content/i18n/ja/dreams/bathroom.json
+  saved content/i18n/ja/dreams/urine.json
+  saved content/i18n/ar/names/takumi.json
+  saved content/i18n/ar/names/charlotte.json
+  saved content/i18n/ar/names/anton.json
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/names/ziad.json
-  saved content/i18n/pt/names/manuel.json
-  saved content/i18n/pt/names/badr.json
+  saved content/i18n/pt/names/javier.json
+  saved content/i18n/pt/names/jad.json
+  saved content/i18n/pt/names/nizar.json
+  JSON was broken, asking once more
   JSON was broken, asking once more
   AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
   JSON was broken, asking once more
-  JSON was broken, asking once more
-  JSON was broken, asking once more
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
-  saved content/i18n/ja/names/mia.json
-  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
-  saved content/i18n/ja/names/manon.json
-  saved content/i18n/ja/names/zoe.json
-  saved content/i18n/ar/english/wish-and-if-only.json
-  saved content/i18n/ar/english/future-continuous-and-perfect.json
-  saved content/i18n/ar/english/linking-words.json
+  saved content/i18n/ja/dreams/fighting.json
+  saved content/i18n/ja/dreams/earthquake.json
+  saved content/i18n/ja/dreams/snow.json
+  saved content/i18n/ar/names/olivia.json
+  saved content/i18n/ar/names/milan.json
+  saved content/i18n/ar/names/ben.json
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/names/diego.json
-  saved content/i18n/pt/names/faris.json
-  saved content/i18n/pt/names/marwan.json
+  saved content/i18n/pt/names/yahya.json
+  saved content/i18n/pt/names/alessandro.json
+  saved content/i18n/pt/names/santiago.json
   JSON was broken, asking once more
-  JSON was broken, asking once more
-  JSON was broken, asking once more
-::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
-  saved content/i18n/ja/names/sophia.json
-  saved content/i18n/ja/names/alice.json
-  saved content/i18n/ja/articles/what-is-the-dc-universe-a-guide-to-the-iconic-franchise.json
-  saved content/i18n/ar/english/environment.json
-  saved content/i18n/ar/english/too-and-enough.json
   AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
-  saved content/i18n/ar/english/idioms-everyday.json
-::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/names/francesco.json
-  saved content/i18n/pt/names/sami.json
-  saved content/i18n/pt/names/miguel.json
-  JSON was broken, asking once more
-  JSON was broken, asking once more
   JSON was broken, asking once more
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
-  saved content/i18n/ja/articles/a-guide-to-ai-games-on-steam-how-artificial-intelligence-works.json
+  saved content/i18n/ja/guides/birthday-april-12.json
 Agent finished.
