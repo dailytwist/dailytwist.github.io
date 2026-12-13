@@ -1,0 +1,164 @@
+{
+  "date": "2026-10-25",
+  "slug": "will-future",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🔮",
+  "title": "Falando Sobre o Futuro com 'Will'",
+  "summary": "Aprenda a usar 'will' para tomar decisões rápidas, fazer promessas e previsões. Você vai conseguir falar facilmente sobre coisas que ainda não aconteceram.",
+  "sections": [
+    {
+      "h": "Decisões Espontâneas",
+      "p": "Usamos 'will' quando fazemos uma escolha agora mesmo, no momento da fala. Por exemplo, quando alguém faz uma pergunta e você decide sua resposta imediatamente. Costumamos usar a forma abreviada 'll após pronomes como I, you, she e they. Isso ajuda você a soar natural e amigável ao conversar com amigos ou familiares.",
+      "ex": [
+        {
+          "en": "I'm hungry. I will make a sandwich.",
+          "mean": "Eu acabei de decidir fazer comida agora mesmo."
+        },
+        {
+          "en": "The phone is ringing. I'll get it!",
+          "mean": "Estou decidindo atender ao telefone neste exato momento."
+        },
+        {
+          "en": "It's cold in here. I'll close the window.",
+          "mean": "Estou fazendo uma escolha rápida para aquecer o ambiente."
+        }
+      ]
+    },
+    {
+      "h": "Promessas",
+      "p": "Usamos 'will' para dizer a alguém que definitivamente faremos algo no futuro. Isso é muito comum quando você quer mostrar que é prestativo, honesto ou confiável. Você pode prometer ajudar um amigo, ligar para alguém mais tarde ou guardar um segredo. A forma negativa é 'will not' ou 'won't'.",
+      "ex": [
+        {
+          "en": "I will help you with your homework tomorrow.",
+          "mean": "Eu prometo estar lá para ajudar você."
+        },
+        {
+          "en": "Don't worry, I won't tell anyone your secret.",
+          "mean": "Eu prometo manter esta informação segura."
+        },
+        {
+          "en": "I will call you when I arrive home.",
+          "mean": "Eu prometo telefonar para você mais tarde."
+        }
+      ]
+    },
+    {
+      "h": "Previsões",
+      "p": "Usamos 'will' para dizer o que achamos, supomos ou acreditamos que vai acontecer no futuro. Geralmente começamos essas frases com 'I think' ou 'I hope'. Estes costumam ser palpites baseados em nossas opiniões ou sentimentos, e não em fatos concretos que conseguimos ver agora.",
+      "ex": [
+        {
+          "en": "I think it will rain this afternoon.",
+          "mean": "Este é o meu palpite sobre o clima."
+        },
+        {
+          "en": "People will live on Mars in the future.",
+          "mean": "Esta é a minha previsão para daqui a muitos anos."
+        },
+        {
+          "en": "She will love this birthday present!",
+          "mean": "Eu acredito que ela ficará muito feliz com isso."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "will",
+      "mean": "palavra de futuro"
+    },
+    {
+      "en": "won't",
+      "mean": "não vai"
+    },
+    {
+      "en": "decision",
+      "mean": "fazendo uma escolha"
+    },
+    {
+      "en": "promise",
+      "mean": "dizendo que você definitivamente vai fazer algo"
+    },
+    {
+      "en": "prediction",
+      "mean": "adivinhando o futuro"
+    },
+    {
+      "en": "I think",
+      "mean": "minha opinião"
+    },
+    {
+      "en": "moment",
+      "mean": "agora mesmo"
+    }
+  ],
+  "tip": "Lembre-se de que 'will' não muda para he, she ou it! É sempre apenas 'will' para todo mundo.",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta para uma decisão instantânea",
+      "en": "The door is open. I ___ close it.",
+      "choices": [
+        "will",
+        "am",
+        "do",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a forma negativa correta para uma promessa",
+      "en": "I promise I ___ be late again.",
+      "choices": [
+        "will",
+        "won't",
+        "don't",
+        "am not"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta para uma previsão",
+      "en": "I think robots ___ do all the housework one day.",
+      "choices": [
+        "are",
+        "did",
+        "will",
+        "do"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a forma abreviada correta",
+      "en": "It's heavy. ___ carry it for you.",
+      "choices": [
+        "I will",
+        "I'll",
+        "I am",
+        "I do"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta para completar a promessa",
+      "en": "Thank you for the money. I ___ pay you back on Friday.",
+      "choices": [
+        "will",
+        "want",
+        "make",
+        "going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a frase de previsão correta",
+      "en": "Look at those dark clouds! It ___ rain soon.",
+      "choices": [
+        "will",
+        "is",
+        "has",
+        "does"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-28",
+  "slug": "wish-and-if-only",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "💭",
+  "title": "الحديث عن الندم: استخدام wish و if only",
+  "summary": "تعلم كيفية استخدام wish و if only للتحدث عن أمور تريد تغييرها. وأتقن التعبير عن الندم بشأن الحاضر والماضي.",
+  "sections": [
+    {
+      "h": "التمني في الحاضر",
+      "p": "نستخدم wish أو if only مع زمن الماضي البسيط للتحدث عن أشياء نريد تغييرها الآن، ولكن لا نستطيع. ورغم أننا نستخدم فعلاً بصيغة الماضي، إلا أننا نتحدث عن اللحظة الحالية. وهذا مفيد جداً للتعبير عن رغبة قوية في وجود واقع مختلف اليوم.",
+      "ex": [
+        {
+          "en": "I wish I had more free time.",
+          "mean": "ليس لدي وقت فراغ كافٍ الآن، وأنا حيال ذلك حزين."
+        },
+        {
+          "en": "If only I lived closer to the beach.",
+          "mean": "أنا أعيش بعيداً عن الشاطئ الآن، لكني أود حقاً العيش بالقرب منه."
+        },
+        {
+          "en": "She wishes she could speak French.",
+          "mean": "هي لا تستطيع التحدث بالفرنسية الآن، لكنها تتمنى أن تتمكن من ذلك."
+        }
+      ]
+    },
+    {
+      "h": "الندم على الماضي",
+      "p": "عندما نريد التحدث عن أخطاء ارتكبناها في الماضي، نستخدم wish أو if only مع زمن الماضي التام (had + التصريف الثالث للفعل). تساعدنا هذه الصيغة في النظر إلى الوراء، إلى الأمس أو العام الماضي، وتخيل نتيجة مختلفة، رغم أننا لا نستطيع تغيير التاريخ.",
+      "ex": [
+        {
+          "en": "I wish I had studied harder for the exam.",
+          "mean": "لم أدرس بجد من قبل، والآن أندم على درجاتي السيئة."
+        },
+        {
+          "en": "If only we had left the house earlier.",
+          "mean": "غادرنا متأخرين، ونتيجة لذلك، فاتنا قطارنا."
+        }
+      ]
+    },
+    {
+      "h": "العادات المزعجة باستخدام Could و Would",
+      "p": "نستخدم أيضاً wish أو if only مع would للتشکي من عادات مزعجة لشخص آخر أو للتمني بتغير موقف ما. وللتحدث عن قدرتنا الخاصة على تغيير شيء ما في المستقبل، نستخدم could.",
+      "ex": [
+        {
+          "en": "I wish you would stop making that loud noise.",
+          "mean": "أنت تصدر ضوضاء عالية الآن، وأريدك أن تتوقف."
+        },
+        {
+          "en": "If only it would stop raining.",
+          "mean": "المطر ينزل الآن، وأتمنى أن يتوقف قريباً."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "wish",
+      "mean": "أن تريد شيئاً مختلفاً"
+    },
+    {
+      "en": "if only",
+      "mean": "طريقة أقوى لقول أتمنى"
+    },
+    {
+      "en": "regret",
+      "mean": "الشعور بالحزن بسبب أفعال الماضي"
+    },
+    {
+      "en": "past simple",
+      "mean": "زمن الفعل المستخدم لتمنيات الحاضر"
+    },
+    {
+      "en": "past perfect",
+      "mean": "had مضافاً إليها التصريف الثالث للفعل"
+    },
+    {
+      "en": "annoying habit",
+      "mean": "سلوك مزعج متكرر"
+    },
+    {
+      "en": "reality",
+      "mean": "كيف تبدو الأمور حقاً في الواقع"
+    }
+  ],
+  "tip": "تذكر أنه بالنسبة لتمنيات الحاضر، يجب عليك الرجوع خطوة واحدة إلى الوراء في زمن الفعل إلى الماضي. تخيل الأمر وكأنك تتمنى واقعاً بديلاً!",
+  "quiz": [
+    {
+      "ask": "اختر الشكل الصحيح للتمني في الحاضر",
+      "en": "I wish I ___ a bigger apartment.",
+      "choices": [
+        "have",
+        "had",
+        "will have",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الشكل الصحيح للندم على الماضي",
+      "en": "If only I ___ my phone at home yesterday.",
+      "choices": [
+        "didn't leave",
+        "hadn't left",
+        "haven't left",
+        "wouldn't leave"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "حدد الخيار الأفضل لإكمال الجملة",
+      "en": "She wishes she ___ drive a car, but she is too young.",
+      "choices": [
+        "can",
+        "could",
+        "will",
+        "would"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر العبارة الصحيحة للتعبير عن الشكوى من سلوك ما",
+      "en": "I wish you ___ leave your muddy shoes by the door.",
+      "choices": [
+        "won't",
+        "don't",
+        "wouldn't",
+        "haven't"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "حدد الخيار الصحيح",
+      "en": "If only the weather ___ nicer tomorrow.",
+      "choices": [
+        "is",
+        "were",
+        "has been",
+        "will be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "أكمل جملة الندم على الماضي",
+      "en": "He wishes he ___ the truth to his parents.",
+      "choices": [
+        "told",
+        "had told",
+        "tells",
+        "would tell"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

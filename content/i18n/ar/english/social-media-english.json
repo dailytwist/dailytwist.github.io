@@ -1,0 +1,142 @@
+{
+  "date": "2026-10-28",
+  "slug": "social-media-english",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "📱",
+  "title": "الحديث عن وسائل التواصل الاجتماعي",
+  "summary": "تعلم أربع كلمات شائعة للحديث عن حياتك على الإنترنت. وتدرب على كيفية النشر، والمشاركة، والمتابعة، والعثور على المواضيع الرائجة.",
+  "sections": [
+    {
+      "h": "النشر والمشاركة",
+      "p": "عندما تضع صورة أو رسالة جديدة على الإنترنت ليراها الناس، فأنت تنشرها. وإذا أعجبك شيء وضعه صديق على الإنترنت وأردت أن يراه أصدقاؤك أيضاً، فأنت تشاركه. هذان الفعلان هما أكثر الطرق شيوعاً للتواصل مع الناس على وسائل التواصل الاجتماعي كل يوم.",
+      "ex": [
+        {
+          "en": "I want to post a picture of my cat.",
+          "mean": "أريد وضع صورة قطة جديدة على الإنترنت."
+        },
+        {
+          "en": "Please share my message with your friends.",
+          "mean": "من فضلك اجعل أصدقاءك يرون رسالتي أيضاً."
+        }
+      ]
+    },
+    {
+      "h": "المتابعة",
+      "p": "عندما تتابع شخصاً ما على وسائل التواصل الاجتماعي، فإنك تختار أن ترى منشوراته الجديدة كل يوم. يمكنك متابعة أصدقائك، أو موسيقيك المفضلين، أو الحسابات المضحكة. وستظهر تحديثاتهم دائماً على شاشتك الرئيسية.",
+      "ex": [
+        {
+          "en": "I follow a lot of great travel bloggers.",
+          "mean": "أتلقى تحديثات منتظمة من العديد من حسابات السفر."
+        },
+        {
+          "en": "Do you follow me on Instagram?",
+          "mean": "هل تشاهد صفحتي الشخصية وتحديثاتي؟"
+        }
+      ]
+    },
+    {
+      "h": "الرائج",
+      "p": "عندما يكون موضوع أو فيديو رائجاً، فهذا يعني أن الكثير من الناس يتحدثون عنه أو يشاهدونه الآن. إنه يحظى بشعبية كبيرة على الإنترنت اليوم. يمكنك التحقق من قائمة المواضيع الرائجة لمعرفة ما هو جديد ومثير.",
+      "ex": [
+        {
+          "en": "That funny video is trending today.",
+          "mean": "الجميع يشاهدون هذا الفيديو المضحك الآن."
+        },
+        {
+          "en": "What topics are trending in your country?",
+          "mean": "ما الذي يتحدث عنه الناس أكثر من غيره على الإنترنت؟"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "post",
+      "mean": "نشر محتوى على الإنترنت"
+    },
+    {
+      "en": "share",
+      "mean": "إرسال إلى الآخرين"
+    },
+    {
+      "en": "follow",
+      "mean": "الاشتراك في التحديثات"
+    },
+    {
+      "en": "trending",
+      "mean": "شائع جداً الآن"
+    },
+    {
+      "en": "social media",
+      "mean": "الشبكات عبر الإنترنت"
+    },
+    {
+      "en": "profile",
+      "mean": "صفحة شخصية"
+    }
+  ],
+  "tip": "فكر في تطبيق حقيقي تستخدمه كل يوم. وحاول تسمية ثلاثة أشياء تريد نشرها أو مشاركتها هناك اليوم.",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I want to ___ a nice photo of my dinner on my profile.",
+      "choices": [
+        "follow",
+        "post",
+        "trending"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "If you like my article, please ___ it on your page.",
+      "choices": [
+        "share",
+        "follow",
+        "post"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I ___ my favorite singer to see all her new photos.",
+      "choices": [
+        "trending",
+        "share",
+        "follow"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Look at the news! This topic is ___ all over the world.",
+      "choices": [
+        "trending",
+        "post",
+        "follow"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر المعنى الصحيح",
+      "en": "What does it mean when a video is trending?",
+      "choices": [
+        "It is very old.",
+        "Many people are watching it now.",
+        "It is hard to find."
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر المعنى الصحيح",
+      "en": "What do you do when you follow someone?",
+      "choices": [
+        "You block their account.",
+        "You see their new posts.",
+        "You delete their messages."
+      ],
+      "answer_index": 1
+    }
+  ]
+}

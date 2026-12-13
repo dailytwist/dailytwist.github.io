@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-28",
+  "slug": "too-and-enough",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "⚖️",
+  "title": "استخدام Too و Enough",
+  "summary": "تعلم كيفية استخدام too و enough للحديث عن الكميات والحدود. ستدرب على وصف متى يكون الشيء أكثر أو أقل مما تحتاج.",
+  "sections": [
+    {
+      "h": "استخدام Too",
+      "p": "نستخدم كلمة 'too' قبل الصفات والظروف لتعني 'أكثر مما نريد أو نحتاج'. لها دلالة سلبية لأن شيئاً ما يمثل مشكلة. على سبيل المثال، إذا كانت القهوة ساخنة جداً (too hot)، فلا يمكنك شربها الآن. إنها زائدة وتسبب متاعب.",
+      "ex": [
+        {
+          "en": "This jacket is too small for me.",
+          "mean": "السترة أصغر من المقاس الذي أحتاجه."
+        },
+        {
+          "en": "The music is too loud in this room.",
+          "mean": "هناك صوت أكثر مما أرغب في سماعه."
+        },
+        {
+          "en": "He drove too fast on the wet road.",
+          "mean": "كانت سرعته أعلى من الحد الآمن."
+        }
+      ]
+    },
+    {
+      "h": "استخدام Enough مع الصفات",
+      "p": "نستخدم 'enough' بعد الصفات والظروف لتعني 'بالقدر الذي نحتاجه'. وغالباً ما تحمل شعوراً إيجابياً. لاحظ ترتيب الكلمات: الصفة أولاً، ثم 'enough'. إذا كان الشيء دافئاً بالقدر الكافي (warm enough)، فهو جيد.",
+      "ex": [
+        {
+          "en": "Are you warm enough in that coat?",
+          "mean": "هل لديك القدر المناسب من الدفء؟"
+        },
+        {
+          "en": "This room is big enough for our meeting.",
+          "mean": "المقاس يلبي احتياجاتنا."
+        },
+        {
+          "en": "She didn't run fast enough to win the race.",
+          "mean": "كانت سرعتها أقل من القدر المطلوب."
+        }
+      ]
+    },
+    {
+      "h": "استخدام Enough مع الأسماء",
+      "p": "نستخدم أيضاً 'enough' مع الأسماء لتشير إلى الكمية الصحيحة. لكن تذكر أن ترتيب الكلمات يختلف هنا! تأتي كلمة 'enough' قبل الاسم. يمكنك أن تقول 'enough money' (مال يكفي) أو 'enough time' (وقت يكفي).",
+      "ex": [
+        {
+          "en": "I have enough money to buy lunch.",
+          "mean": "أمتلك المبلغ الصحيح من المال."
+        },
+        {
+          "en": "We don't have enough time for this game.",
+          "mean": "ينقصنا الوقت المطلوب."
+        },
+        {
+          "en": "Do you have enough chairs for everyone?",
+          "mean": "هل عدد الكراسي كافٍ؟"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "too",
+      "mean": "أكثر من الحاجة"
+    },
+    {
+      "en": "enough",
+      "mean": "الكمية الصحيحة"
+    },
+    {
+      "en": "adjective",
+      "mean": "كلمة صفة"
+    },
+    {
+      "en": "noun",
+      "mean": "شيء أو شخص"
+    },
+    {
+      "en": "loud",
+      "mean": "إحداث الكثير من الضوضاء"
+    },
+    {
+      "en": "safe",
+      "mean": "بدون خطر"
+    },
+    {
+      "en": "possess",
+      "mean": "أن يمتلك"
+    }
+  ],
+  "tip": "تذكر: تأتي كلمة 'Too' قبل الصفات (too hot)، بينما تأتي 'enough' بعد الصفات (hot enough) وقبل الأسماء (enough water).",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Put on a sweater. It is ___ cold outside today.",
+      "choices": [
+        "enough",
+        "too",
+        "to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I can't buy this phone. It is not cheap ___.",
+      "choices": [
+        "too",
+        "enough",
+        "many"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "We have ___ food for all our guests.",
+      "choices": [
+        "too",
+        "enough",
+        "to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Please turn down the TV. It is ___ loud!",
+      "choices": [
+        "enough",
+        "too",
+        "so much"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Can we go home now? I am tired ___.",
+      "choices": [
+        "too",
+        "enough",
+        "very"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "He made mistakes because he worked ___ quickly.",
+      "choices": [
+        "enough",
+        "too",
+        "many"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

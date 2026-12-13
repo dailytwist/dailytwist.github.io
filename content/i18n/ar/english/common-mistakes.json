@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-28",
+  "slug": "common-mistakes",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "💡",
+  "title": "توقف عن ارتكاب هذه الأخطاء الثلاثة الشائعة!",
+  "summary": "في هذا الدرس القصير، ستتعلم كيف تتجنب ثلاثة أخطاء شائعة جداً باللغة الإنجليزية. بنهاية الدرس، ستتحدث وتكتب بشكل أكثر وضوحاً.",
+  "sections": [
+    {
+      "h": "قول 'I am agree' بدلاً من 'I agree'",
+      "p": "يعتقد العديد من الطلاب أن كلمة 'agree' صفة مثل 'happy'، لذلك يقولون 'I am agree'. لكن 'agree' فعل. في اللغة الإنجليزية، لا نستخدم الفعل 'to be' قبل 'agree'. قل ببساطة 'I agree' عندما يكون لديك نفس رأي شخص آخر.",
+      "ex": [
+        {
+          "en": "I agree with your idea.",
+          "mean": "لدي نفس رأيك."
+        },
+        {
+          "en": "Do you agree?",
+          "mean": "هل رأيك هو نفس الرأي؟"
+        }
+      ]
+    },
+    {
+      "h": "استخدام 'borrow' و 'lend' بطريقة خاطئة",
+      "p": "من السهل جداً الخلط بين هاتين الكلمتين. عندما تأخذ شيئاً من شخص لتستخدمه ثم تعيده لاحقاً، فأنت تستعيره (borrow). وعندما تعطي شيئاً لشخص لفترة قصيرة، فأنت تقرضه (lend). تذكر: borrow تأخذ، و lend تعطي.",
+      "ex": [
+        {
+          "en": "Can I borrow your pen?",
+          "mean": "هل يمكنني أن أخذ قلمك وأعيده لاحقاً؟"
+        },
+        {
+          "en": "Can you lend me ten dollars?",
+          "mean": "هل يمكنك إعطائي عشرة دولارات لفترة قصيرة؟"
+        }
+      ]
+    },
+    {
+      "h": "الخلط بين 'fun' و 'funny'",
+      "p": "غالباً ما يستخدم الناس هاتين الكلمتين لنفس الشيء، لكنهما مختلفتان. كلمة 'Funny' تعني أن شيئاً ما يضحكك، مثل نكتة جميلة. أما 'Fun' فتني أن نشاطاً ما ممتع وتحب القيام به.",
+      "ex": [
+        {
+          "en": "That comedy movie was very funny.",
+          "mean": "جعلني الفيلم أضحك كثيراً."
+        },
+        {
+          "en": "Learning English is fun.",
+          "mean": "تعلم الإنجليزية نشاط ممتع."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "agree",
+      "mean": "أن يكون لديك نفس الرأي"
+    },
+    {
+      "en": "borrow",
+      "mean": "تأخذ لتستعمله ثم تعيده"
+    },
+    {
+      "en": "lend",
+      "mean": "تعطي لفترة قصيرة"
+    },
+    {
+      "en": "fun",
+      "mean": "ممتع"
+    },
+    {
+      "en": "funny",
+      "mean": "يجعلك تضحك"
+    },
+    {
+      "en": "opinion",
+      "mean": "ما تعتقده"
+    },
+    {
+      "en": "mistake",
+      "mean": "شيء تم فعله بشكل خاطئ"
+    }
+  ],
+  "tip": "اصنع بطاقات تعليمية تحتوي على الأزواج الصحيحة في جانب وبلغتك الأم في الجانب الآخر. راجعها لمدة خمس دقائق كل يوم.",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I ___ with you completely.",
+      "choices": [
+        "am agree",
+        "agree",
+        "am agreeing"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Can I ___ your umbrella today?",
+      "choices": [
+        "borrow",
+        "lend",
+        "give"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Please ___ me your jacket for the evening.",
+      "choices": [
+        "borrow",
+        "lend",
+        "take"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "The clown at the party was very ___.",
+      "choices": [
+        "fun",
+        "funny",
+        "boring"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "We had a lot of ___ at the beach yesterday.",
+      "choices": [
+        "funny",
+        "fun",
+        "laughed"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اعثر على الخطأ في هذه الجملة: 'She am agree with the plan.'",
+      "en": "She am agree with the plan.",
+      "choices": [
+        "Change 'am' to 'is'",
+        "Remove 'am'",
+        "Change 'agree' to 'agrees'"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

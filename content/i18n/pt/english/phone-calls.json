@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-25",
+  "slug": "phone-calls",
+  "cefr": "A2",
+  "cat": "phrases",
+  "emoji": "📞",
+  "title": "Fazendo e Atendendo Ligações Telefônicas",
+  "summary": "Aprenda a dizer alô, pedir para falar com alguém e encerrar uma ligação em inglês. Estas frases fáceis ajudam você a falar ao telefone com confiança.",
+  "sections": [
+    {
+      "h": "Atendendo o Telefone",
+      "p": "Quando o telefone toca, você precisa dizer alô e informar à outra pessoa quem está falando. Seja breve e amigável. No trabalho, você também pode dizer o nome da sua empresa. Ao falar com amigos, você pode usar palavras mais informais.",
+      "ex": [
+        {
+          "en": "Hello, this is Anna.",
+          "mean": "Dizendo alô e informando seu nome"
+        },
+        {
+          "en": "Hi, it is John.",
+          "mean": "Uma maneira amigável de dizer quem está ligando"
+        },
+        {
+          "en": "Good morning, Hotel Plaza.",
+          "mean": "Atendendo profissionalmente no trabalho"
+        }
+      ]
+    },
+    {
+      "h": "Pedindo para Falar com Alguém",
+      "p": "Se você quiser falar com uma pessoa específica, deve pedir por ela educadamente. Usamos verbos modais como 'can' ou 'could' para soar educado. Você também pode pedir para deixar um recado se a pessoa não estiver.",
+      "ex": [
+        {
+          "en": "Can I speak to Mr. Davis, please?",
+          "mean": "Pedindo educadamente para falar com alguém"
+        },
+        {
+          "en": "Is Sarah there, please?",
+          "mean": "Uma maneira mais simples de chamar um amigo"
+        },
+        {
+          "en": "Could I leave a message?",
+          "mean": "Pedindo para a pessoa transmitir algo depois"
+        }
+      ]
+    },
+    {
+      "h": "Encerrando uma Ligação",
+      "p": "Quando terminar de conversar, você deve se despedir educadamente. É legal agradecer à outra pessoa pelo tempo ou ajuda antes de desligar. Depois, você pode dizer tchau.",
+      "ex": [
+        {
+          "en": "Thank you for your help. Goodbye!",
+          "mean": "Agradecendo e encerrando a ligação"
+        },
+        {
+          "en": "Talk to you soon. Bye!",
+          "mean": "Uma maneira amigável de terminar um papo com um amigo"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "this is",
+      "mean": "dizendo seu nome"
+    },
+    {
+      "en": "speak to",
+      "mean": "falar com alguém"
+    },
+    {
+      "en": "leave a message",
+      "mean": "enviar informações para depois"
+    },
+    {
+      "en": "call back",
+      "mean": "ligar de novo mais tarde"
+    },
+    {
+      "en": "wrong number",
+      "mean": "ligando para o telefone incorreto"
+    },
+    {
+      "en": "hold on",
+      "mean": "espere um momento"
+    },
+    {
+      "en": "hang up",
+      "mean": "encerrar a ligação"
+    }
+  ],
+  "tip": "Pratique falar em voz alta no seu telefone na frente de um espelho. Imagine que você está conversando com uma pessoa de verdade para se sentir mais relaxado.",
+  "quiz": [
+    {
+      "ask": "Escolha a melhor maneira de atender a uma ligação em casa.",
+      "en": "Hello, ___ is Maria.",
+      "choices": [
+        "this",
+        "that",
+        "here"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra que falta para pedir para falar com alguém educadamente.",
+      "en": "___ I speak to David, please?",
+      "choices": [
+        "Do",
+        "Can",
+        "Are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a frase correta quando alguém pede para você esperar.",
+      "en": "Please hold ___ a minute.",
+      "choices": [
+        "up",
+        "in",
+        "on"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha o significado correto de 'número errado'.",
+      "en": "You called the ___ person by mistake.",
+      "choices": [
+        "wrong",
+        "right",
+        "good"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a maneira educada de pedir para passar uma informação.",
+      "en": "Could I leave a ___?",
+      "choices": [
+        "letter",
+        "message",
+        "paper"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a melhor frase para encerrar uma ligação amigável.",
+      "en": "Talk to you ___! Bye!",
+      "choices": [
+        "later",
+        "soon",
+        "well"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

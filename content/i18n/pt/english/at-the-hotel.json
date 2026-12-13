@@ -1,0 +1,168 @@
+{
+  "date": "2026-10-25",
+  "slug": "at-the-hotel",
+  "cefr": "A2",
+  "cat": "phrases",
+  "emoji": "🏨",
+  "title": "No Hotel: Fazendo o Check-in",
+  "summary": "Nesta aula, você vai aprender a fazer o check-in em um hotel e pedir ajuda na recepção. Essas frases simples vão deixar sua viagem fácil e confortável.",
+  "sections": [
+    {
+      "h": "Chegando ao Hotel",
+      "p": "Quando você chega a um hotel, precisa falar com a pessoa na recepção. Você entrega seu nome e seu passaporte. Pode usar frases educadas como 'Eu tenho uma reserva' para avisar que reservou um quarto antes de vir.",
+      "ex": [
+        {
+          "en": "I have a reservation for two nights.",
+          "mean": "Eu reservei um quarto aqui por dois dias."
+        },
+        {
+          "en": "Here is my passport.",
+          "mean": "Por favor, veja meu documento de identidade."
+        },
+        {
+          "en": "Can I check in, please?",
+          "mean": "Estou aqui para pegar a chave do meu quarto."
+        }
+      ]
+    },
+    {
+      "h": "Perguntando sobre o seu Quarto",
+      "p": "Depois de fazer o check-in, você pode querer saber detalhes importantes sobre a sua estadia. Você pode perguntar sobre o horário do café da manhã e a senha do Wi-Fi. Use 'Que horas' para horários e 'O café da manhã' para conferir se a comida está incluída.",
+      "ex": [
+        {
+          "en": "What time is breakfast?",
+          "mean": "Quando posso comer a refeição da manhã?"
+        },
+        {
+          "en": "Is breakfast included?",
+          "mean": "Eu tenho que pagar a mais pela comida?"
+        },
+        {
+          "en": "What is the Wi-Fi password?",
+          "mean": "Como eu me conecto à internet?"
+        }
+      ]
+    },
+    {
+      "h": "Pedindo Ajuda",
+      "p": "Às vezes você precisa de coisas extras no quarto, como uma toalha ou um lugar mais silencioso. Você pode usar a frase educada 'Poderia me dar' para pedir ajuda aos funcionários. Lembre-se sempre de dizer 'Obrigado'!",
+      "ex": [
+        {
+          "en": "Could I have an extra towel, please?",
+          "mean": "Por favor, me dê mais uma toalha."
+        },
+        {
+          "en": "Where is the lift?",
+          "mean": "Como eu encontro o elevador?"
+        },
+        {
+          "en": "Can you help me with my bags?",
+          "mean": "Por favor, me ajude a carregar minha bagagem."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "reservation",
+      "mean": "um quarto que você reservou"
+    },
+    {
+      "en": "front desk",
+      "mean": "onde você fala com os funcionários"
+    },
+    {
+      "en": "passport",
+      "mean": "sua identidade de viagem"
+    },
+    {
+      "en": "check in",
+      "mean": "chegar e pegar sua chave"
+    },
+    {
+      "en": "breakfast",
+      "mean": "refeição da manhã"
+    },
+    {
+      "en": "included",
+      "mean": "gratuito com o quarto"
+    },
+    {
+      "en": "password",
+      "mean": "palavra secreta para o Wi-Fi"
+    },
+    {
+      "en": "lift",
+      "mean": "máquina para subir andares"
+    }
+  ],
+  "tip": "Pratique falar essas frases em voz alta antes da sua viagem. Imagine que está conversando com o funcionário do hotel para se sentir pronto e relaxado!",
+  "quiz": [
+    {
+      "ask": "Escolha a frase correta para começar.",
+      "en": "I ___ a reservation under the name Smith.",
+      "choices": [
+        "have",
+        "make",
+        "do",
+        "take"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra que está faltando.",
+      "en": "Here is my ___.",
+      "choices": [
+        "bag",
+        "passport",
+        "key",
+        "money"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Selecione a pergunta correta para horário.",
+      "en": "___ time is breakfast?",
+      "choices": [
+        "Where",
+        "How",
+        "What",
+        "Who"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a maneira educada de pedir algo.",
+      "en": "___ I have an extra towel, please?",
+      "choices": [
+        "Do",
+        "Are",
+        "Will",
+        "Could"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Escolha a palavra correta para a internet.",
+      "en": "What is the Wi-Fi ___?",
+      "choices": [
+        "password",
+        "door",
+        "bed",
+        "key"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Selecione o lugar correto em um hotel.",
+      "en": "Go to the ___ desk to talk to the staff.",
+      "choices": [
+        "back",
+        "front",
+        "side",
+        "up"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-28",
+  "slug": "british-vs-american",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "🌍",
+  "title": "الكلمات بين الإنجليزية البريطانية والأمريكية",
+  "summary": "اكتشف كلمات يومية تختلف بين الإنجليزية البريطانية والأمريكية، وتعرّف على طريقة استخدام كلتيهما بشكل صحيح في المحادثة.",
+  "sections": [
+    {
+      "h": "السفر والسيارات",
+      "p": "عندما تتحدث عن السفر والسيارات، تستخدم الإنجليزية البريطانية والأمريكية كلمات مختلفة تماماً. على سبيل المثال، المساحة التي تضع فيها حقائبك في السيارة تُسمّى boot في المملكة المتحدة، بينما يُطلق عليها trunk في الولايات المتحدة. معرفة هذه الفروق تساعدك على فهم الأشخاص من كلا البلدين بسهولة.",
+      "ex": [
+        {
+          "en": "Put your heavy bags in the boot of the car.",
+          "mean": "ضع حقائبك في مساحة التخزين الخلفية."
+        },
+        {
+          "en": "I need to fill my car with gas before our long trip.",
+          "mean": "أحتاج إلى وضع الوقود في مركبتي."
+        }
+      ]
+    },
+    {
+      "h": "في أرجاء المنزل",
+      "p": "داخل المنزل وخارجه، يستخدم الناس مسميات مختلفة لأشياء شائعة. إذا أردت الصعود إلى الطابق العلوي في مبنى بريطاني، فأنت تستخدم lift. أما في أمريكا، فيطلق الناس على الآلة نفسها تماماً اسم elevator. والأرضية المنبسطة مباشرة خارج باب منزلك الأمامي قد تكون garden في بريطانيا، لكن الأمريكيين غالباً ما يطلقون عليها yard.",
+      "ex": [
+        {
+          "en": "My apartment is on the fifth floor, so I always take the lift.",
+          "mean": "أستخدم الغرفة المتحركة لأصعد إلى منزلي."
+        },
+        {
+          "en": "We like to sit outside in the garden when the weather is warm.",
+          "mean": "نحن نسترخي على العشب القريب من منزلنا."
+        }
+      ]
+    },
+    {
+      "h": "التسوق والملابس",
+      "p": "شراء الملابس هو طريقة ممتعة أخرى لملاحظة كيف تتغير اللغة الإنجليزية عبر المحيط. عندما يصبح الطقس بارداً، يرتدي البريطانيون jumper. أما الأمريكيون فيرتدون القطعة الدافئة نفسها، لكنهم يسمونها sweater. كما أن الأموال التي تنفقها تذهب إلى محفظتك wallet أو purse، والتي قد تحتفظ بها في جيبك.",
+      "ex": [
+        {
+          "en": "It is cold outside today, so wear your favourite jumper.",
+          "mean": "ارتدِ قطعتك الصوفية الدافئة بسبب البرد."
+        },
+        {
+          "en": "I love wearing comfortable sneakers when I walk to work.",
+          "mean": "أحب ارتداء الأحذية الرياضية الناعمة للمشي."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "boot",
+      "mean": "صندوق السيارة الخلفي"
+    },
+    {
+      "en": "lift",
+      "mean": "مصعد"
+    },
+    {
+      "en": "flat",
+      "mean": "شقة سكنية"
+    },
+    {
+      "en": "jumper",
+      "mean": "كنزة صوفية"
+    },
+    {
+      "en": "trainer",
+      "mean": "حذاء رياضي"
+    },
+    {
+      "en": "garden",
+      "mean": "فناء المنزل"
+    },
+    {
+      "en": "holiday",
+      "mean": "عطلة"
+    },
+    {
+      "en": "chips",
+      "mean": "بطاطس مقلية"
+    }
+  ],
+  "tip": "شاهد أفلاماً ومسلسلات شهيرة من كل من بريطانيا والولايات المتحدة. لاحظ الكلمات التي يستخدمها الشخصيات للأشياء اليومية لتتذكرها بشكل أفضل.",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة البريطانية الصحيحة لكلمة 'elevator'",
+      "en": "My apartment is on the top floor, so I will take the ___.",
+      "choices": [
+        "lift",
+        "elevator",
+        "escalator"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الأمريكية لكلمة 'jumper'",
+      "en": "It is cold outside, so please put on a warm ___.",
+      "choices": [
+        "jacket",
+        "sweater",
+        "shirt"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة البريطانية الصحيحة لكلمة 'apartment'",
+      "en": "She lives in a small ___ near the city centre.",
+      "choices": [
+        "house",
+        "flat",
+        "room"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الأمريكية لكلمة 'trainer' (حذاء)",
+      "en": "I need to buy a new pair of comfortable ___ for running.",
+      "choices": [
+        "boots",
+        "sandals",
+        "sneakers"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة البريطانية الصحيحة لكلمة 'car trunk'",
+      "en": "Please put your suitcases in the ___ of the car.",
+      "choices": [
+        "boot",
+        "trunk",
+        "box"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الأمريكية لكلمة 'holiday'",
+      "en": "We are planning a wonderful summer ___ to the beach.",
+      "choices": [
+        "break",
+        "vacation",
+        "trip"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

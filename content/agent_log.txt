@@ -1,162 +1,72 @@
-- horoscopes 2026-12-13
 ::warning::Gemini models available: gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts, gemma-4-26b-a4b-it, gemma-4-31b-it, gemini-flash-latest, gemini-flash-lite-latest, gemini-pro-latest, gemini-2.5-pro, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3-pro-image-preview, gemini-3-pro-image, nano-banana-pro-preview, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-lite-image, gemini-nano-banana-2.1, gemini-nano-banana-3, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-omni-flash-preview, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5
 ::warning::using Gemini model: gemini-3.5-flash-lite
-  saved content/horoscopes/2026-12-13.json
-- trivia 2026-12-13
-  saved content/trivia/2026-12-13.json
-  saved content/i18n/es/horoscopes/2026-12-13.json
-  saved content/i18n/es/trivia/2026-12-13.json
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/fr/horoscopes/2026-12-13.json
-  saved content/i18n/fr/trivia/2026-12-13.json
-  saved content/i18n/de/horoscopes/2026-12-13.json
-  saved content/i18n/de/trivia/2026-12-13.json
-  saved content/i18n/pt/horoscopes/2026-12-13.json
-  saved content/i18n/pt/trivia/2026-12-13.json
-  saved content/i18n/pt/guides/birthday-february-28.json
-  saved content/i18n/it/horoscopes/2026-12-13.json
-  saved content/i18n/it/trivia/2026-12-13.json
-  JSON was broken, asking once more
-  JSON was broken, asking once more
+  saved content/i18n/pt/english/at-the-airport.json
+  saved content/i18n/pt/english/will-future.json
+  saved content/i18n/pt/english/phone-calls.json
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
-  saved content/i18n/ja/horoscopes/2026-12-13.json
-  saved content/i18n/ja/trivia/2026-12-13.json
-  saved content/i18n/ja/names/amelia.json
-  saved content/i18n/ar/horoscopes/2026-12-13.json
-  saved content/i18n/ar/trivia/2026-12-13.json
-  saved content/i18n/ar/guides/birthday-april-15.json
-::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/guides/birthday-february-26.json
-  saved content/i18n/pt/guides/birthday-march-2.json
-  saved content/i18n/pt/guides/birthday-march-1.json
+  saved content/i18n/ja/names/rim.json
+  saved content/i18n/ja/names/jana.json
+  saved content/i18n/ja/names/isabella.json
+  saved content/i18n/ar/english/common-mistakes.json
+  saved content/i18n/ar/english/british-vs-american.json
   JSON was broken, asking once more
-  JSON was broken, asking once more
-::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
-  saved content/i18n/ja/names/luna.json
-  saved content/i18n/ja/names/siham.json
-  saved content/i18n/ja/names/hanae.json
-  saved content/i18n/ar/guides/birthday-april-24.json
-  saved content/i18n/ar/guides/birthday-april-29.json
-  saved content/i18n/ar/guides/birthday-april-16.json
+  saved content/i18n/ar/english/social-media-english.json
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/guides/birthday-february-19.json
-  saved content/i18n/pt/english/possessive-s.json
-  saved content/i18n/pt/english/shopping.json
+  saved content/i18n/pt/english/at-the-doctor.json
+  JSON was broken, asking once more
+  saved content/i18n/pt/english/at-the-hotel.json
+  saved content/i18n/pt/english/prepositions-of-time.json
+  JSON was broken, asking once more
   JSON was broken, asking once more
   JSON was broken, asking once more
   JSON was broken, asking once more
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
-  saved content/i18n/ja/names/lamia.json
-  saved content/i18n/ja/names/nisrine.json
-  saved content/i18n/ja/names/farah.json
-  saved content/i18n/ar/english/so-and-such.json
-  saved content/i18n/ar/english/money-and-banking.json
-  saved content/i18n/ar/english/past-perfect.json
+  saved content/i18n/ja/names/safae.json
+  saved content/i18n/ja/names/chloe.json
+  saved content/i18n/ja/names/camille.json
+  saved content/i18n/ar/english/third-conditional.json
+  saved content/i18n/ar/english/health-and-fitness.json
+  saved content/i18n/ar/english/say-tell-speak-talk.json
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/english/making-plans-with-friends.json
-  saved content/i18n/pt/english/object-pronouns.json
-  saved content/i18n/pt/english/adverbs-of-frequency.json
+  saved content/i18n/pt/names/ziad.json
+  saved content/i18n/pt/names/manuel.json
+  saved content/i18n/pt/names/badr.json
+  JSON was broken, asking once more
   AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
   JSON was broken, asking once more
-  AI call failed (HTTP Error 429: Too Many Requests { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metr), retry 1/4 in 65s
-  AI call failed (HTTP Error 429: Too Many Requests { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metr), retry 1/4 in 65s
-  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 2/4 in 20s
-::warning::daily quota reached, switching to gemini-flash-lite-latest
-  AI call failed (HTTP Error 429: Too Many Requests { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metr), retry 1/4 in 65s
-::warning::daily quota reached, switching to gemini-2.5-flash-lite
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: AI call failed after retries: HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to us
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-::warning::translate names/rim.json -> ja failed: AI call failed after retries: HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to us
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-::warning::translate names/jana.json -> ja failed: AI call failed after retries: HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to us
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-::warning::translate names/isabella.json -> ja failed: AI call failed after retries: HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to us
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 1/4 in 10s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 2/4 in 20s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 3/4 in 30s
-  AI call failed (HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-), retry 4/4 in 40s
-::warning::translate english/common-mistakes.json -> ar failed: AI call failed after retries: HTTP Error 404: Not Found { "error": { "code": 404, "message": "This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to us
+  JSON was broken, asking once more
+  JSON was broken, asking once more
+::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
+  saved content/i18n/ja/names/mia.json
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+  saved content/i18n/ja/names/manon.json
+  saved content/i18n/ja/names/zoe.json
+  saved content/i18n/ar/english/wish-and-if-only.json
+  saved content/i18n/ar/english/future-continuous-and-perfect.json
+  saved content/i18n/ar/english/linking-words.json
+::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
+  saved content/i18n/pt/names/diego.json
+  saved content/i18n/pt/names/faris.json
+  saved content/i18n/pt/names/marwan.json
+  JSON was broken, asking once more
+  JSON was broken, asking once more
+  JSON was broken, asking once more
+::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
+  saved content/i18n/ja/names/sophia.json
+  saved content/i18n/ja/names/alice.json
+  saved content/i18n/ja/articles/what-is-the-dc-universe-a-guide-to-the-iconic-franchise.json
+  saved content/i18n/ar/english/environment.json
+  saved content/i18n/ar/english/too-and-enough.json
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+  saved content/i18n/ar/english/idioms-everyday.json
+::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
+  saved content/i18n/pt/names/francesco.json
+  saved content/i18n/pt/names/sami.json
+  saved content/i18n/pt/names/miguel.json
+  JSON was broken, asking once more
+  JSON was broken, asking once more
+  JSON was broken, asking once more
+::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
+  saved content/i18n/ja/articles/a-guide-to-ai-games-on-steam-how-artificial-intelligence-works.json
 Agent finished.

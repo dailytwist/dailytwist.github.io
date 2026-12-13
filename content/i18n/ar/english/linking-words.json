@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-28",
+  "slug": "linking-words",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🌉",
+  "title": "ربط أفكارك: الكلمات الرابطة",
+  "summary": "في هذا الدرس، ستتعلم كيف تربط جملك بوضوح. سنلقي نظرة على الكلمات التي توضح الأسباب والأفكار المتعارضة.",
+  "sections": [
+    {
+      "h": "توضيح الأسباب: Because و So",
+      "p": "نستعمل 'because' لنقدم سبباً لشيء ما. إنها تجيب عن السؤال 'لماذا؟'. ونستعمل 'so' للحديث عن نتيجة فعل معين. تأتي 'because' قبل السبب، بينما تأتي 'so' قبل النتيجة. هذه الكلمات تجعل كلامك وكتابتك أكثر طبيعية بكثير.",
+      "ex": [
+        {
+          "en": "I stayed at home because it was raining.",
+          "mean": "المطر هو السبب في بقائي بالمنزل."
+        },
+        {
+          "en": "It was raining, so I took an umbrella.",
+          "mean": "أخذ المظلة هو نتيجة للمطر."
+        }
+      ]
+    },
+    {
+      "h": "التباين بين الأفكار: Although",
+      "p": "نستخدم 'although' لنظهر تناقضاً غير متوقع بين فكرتين. وهي تخبرنا أن شيئاً ما حدث حتى عندما كان هناك موقف صعب. وعادة ما توضع في بداية الجملة أو في منتصفها.",
+      "ex": [
+        {
+          "en": "Although he was tired, he finished his homework.",
+          "mean": "كان متعباً، لكنه عمل على أي حال."
+        },
+        {
+          "en": "She bought the shoes although they were expensive.",
+          "mean": "كان السعر مرتفعاً، لكنها اشترتهما مع ذلك."
+        }
+      ]
+    },
+    {
+      "h": "التناقضات الرسمية: However و Therefore",
+      "p": "تُستخدم كلمات مثل 'however' و 'therefore' غالباً في الكتابة أو في الحديث الأكثر رسمية. تشبه 'however' كلمة 'although' وتُظهر تناقضاً. بينما تشبه 'therefore' كلمة 'so' وتُظهر نتيجة مباشرة. نضع عادةً فاصلة بعدهما.",
+      "ex": [
+        {
+          "en": "The train was late. However, we arrived on time.",
+          "mean": "القطار المتأخر كان مشكلة، لكننا وصلنا مبكرين بما فيه الكفاية."
+        },
+        {
+          "en": "He studied very hard; therefore, he passed the exam.",
+          "mean": "أدى عمله الجاد إلى اجتياز الاختبار."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "because",
+      "mean": "يقدم سبباً"
+    },
+    {
+      "en": "so",
+      "mean": "يُظهر نتيجة"
+    },
+    {
+      "en": "although",
+      "mean": "يُظهر تناقضاً"
+    },
+    {
+      "en": "however",
+      "mean": "مع ذلك أو رغم هذا"
+    },
+    {
+      "en": "therefore",
+      "mean": "لهذا السبب"
+    },
+    {
+      "en": "result",
+      "mean": "ما يحدث بعد ذلك"
+    },
+    {
+      "en": "reason",
+      "mean": "لماذا يحدث شيء ما"
+    }
+  ],
+  "tip": "جرب كتابة جملتين صحيحتين عن يومك، ثم اربطهما باستخدام 'because' أو 'so'. الممارسة تصنع الكمال!",
+  "quiz": [
+    {
+      "ask": "اختر كلمة الربط الصحيحة",
+      "en": "I wore a coat ___ it was very cold outside.",
+      "choices": [
+        "because",
+        "so",
+        "however"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر كلمة الربط الصحيحة",
+      "en": "She missed the bus, ___ she was late for work.",
+      "choices": [
+        "although",
+        "so",
+        "because"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر كلمة الربط الصحيحة",
+      "en": "___ the test was difficult, he got a good grade.",
+      "choices": [
+        "Therefore",
+        "Because",
+        "Although"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر كلمة الربط الصحيحة",
+      "en": "The hotel was old. ___, it was very clean and comfortable.",
+      "choices": [
+        "However",
+        "So",
+        "Because"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر كلمة الربط الصحيحة",
+      "en": "They practiced every day; ___, they won the match.",
+      "choices": [
+        "although",
+        "therefore",
+        "however"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الخيار الصحيح",
+      "en": "I love cooking, ___ I don't have much free time.",
+      "choices": [
+        "because",
+        "therefore",
+        "although"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

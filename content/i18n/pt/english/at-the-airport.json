@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-25",
+  "slug": "at-the-airport",
+  "cefr": "A2",
+  "cat": "phrases",
+  "emoji": "✈️",
+  "title": "No Aeroporto e no Avião",
+  "summary": "Aprenda inglês de forma fácil e útil para viajar de avião. Você vai aprender a encontrar o seu portão de embarque e a falar com os comissários de voo.",
+  "sections": [
+    {
+      "h": "Encontrando o Seu Caminho",
+      "p": "Quando você chega ao aeroporto, precisa encontrar o seu portão. O portão é o lugar onde você espera antes de entrar no avião. Olhe para as telas grandes para ver o número do seu voo e a letra do portão. Se não conseguir encontrar, peça ajuda aos funcionários do aeroporto.",
+      "ex": [
+        {
+          "en": "Where is gate number five?",
+          "mean": "Perguntando a localização do seu portão de embarque"
+        },
+        {
+          "en": "My flight to Paris is at two o'clock.",
+          "mean": "Informando a alguém o horário e o destino do seu voo"
+        }
+      ]
+    },
+    {
+      "h": "No Balcão de Check-in",
+      "p": "Antes de ir para o avião, você deve passar pelo balcão de check-in. É lá que você entrega seu passaporte e passagem para o atendente. Eles vão conferir suas malas. Eles te dão um cartão de embarque, que é um papel especial que você precisa mostrar antes de entrar no avião.",
+      "ex": [
+        {
+          "en": "Here is my passport and ticket.",
+          "mean": "Entregando seus documentos de viagem ao atendente"
+        },
+        {
+          "en": "I have one suitcase to check.",
+          "mean": "Informando ao atendente quantas malas grandes você tem"
+        }
+      ]
+    },
+    {
+      "h": "No Avião",
+      "p": "Quando estiver dentro do avião, encontre o número do seu assento. Coloque sua bolsa pequena embaixo da poltrona à sua frente ou no compartimento superior acima dos assentos. Comissários de voo são os profissionais que trabalham no avião. Eles estão lá para te ajudar e garantir a sua segurança.",
+      "ex": [
+        {
+          "en": "Can I have some water, please?",
+          "mean": "Pedindo uma bebida a um comissário de voo"
+        },
+        {
+          "en": "Excuse me, where is seat twelve B?",
+          "mean": "Perguntando onde fica o seu assento específico"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "passport",
+      "mean": "documento oficial de identidade para viagens"
+    },
+    {
+      "en": "boarding pass",
+      "mean": "bilhete para entrar no avião"
+    },
+    {
+      "en": "gate",
+      "mean": "porta de acesso para o avião"
+    },
+    {
+      "en": "suitcase",
+      "mean": "mala de viagem grande"
+    },
+    {
+      "en": "seat",
+      "mean": "lugar para sentar"
+    },
+    {
+      "en": "flight attendant",
+      "mean": "funcionário que trabalha no avião"
+    },
+    {
+      "en": "ticket",
+      "mean": "papel usado para viajar"
+    }
+  ],
+  "tip": "Pratique essas frases em voz alta antes da sua viagem. Imagine que você está falando com um funcionário de verdade no aeroporto!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta para a porta de acesso ao avião",
+      "en": "Please go to ___ number four.",
+      "choices": [
+        "gate",
+        "seat",
+        "bag",
+        "desk"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha o nome correto do documento",
+      "en": "Here is my ___ and my ticket.",
+      "choices": [
+        "water",
+        "passport",
+        "plane",
+        "flight"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a pergunta educada correta",
+      "en": "___ I have some water, please?",
+      "choices": [
+        "Do",
+        "Are",
+        "Can",
+        "Is"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta para o funcionário do avião",
+      "en": "The flight ___ helped me find my seat.",
+      "choices": [
+        "driver",
+        "teacher",
+        "attendant",
+        "doctor"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha o papel correto que você precisa mostrar",
+      "en": "Show your ___ before you get on the plane.",
+      "choices": [
+        "boarding pass",
+        "suitcase",
+        "passport photo",
+        "money"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha o lugar correto para sentar",
+      "en": "My ___ number is ten A.",
+      "choices": [
+        "gate",
+        "seat",
+        "desk",
+        "bag"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

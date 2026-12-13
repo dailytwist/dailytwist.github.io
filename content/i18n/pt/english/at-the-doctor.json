@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-25",
+  "slug": "at-the-doctor",
+  "cefr": "A2",
+  "cat": "phrases",
+  "emoji": "🏥",
+  "title": "No Médico: Descrevendo Como Você Se Sente",
+  "summary": "Aprenda a falar sobre seu corpo e saúde em inglês. Pratique dizer o que há de errado quando você for ao médico.",
+  "sections": [
+    {
+      "h": "Dizindo 'I have a...'",
+      "p": "Quando você está doente, pode usar o verbo 'have' para falar sobre sua dor ou doença. Costumamos usá-lo com palavras como 'cold', 'headache' ou 'stomachache'. É bem fácil e útil. Ouça como as pessoas dizem: 'I have a headache' significa que minha cabeça dói. Você também pode dizer 'I have a fever' quando seu corpo está muito quente.",
+      "ex": [
+        {
+          "en": "I have a headache today.",
+          "mean": "Minha cabeça dói hoje."
+        },
+        {
+          "en": "She has a bad cold.",
+          "mean": "Ela está doente com um resfriado."
+        }
+      ]
+    },
+    {
+      "h": "Meu [Parte do Corpo] Dói",
+      "p": "Outra ótima maneira de descrever a dor é usar a palavra 'hurt'. Basta dizer a parte do corpo primeiro e, em seguida, adicionar 'hurts'. Por exemplo, sua perna, seu braço ou suas costas. Se a dor estiver em dois lugares, dizemos 'hurt' sem o 's'. Por exemplo, 'My legs hurt.' Isso ajuda o médico a saber exatamente onde você está sentindo mal-estar.",
+      "ex": [
+        {
+          "en": "My arm hurts a lot.",
+          "mean": "Eu sinto dor no meu braço."
+        },
+        {
+          "en": "My eyes hurt today.",
+          "mean": "Eu sinto dor em ambos os olhos."
+        }
+      ]
+    },
+    {
+      "h": "Conversando com o Médico",
+      "p": "Quando você vai ao médico, ele fará perguntas para ajudar. Ele pode perguntar 'What is the problem?' ou 'How do you feel today?' Você pode responder de forma simples usando as frases que aprendeu. Por exemplo, 'I feel tired' ou 'I feel sick.' O médico vai ouvir e depois lhe dará um remédio para ajudar você a se sentir melhor.",
+      "ex": [
+        {
+          "en": "How do you feel today?",
+          "mean": "Como está a sua saúde agora?"
+        },
+        {
+          "en": "I feel very tired.",
+          "mean": "Meu corpo quer dormir."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "headache",
+      "mean": "dor de cabeça"
+    },
+    {
+      "en": "stomachache",
+      "mean": "dor no estômago"
+    },
+    {
+      "en": "cold",
+      "mean": "doença comum com tosse"
+    },
+    {
+      "en": "fever",
+      "mean": "corpo muito quente"
+    },
+    {
+      "en": "hurt",
+      "mean": "sentir dor"
+    },
+    {
+      "en": "doctor",
+      "mean": "pessoa que ajuda quando você está doente"
+    },
+    {
+      "en": "medicine",
+      "mean": "pílula ou líquido para melhorar"
+    },
+    {
+      "en": "sick",
+      "mean": "não se sentir saudável"
+    }
+  ],
+  "tip": "Toque na parte do seu corpo ao dizer a palavra em inglês. Isso conecta a palavra à sua sensação física e ajuda você a lembrar mais rápido!",
+  "quiz": [
+    {
+      "ask": "Escolha a frase correta para dor de cabeça.",
+      "en": "I have a ___.",
+      "choices": [
+        "headache",
+        "stomach",
+        "leg"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para dor no corpo.",
+      "en": "My back ___ today.",
+      "choices": [
+        "hurts",
+        "hurt",
+        "pain"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Complete a pergunta que o médico faz.",
+      "en": "How ___ you feel today?",
+      "choices": [
+        "are",
+        "do",
+        "have"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra para quando seu corpo está muito quente.",
+      "en": "I have a ___.",
+      "choices": [
+        "fever",
+        "cold",
+        "doctor"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Selecione a palavra correta para se sentir mal.",
+      "en": "I feel very ___ today.",
+      "choices": [
+        "happy",
+        "sick",
+        "tall"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha o que o médico lhe dá para você melhorar.",
+      "en": "Take this ___ twice a day.",
+      "choices": [
+        "food",
+        "water",
+        "medicine"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

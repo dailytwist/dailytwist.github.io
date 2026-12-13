@@ -1,0 +1,164 @@
+{
+  "date": "2026-10-28",
+  "slug": "say-tell-speak-talk",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "🗣️",
+  "title": "أتقن استخدام الأفعال Say و Tell و Speak و Talk",
+  "summary": "تعلم كيفية استخدام هذه الأفعال الأربعة الشائعة للتواصل بشكل صحيح. ستشعر بثقة أكبر بكثير في المحادثات اليومية.",
+  "sections": [
+    {
+      "h": "Say",
+      "p": "نستخدم الفعل 'say' عندما نتحدث عن الكلمات الدقيقة التي يوسها شخص ما. وعادة ما نستخدمه عندما لا يكون هناك شخص يستمع مباشرة بعد الفعل. على سبيل المثال، تقول مرحبا (say hello) أو تقول وداعاً (say goodbye). يمكننا أيضاً أن نقول إن شيئاً ما صحيح، أو نعبر عما نُفكر فيه.",
+      "ex": [
+        {
+          "en": "She said she was very happy.",
+          "mean": "كانت هذه انتخاباتها أو كلماتها الدقيقة."
+        },
+        {
+          "en": "Can you say that again, please?",
+          "mean": "الرجاء تكرار كلماتك."
+        }
+      ]
+    },
+    {
+      "h": "Tell",
+      "p": "نستخدم الفعل 'tell' عندما نقدم معلومات لشخص ما. بعد 'tell'، نذكر المستمعเกاداًเกاداًเกاداً تقريباً، مثل 'أخبرني' (tell me)، أو 'أخبره' (tell him)، أو 'أخبر المعلم' (tell the teacher). كما نستخدمه أيضاً للتعليمات والقصص، مثل 'يروي قصة' (tell a story) أو 'يكذب' (tell a lie).",
+      "ex": [
+        {
+          "en": "Please tell me the truth.",
+          "mean": "أعطني المعلومات الصحيحة."
+        },
+        {
+          "en": "He told us an interesting story.",
+          "mean": "لقد شاركنا قصة."
+        }
+      ]
+    },
+    {
+      "h": "Speak",
+      "p": "نستخدم الفعل 'speak' للتواصل في اتجاه واحد أو عندما نريد أن نبدو أكثر رسمية. ونستخدمه أيضاً عندما نتحدث عن اللغات، مثل 'يتحدث الإنجليزية' (speak English) أو 'يتحدث الإسبانية' (speak Spanish). كما نستخدمه عند التحدث على الهاتف.",
+      "ex": [
+        {
+          "en": "Do you speak French?",
+          "mean": "هل يمكنك التحدث باللغة الفرنسية؟"
+        },
+        {
+          "en": "May I speak to the manager?",
+          "mean": "أريد التحدث إلى المدير."
+        }
+      ]
+    },
+    {
+      "h": "Talk",
+      "p": "نستخدم الفعل 'talk' لمحادثة ثنائية الاتجاه بين شخصين أو أكثر. وهو أكثر عفوية من الفعل 'speak'. يتحدث الأصدقاء مع بعضهم البعض عن يومهم، أو مشاكلهم، أو خططهم.",
+      "ex": [
+        {
+          "en": "We need to talk about our plans.",
+          "mean": "نحتاج إلى إجراء محادثة."
+        },
+        {
+          "en": "She likes to talk on the phone.",
+          "mean": "هي تستمتع بالدردشة مع الأصدقاء."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "say",
+      "mean": "يعبر عنه بالكلمات"
+    },
+    {
+      "en": "tell",
+      "mean": "يعطي معلومات لشخص ما"
+    },
+    {
+      "en": "speak",
+      "mean": "يستخدم صوتك أو لغتك"
+    },
+    {
+      "en": "talk",
+      "mean": "يجري محادثة"
+    },
+    {
+      "en": "truth",
+      "mean": "حقائق حقيقية"
+    },
+    {
+      "en": "language",
+      "mean": "نظام من الكلمات"
+    },
+    {
+      "en": "conversation",
+      "mean": "الحديث معاً"
+    },
+    {
+      "en": "listener",
+      "mean": "الشخص الذي يستمع"
+    }
+  ],
+  "tip": "تذكر هذه القاعدة البسيطة: أنت تخبر شخصاً (tell a PERSON)، ولكنك تقول كلمات فقط (say words). وتذكر أيضاً: تتحدث باللغات (speak languages)!",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Can you ___ me your name?",
+      "choices": [
+        "say",
+        "tell",
+        "speak"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "She wants to ___ English fluently.",
+      "choices": [
+        "speak",
+        "tell",
+        "say"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "What did he ___ to you?",
+      "choices": [
+        "tell",
+        "say",
+        "talk"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "We sat down and had a nice ___.",
+      "choices": [
+        "say",
+        "speak",
+        "talk"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Don't forget to ___ goodbye.",
+      "choices": [
+        "say",
+        "tell",
+        "speak"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Can I ___ to the director, please?",
+      "choices": [
+        "tell",
+        "say",
+        "speak"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "date": "2026-10-28",
+  "slug": "third-conditional",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "🕰️",
+  "title": "الحديث عن الندم",
+  "summary": "تعلم كيفية استخدام الحالة الشرطية الثالثة للحديث عن أخطاء الماضي والفرص الضائعة. اكتشف كيف تتخيل ماضياً مختلفاً باللغة الإنجليزية.",
+  "sections": [
+    {
+      "h": "ما هي الحالة الشرطية الثالثة؟",
+      "p": "نستخدم الحالة الشرطية الثالثة للحديث عن أمور في الماضي لم تحدث. نتخيل ماضياً مختلفاً ونفكر في النتيجة. نظراً لأن الماضي لا يمكن أن يتغير، غالباً ما نستخدم هذه القاعدة النحوية للتعبير عن الندم. نُكوّن هذا التركيب الجملي باستخدام 'if' (لو) متبوعة بالماضي التام، يليهما 'would have' ومتبوعتان بالتصريف الثالث للفعل.",
+      "ex": [
+        {
+          "en": "If I had studied harder, I would have passed the test.",
+          "mean": "كنت كسولاً، لذا رسلت في الاختبار والآن أنا حزين بسبب ذلك."
+        },
+        {
+          "en": "If we had left earlier, we would have caught the train.",
+          "mean": "تأخرنا، لذا فاتنا القطار."
+        }
+      ]
+    },
+    {
+      "h": "كيفية تكوين الجمل",
+      "p": "تتكون الجملة من جزأين. جزء 'if' يستخدم الفعل 'had' متبوعاً بالتصريف الثالث للفعل. وجزء النتيجة يستخدم 'would have' متبوعة بالتصريف الثالث للفعل. يمكنك تغيير ترتيب الجزأين دون تغيير المعنى. فقط تذكر أننا لا نستخدم الفاصلة عندما يأتي جزء 'if' في منتصف الجملة.",
+      "ex": [
+        {
+          "en": "She would have bought the car if she had saved enough money.",
+          "mean": "لم توفر ما يكفي من المال، لذا لم تشترِ السيارة."
+        },
+        {
+          "en": "If you had called me, I would have helped you.",
+          "mean": "لم تتصل بي، لذا لم أساعدك."
+        }
+      ]
+    },
+    {
+      "h": "التعبير عن الندم",
+      "p": "عندما ننظر إلى حياتنا، غالباً ما نتمنى لو أننا اتخذنا خيارات مختلفة. الحالة الشرطية الثالثة هي الأداة المثالية لذلك. فهي تساعدنا في توضيح ما سار بشكل خاطئ وكيف كانت النتيجة ستصبح مختلفة تماماً. إنها مفيدة جداً للمحادثات العميقة مع الأصدقاء أو العائلة حول خيارات الحياة.",
+      "ex": [
+        {
+          "en": "If I had known about the job, I would have applied.",
+          "mean": "أندم على تفويت الفرصة لعدم معرفتي بالأخبار."
+        },
+        {
+          "en": "I would not have said those words if I had thought carefully.",
+          "mean": "أندم على التحدث دون التفكير أولاً."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "third conditional",
+      "mean": "قواعد النحو الخاصة بندم الماضي"
+    },
+    {
+      "en": "regret",
+      "mean": "الشعور بالحزن تجاه خيارات الماضي"
+    },
+    {
+      "en": "past perfect",
+      "mean": "had متبوعة بفعل في الماضي"
+    },
+    {
+      "en": "past participle",
+      "mean": "صيغة التصريف الثالث للفعل"
+    },
+    {
+      "en": "outcome",
+      "mean": "النتيجة النهائية"
+    },
+    {
+      "en": "missed chance",
+      "mean": "فرصة ضائعة"
+    }
+  ],
+  "tip": "فكر في خطأ حقيقي ارتكبته الأسبوع الماضي. اصنع جملة بالحالة الشرطية الثالثة حوله لربط القواعد النحوية بحياتك الشخصية.",
+  "quiz": [
+    {
+      "ask": "اختر الشكل الصحيح للجزء الخاص بالماضي",
+      "en": "If I ___ the map, we would not have gotten lost.",
+      "choices": [
+        "had brought",
+        "brought",
+        "have brought"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر عبارة النتيجة الصحيحة",
+      "en": "If she had seen the sign, she ___ stopped.",
+      "choices": [
+        "will have",
+        "would have",
+        "had"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر صيغة الفعل الصحيحة",
+      "en": "If they had practiced, they would have ___ the game.",
+      "choices": [
+        "win",
+        "won",
+        "winning"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة المناسبة للفراغ",
+      "en": "I would have gone to the party if you ___ invited me.",
+      "choices": [
+        "have",
+        "did",
+        "had"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر المعنى الصحيح",
+      "en": "What does 'If I had studied, I would have passed' mean?",
+      "choices": [
+        "I studied and passed",
+        "I did not study and failed",
+        "I am studying right now"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الجملة الصحيحة",
+      "en": "Which sentence is grammatically correct?",
+      "choices": [
+        "If it had rained, we would stayed home.",
+        "If it had rained, we would have stayed home.",
+        "If it rained, we would have stayed home."
+      ],
+      "answer_index": 1
+    }
+  ]
+}
