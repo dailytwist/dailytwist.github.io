@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-25",
+  "slug": "making-plans-with-friends",
+  "cefr": "A2",
+  "cat": "phrases",
+  "emoji": "🎉",
+  "title": "Convidando Pessoas: Sim e Não",
+  "summary": "Nesta lição, você aprenderá como convidar amigos para fazerem coisas. Você também vai praticar como dizer sim ou não educadamente.",
+  "sections": [
+    {
+      "h": "Como Fazer um Convite",
+      "p": "Quando quiser chamar alguém para fazer algo com você, use 'Would you like to...' ou 'Do you want to...'. Estas são maneiras muito comuns e educadas de convidar um amigo para o cinema, jantar ou uma festa. Sempre sorria e seja simpático ao perguntar!",
+      "ex": [
+        {
+          "en": "Would you like to come to my party?",
+          "mean": "Convidando alguém para a sua festa educadamente"
+        },
+        {
+          "en": "Do you want to grab a coffee tomorrow?",
+          "mean": "Convidando um amigo para tomar um café juntos"
+        }
+      ]
+    },
+    {
+      "h": "Como Aceitar Educadamente",
+      "p": "Quando alguém te convida e você está livre, você deve aceitar com alegria. Diga obrigado primeiro! Você pode usar frases como 'I'd love to' ou 'That sounds great' para mostrar que está animado com o convite.",
+      "ex": [
+        {
+          "en": "I'd love to! Thank you.",
+          "mean": "Dizendo sim com empolgação"
+        },
+        {
+          "en": "That sounds great! What time?",
+          "mean": "Dizendo sim e perguntando o horário"
+        }
+      ]
+    },
+    {
+      "h": "Como Recusar Educadamente",
+      "p": "Às vezes você não pode ir. Quando precisar dizer não, seja muito educado para não ferir os sentimentos do seu amigo. Sempre comece agradecendo. Depois, dê um motivo simples, como estar ocupado, e peça desculpas.",
+      "ex": [
+        {
+          "en": "I'm sorry, I'm busy that day.",
+          "mean": "Dizendo não porque você tem outros planos"
+        },
+        {
+          "en": "Thank you, but I can't make it.",
+          "mean": "Maneira educada de recusar um convite"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Would you like to",
+      "mean": "convite educado"
+    },
+    {
+      "en": "Do you want to",
+      "mean": "convite casual"
+    },
+    {
+      "en": "I'd love to",
+      "mean": "aceitar com alegria"
+    },
+    {
+      "en": "That sounds great",
+      "mean": "mostrar empolgação"
+    },
+    {
+      "en": "I'm sorry",
+      "mean": "pedido de desculpas educado"
+    },
+    {
+      "en": "I'm busy",
+      "mean": "ter outros planos"
+    },
+    {
+      "en": "Thank you",
+      "mean": "mostrar gratidão"
+    }
+  ],
+  "tip": "Sempre diga 'Thank you' antes de aceitar ou recusar um convite. Isso mostra que você valoriza o fato de o seu amigo ter te chamado!",
+  "quiz": [
+    {
+      "ask": "Escolha a melhor maneira de convidar um amigo.",
+      "en": "___ you like to go to the cinema tonight?",
+      "choices": [
+        "Would",
+        "Do",
+        "Are",
+        "Can"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para completar a frase.",
+      "en": "I'd love ___! Thank you.",
+      "choices": [
+        "go",
+        "to",
+        "too",
+        "do"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Selecione a maneira educada de dizer não.",
+      "en": "I'm sorry, I'm ___ that day.",
+      "choices": [
+        "free",
+        "good",
+        "busy",
+        "nice"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a frase correta para mostrar empolgação.",
+      "en": "___ sounds great!",
+      "choices": [
+        "This",
+        "It",
+        "What",
+        "That"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Complete o convite casual.",
+      "en": "___ you want to grab lunch?",
+      "choices": [
+        "Do",
+        "Would",
+        "Are",
+        "Did"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a resposta correta para uma recusa.",
+      "en": "That's okay, maybe ___ time!",
+      "choices": [
+        "next",
+        "other",
+        "future",
+        "later"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

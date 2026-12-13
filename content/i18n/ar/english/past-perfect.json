@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-28",
+  "slug": "past-perfect",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "⏳",
+  "title": "الحديث عن الماضي: الماضي التام",
+  "summary": "في هذا الدرس، ستتعلم كيفية التحدث عن حدث وقع قبل حدث آخر في الماضي. يساعدك هذا على توضيح الترتيب الزمني للأحداث الماضية بدقة.",
+  "sections": [
+    {
+      "h": "ما هو الماضي التام؟",
+      "p": "نستخدم الماضي التام عندما نتحدث عن الماضي ونريد الرجوع إلى الوراء أكثر. يتم تكوينه باستخدام 'had' متبوعاً بالتصريف الثالث للفعل الأساسي. بالنسبة للأفعال المنتظمة، ينتهي هذا التصريف بـ -ed. أما الأفعال الشاذة فلها شكل خاص مثل 'gone' أو 'seen' أو 'eaten'. يساعد هذا الزمني المستمعين على فهم أي من الحدثين الماضيين وقع أولاً.",
+      "ex": [
+        {
+          "en": "When I arrived at the station, the train had already left.",
+          "mean": "غادر القطار أولاً. وصلتُ ثانياً."
+        },
+        {
+          "en": "She was tired because she had worked all day.",
+          "mean": "عملت أولاً، ثم شعرت بالتعب."
+        }
+      ]
+    },
+    {
+      "h": "كيفية تكوين الجمل",
+      "p": "لتكوين جملة مثبتة، استخدم 'had' مع التصريف الثالث للفعل مع جميع الضمائر. وللجمل المنفية، أضف 'not' بعد 'had' لتصبح 'hadn't'. ولطرح الأسئلة، ضع 'had' في بداية الجملة قبل الفاعل. يظل الفعل الرئيسي دائماً في صيغة التصريف الثالث في جميع هذه الأنواع من الجمل.",
+      "ex": [
+        {
+          "en": "We hadn't eaten lunch yet, so we ordered a pizza.",
+          "mean": "لم نأكل قبل أن نطلب الطعام."
+        },
+        {
+          "en": "Had you visited Paris before your trip last year?",
+          "mean": "هل ذهبت إلى باريس في وقت أبق؟"
+        }
+      ]
+    },
+    {
+      "h": "استخدام الماضي البسيط والماضي التام معاً",
+      "p": "غالباً ما نستخدم الماضي البسيط والماضي التام في نفس الجملة. الماضي البسيط مخصص للحدث الأحدث، بينما الماضي التام مخصص للحدث الأقدم. تساعدنا كلمات مثل 'when' و 'before' و 'after' في ربط هذين الحدثين بسلاسة لكي يفهم المستمع الجدول الزمني بوضوح.",
+      "ex": [
+        {
+          "en": "After I had finished my homework, I went outside to play.",
+          "mean": "انتهى الواجب أولاً، ثم بدأ اللعب."
+        },
+        {
+          "en": "He didn't recognize her because she had changed her hair.",
+          "mean": "تغير شعرها أولاً، لذا لم يتعرف عليها لاحقاً."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "had",
+      "mean": "فعل مساعد للماضي"
+    },
+    {
+      "en": "past participle",
+      "mean": "صيغة التصريف الثالث للفعل"
+    },
+    {
+      "en": "earlier",
+      "mean": "قبل في الزمن"
+    },
+    {
+      "en": "timeline",
+      "mean": "ترتيب الأحداث"
+    },
+    {
+      "en": "hadn't",
+      "mean": "لم يكن"
+    },
+    {
+      "en": "already",
+      "mean": "قبل الآن"
+    },
+    {
+      "en": "yet",
+      "mean": "حتى الآن"
+    }
+  ],
+  "tip": "تخيل أن الماضي التام هو آلة زمن تأخذك خطوة إضافية إلى الوراء في الماضي. اسأل نفسك دائماً: 'أي من هذين الحدثين حدث أولاً؟'",
+  "quiz": [
+    {
+      "ask": "اختر شكل الفعل الصحيح",
+      "en": "By the time we got to the cinema, the movie ___ started.",
+      "choices": [
+        "had",
+        "has",
+        "have",
+        "was"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الشكل النفي الصحيح",
+      "en": "She was hungry because she ___ eaten anything all day.",
+      "choices": [
+        "had",
+        "hadn't",
+        "hasn't",
+        "didn't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر كلمة السؤال الصحيحة",
+      "en": "___ you locked the door before you left the house?",
+      "choices": [
+        "Did",
+        "Have",
+        "Had",
+        "Were"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر التصريف الثالث الصحيح",
+      "en": "They ___ never seen snow before they moved to Canada.",
+      "choices": [
+        "have",
+        "had",
+        "having",
+        "has"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة للجدول الزمني",
+      "en": "I knew the city well because I ___ lived there for five years.",
+      "choices": [
+        "had",
+        "have",
+        "did",
+        "was"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر إكمال الجملة الصحيح",
+      "en": "When the teacher walked in, the students ___ stopped talking.",
+      "choices": [
+        "have",
+        "did",
+        "had",
+        "are"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

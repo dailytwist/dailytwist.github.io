@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-13",
+  "signs": {
+    "aries": {
+      "overview": "La domenica arriva con una deliziosa scintilla di monelleria, Ariete, invitandoti a mettere da parte la tua solita routine ad alta velocità per qualcosa di piacevolmente imprevedibile. L'universo ti sta praticamente sfidando a iniziare un progetto artistico spontaneo, a preparare un dolce ridicolmente complesso o a sfidare il tuo migliore amico in un torneo improvvisato di videogiochi. Accogli questa ventata di attrito creativo perché spazza via le ragnatele mentali e ti ricorda quanto sia bello, per una volta, non prendersi troppo sul serio. Lascia che il tuo bambino interiore prenda il volante questo pomeriggio e guarda quanto velocemente le cose pesanti si sciolgono in pura e genuina gioia.",
+      "love": "Le tue giocose provocazioni fanno strage di cuori oggi, scatenando un'immediata sintonia nei luoghi più inaspettati. Single o impegnato, una risata di cuore è il tuo accessorio migliore.",
+      "career": "Le sessioni di brainstorming producono idee brillanti e fuori dagli schemi che lasceranno a bocca aperta i tuoi colleghi domani.",
+      "wellness": "Allunga i muscoli delle cosce ascoltando una playlist vivace per ricaricare la tua energia fisica.",
+      "lucky_number": 17,
+      "lucky_color": "crimson",
+      "mood": "zesty"
+    },
+    "taurus": {
+      "overview": "Affondati nei soffici cuscini della tua poltrona preferita, Toro, perché oggi l'obiettivo è creare il rifugio accogliente definitivo. Ti sei guadagnato ogni singola briciola di pace che sta arrivando sulla tua strada, quindi declina gentilmente qualsiasi invito frenetico che minacci la tua preziosa tranquillità. Avvolgiti in una coperta ridicolmente morbida, metti una colonna sonora rilassante di vinile che fruscia o di pioggia leggera, e perditi in un hobby tattile come la ceramica o l'impastare il pane. Regalando ai tuoi sensi una sfilata di texture confortevoli, aromi ricchi e sapori caldi, ricaricherai le tue batterie più velocemente di un telefono in ricarica rapida.",
+      "love": "Condividere un pasto fatto in casa con una persona speciale approfondisce il vostro legame emotivo in modo profondo.",
+      "career": "Fai un meritato passo indietro rispetto alla strategia a lungo termine e goditi semplicemente una giornata completamente libera da fogli di calcolo.",
+      "wellness": "Prepara una tazza di tè alla camomilla e sorseggiala lentamente mentre leggi un libro cartaceo.",
+      "lucky_number": 24,
+      "lucky_color": "sage",
+      "mood": "cozy"
+    },
+    "gemini": {
+      "overview": "La tua curiosità sta viaggiando a velocità luce, Gemelli, trasformando ogni singola interazione in un mistero affascinante che aspetta solo di essere risolto. Che tu stia intavolando una conversazione incredibilmente profonda con il barista o ti stia tuffando a capofitto in una ricerca notturna su internet riguardo alle creature abissali, il tuo cervello è una spugna per curiosità affascinanti. Usa questa vibrante agilità mentale per riconnetterti con un vecchio amico o per scrivere una poesia spiritosa sul tuo caffè mattutino. Assicurati solo di portare a termine un treno di pensieri prima di saltare gioiosamente sul prossimo treno intellettuale scintillante che arriva in stazione.",
+      "love": "Le battute civettuole scorrono senza sforzo, rendendo semplicissimo affascinare chiunque incroci la tua strada.",
+      "career": "Prendi nota di quelle idee fugaci di mezzanotte; una di queste è oro puro per un futuro progetto.",
+      "wellness": "Fai un rapido esercizio di respirazione di cinque minuti per aiutare la tua mente indaffarata a passare in modalità riposo.",
+      "lucky_number": 42,
+      "lucky_color": "yellow",
+      "mood": "curious"
+    },
+    "cancer": {
+      "overview": "La tua intuizione vibra praticamente di saggezza poetica oggi, Cancro, guidandoti verso una profonda risonanza emotiva e connessioni sincere. Questa è una giornata meravigliosa per curare il tuo ambiente personale, magari riorganizzando le librerie per colore o sistemando fiori freschi che fanno cantare il tuo cuore. Permettiti di sentire profondamente senza giudicare la tua stessa tenerezza, poiché la tua sensibilità è in realtà un superpotere che ti aiuta a guarire e a ispirare chi ti circonda. Prepara una porzione del tuo cibo di conforto nostalgico preferito, metti su un film commovente e lascia che il mondo esterno svanisca semplicemente.",
+      "love": "Un gesto sentimentale da parte di una persona cara ti scioglie il cuore e porta una dolce lacrima agli occhi.",
+      "career": "Fidati del tuo istinto riguardo a una direzione creativa; ti farà risparmiare parecchi tentativi alla cieca più avanti.",
+      "wellness": "Fai un bagno lungo e lussuoso infuso con bolle di lavanda per lavare via lo stress accumulato.",
+      "lucky_number": 8,
+      "lucky_color": "pearl",
+      "mood": "dreamy"
+    },
+    "leo": {
+      "overview": "I riflettori stanno praticamente implorando di farti entrare direttamente nel loro calore, Leone, quindi perché resistere agli applausi? La giornata ti incoraggia a esprimere il tuo favoloso estro attraverso scelte di guardaroba drammatiche, progetti artistici audaci o semplicemente raccontando una storia leggendaria alcolazione. Il tuo entusiasmo contagioso trasforma anche la faccenda domestica più noiosa in una produzione glamour, e i tuoi amici sono più che felici di essere il tuo pubblico adorante. Indossa quell'accessorio sbrilluccicante che di solito conservi per le occasioni speciali, alza il volume dei tuoi inni da dance preferiti e ricorda che sei tu il protagonista di questa splendida avventura quotidiana.",
+      "love": "Il romanticismo sembra teatrale ed emozionante, completo di strizzatine d'occhio giocose e drammatiche dichiarazioni d'affetto.",
+      "career": "Lascia che il tuo carisma naturale brilli in contesti di networking informale dove il divertimento è l'ordine del giorno.",
+      "wellness": "Assumi una posa di potere davanti allo specchio per un minuto filato per aumentare istantaneamente la tua fiducia.",
+      "lucky_number": 77,
+      "lucky_color": "gold",
+      "mood": "radiant"
+    },
+    "virgo": {
+      "overview": "C'è una magia distinta e appagante nel portare un ordine squisito nel caos oggi, Vergine. Potresti provare una gioia immensa nel classificare per colore i tuoi file digitali, organizzando la tua spezieria con nuove etichette ordinate o creando la playlist di relax definitiva. Il tuo occhio per i dettagli è tagliente come un rasoio, permettendoti di scorgere la bellezza in piccole cose che chiunque altro ignora completamente. Prenditi un momento per ammirare il tuo lavoro una volta completato il tuo capolavoro di organizzazione, e poi prometti a te stesso che ti rilasserai davvero per il resto della sera senza tirare fuori neanche una lista di cose da fare.",
+      "love": "I gesti di servizio parlano chiaro, e i tuoi piccoli e premurosi favori fanno sentire il tuo partner coccolato.",
+      "career": "Rivedere il tuo flusso di lavoro creativo con una prospettiva nuova sblocca una routine deliziosamente efficiente.",
+      "wellness": "Sistema la tua scrivania in modo da svegliarti domani in un ambiente completamente ordinato e rilassante.",
+      "lucky_number": 12,
+      "lucky_color": "navy",
+      "mood": "focused"
+    },
+    "libra": {
+      "overview": "L'armonia estetica è il tuo parco giochi assoluto oggi, Bilancia, rendendo questa la domenica perfetta per visitare una galleria d'arte locale, ridisegnare il soggiorno o indossare un abito che ti fa sentire come poesia in movimento. Hai un dono unico per unire elementi contrastanti in uno straordinario equilibrio visivo, quindi fidati ciecamente del tuo istinto artistico. Concediti una splendida pasta in una pasticceria chic o passa ore a perfezionare l'illuminazione nella tua stanza preferita. Lascia che la bellezza sia la tua bussola, e navigherai la giornata con grazia e fascino senza sforzo.",
+      "love": "Il flirt è una forma d'arte elevata per te in questo momento, piena di dolci complimenti e magnetico contatto visivo.",
+      "career": "Il brainstorming collaborativo è un gioco da ragazzi quando incali la tua energia diplomatica e stimolante.",
+      "wellness": "Diffondi un profumo dolce e floreale come il gelsomino o la rosa in tutto il tuo spazio vitale per sollevare il morale.",
+      "lucky_number": 33,
+      "lucky_color": "rose",
+      "mood": "harmonious"
+    },
+    "scorpio": {
+      "overview": "Un'irresistibile ondata di mistero e intensa curiosità ti travolge oggi, Scorpione, rendendo le normali chiacchiere del tutto poco attraenti. Desideri conversazioni profonde, thriller psicologici o l'esplorazione degli angoli nascosti del tuo quartiere che nessun altro conosce. Tuffati in un libro accattivante o ascolta un coinvolgente podcast true-crime mentre ti rilassi in una stanza poco illuminata. La tua intensità magnetica è al massimo, attirando persone affascinanti direttamente nella tua orbita senza che tu debba muovere un dito.",
+      "love": "Conversazioni profonde, da anima ad anima, sotto le luci soffuse della sera creano un'atmosfera elettrica e indimenticabile.",
+      "career": "Indaga su un hobby di nicchia o su un interesse nascosto che potrebbe scatenare una brillante attività creativa secondaria.",
+      "wellness": "Pratica una meditazione di consapevolezza nel buio totale o a occhi chiusi per centrare i tuoi pensieri.",
+      "lucky_number": 9,
+      "lucky_color": "plum",
+      "mood": "magnetic"
+    },
+    "sagittarius": {
+      "overview": "La voglia di viaggiare ti tira insistentemente per la giacca, Sagittario, anche se stai solo esplorando un bar di quartiere nuovissimo o pianificando un itinerario da sogno per l'anno prossimo. L'avventura non richiede un passaporto oggi; richiede semplicemente la disponibilità a dire di sì all'inaspettato e il rifiuto di attenersi al copione. Fai un lungo giro in bicicletta lungo un percorso completamente sconosciuto o prova una cucina che non riesci nemmeno a pronunciare. Il tuo ottimismo sconfinato funge da faro per il divertimento, quindi tira indietro le spalle e cammina audacemente verso il grande spazio aperto.",
+      "love": "Avventure spontanee con la tua persona preferita iniettano una dose elettrizzante di adrenalina nel tuo romanticismo.",
+      "career": "La tua visione d'insieme ispira tutti intorno a te a pensare in grande e a sognare in modo più audace.",
+      "wellness": "Passa almeno trenta minuti a fare il pieno di aria fresca e sole durante una vivace passeggiata all'aperto.",
+      "lucky_number": 55,
+      "lucky_color": "turquoise",
+      "mood": "adventurous"
+    },
+    "capricorn": {
+      "overview": "Mentre tutti gli altri corrono di qua e di là, Capricorno, tu stai padroneggiando la nobile arte del riposo strategico. Sai che la vera ambizione include il prendersi le giuste pause, quindi stai trattando il tuo tempo di relax con la stessa identica dedizione che metti nei tuoi progetti più grandi. Forse stai abbozzando una bacheca di obiettivi futuri o stai facendo una lunga e contemplativa passeggiata attraverso un giardino di sculture. La tua presenza con i piedi per terra fornisce un'ancora calmante per gli amici che oggi potrebbero sentirsi un po' confusi. Goditi la tranquilla dignità di fare esattamente ciò che vuoi, esattamente quando vuoi farlo.",
+      "love": "Un affetto costante e affidabile si dimostra molto più seducente di qualsiasi grande e sfacciato gesto in questo momento.",
+      "career": "Rifletti sulle tue aspirazioni a lungo termine con una tazza di robusto caffè nero e un taccuino rilegato in pelle.",
+      "wellness": "Fai qualche delicato movimento rotatorio di collo e spalle per rilasciare la tensione della settimana passata.",
+      "lucky_number": 88,
+      "lucky_color": "charcoal",
+      "mood": "grounded"
+    },
+    "aquarius": {
+      "overview": "La tua mente brulica di idee futuristiche e concetti stravaganti oggi, Acquario, facendoti sentire come uno scienziato pazzo che ha appena inventato un modo migliore per fare il toast. Condividi le tue teorie più strane ed eccentriche con gli amici che apprezzano il tuo marchio unico di genio eccentrico. Potresti ritrovarti a organizzare un raduno virtuale improvvisato o a tuffarti in un hobby tecnologico all'avanguardia. Non preoccuparti di cercare di rientrare in schemi convenzionali oggi, perché la tua adorabile stranezza è la tua risorsa più grande in assoluto.",
+      "love": "L'affinità intellettuale è il tuo linguaggio d'amore definitivo; scambiatevi curiosità bizzarre e ridete fino a farvi male alle costole.",
+      "career": "Un concetto futuristico che proponi per un'impresa creativa catturerà l'attenzione delle menti più fantasiose della stanza.",
+      "wellness": "Disconnettiti da tutti gli schermi per due ore filate per dare una tregua al tuo sistema nervoso sovraccarico.",
+      "lucky_number": 11,
+      "lucky_color": "electric-blue",
+      "mood": "innovative"
+    },
+    "pisces": {
+      "overview": "Il velo tra la realtà e la pura immaginazione è deliziosamente sottile per te oggi, Pesci, trasformando questa domenica in una tela per i tuoi vividi sogni ad occhi aperti. Prendi in mano un pennello, scrivi una melodia struggentemente bella o semplicemente fissa la finestra mentre una colonna sonora cinematografica suona nelle tue cuffie. La tua empatia è notevolmente alta, rendendoti un ascoltatore meraviglioso per chiunque abbia bisogno di una spalla su cui piangere. Avvolgiti in tenui tonalità pastello, bevi molta acqua e lascia che il tuo spirito alla deriva fluttui pacificamente sulle onde delicate della tua creatività senza confini.",
+      "love": "Il romanticismo poetico e gli sguardi pieni di anima ti fanno sentire come se fossi il protagonista del tuo film indipendente.",
+      "career": "Sognare ad occhi aperti è in realtà un lavoro produttivo per te in questo momento, quindi lascia vagare liberamente la tua immaginazione.",
+      "wellness": "Ascolta onde oceaniche ambientali o canti di balene mentre ti addormenti per un pisolino pomeridiano tanto necessario.",
+      "lucky_number": 3,
+      "lucky_color": "lavender",
+      "mood": "etheral"
+    }
+  }
+}

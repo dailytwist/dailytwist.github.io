@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-25",
+  "slug": "object-pronouns",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🎁",
+  "title": "Pronomes Objeto: Me, You, Him, Her, It, Us, Them",
+  "summary": "Aprenda a usar os pronomes objeto em inglês. Essas palavras substituem pessoas e coisas depois de verbos de ação.",
+  "sections": [
+    {
+      "h": "O que são Pronomes Objeto?",
+      "p": "Usamos pronomes do caso reto como I, he e she antes do verbo. Mas quando alguém ou alguma coisa recebe a ação, usamos pronomes objeto como me, him e her depois do verbo. Eles tornam nossas frases mais curtas e soam muito mais naturais.",
+      "ex": [
+        {
+          "en": "I love my dog. I feed it every day.",
+          "mean": "usamos 'it' para substituir 'my dog' depois do verbo"
+        },
+        {
+          "en": "Sarah is my friend. I like her a lot.",
+          "mean": "usamos 'her' para substituir 'Sarah' depois do verbo"
+        }
+      ]
+    },
+    {
+      "h": "Pronomes no Singular: Me, You, Him, Her, It",
+      "p": "Use 'me' para você mesmo, 'you' para a pessoa que está ouvindo, 'him' para um homem, 'her' para uma mulher e 'it' para um animal ou coisa. Eles sempre vêm depois de um verbo de ação ou após preposições como with, to ou for.",
+      "ex": [
+        {
+          "en": "Can you help me please?",
+          "mean": "pedindo para outra pessoa ajudar quem fala"
+        },
+        {
+          "en": "John is nice. I work with him.",
+          "mean": "usando 'him' depois da preposição 'with'"
+        },
+        {
+          "en": "Where is my phone? I need it.",
+          "mean": "usando 'it' para falar sobre o telefone"
+        }
+      ]
+    },
+    {
+      "h": "Pronomes no Plural: Us e Them",
+      "p": "Use 'us' quando você e outras pessoas recebem a ação. Use 'them' quando duas ou mais pessoas, animais ou coisas recebem a ação. Assim como os pronomes no singular, estes sempre vão depois do verbo ou da preposição.",
+      "ex": [
+        {
+          "en": "Our teacher gives us a lot of homework.",
+          "mean": "o professor passa lição de casa para quem fala e para os outros"
+        },
+        {
+          "en": "Those shoes are cool. I want them.",
+          "mean": "usando 'them' para falar sobre sapatos no plural"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "me",
+      "mean": "pronome objeto para I"
+    },
+    {
+      "en": "you",
+      "mean": "pronome objeto para you"
+    },
+    {
+      "en": "him",
+      "mean": "pronome objeto para he"
+    },
+    {
+      "en": "her",
+      "mean": "pronome objeto para she"
+    },
+    {
+      "en": "it",
+      "mean": "pronome objeto para coisas"
+    },
+    {
+      "en": "us",
+      "mean": "pronome objeto para we"
+    },
+    {
+      "en": "them",
+      "mean": "pronome objeto para they"
+    }
+  ],
+  "tip": "Pense nos pronomes objeto como os receptores da ação. O sujeito faz a ação, e o objeto a recebe!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Mary is talking to ___.",
+      "choices": [
+        "he",
+        "him",
+        "they"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I have a new cat. I love ___ very much.",
+      "choices": [
+        "it",
+        "her",
+        "us"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Can you help ___? I cannot carry this bag.",
+      "choices": [
+        "she",
+        "they",
+        "me"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "My parents are cooking dinner for ___.",
+      "choices": [
+        "we",
+        "us",
+        "he"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Look at those birds! Can you see ___?",
+      "choices": [
+        "them",
+        "it",
+        "him"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Tom is my best friend. I play tennis with ___ every weekend.",
+      "choices": [
+        "she",
+        "they",
+        "him"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

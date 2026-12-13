@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-28",
+  "slug": "money-and-banking",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "💳",
+  "title": "الحديث عن المال والخدمات المصرفية",
+  "summary": "تعلم كلمات مفيدة لإدارة أموالك في البنك. ستدرب على كيفية التحدث عن الادخار، والإنفاق، واستخدام الحسابات.",
+  "sections": [
+    {
+      "h": "الحفاظ على أموالك آمنة",
+      "p": "عندما يكون لديك مال، فإنك تحتاج إلى مكان آمن لوضعه فيه. البنك هو مؤسسة تحافظ على أموالك آمنة. يمكنك فتح حساب بانكي، وهو مساحتك الشخصية في البنك. كل شهر، قد تحصل على كشف حساب بنكي. هذه ورقة أو ملف رقمي يوضح كل الأموال التي تدخل وتخرج منك.",
+      "ex": [
+        {
+          "en": "I need to open a new bank account today.",
+          "mean": "أريد بدء علاقة جديدة مع البنك للحفاظ على أموالي."
+        },
+        {
+          "en": "Please check your bank statement to see where your money went.",
+          "mean": "انظر إلى قائمة العمليات المالية الأخيرة الخاصة بك."
+        }
+      ]
+    },
+    {
+      "h": "إيداع الأموال وسحبها",
+      "p": "عندما تعمل، يمنحك صاحب العمل المال. يمكنك إيداع هذا المال في حسابك، مما يعني أنك تضعه فيه. عندما تحتاج إلى نقود كاش لشراء طعام أو ملابس، يمكنك سحب الأموال، مما يعني أنك تخرجها من حسابك باستخدام صراف آلي (ATM) أو بالتحدث إلى موظف الخزينة.",
+      "ex": [
+        {
+          "en": "I will deposit my paycheck into my savings account.",
+          "mean": "سأضع الأموال التي كسبتها في البنك."
+        },
+        {
+          "en": "I need to withdraw some cash for the bus.",
+          "mean": "يجب أن أخرج أموالاً نقدية من جهاز الصراف الآلي."
+        }
+      ]
+    },
+    {
+      "h": "الادخار للمستقبل",
+      "p": "من الجيد دائماً جانباً بعض المال لوقت لاحق. يُعرف هذا بادخار المال. يمكنك وضع أموال إضافية في حساب توفير. أحياناً، يمنحك البنك قليلًا من المال الإضافي مكافأة على الاحتفاظ بأموالك هناك. يُسمى هذا المال الإضافي فائدة.",
+      "ex": [
+        {
+          "en": "I am trying to save money for a nice holiday.",
+          "mean": "أنا أحتفظ بأموالي بدلاً من إنفاقها الآن."
+        },
+        {
+          "en": "This account gives me a good rate of interest.",
+          "mean": "يدفع لي البنك مبلغاً إضافياً قليلاً لاستخدام حسابهم."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "bank account",
+      "mean": "مساحة شخصية في البنك"
+    },
+    {
+      "en": "deposit",
+      "mean": "وضع المال في"
+    },
+    {
+      "en": "withdraw",
+      "mean": "سحب المال"
+    },
+    {
+      "en": "savings account",
+      "mean": "حساب لادخار المال"
+    },
+    {
+      "en": "bank statement",
+      "mean": "قائمة العمليات المالية"
+    },
+    {
+      "en": "interest",
+      "mean": "مال إضافي من البنك"
+    },
+    {
+      "en": "ATM",
+      "mean": "صراف آلي"
+    }
+  ],
+  "tip": "حاول تسمية الأشياء من حولك بكلمات المصارف الإنجليزية، مثل كتابة 'ATM' على صورة لجهاز صراف آلي لتذكرها بسهولة.",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I need to ___ some money out of the machine to buy lunch.",
+      "choices": [
+        "deposit",
+        "withdraw",
+        "save"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "She wants to open a new ___ at the local bank.",
+      "choices": [
+        "bank account",
+        "ATM",
+        "statement"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Every month, I look at my ___ to see my spending.",
+      "choices": [
+        "interest",
+        "cash",
+        "bank statement"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I will ___ my paycheck into the bank this afternoon.",
+      "choices": [
+        "deposit",
+        "withdraw",
+        "borrow"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "The bank pays me a little ___ on the money I keep there.",
+      "choices": [
+        "statement",
+        "interest",
+        "account"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I need to find an ___ to get some paper money.",
+      "choices": [
+        "account",
+        "interest",
+        "ATM"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

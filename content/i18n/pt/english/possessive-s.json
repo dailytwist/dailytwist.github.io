@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-25",
+  "slug": "possessive-s",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🏠",
+  "title": "Possessive 's e Whose",
+  "summary": "Você vai aprender como indicar de quem é algo. Também vai aprender a fazer perguntas sobre quem são os donos das coisas.",
+  "sections": [
+    {
+      "h": "Usando o Possessive 's",
+      "p": "Usamos um apóstrofo e a letra s ('s) depois do nome de uma pessoa ou de um substantivo para mostrar que algo pertence a ela. Por exemplo, se o telefone pertence à Anna, dizemos Anna's phone. Se pertence à minha irmã, dizemos my sister's bag. Sempre coloque o dono primeiro, e a coisa que ele possui logo em seguida.",
+      "ex": [
+        {
+          "en": "This is John's car.",
+          "mean": "O carro pertence ao John."
+        },
+        {
+          "en": "My brother's room is big.",
+          "mean": "O quarto pertence ao meu irmão."
+        }
+      ]
+    },
+    {
+      "h": "Perguntando com Whose",
+      "p": "Usamos a palavra interrogativa 'Whose' para perguntar de quem é algo. Quando queremos saber quem é o dono de um item específico, colocamos o substantivo logo depois de 'Whose'. Por exemplo, perguntamos 'Whose jacket is this?' ou 'Whose keys are these?' para descobrir quem é o dono.",
+      "ex": [
+        {
+          "en": "Whose pen is this?",
+          "mean": "De quem é esta caneta?"
+        },
+        {
+          "en": "Whose shoes are those?",
+          "mean": "A quem pertencem aqueles sapatos?"
+        }
+      ]
+    },
+    {
+      "h": "Respostas Curtas",
+      "p": "Quando alguém faz uma pergunta com 'Whose', podemos responder de várias maneiras diferentes. Podemos usar o possessive 's com um nome, ou podemos usar pronomes possessivos como 'mine', 'yours' ou 'his'. Manter suas respostas curtas e claras ajuda as pessoas a entenderem você rapidamente nas conversas do dia a dia.",
+      "ex": [
+        {
+          "en": "It's Sarah's.",
+          "mean": "O item pertence à Sarah."
+        },
+        {
+          "en": "They are mine.",
+          "mean": "Os itens pertencem a mim."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "possessive 's",
+      "mean": "indica posse"
+    },
+    {
+      "en": "whose",
+      "mean": "perguntando de quem é"
+    },
+    {
+      "en": "belong",
+      "mean": "pertencer a"
+    },
+    {
+      "en": "owner",
+      "mean": "pessoa que tem isso"
+    },
+    {
+      "en": "mine",
+      "mean": "que pertence a mim"
+    },
+    {
+      "en": "yours",
+      "mean": "que pertence a você"
+    },
+    {
+      "en": "item",
+      "mean": "coisa"
+    }
+  ],
+  "tip": "Lembre-se: coloque o dono primeiro com o 's, depois a coisa que ele possui. Por exemplo, 'Tom's cat'!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "This is ___ book. (Maria)",
+      "choices": [
+        "Maria",
+        "Marias",
+        "Maria's"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "___ bag is this?",
+      "choices": [
+        "Whose",
+        "Who's",
+        "Who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "These are my ___ keys.",
+      "choices": [
+        "father",
+        "father's",
+        "fathers"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "___ phone is ringing?",
+      "choices": [
+        "Whose",
+        "Whoses",
+        "Who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "It is ___ laptop. (David)",
+      "choices": [
+        "Davids",
+        "David",
+        "David's"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "___ jacket is on the chair?",
+      "choices": [
+        "Who",
+        "Whose",
+        "What"
+      ],
+      "answer_index": 1
+    }
+  ]
+}
