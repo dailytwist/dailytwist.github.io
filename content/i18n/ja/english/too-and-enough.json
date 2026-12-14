@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-28",
+  "slug": "too-and-enough",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "⚖️",
+  "title": "Too と Enough の使い方",
+  "summary": "too と enough を使って、量や限界について話す方法を学びます。何かが必要以上だったり、足りなかったりする状態を表現する練習をしましょう。",
+  "sections": [
+    {
+      "h": "Too の使い方",
+      "p": "形容詞や副詞の前に「too」を置くと、「望んだり必要としたりする以上にある（多すぎる・〜すぎる）」という意味になります。何かに問題があるというネガティブなニュアンスが含まれます。例えば、コーヒーが熱すぎる場合、今すぐ飲むことができません。余分すぎて困ってしまう状態です。",
+      "ex": [
+        {
+          "en": "This jacket is too small for me.",
+          "mean": "ジャケットが必要なサイズより小さいです。"
+        },
+        {
+          "en": "The music is too loud in this room.",
+          "mean": "聞きたくないほど音が大きいです。"
+        },
+        {
+          "en": "He drove too fast on the wet road.",
+          "mean": "安全とは言えないほどスピードが出ていました。"
+        }
+      ]
+    },
+    {
+      "h": "形容詞と Enough の使い方",
+      "p": "形容詞や副詞のあとに「enough」を置くと、「必要十分なだけある」という意味になります。たいていポジティブなニュアンスがあります。語順に注目してください：まず形容詞、そのあとに「enough」がきます。十分温かいのであれば、それは良い状態です。",
+      "ex": [
+        {
+          "en": "Are you warm enough in that coat?",
+          "mean": "ちょうどよい温かさはありますか？"
+        },
+        {
+          "en": "This room is big enough for our meeting.",
+          "mean": "サイズは私たちのニーズを満たしています。"
+        },
+        {
+          "en": "She didn't run fast enough to win the race.",
+          "mean": "彼女のスピードは必要量よりも遅かったです。"
+        }
+      ]
+    },
+    {
+      "h": "名詞と Enough の使い方",
+      "p": "また、「enough」を名詞と一緒に使って、適切な量を表すこともできます。ただし、ここでは語順が異なるので注意してください！「enough」は名詞の「前」にきます。「enough money（十分なお金）」や「enough time（十分な時間）」のように言います。",
+      "ex": [
+        {
+          "en": "I have enough money to buy lunch.",
+          "mean": "私は適正なお金を持っています。"
+        },
+        {
+          "en": "We don't have enough time for this game.",
+          "mean": "私たちは必要な時間が足りません。"
+        },
+        {
+          "en": "Do you have enough chairs for everyone?",
+          "mean": "椅子の数は足りていますか？"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "too",
+      "mean": "必要以上"
+    },
+    {
+      "en": "enough",
+      "mean": "適切な量"
+    },
+    {
+      "en": "adjective",
+      "mean": "形容詞"
+    },
+    {
+      "en": "noun",
+      "mean": "物や人"
+    },
+    {
+      "en": "loud",
+      "mean": "うるさい"
+    },
+    {
+      "en": "safe",
+      "mean": "安全に"
+    },
+    {
+      "en": "possess",
+      "mean": "持っている"
+    }
+  ],
+  "tip": "ポイント：「Too」は形容詞の「前」（too hot）にきますが、「enough」は形容詞の「後」（hot enough）、そして名詞の「前」（enough water）にきます。",
+  "quiz": [
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "Put on a sweater. It is ___ cold outside today.",
+      "choices": [
+        "enough",
+        "too",
+        "to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "I can't buy this phone. It is not cheap ___.",
+      "choices": [
+        "too",
+        "enough",
+        "many"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "We have ___ food for all our guests.",
+      "choices": [
+        "too",
+        "enough",
+        "to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "Please turn down the TV. It is ___ loud!",
+      "choices": [
+        "enough",
+        "too",
+        "so much"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "Can we go home now? I am tired ___.",
+      "choices": [
+        "too",
+        "enough",
+        "very"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "He made mistakes because he worked ___ quickly.",
+      "choices": [
+        "enough",
+        "too",
+        "many"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-14",
+  "title": "Desafio de Trivia Diário de 14 de dezembro de 2026",
+  "questions": [
+    {
+      "category": "geography",
+      "question": "Qual país sul-americano sem litoral tem duas capitais constitucionais, Sucre e La Paz?",
+      "options": [
+        "Uruguay",
+        "Bolívia",
+        "Paraguai",
+        "Equador"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Sucre é designada como a capital constitucional e judicial, enquanto La Paz serve como a sede do governo e capital administrativa."
+    },
+    {
+      "category": "science",
+      "question": "Qual é o principal gás que compõe a atmosfera de Vênus?",
+      "options": [
+        "Dióxido de carbono",
+        "Hidrogênio",
+        "Nitrogênio",
+        "Oxigênio"
+      ],
+      "answer_index": 0,
+      "fun_fact": "O dióxido de carbono compõe cerca de 96,5 por cento da atmosfera de Vênus, gerando um efeito estufa descontrolado."
+    },
+    {
+      "category": "history",
+      "question": "A histórica Queda do Muro de Berlim, que marcou o desmoronamento da Cortina de Ferro, ocorreu em novembro de qual ano?",
+      "options": [
+        "1991",
+        "1989",
+        "1987",
+        "1993"
+      ],
+      "answer_index": 1,
+      "fun_fact": "A queda do Muro de Berlim abriu caminho para a reunificação alemã, que foi formalmente concluída menos de um ano depois, em outubro de 1990."
+    },
+    {
+      "category": "movies & pop culture",
+      "question": "Qual filme de Quentin Tarantino de 1994 apresenta uma famosa cena de concurso de dança em um restaurante retrô chamado Jack Rabbit Slim's?",
+      "options": [
+        "Pulp Fiction",
+        "Kill Bill: Vol. 1",
+        "Jackie Brown",
+        "Reservoir Dogs"
+      ],
+      "answer_index": 0,
+      "fun_fact": "A icônica cena de dança traz John Travolta e Uma Thurman dançando ao som da música 'You Never Can Tell' de Chuck Berry."
+    },
+    {
+      "category": "food",
+      "question": "Qual é a principal base alcoólica usada no clássico coquetel francês conhecido como Sidecar?",
+      "options": [
+        "Rum",
+        "Tequila",
+        "Gin",
+        "Conhaque"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Um Sidecar tradicional é feito com conhaque, licor de laranja e suco de limão."
+    },
+    {
+      "category": "animals",
+      "question": "Qual é o termo usado para um grupo de rinocerontes?",
+      "options": [
+        "Tribo",
+        "Bonde",
+        "Matilha",
+        "Manada"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Um grupo de rinocerontes é chamado de forma única por uma palavra em inglês que significa colisão, o que é bem adequado devido ao seu tamanho massivo e capacidade de investida."
+    },
+    {
+      "category": "sports",
+      "question": "No esporte de curling, qual equipamento é usado para varrer o gelo na frente da pedra em movimento?",
+      "options": [
+        "Vassoura",
+        "Remo",
+        "Varinha",
+        "Escova"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Os competidores modernos de curling usam escovas sintéticas especializadas em vez de vassouras de palha tradicionais para derreter e varrer detritos microscópicos."
+    },
+    {
+      "category": "language",
+      "question": "Qual termo linguístico é usado para descrever palavras como 'buzz', 'hiss' e 'murmur' que imitam foneticamente o som que descrevem?",
+      "options": [
+        "Palíndromo",
+        "Acrônimo",
+        "Onomatopeia",
+        "Oximoro"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Palavras onomatopeicas geralmente variam um pouco entre diferentes idiomas porque são interpretações humanas de sons naturais."
+    },
+    {
+      "category": "space",
+      "question": "Qual planeta anão localizado no cinturão de asteroides é o maior objeto nessa região e foi originalmente classificado como planeta quando descoberto?",
+      "options": [
+        "Eris",
+        "Ceres",
+        "Plutão",
+        "Haumea"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Ceres representa cerca de um terço da massa total de todo o cinturão de asteroides."
+    },
+    {
+      "category": "history",
+      "question": "A antiga rede de rotas comerciais conhecida como Rota da Seda conectava principalmente a China a qual grande região?",
+      "options": [
+        "Escandinávia",
+        "O Mediterrâneo",
+        "Polinésia",
+        "África Subsaariana"
+      ],
+      "answer_index": 1,
+      "fun_fact": "A Rota da Seda não era uma única rodovia asfaltada, mas sim uma vasta teia de rotas de caravanas interconectadas que ligavam o Leste Asiático ao mundo mediterrâneo."
+    }
+  ]
+}

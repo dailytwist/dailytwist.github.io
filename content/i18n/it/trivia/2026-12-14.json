@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-14",
+  "title": "Sfida Trivia del Giorno - 14 Dicembre 2026",
+  "questions": [
+    {
+      "category": "geografia",
+      "question": "Quale paese sudamericano senza sbocco al mare ha due capitali costituzionali, Sucre e La Paz?",
+      "options": [
+        "Uruguay",
+        "Bolivia",
+        "Paraguay",
+        "Ecuador"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Sucre è designata come capitale costituzionale e giudiziaria, mentre La Paz funge da sede del governo e capitale amministrativa."
+    },
+    {
+      "category": "scienza",
+      "question": "Qual è il gas principale che compone l'atmosfera di Venere?",
+      "options": [
+        "Anidride carbonica",
+        "Idrogeno",
+        "Azoto",
+        "Ossigeno"
+      ],
+      "answer_index": 0,
+      "fun_fact": "L'anidride carbonica costituisce circa il 96,5% dell'atmosfera di Venere, creando un effetto serra galoppante."
+    },
+    {
+      "category": "storia",
+      "question": "La storica caduta del Muro di Berlino, che ha segnato il crollo della Cortina di Ferro, è avvenuta nel novembre di quale anno?",
+      "options": [
+        "1991",
+        "1989",
+        "1987",
+        "1993"
+      ],
+      "answer_index": 1,
+      "fun_fact": "La caduta del Muro di Berlino ha spianato la strada alla riunificazione tedesca, formalmente conclusasi meno di un anno dopo, nell'ottobre del 1990."
+    },
+    {
+      "category": "cinema e cultura pop",
+      "question": "Quale film del 1994 di Quentin Tarantino include la celebre scena della gara di twist in un ristorante in stile rétro chiamato Jack Rabbit Slim's?",
+      "options": [
+        "Pulp Fiction",
+        "Kill Bill: Vol. 1",
+        "Jackie Brown",
+        "Reservoir Dogs"
+      ],
+      "answer_index": 0,
+      "fun_fact": "L'iconica scena di ballo vede protagonisti John Travolta e Uma Thurman che ballano sulle note della canzone di Chuck Berry 'You Never Can Tell'."
+    },
+    {
+      "category": "cucina",
+      "question": "Qual è la principale base alcolica utilizzata in un classico cocktail francese noto come Sidecar?",
+      "options": [
+        "Rum",
+        "Tequila",
+        "Gin",
+        "Cognac"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Il tradizionale Sidecar è preparato con cognac, liquore all'arancio e succo di limone."
+    },
+    {
+      "category": "animali",
+      "question": "Come viene definito un gruppo di rinoceronti?",
+      "options": [
+        "Tribù",
+        "Crash",
+        "Branco",
+        "Mandria"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Un gruppo di rinoceronti viene chiamato in inglese 'crash' (scontro/fracasso), un termine decisamente appropriato viste le loro enormi dimensioni e la capacità di caricare."
+    },
+    {
+      "category": "sport",
+      "question": "Nel curling, quale attrezzatura viene utilizzata per spazzare il ghiaccio davanti alla pietra in movimento?",
+      "options": [
+        "Scope",
+        "Pagaia",
+        "Bacchetta",
+        "Spazzola"
+      ],
+      "answer_index": 3,
+      "fun_fact": "I moderni atleti di curling usano speciali spazzole sintetiche anziché le tradizionali scope di saggina per sciogliere e spazzare via i detriti microscopici."
+    },
+    {
+      "category": "lingua",
+      "question": "Quale termine linguistico viene usato per descrivere parole come 'ronzio', 'sibilo' e 'mormorio' che imitano foneticamente il suono che descrivono?",
+      "options": [
+        "Palindromo",
+        "Acronimo",
+        "Onomatopea",
+        "Ossimoro"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Le parole onomatopeiche spesso variano leggermente da una lingua all'altra perché sono interpretazioni umane dei suoni naturali."
+    },
+    {
+      "category": "spazio",
+      "question": "Quale pianeta nano situato nella fascia principale degli asteroidi è il corpo più grande di quella regione ed è stato originariamente classificato come pianeta al momento della sua scoperta?",
+      "options": [
+        "Eris",
+        "Cerere",
+        "Plutone",
+        "Haumea"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Cerere rappresenta circa un terzo della massa totale dell'intera fascia di asteroidi."
+    },
+    {
+      "category": "storia",
+      "question": "L'antica rete commerciale nota come Via della Seta collegava principalmente la Cina con quale grande regione?",
+      "options": [
+        "Scandinavia",
+        "Il Mediterraneo",
+        "Polinesia",
+        "Africa subsahariana"
+      ],
+      "answer_index": 1,
+      "fun_fact": "La Via della Seta non era un'unica autostrada asfaltata, bensì una vasta rete di rotte di carovane interconnesse che collegavano l'Asia orientale al mondo mediterraneo."
+    }
+  ]
+}

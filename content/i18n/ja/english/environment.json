@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-28",
+  "slug": "environment",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "🌳",
+  "title": "自然と環境について話そう",
+  "summary": "このレッスンでは、自然や地球について話すときに役立つ英語の単語を学びます。また、日常会話の中で実際にそれらの単語を使う練習もします。",
+  "sections": [
+    {
+      "h": "自然を守る",
+      "p": "地球を救うことについて話すとき、私たちは「protect（守る）」や「recycle（リサイクルする）」といった言葉をよく使います。自然を守るとは、動物や植物を危険から守り、安全な状態に保つことです。リサイクルとは、紙やプラスチックなどの古いものを新しい製品に生まれ変わらせ、無駄に廃棄しないようにすることです。こうした行動は、私たちの環境をすべての人にとって清潔で健康に保つ助けとなります。",
+      "ex": [
+        {
+          "en": "We must protect local wildlife in our forests.",
+          "mean": "動物や鳥たちを安全に守る必要がある。"
+        },
+        {
+          "en": "I always recycle my glass and plastic bottles.",
+          "mean": "新しい製品に生まれ変わらせるために、古いボトルを専用のゴミ箱に入れている。"
+        }
+      ]
+    },
+    {
+      "h": "エネルギーとゴミ",
+      "p": "私たちは毎日、エネルギーを使い、ゴミを出しています。地球を助けるために、部屋を出るときには電気を消してエネルギーを節約するよう心がけましょう。また、買い物に行くときは繰り返し使えるバッグを使い、プラスチックゴミを減らすことも大切です。日々のちょっとした変化が、私たちの地球にとって大きな違いを生み出します。",
+      "ex": [
+        {
+          "en": "Please turn off the lights to save energy.",
+          "mean": "必要のないときは電気の使用をやめよう。"
+        },
+        {
+          "en": "She uses a reusable shopping bag every day.",
+          "mean": "彼女は新しいプラスチック製の袋を買う代わりに、同じバッグを何度も使っている。"
+        }
+      ]
+    },
+    {
+      "h": "きれいな空気と水",
+      "p": "きれいな空気と水は、すべての生き物にとって大切です。車や工場からの汚染物質は空気を汚し、私たちの健康に害を及ぼします。木を植えることは、自然の力で空気をきれいにするのに役立ちます。また、川や海にゴミを捨てないことで、水辺の環境もきれいに保たなければなりません。",
+      "ex": [
+        {
+          "en": "Planting trees helps to clean our air.",
+          "mean": "新しい木々が、呼吸しやすいきれいな空気を作ってくれる。"
+        },
+        {
+          "en": "We need to stop plastic pollution in the ocean.",
+          "mean": "海にプラスチックを捨てるのを絶対にやめなければならない。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "environment",
+      "mean": "自然界"
+    },
+    {
+      "en": "protect",
+      "mean": "安全に守る"
+    },
+    {
+      "en": "recycle",
+      "mean": "古い材料を再利用する"
+    },
+    {
+      "en": "pollution",
+      "mean": "汚れた空気や水"
+    },
+    {
+      "en": "save energy",
+      "mean": "電気の消費を抑える"
+    },
+    {
+      "en": "rubbish",
+      "mean": "ゴミや廃棄物"
+    },
+    {
+      "en": "wildlife",
+      "mean": "動植物"
+    },
+    {
+      "en": "reusable",
+      "mean": "再び使用できる"
+    }
+  ],
+  "tip": "付箋を使って、部屋の中にある3つのものに自然に関する英語の名前を貼ってみましょう。毎日目にすることで、より早く覚えられますよ！",
+  "quiz": [
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "We put plastic bottles in a special bin to ___ them.",
+      "choices": [
+        "waste",
+        "recycle",
+        "pollute"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "Smoke from cars and factories causes air ___.",
+      "choices": [
+        "pollution",
+        "wildlife",
+        "energy"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "It is important to ___ animals and plants in the forest.",
+      "choices": [
+        "harm",
+        "drop",
+        "protect"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "Turn off the lights when you leave to ___ energy.",
+      "choices": [
+        "save",
+        "burn",
+        "waste"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "Please do not drop your ___ on the ground; use the bin.",
+      "choices": [
+        "nature",
+        "rubbish",
+        "air"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "Using a ___ bag helps us stop buying new plastic bags.",
+      "choices": [
+        "dirty",
+        "broken",
+        "reusable"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

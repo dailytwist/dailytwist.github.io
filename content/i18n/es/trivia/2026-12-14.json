@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-14",
+  "title": "Desafío de Trivia Diario del 14 de diciembre de 2026",
+  "questions": [
+    {
+      "category": "geografía",
+      "question": "¿Qué país sudamericano sin salida al mar tiene dos capitales constitucionales, Sucre y La Paz?",
+      "options": [
+        "Uruguay",
+        "Bolivia",
+        "Paraguay",
+        "Ecuador"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Sucre está designada como la capital constitucional y judicial, mientras que La Paz es la sede del gobierno y la capital administrativa."
+    },
+    {
+      "category": "ciencia",
+      "question": "¿Cuál es el gas principal que compone la atmósfera de Venus?",
+      "options": [
+        "Dióxido de carbono",
+        "Hidrógeno",
+        "Nitrógeno",
+        "Oxígeno"
+      ],
+      "answer_index": 0,
+      "fun_fact": "El dióxido de carbono representa aproximadamente el 96,5 por ciento de la atmósfera de Venus, lo que genera un efecto invernadero desbocado."
+    },
+    {
+      "category": "historia",
+      "question": "¿En qué año de noviembre ocurrió la histórica caída del Muro de Berlín, que marcó el derrumbe del Telón de Acero?",
+      "options": [
+        "1991",
+        "1989",
+        "1987",
+        "1993"
+      ],
+      "answer_index": 1,
+      "fun_fact": "La caída del Muro de Berlín abrió el camino para la reunificación alemana, que se concretó formalmente menos de un año después, en octubre de 1990."
+    },
+    {
+      "category": "cine y cultura pop",
+      "question": "¿Qué película de Quentin Tarantino de 1994 incluye una famosa escena de concurso de baile en un restaurante retro llamado Jack Rabbit Slim's?",
+      "options": [
+        "Pulp Fiction",
+        "Kill Bill: Vol. 1",
+        "Jackie Brown",
+        "Reservoir Dogs"
+      ],
+      "answer_index": 0,
+      "fun_fact": "En la icónica escena de baile aparecen John Travolta y Uma Thurman bailando la canción 'You Never Can Tell' de Chuck Berry."
+    },
+    {
+      "category": "gastronomía",
+      "question": "¿Cuál es la base alcohólica principal que se utiliza en el clásico cóctel francés conocido como Sidecar?",
+      "options": [
+        "Ron",
+        "Tequila",
+        "Ginebra",
+        "Coñac"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Un Sidecar tradicional se prepara con coñac, licor de naranja y jugo de limón."
+    },
+    {
+      "category": "animales",
+      "question": "¿Cómo se le llama a un grupo de rinocerontes?",
+      "options": [
+        "Tribu",
+        "Manada",
+        "Jauría",
+        "Tropilla"
+      ],
+      "answer_index": 1,
+      "fun_fact": "A un grupo de rinocerontes se le llama peculiarmente una manada (crash en inglés), lo cual es muy apropiado dado su gran tamaño y su capacidad de embestir."
+    },
+    {
+      "category": "deportes",
+      "question": "En el deporte del curling, ¿qué equipo se utiliza para barrer el hielo frente a la piedra en movimiento?",
+      "options": [
+        "Escoba",
+        "Paleta",
+        "Vara",
+        "Cepillo"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Los competidores modernos de curling utilizan cepillos sintéticos especializados en lugar de las escobas de maíz tradicionales para derretir y barrer los residuos microscópicos."
+    },
+    {
+      "category": "lenguaje",
+      "question": "¿Qué término lingüístico se utiliza para describir palabras como 'zumbido', 'siseo' y 'murmullo' que imitan fonéticamente el sonido que describen?",
+      "options": [
+        "Palíndromo",
+        "Acrónimo",
+        "Onomatopeya",
+        "Oxímoron"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Las palabras onomatopéyicas a menudo varían ligeramente entre los diferentes idiomas porque son interpretaciones humanas de sonidos naturales."
+    },
+    {
+      "category": "espacio",
+      "question": "¿Qué planeta enano ubicado en el cinturón de asteroides es el objeto más grande de esa región y originalmente fue clasificado como planeta tras su descubrimiento?",
+      "options": [
+        "Eris",
+        "Ceres",
+        "Plutón",
+        "Haumea"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Ceres representa aproximadamente un tercio de la masa total de todo el cinturón de asteroides."
+    },
+    {
+      "category": "historia",
+      "question": "¿Con qué gran región conectaba principalmente la antigua red comercial conocida como la Ruta de la Seda?",
+      "options": [
+        "Escandinavia",
+        "El Mediterráneo",
+        "Polinesia",
+        "África subsahariana"
+      ],
+      "answer_index": 1,
+      "fun_fact": "La Ruta de la Seda no era una sola carretera pavimentada, sino una vasta red de rutas de caravanas interconectadas que unían el Este de Asia con el mundo mediterráneo."
+    }
+  ]
+}

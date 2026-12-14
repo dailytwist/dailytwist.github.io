@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-28",
+  "slug": "wish-and-if-only",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "💭",
+  "title": "後悔を語る：「wish」と「if only」の使い分け",
+  "summary": "wish や if only を使って、変えたいことについて話す方法を学びましょう。現在と過去の後悔を表現するコツをマスターします。",
+  "sections": [
+    {
+      "h": "現在に対する願い（Wishes for the Present）",
+      "p": "wish や if only の後に過去形を続けると、現在変えたいけれども変えられないことについて話すことができます。過去形の動詞を使いますが、話しているのは「今」のことです。今日の現実とは違う状況を強く望むときにとても便利です。",
+      "ex": [
+        {
+          "en": "I wish I had more free time.",
+          "mean": "今、自由な時間が足りなくて悲しい。"
+        },
+        {
+          "en": "If only I lived closer to the beach.",
+          "mean": "今は海から遠くに住んでいるけれど、本当は海の近くに住みたい。"
+        },
+        {
+          "en": "She wishes she could speak French.",
+          "mean": "彼女は今フランス語を話せないが、話せるようになりたいと思っている。"
+        }
+      ]
+    },
+    {
+      "h": "過去に関する後悔（Regrets About the Past）",
+      "p": "過去に犯した間違いについて話したいときは、wish や if only の後に過去完了形（had ＋ 過去分詞）を使います。この文型を使うと、昨日や去年のことを振り返って「歴史を変えることはできなくても、別の結果になっていたらなぁ」と想像することができます。",
+      "ex": [
+        {
+          "en": "I wish I had studied harder for the exam.",
+          "mean": "以前一生懸命勉強しなかったので、今は悪い成績を後悔している。"
+        },
+        {
+          "en": "If only we had left the house earlier.",
+          "mean": "出発が遅れたため、電車に乗り遅れてしまった。"
+        }
+      ]
+    },
+    {
+      "h": "could と would で表すいらだたしい習慣（Annoying Habits with Could and Would）",
+      "p": "また、wish や if only の後に would を使うと、他人のいらいらする習慣への不満を表したり、状況が変わってほしいと願ったりすることができます。未来において自分が何かを変える能力について話すときは could を使います。",
+      "ex": [
+        {
+          "en": "I wish you would stop making that loud noise.",
+          "mean": "今うるさい音を立てているので、やめてほしい。"
+        },
+        {
+          "en": "If only it would stop raining.",
+          "mean": "今雨が降っているので、早く止んでほしい。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "wish",
+      "mean": "何かを別のものにしたいと思う"
+    },
+    {
+      "en": "if only",
+      "mean": "wish よりも強い表現"
+    },
+    {
+      "en": "regret",
+      "mean": "過去の行動を悲しむこと"
+    },
+    {
+      "en": "past simple",
+      "mean": "現在の願いを表す動詞の時制"
+    },
+    {
+      "en": "past perfect",
+      "mean": "had に過去分詞を続けたもの"
+    },
+    {
+      "en": "annoying habit",
+      "mean": "いらいらさせられる繰り返しの行動"
+    },
+    {
+      "en": "reality",
+      "mean": "実際の状況がどうなっているか"
+    }
+  ],
+  "tip": "現在の願いを表現するときは、時制を1つ過去へ戻さなければならないことを覚えておいてください。パラレルワールドを願っているようなものですよ！",
+  "quiz": [
+    {
+      "ask": "現在の願いを表す正しい形を選んでください",
+      "en": "I wish I ___ a bigger apartment.",
+      "choices": [
+        "have",
+        "had",
+        "will have",
+        "having"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "過去の後悔を表す正しい形を選んでください",
+      "en": "If only I ___ my phone at home yesterday.",
+      "choices": [
+        "didn't leave",
+        "hadn't left",
+        "haven't left",
+        "wouldn't leave"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "文を完成させるのに最も適したオプションを選んでください",
+      "en": "She wishes she ___ drive a car, but she is too young.",
+      "choices": [
+        "can",
+        "could",
+        "will",
+        "would"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "行動への不満を表す正しいフレーズを選んでください",
+      "en": "I wish you ___ leave your muddy shoes by the door.",
+      "choices": [
+        "won't",
+        "don't",
+        "wouldn't",
+        "haven't"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しいオプションを選択してください",
+      "en": "If only the weather ___ nicer tomorrow.",
+      "choices": [
+        "is",
+        "were",
+        "has been",
+        "will be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "過去の後悔を表す文を完成させてください",
+      "en": "He wishes he ___ the truth to his parents.",
+      "choices": [
+        "told",
+        "had told",
+        "tells",
+        "would tell"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

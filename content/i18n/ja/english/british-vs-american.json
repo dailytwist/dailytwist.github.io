@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-28",
+  "slug": "british-vs-american",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "🌍",
+  "title": "イギリス英語とアメリカ英語のちがい",
+  "summary": "イギリス英語とアメリカ英語で異なる、日常の単語を発見しよう。どちらも会話で正しく使えるように学ぼう。",
+  "sections": [
+    {
+      "h": "旅行とクルマ",
+      "p": "旅行やクルマについて話すとき、イギリス英語とアメリカ英語ではまったく違う単語が使われます。たとえば、クルマで荷物を載せる場所はイギリスでは boot ですが、アメリカでは trunk と呼ばれます。こうしたちがいを知っておくと、両方の国の人たちの話がすんなり理解できるようになります。",
+      "ex": [
+        {
+          "en": "Put your heavy bags in the boot of the car.",
+          "mean": "後ろの収納スペースに荷物を置いてください。"
+        },
+        {
+          "en": "I need to fill my car with gas before our long trip.",
+          "mean": "クルマにガソリンを入れないと。"
+        }
+      ]
+    },
+    {
+      "h": "家の中とまわり",
+      "p": "家の中や外でも、身の回りのものに違う名前が使われています。イギリスの建物で上の階に行きたいときは lift に乗ります。アメリカでは、まったく同じ機械を elevator と呼びます。玄関のすぐ外にある平らな地面は、イギリスでは garden かもしれませんが、アメリカ人はふつう yard と呼びます。",
+      "ex": [
+        {
+          "en": "My apartment is on the fifth floor, so I always take the lift.",
+          "mean": "上の階の自宅に行くために昇降機を使います。"
+        },
+        {
+          "en": "We like to sit outside in the garden when the weather is warm.",
+          "mean": "家のそばの芝生でのんびり過ごします。"
+        }
+      ]
+    },
+    {
+      "h": "ショッピングと洋服",
+      "p": "洋服を買うのも、海をまたいで英語がどう変わるかを知る楽しい方法です。寒くなると、イギリス人は jumper を着ます。アメリカ人も同じあたたかい服を着ますが、こちらは sweater と呼びます。さらに、使うお金は財布（wallet または purse）に入れて、ポケットにしまっておくことが多いでしょう。",
+      "ex": [
+        {
+          "en": "It is cold outside today, so wear your favourite jumper.",
+          "mean": "寒いので、あたたかいウールのトップスを着てください。"
+        },
+        {
+          "en": "I love wearing comfortable sneakers when I walk to work.",
+          "mean": "歩くときは柔らかいスポーツシューズを履くのが好きです。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "boot",
+      "mean": "自動車のトランク"
+    },
+    {
+      "en": "lift",
+      "mean": "エレベーター"
+    },
+    {
+      "en": "flat",
+      "mean": "アパート、マンション"
+    },
+    {
+      "en": "jumper",
+      "mean": "セーター"
+    },
+    {
+      "en": "trainer",
+      "mean": "スニーカー"
+    },
+    {
+      "en": "garden",
+      "mean": "庭"
+    },
+    {
+      "en": "holiday",
+      "mean": "休暇、バカンス"
+    },
+    {
+      "en": "chips",
+      "mean": "フライドポテト"
+    }
+  ],
+  "tip": "イギリスとアメリカの人気映画やテレビ番組を見てみよう。登場人物が日常のアイテムにどんな単語を使っているかに注目すると、もっと覚えやすくなるよ。",
+  "quiz": [
+    {
+      "ask": "「elevator」を表す正しいイギリス英語を選んでね",
+      "en": "My apartment is on the top floor, so I will take the ___.",
+      "choices": [
+        "lift",
+        "elevator",
+        "escalator"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "「jumper」を表すアメリカ英語を選んでね",
+      "en": "It is cold outside, so please put on a warm ___.",
+      "choices": [
+        "jacket",
+        "sweater",
+        "shirt"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "「apartment」を表す正しいイギリス英語を選んでね",
+      "en": "She lives in a small ___ near the city centre.",
+      "choices": [
+        "house",
+        "flat",
+        "room"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "「trainer」（靴）を表すアメリカ英語を選んでね",
+      "en": "I need to buy a new pair of comfortable ___ for running.",
+      "choices": [
+        "boots",
+        "sandals",
+        "sneakers"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "「car trunk」を表す正しいイギリス英語を選んでね",
+      "en": "Please put your suitcases in the ___ of the car.",
+      "choices": [
+        "boot",
+        "trunk",
+        "box"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "「holiday」を表すアメリカ英語を選んでね",
+      "en": "We are planning a wonderful summer ___ to the beach.",
+      "choices": [
+        "break",
+        "vacation",
+        "trip"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

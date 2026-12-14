@@ -1,0 +1,142 @@
+{
+  "date": "2026-10-28",
+  "slug": "third-conditional",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "🕰️",
+  "title": "後悔について話す",
+  "summary": "過去の失敗や逃したチャンスについて話すための「仮定法過去完了（第3条件）」の使い方を学びましょう。英語で「もしあの時～だったら」と別の過去を想像する方法を発見します。",
+  "sections": [
+    {
+      "h": "仮定法過去完了とは？",
+      "p": "仮定法過去完了は、過去に実際には起こらなかったことについて話すときに使います。もし違う過去があったらどうなっていたかを想像し、その結果について考えます。過去は変えられないため、この文法は後悔の気持ちを表現するのによく使われます。「if」に過去完了時制を続け、その後に「would have」と動詞の過去分詞を置いてこの文構造を作ります。",
+      "ex": [
+        {
+          "en": "If I had studied harder, I would have passed the test.",
+          "mean": "私は怠けていたのでテストに落ち、今はそれを悔やんでいる。"
+        },
+        {
+          "en": "If we had left earlier, we would have caught the train.",
+          "mean": "私たちは遅刻したので、電車に乗り遅れた。"
+        }
+      ]
+    },
+    {
+      "h": "文の作り方",
+      "p": "この文は2つのパートで構成されています。「if」のパートには「had」と動詞の過去分詞を使います。結果のパートには「would have」と動詞の過去分詞を使います。意味を変えずに2つのパートの順番を入れ替えることもできます。「if」のパートが文の真ん中に来るときは、カンマを使わないことだけ覚えておいてください。",
+      "ex": [
+        {
+          "en": "She would have bought the car if she had saved enough money.",
+          "mean": "彼女は十分なお金を貯めなかったので、車を買えなかった。"
+        },
+        {
+          "en": "If you had called me, I would have helped you.",
+          "mean": "あなたが電話をくれなかったので、私はあなたを助けられなかった。"
+        }
+      ]
+    },
+    {
+      "h": "後悔を表現する",
+      "p": "自分の人生を振り返るとき、別の選択をしていればよかったと思うことがよくあります。仮定法過去完了は、まさにそのための完璧なツールです。何がうまくいかなかったのか、そして結果がどう全く違っていたかもしれないかを説明するのに役立ちます。人生の選択について友人や家族と深い会話をする際に、とても便利です。",
+      "ex": [
+        {
+          "en": "If I had known about the job, I would have applied.",
+          "mean": "そのニュースを知らなかったためにチャンスを逃したことを後悔している。"
+        },
+        {
+          "en": "I would not have said those words if I had thought carefully.",
+          "mean": "よく考えずに発言したことを後悔している。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "third conditional",
+      "mean": "過去の後悔を表す文法"
+    },
+    {
+      "en": "regret",
+      "mean": "過去の選択に対する切なさ"
+    },
+    {
+      "en": "past perfect",
+      "mean": "hadに過去動詞を続ける"
+    },
+    {
+      "en": "past participle",
+      "mean": "動詞の3番目の形（過去分詞）"
+    },
+    {
+      "en": "outcome",
+      "mean": "最終的な結果"
+    },
+    {
+      "en": "missed chance",
+      "mean": "逃したチャンス"
+    }
+  ],
+  "tip": "先週犯した本当の失敗を1つ思い出してみましょう。その文法を自分の人生と結びつけるために、それについての仮定法過去完了の文を作ってみてください。",
+  "quiz": [
+    {
+      "ask": "過去を表すパートの正しい形を選んでください",
+      "en": "If I ___ the map, we would not have gotten lost.",
+      "choices": [
+        "had brought",
+        "brought",
+        "have brought"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい結果のフレーズを選んでください",
+      "en": "If she had seen the sign, she ___ stopped.",
+      "choices": [
+        "will have",
+        "would have",
+        "had"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい動詞の形を選んでください",
+      "en": "If they had practiced, they would have ___ the game.",
+      "choices": [
+        "win",
+        "won",
+        "winning"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでください",
+      "en": "I would have gone to the party if you ___ invited me.",
+      "choices": [
+        "have",
+        "did",
+        "had"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい意味を選んでください",
+      "en": "What does 'If I had studied, I would have passed' mean?",
+      "choices": [
+        "I studied and passed",
+        "I did not study and failed",
+        "I am studying right now"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい文を選んでください",
+      "en": "Which sentence is grammatically correct?",
+      "choices": [
+        "If it had rained, we would stayed home.",
+        "If it had rained, we would have stayed home.",
+        "If it rained, we would have stayed home."
+      ],
+      "answer_index": 1
+    }
+  ]
+}

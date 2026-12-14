@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-28",
+  "slug": "health-and-fitness",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "🏃",
+  "title": "健康な体と心",
+  "summary": "このレッスンでは、健康やフィットネスについて話すときに役立つ言葉を学びます。また、日常会話で実際に使ってみる練習もします。",
+  "sections": [
+    {
+      "h": "運動について話そう",
+      "p": "強くて健康な体を維持するには、体を動かすことが大切です。運動は、楽しく気分をリフレッシュする絶好の方法です。「work out（ワークアウトする）」という表現は、ジムに行ったりスポーツをしたりすることを意味します。もう一つの良い習慣は、筋肉を痛めないように始める前に「warm up（準備運動）」をすることです。定期的に体を動かすことで、毎日の生活に必要なエネルギーがたくさん湧いてきます。",
+      "ex": [
+        {
+          "en": "I like to work out at the gym three times a week.",
+          "mean": "私は週に3回ジムで運動しています。"
+        },
+        {
+          "en": "Always warm up before you start running.",
+          "mean": "ケガをしないように、走る前に軽いストレッチや準備運動をしましょう。"
+        }
+      ]
+    },
+    {
+      "h": "体に良い食事をとろう",
+      "p": "食べ物は私たちの体の燃料です。健康を保つためには、新鮮な野菜や果物をたくさん取り入れた「balanced diet（バランスの取れた食事）」を心がけましょう。また、毎日十分な水分をとることも非常に大切です。ときには、ハンバーガーやチョコレートのような「junk food（ジャンクフード）」を食べたくなることもありますが、これらは毎日のように食べるのではなく、たまの楽しみにする程度にすべきです。",
+      "ex": [
+        {
+          "en": "Eating a balanced diet helps you stay strong.",
+          "mean": "健康的な食事をバランスよく摂ることで、体が丈夫になります。"
+        },
+        {
+          "en": "Try to drink plenty of water during the day.",
+          "mean": "一日のを通して、たっぷりと水分を補給しましょう。"
+        }
+      ]
+    },
+    {
+      "h": "休息とリカバリー",
+      "p": "一生懸命頑張ることも大事ですが、健康のためには休息も同じくらい重要です。疲れていると感じたら、無理をしすぎず、自分のペースで「get in shape（体調を整える）」ようにしましょう。しっかり睡眠をとることで筋肉がリラックスし、脳を休めることができるため、朝スッキリと目覚めて万全の状態で一日をスタートできます。",
+      "ex": [
+        {
+          "en": "You need to rest if your muscles feel sore.",
+          "mean": "運動で体に痛みを感じたら、無理せず休憩しましょう。"
+        },
+        {
+          "en": "Sleeping eight hours a night is good for your health.",
+          "mean": "8時間の睡眠をとることは、健康を維持するのに役立ちます。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "work out",
+      "mean": "運動"
+    },
+    {
+      "en": "warm up",
+      "mean": "筋肉をほぐして準備する"
+    },
+    {
+      "en": "balanced diet",
+      "mean": "栄養バランスの取れた食事"
+    },
+    {
+      "en": "junk food",
+      "mean": "体に良くないスナック菓子"
+    },
+    {
+      "en": "sore",
+      "mean": "筋肉痛"
+    },
+    {
+      "en": "fit",
+      "mean": "健康で強い"
+    },
+    {
+      "en": "energy",
+      "mean": "物事をやり遂げるパワー"
+    },
+    {
+      "en": "relax",
+      "mean": "休んで落ち着く"
+    }
+  ],
+  "tip": "自分の日課について話すとき、フィットネスに関する新しい言葉を毎日1つ使ってみましょう。目標をノートに書き留めることも、忘れにくくするのに効果的です。",
+  "quiz": [
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "I like to ___ at the gym after I finish my work.",
+      "choices": [
+        "sleep",
+        "work out",
+        "eat"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "You should always ___ before you start running so you don't get hurt.",
+      "choices": [
+        "warm up",
+        "sit down",
+        "give up"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "Eating fruit and vegetables is part of a healthy ___.",
+      "choices": [
+        "junk food",
+        "sleep",
+        "balanced diet"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "My legs feel very ___ today because I ran a long way yesterday.",
+      "choices": [
+        "strong",
+        "sore",
+        "happy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "Burgers and chips are often called ___ food.",
+      "choices": [
+        "junk",
+        "clean",
+        "green"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "Drinking enough water gives you more ___ during the day.",
+      "choices": [
+        "sleep",
+        "energy",
+        "food"
+      ],
+      "answer_index": 1
+    }
+  ]
+}
