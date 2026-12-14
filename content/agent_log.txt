@@ -1,66 +1,79 @@
 ::warning::Gemini models available: gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts, gemma-4-26b-a4b-it, gemma-4-31b-it, gemini-flash-latest, gemini-flash-lite-latest, gemini-pro-latest, gemini-2.5-pro, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3-pro-image-preview, gemini-3-pro-image, nano-banana-pro-preview, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-lite-image, gemini-nano-banana-2.1, gemini-nano-banana-3, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-omni-flash-preview, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5
 ::warning::using Gemini model: gemini-3.5-flash-lite
   AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 2/4 in 20s
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/names/imran.json
-  saved content/i18n/pt/names/joao.json
-  saved content/i18n/pt/names/antonio.json
+  saved content/i18n/pt/articles/oracle-vs-prophet-vs-psychic-what-is-the-difference.json
+  saved content/i18n/pt/articles/famous-oracles-in-history-and-mythology-what-to-know.json
+  saved content/i18n/pt/articles/leonardo-dicaprio-career-art-and-environmentalism.json
   JSON was broken, asking once more
   AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
-::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
-  saved content/i18n/ja/articles/sagittarius-personality-strengths-weaknesses-explained.json
-  saved content/i18n/ja/dreams/river.json
-  saved content/i18n/ja/dreams/toilet.json
-  saved content/i18n/ar/names/emma.json
-  saved content/i18n/ar/names/kenji.json
-  saved content/i18n/ar/names/jonas.json
-::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/names/alejandro.json
-  saved content/i18n/pt/names/taha.json
-  saved content/i18n/pt/names/salim.json
-  JSON was broken, asking once more
-::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: Expecting ',' delimiter: line 27 column 238 (char 3102)
-  saved content/i18n/ja/dreams/lightning.json
-  saved content/i18n/ja/dreams/hospital.json
-  saved content/i18n/ja/dreams/desert.json
-  saved content/i18n/ar/names/finn.json
-  saved content/i18n/ar/names/leon.json
-  saved content/i18n/ar/names/hiroshi.json
-::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/names/soufiane.json
-  saved content/i18n/pt/names/carlos.json
-  saved content/i18n/pt/names/pablo.json
   AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
   JSON was broken, asking once more
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
-  saved content/i18n/ja/dreams/illness.json
-  saved content/i18n/ja/dreams/bathroom.json
-  saved content/i18n/ja/dreams/urine.json
-  saved content/i18n/ar/names/takumi.json
-  saved content/i18n/ar/names/charlotte.json
-  saved content/i18n/ar/names/anton.json
-::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/names/javier.json
-  saved content/i18n/pt/names/jad.json
-  saved content/i18n/pt/names/nizar.json
-  JSON was broken, asking once more
-  JSON was broken, asking once more
+  saved content/i18n/ja/guides/birthday-april-14.json
+  saved content/i18n/ja/guides/birthday-april-19.json
+  saved content/i18n/ja/guides/birthday-april-28.json
+  saved content/i18n/ar/articles/born-under-a-full-moon-folklore-science-and-facts.json
+  saved content/i18n/ar/articles/the-science-and-wonder-of-snowfall-explained.json
+  saved content/i18n/ar/articles/the-evolution-and-career-of-chris-hemsworth.json
   AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
+  saved content/i18n/pt/dreams/crocodile.json
+  saved content/i18n/pt/dreams/scorpion.json
+  saved content/i18n/pt/dreams/shark.json
+  JSON was broken, asking once more
   JSON was broken, asking once more
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
-  saved content/i18n/ja/dreams/fighting.json
-  saved content/i18n/ja/dreams/earthquake.json
-  saved content/i18n/ja/dreams/snow.json
-  saved content/i18n/ar/names/olivia.json
-  saved content/i18n/ar/names/milan.json
-  saved content/i18n/ar/names/ben.json
+  saved content/i18n/ja/guides/birthday-april-21.json
+  saved content/i18n/ja/guides/birthday-april-25.json
+  saved content/i18n/ja/guides/birthday-april-17.json
+  saved content/i18n/ar/dreams/friend.json
+  saved content/i18n/ar/dreams/celebrity.json
+  saved content/i18n/ar/dreams/quran.json
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/names/yahya.json
-  saved content/i18n/pt/names/alessandro.json
-  saved content/i18n/pt/names/santiago.json
+  saved content/i18n/pt/dreams/butterfly.json
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+  saved content/i18n/pt/dreams/flowers.json
+  saved content/i18n/pt/dreams/bees.json
   JSON was broken, asking once more
   AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
+  saved content/i18n/ja/guides/birthday-april-23.json
+  saved content/i18n/ja/guides/birthday-april-26.json
+  saved content/i18n/ja/guides/birthday-april-22.json
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+  saved content/i18n/ar/dreams/police.json
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 2/4 in 20s
+  saved content/i18n/ar/dreams/church.json
+  saved content/i18n/ar/dreams/prayer.json
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
+  saved content/i18n/pt/guides/tarot-the-world.json
+  saved content/i18n/pt/guides/angel-505.json
+  saved content/i18n/pt/guides/angel-0000.json
   JSON was broken, asking once more
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
-  saved content/i18n/ja/guides/birthday-april-12.json
+  saved content/i18n/ja/guides/birthday-april-20.json
+  saved content/i18n/ja/guides/birthday-april-18.json
+  saved content/i18n/ja/guides/birthday-april-13.json
+  saved content/i18n/ar/dreams/airplane.json
+  saved content/i18n/ar/dreams/lost-in-a-city.json
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 2/4 in 20s
+  saved content/i18n/ar/dreams/stranger.json
+::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
+  saved content/i18n/pt/guides/angel-123.json
+  saved content/i18n/pt/guides/angel-911.json
+  saved content/i18n/pt/guides/birthday-february-1.json
+  JSON was broken, asking once more
+  JSON was broken, asking once more
+  JSON was broken, asking once more
+::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
+  saved content/i18n/ja/guides/birthday-april-27.json
 Agent finished.
