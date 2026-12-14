@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-28",
+  "slug": "so-and-such",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🌟",
+  "title": "so と such の使い方",
+  "summary": "「so」と「such」を使って、英語をより表現豊かにする方法を学びます。人や場所、モノを感情豊かに描写する練習をしましょう。",
+  "sections": [
+    {
+      "h": "形容詞の前で使う 'So'",
+      "p": "形容詞の前に「so」置くことで、その意味を強めることができます。形容詞とは、「cold（寒い）」「happy（嬉しい）」「expensive（高い）」のように名詞を修飾する言葉です。日常会話で「so」を使うと、物事に対する本当の気持ちを表現できます。例えば、とてもいい天気なら、今日は外がとても暖かいね、のように表現できます。",
+      "ex": [
+        {
+          "en": "The coffee is so hot!",
+          "mean": "このコーヒーはとても熱いです。"
+        },
+        {
+          "en": "She is so nice.",
+          "mean": "彼女はとても優しい人です。"
+        },
+        {
+          "en": "This film is so boring.",
+          "mean": "この映画は全然面白くありません。"
+        }
+      ]
+    },
+    {
+      "h": "名詞の前で使う 'Such'",
+      "p": "形容詞と名詞がセットになった名詞句の前には「such」を使います。名詞が単数形の可算名詞（数えられる名詞）の場合は「such a」や「such an」を使います。複数形の名詞や不可算名詞（数えられない名詞）の場合は、「a」や「an」を付けずに「such」だけを使います。これによって、物事を鮮やかで分かりやすく描写できるようになります。",
+      "ex": [
+        {
+          "en": "It is such a nice day.",
+          "mean": "今日はとても素晴らしい日です。"
+        },
+        {
+          "en": "They are such good friends.",
+          "mean": "彼らはとても良い友達です。"
+        },
+        {
+          "en": "It was such bad weather.",
+          "mean": "天気がとても悪かったです。"
+        }
+      ]
+    },
+    {
+      "h": "So と Such の違いを比較しよう",
+      "p": "最大の違いは、その言葉のすぐ後ろに何が来るかです。「so」のすぐ後ろには形容詞だけが来ます。「such」の後ろには名詞が来ます（形容詞があってもなくてもOKです）。「so」の後ろに「a」や「an」を置いてはいけませんが、「such」の後ろで単数形の可算名詞を使う場合は必ず「a」や「an」を付けます。",
+      "ex": [
+        {
+          "en": "The test was so difficult.",
+          "mean": "「so」の後ろには形容詞だけが続きます。"
+        },
+        {
+          "en": "It was such a difficult test.",
+          "mean": "「such」の後ろには名詞句が続きます。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "so",
+      "mean": "形容詞の前で使われる"
+    },
+    {
+      "en": "such",
+      "mean": "名詞の前で使われる"
+    },
+    {
+      "en": "adjective",
+      "mean": "様子を表す言葉"
+    },
+    {
+      "en": "noun",
+      "mean": "人、場所、またはモノ"
+    },
+    {
+      "en": "expressive",
+      "mean": "強い感情を表す"
+    },
+    {
+      "en": "countable",
+      "mean": "数えられるもの"
+    },
+    {
+      "en": "uncountable",
+      "mean": "数えられないもの"
+    }
+  ],
+  "tip": "この簡単なルールを覚えておこう：「So」は形容詞単体と一緒、「Such」は名詞と手をつなぐよ！",
+  "quiz": [
+    {
+      "ask": "正しい言葉を選ぼう",
+      "en": "The cake is ___ delicious!",
+      "choices": [
+        "such",
+        "so",
+        "such a"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい言葉を選ぼう",
+      "en": "It is ___ beautiful day.",
+      "choices": [
+        "such a",
+        "so",
+        "such"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい言葉を選ぼう",
+      "en": "They are ___ friendly people.",
+      "choices": [
+        "so",
+        "such a",
+        "such"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい言葉を選ぼう",
+      "en": "His car is ___ fast.",
+      "choices": [
+        "such",
+        "such a",
+        "so"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい言葉を選ぼう",
+      "en": "We had ___ great time at the party.",
+      "choices": [
+        "so",
+        "such a",
+        "such"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい言葉を選ぼう",
+      "en": "The music is ___ loud!",
+      "choices": [
+        "such",
+        "such an",
+        "so"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

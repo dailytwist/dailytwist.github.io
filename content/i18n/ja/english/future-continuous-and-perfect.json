@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-28",
+  "slug": "future-continuous-and-perfect",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "🚀",
+  "title": "未来を見据える：未来進行形と未来完了形",
+  "summary": "このレッスンでは、とても便利な2つの未来時制の使い方を学びます。未来の進行中の動作や、完了している動作について話せるようになります。",
+  "sections": [
+    {
+      "h": "未来進行形",
+      "p": "未来進行形は、未来のある特定の時点に進行中である動作について話すときに使います。「will be」に動詞の「-ing」形を組み合わせて作ります。明日の夜8時に撮られた写真を想像してみてください。その写真の中で、あなたは何をしていますか？まさにそのときにこの時制を使います。",
+      "ex": [
+        {
+          "en": "At 8 PM tonight, I will be watching my favorite TV show.",
+          "mean": "その動作は午後8時前に始まり、午後8時以降も続いている。"
+        },
+        {
+          "en": "Don't call me at noon because I will be having a team meeting.",
+          "mean": "まさにその時間、私は会議の真っ最中である。"
+        }
+      ]
+    },
+    {
+      "h": "未来完了形",
+      "p": "未来完了形は、未来のある特定時点の前に完了している動作について話すときに使います。「will have」に動詞の過去分詞を組み合わせて作ります。未来の時点から過去を振り返り、すでに何かが完了していることを伝えるものと考えてください。",
+      "ex": [
+        {
+          "en": "By next Friday, I will have finished my big project.",
+          "mean": "プロジェクトは次の金曜日が来る前に完了している。"
+        },
+        {
+          "en": "She will have moved to a new apartment by the end of June.",
+          "mean": "引っ越し作業は7月より前に終わっている。"
+        }
+      ]
+    },
+    {
+      "h": "2つの時制の比較",
+      "p": "この2つの時制を混同しがちですが、意味は異なります。未来進行形は、未来のある時点で行われているプロセスや経過に焦点を当てます。未来完了形は、未来の期限までに達成される最終的な結果に焦点を当てます。プロセスとゴール（締め切り）のどちらを重視するかによって、適切な方を選びましょう。",
+      "ex": [
+        {
+          "en": "At 10 AM, I will be working on the report.",
+          "mean": "まさにそのとき、私はそれを書いている最中である。"
+        },
+        {
+          "en": "By 10 AM, I will have sent the report.",
+          "mean": "そのタスクは午前10時前に完全に完了している。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Future continuous",
+      "mean": "進行中の未来の動作"
+    },
+    {
+      "en": "Future perfect",
+      "mean": "完了した未来の動作"
+    },
+    {
+      "en": "In progress",
+      "mean": "今まさに起きていること"
+    },
+    {
+      "en": "Deadline",
+      "mean": "最終的な期限"
+    },
+    {
+      "en": "Past participle",
+      "mean": "動詞の3番目の形（過去分詞）"
+    },
+    {
+      "en": "By the time",
+      "mean": "その瞬間またはそれ以前に"
+    },
+    {
+      "en": "Action",
+      "mean": "何かをすること"
+    },
+    {
+      "en": "Result",
+      "mean": "最終的な結果"
+    }
+  ],
+  "tip": "時間の経過中で起きている動作には「will be」、すでに完了している期限には「will have」を使うことを覚えておきましょう。",
+  "quiz": [
+    {
+      "ask": "正しい未来の形を選んでください",
+      "en": "This time tomorrow, we ___ on a sunny beach.",
+      "choices": [
+        "will be relaxing",
+        "will have relaxed",
+        "relaxing"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい未来の形を選んでください",
+      "en": "By next year, they ___ a new house.",
+      "choices": [
+        "will be building",
+        "will have built",
+        "build"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい未来の形を選んでください",
+      "en": "Don't visit at 3 PM because I ___ for my exam.",
+      "choices": [
+        "will have studied",
+        "studied",
+        "will be studying"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい未来の形を選んでください",
+      "en": "She ___ cooking dinner by the time you arrive.",
+      "choices": [
+        "will have finished",
+        "will be finishing",
+        "finishes"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい未来の形を選んでください",
+      "en": "At midnight, most people ___ sleeping.",
+      "choices": [
+        "will have slept",
+        "will be",
+        "will be sleeping"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい未来の形を選んでください",
+      "en": "By the end of the month, I ___ all my books.",
+      "choices": [
+        "will have read",
+        "will be reading",
+        "read"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-24",
+  "slug": "comparatives",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⚖️",
+  "title": "Adjetivos Comparativos: Maior, Mais Bonito, Melhor",
+  "summary": "Aprenda a comparar duas coisas usando palavras curtas e longas. Você será capaz de dizer qual coisa é maior, melhor ou mais emocionante.",
+  "sections": [
+    {
+      "h": "Palavras Curtas",
+      "p": "Quando uma palavra é curta, como 'big' ou 'tall', nós adicionamos '-er' ao final para comparar duas coisas. Por exemplo, uma casa é grande (big), mas um hotel é maior (bigger). Nós geralmente usamos a palavra 'than' depois do adjetivo comparativo para conectar as duas coisas que estamos comparando.",
+      "ex": [
+        {
+          "en": "My car is faster than your car.",
+          "mean": "My car has more speed than yours."
+        },
+        {
+          "en": "Today is colder than yesterday.",
+          "mean": "The temperature is lower today."
+        }
+      ]
+    },
+    {
+      "h": "Palavras Longas",
+      "p": "Quando uma palavra é longa, como 'beautiful' ou 'expensive', nós não adicionamos '-er'. Isso soa estranho! Em vez disso, nós colocamos a palavra 'more' antes do adjetivo. Por exemplo, dizemos 'more expensive' ou 'more interesting'. Isso torna muito fácil comparar palavras grandes.",
+      "ex": [
+        {
+          "en": "This book is more interesting than that one.",
+          "mean": "This book is better to read."
+        },
+        {
+          "en": "Your city is more modern than my town.",
+          "mean": "Your city has newer buildings."
+        }
+      ]
+    },
+    {
+      "h": "Palavras Irregulares",
+      "p": "Algumas palavras comuns não seguem as regras. Elas mudam completamente! A palavra 'good' vira 'better', e a palavra 'bad' vira 'worse'. Você só precisa memorizar essas palavras especiais porque vai usá-las o tempo todo.",
+      "ex": [
+        {
+          "en": "Pizza is better than salad.",
+          "mean": "I like pizza more than salad."
+        },
+        {
+          "en": "My English is better now.",
+          "mean": "I speak English better than before."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "comparative",
+      "mean": "comparando duas coisas"
+    },
+    {
+      "en": "than",
+      "mean": "usado para comparação"
+    },
+    {
+      "en": "bigger",
+      "mean": "mais grande"
+    },
+    {
+      "en": "more beautiful",
+      "mean": "tendo mais beleza"
+    },
+    {
+      "en": "better",
+      "mean": "mais bom"
+    },
+    {
+      "en": "worse",
+      "mean": "mais ruim"
+    },
+    {
+      "en": "short word",
+      "mean": "uma ou duas sílabas"
+    },
+    {
+      "en": "long word",
+      "mean": "três ou mais sílabas"
+    }
+  ],
+  "tip": "Lembre-se: palavras curtas levam '-er' no final, mas palavras longas levam 'more' na frente. E cuidado com o 'good' que se transforma em 'better'!",
+  "quiz": [
+    {
+      "ask": "Escolha a forma comparativa correta para uma palavra curta.",
+      "en": "My brother is ___ than me.",
+      "choices": [
+        "taller",
+        "more tall",
+        "taller than",
+        "tall"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para um adjetivo longo.",
+      "en": "This phone is ___ than my old one.",
+      "choices": [
+        "expensiver",
+        "more expensive",
+        "expensive",
+        "most expensive"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha o comparativo irregular correto.",
+      "en": "Today's weather is ___ than yesterday.",
+      "choices": [
+        "gooder",
+        "more good",
+        "better",
+        "best"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Qual palavra geralmente vem depois de um adjetivo comparativo?",
+      "en": "Her bag is bigger ___ mine.",
+      "choices": [
+        "then",
+        "that",
+        "as",
+        "than"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Escolha a forma correta do adjetivo curto.",
+      "en": "A bicycle is ___ than a car.",
+      "choices": [
+        "slower",
+        "slow",
+        "more slow",
+        "slowest"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a forma correta do adjetivo longo.",
+      "en": "Action movies are ___ than comedies.",
+      "choices": [
+        "excitinger",
+        "more exciting",
+        "exciting",
+        "most exciting"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

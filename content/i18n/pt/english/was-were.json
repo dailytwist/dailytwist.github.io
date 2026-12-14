@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-24",
+  "slug": "was-were",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⏳",
+  "title": "Falando Sobre o Passado: Was e Were",
+  "summary": "Aprenda a usar 'was' e 'were' para falar sobre o passado. Você será capaz de descrever onde estava e como se sentiu ontem.",
+  "sections": [
+    {
+      "h": "O que é 'was'?",
+      "p": "'Was' é a forma no passado de 'am' e 'is'. Usamos 'was' com palavras no singular como I, he, she e it. Use 'was' quando falar sobre uma pessoa, um lugar ou uma coisa no passado. Por exemplo, você pode falar sobre onde estava ontem ou como se sentiu na semana passada.",
+      "ex": [
+        {
+          "en": "I was at home yesterday.",
+          "mean": "Na minha casa no dia anterior a hoje"
+        },
+        {
+          "en": "She was happy with her gift.",
+          "mean": "Sentindo-se bem com o presente dela"
+        },
+        {
+          "en": "The weather was cold this morning.",
+          "mean": "Temperatura baixa mais cedo hoje"
+        }
+      ]
+    },
+    {
+      "h": "O que é 'were'?",
+      "p": "'Were' é a forma no passado de 'are'. Usamos 'were' com palavras no plural como we, you e they. Use 'were' quando falar sobre duas ou mais pessoas, lugares ou coisas no passado. Lembre-se de sempre usar 'were' com a palavra 'you', mesmo quando estiver falando com apenas uma pessoa.",
+      "ex": [
+        {
+          "en": "We were at the park last night.",
+          "mean": "No espaço público ao ar livre ontem à noite"
+        },
+        {
+          "en": "You were late for the meeting.",
+          "mean": "Chegaram depois do horário correto"
+        },
+        {
+          "en": "They were very tired after work.",
+          "mean": "Precisando de descanso após o trabalho"
+        }
+      ]
+    },
+    {
+      "h": "Formando Negativas",
+      "p": "Para formar uma frase negativa, basta adicionar 'not' depois de 'was' ou 'were'. Frequentemente usamos formas abreviadas para falar mais rápido e de forma mais natural no dia a dia. Diga 'wasn't' em vez de 'was not', e diga 'weren't' em vez de 'were not'.",
+      "ex": [
+        {
+          "en": "I wasn't hungry at lunch.",
+          "mean": "Não queria comer comida"
+        },
+        {
+          "en": "They weren't ready for the test.",
+          "mean": "Não se preparou para a prova"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "was",
+      "mean": "passado de am e is"
+    },
+    {
+      "en": "were",
+      "mean": "passado de are"
+    },
+    {
+      "en": "wasn't",
+      "mean": "não era / não estava"
+    },
+    {
+      "en": "weren't",
+      "mean": "não éramos / não estávamos"
+    },
+    {
+      "en": "yesterday",
+      "mean": "o dia anterior a hoje"
+    },
+    {
+      "en": "last night",
+      "mean": "ontem à noite"
+    },
+    {
+      "en": "past",
+      "mean": "tempo antes de agora"
+    }
+  ],
+  "tip": "Pense em 'I', 'he', 'she' e 'it' como amigos sozinhos que curtem o 'was'. Pense em 'we', 'you' e 'they' como turmas que curtem o 'were'.",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I ___ very tired yesterday.",
+      "choices": [
+        "were",
+        "was",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "They ___ at the supermarket last night.",
+      "choices": [
+        "were",
+        "was",
+        "are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "She ___ not happy with the service.",
+      "choices": [
+        "were",
+        "are",
+        "was"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "We ___ late because of the traffic.",
+      "choices": [
+        "was",
+        "were",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "You ___ great at the presentation yesterday.",
+      "choices": [
+        "was",
+        "is",
+        "were"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "The weather ___ nice this morning.",
+      "choices": [
+        "was",
+        "were",
+        "are"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

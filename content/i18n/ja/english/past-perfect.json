@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-28",
+  "slug": "past-perfect",
+  "cefr": "B2",
+  "cat": "grammar",
+  "emoji": "⏳",
+  "title": "過去について話す：過去完了形",
+  "summary": "このレッスンでは、過去の別の出来事よりも前に起きたことについて話す方法を学びます。過去の出来事の正確な前後関係を伝えるのに役立ちます。",
+  "sections": [
+    {
+      "h": "過去完了形とは？",
+      "p": "過去について話している時に、さらにその過去を振り返りたい時に過去完了形を使います。「had」と本動詞の過去分詞を組み合わせて作ります。規則動詞の場合、語尾は-edになります。不規則動詞の場合は、「gone」、「seen」、「eaten」のような特別な形になります。この時制を使うことで、聞き手はどちらの過去の動作が先に起きたのかを理解しやすくなります。",
+      "ex": [
+        {
+          "en": "When I arrived at the station, the train had already left.",
+          "mean": "電車の出発が先で、私が到着したのは後です。"
+        },
+        {
+          "en": "She was tired because she had worked all day.",
+          "mean": "彼女が先に仕事をして、それから疲労を感じました。"
+        }
+      ]
+    },
+    {
+      "h": "文の作り方",
+      "p": "肯定文を作るには、主語に関わらず「had」と動詞の3変化形（過去分詞）を使います。否定文にするには、「had」の後に「not」を置いて「hadn't」にします。疑問文を作るには、主語の前の文頭に「had」を置きます。これらのどの文のタイプでも、本動詞は常に過去分詞形のまま変化しません。",
+      "ex": [
+        {
+          "en": "We hadn't eaten lunch yet, so we ordered a pizza.",
+          "mean": "私たちは食べ物を注文する前に食べていませんでした。"
+        },
+        {
+          "en": "Had you visited Paris before your trip last year?",
+          "mean": "それより前にパリに行ったことがありましたか？"
+        }
+      ]
+    },
+    {
+      "h": "過去形と過去完了形を一緒に使う",
+      "p": "ひとつの文の中で過去形と過去完了形を一緒に使うことがよくあります。過去形はより新しい出来事に、過去完了年はより古い出来事に使います。「when」、「before」、「after」といった言葉を使うことで、これら2つの出来事をスムーズにつなぎ、聞き手が時系列をはっきりと理解できるようにします。",
+      "ex": [
+        {
+          "en": "After I had finished my homework, I went outside to play.",
+          "mean": "宿題を先に終わらせてから、遊び始めました。"
+        },
+        {
+          "en": "He didn't recognize her because she had changed her hair.",
+          "mean": "彼女の髪型が先に変わっていたので、後で彼には彼女だと分かりませんでした。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "had",
+      "mean": "過去の助動詞"
+    },
+    {
+      "en": "past participle",
+      "mean": "動詞の第3形（過去分詞）"
+    },
+    {
+      "en": "earlier",
+      "mean": "〜よりも前に"
+    },
+    {
+      "en": "timeline",
+      "mean": "出来事の順番"
+    },
+    {
+      "en": "hadn't",
+      "mean": "hadの否定形"
+    },
+    {
+      "en": "already",
+      "mean": "今より前"
+    },
+    {
+      "en": "yet",
+      "mean": "今までは"
+    }
+  ],
+  "tip": "過去完了形は、あなたを過去へもう一歩だけタイムスリップさせてくれるタイムマシンだと思いましょう。「この2つのうち、どちらが先に起きただろう？」と自分に問いかけてみてください！",
+  "quiz": [
+    {
+      "ask": "正しい動詞の形を選んでください",
+      "en": "By the time we got to the cinema, the movie ___ started.",
+      "choices": [
+        "had",
+        "has",
+        "have",
+        "was"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい否定の形を選んでください",
+      "en": "She was hungry because she ___ eaten anything all day.",
+      "choices": [
+        "had",
+        "hadn't",
+        "hasn't",
+        "didn't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい疑問詞を選んでください",
+      "en": "___ you locked the door before you left the house?",
+      "choices": [
+        "Did",
+        "Have",
+        "Had",
+        "Were"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい過去分詞を選んでください",
+      "en": "They ___ never seen snow before they moved to Canada.",
+      "choices": [
+        "have",
+        "had",
+        "having",
+        "has"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "タイムラインに合う正しい言葉を選んでください",
+      "en": "I knew the city well because I ___ lived there for five years.",
+      "choices": [
+        "had",
+        "have",
+        "did",
+        "was"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "文を完成させる正しい表現を選んでください",
+      "en": "When the teacher walked in, the students ___ stopped talking.",
+      "choices": [
+        "have",
+        "did",
+        "had",
+        "are"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

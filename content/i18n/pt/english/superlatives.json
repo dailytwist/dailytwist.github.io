@@ -1,0 +1,160 @@
+{
+  "date": "2026-10-24",
+  "slug": "superlatives",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⭐",
+  "title": "Adjetivos Superlativos: O Maior e o Melhor",
+  "summary": "Aprenda a comparar três ou mais coisas usando adjetivos superlativos. Descubra palavras como o maior, o mais bonito e o melhor.",
+  "sections": [
+    {
+      "h": "O que é um Superlativo?",
+      "p": "Usamos adjetivos superlativos para falar sobre uma coisa em um grupo que é a número um. Por exemplo, se você tem três carros, e um é muito, muito grande, ele é o maior carro. Nós geralmente adicionamos 'the' antes do adjetivo e '-est' no final de palavras curtas como rápido (fast), pequeno (small) ou alto (tall).",
+      "ex": [
+        {
+          "en": "My house is the biggest on this street.",
+          "mean": "Minha casa é maior do que todas as outras casas aqui."
+        },
+        {
+          "en": "Today is the coldest day of the year.",
+          "mean": "A temperatura de hoje está mais baixa do que qualquer outro dia."
+        },
+        {
+          "en": "He is the tallest student in our class.",
+          "mean": "Nenhum outro aluno da turma é mais alto do que ele."
+        }
+      ]
+    },
+    {
+      "h": "Adjetivos Longos",
+      "p": "Para adjetivos longos com duas ou mais sílabas, nós não adicionamos '-est'. Em vez disso, usamos 'the most' antes do adjetivo. Palavras como caro (expensive), bonito (beautiful) ou perigoso (dangerous) precisam de 'the most' para se tornarem superlativos. O adjetivo em si permanece exatamente o mesmo.",
+      "ex": [
+        {
+          "en": "This is the most beautiful painting in the museum.",
+          "mean": "Esta pintura é mais adorável do que todas as outras."
+        },
+        {
+          "en": "That was the most expensive meal we ever ate.",
+          "mean": "Pagamos mais dinheiro por esta comida do que por qualquer outra refeição."
+        },
+        {
+          "en": "Mathematics is the most difficult subject for me.",
+          "mean": "Matemática é mais difícil para mim do que qualquer outra matéria escolar."
+        }
+      ]
+    },
+    {
+      "h": "Superlativos Irregulares",
+      "p": "Alguns adjetivos muito comuns não seguem as regras normais. Você tem que decorá-los! A palavra 'good' vira 'the best'. A palavra 'bad' vira 'the worst'. Eles mudam de forma completamente, então você deve praticá-los com frequência para lembrá-los corretamente.",
+      "ex": [
+        {
+          "en": "Pizza is the best food in the world.",
+          "mean": "Pizza é a minha comida favorita absoluta."
+        },
+        {
+          "en": "Monday is the worst day of the week for me.",
+          "mean": "Segunda-feira é o meu dia menos favorito."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "superlative",
+      "mean": "a mais alta qualidade"
+    },
+    {
+      "en": "the biggest",
+      "mean": "o maior em tamanho"
+    },
+    {
+      "en": "the most beautiful",
+      "mean": "o mais adorável de se ver"
+    },
+    {
+      "en": "the best",
+      "mean": "a mais alta qualidade"
+    },
+    {
+      "en": "the worst",
+      "mean": "a mais baixa qualidade"
+    },
+    {
+      "en": "expensive",
+      "mean": "custa muito dinheiro"
+    },
+    {
+      "en": "tallest",
+      "mean": "o mais alto em altura"
+    }
+  ],
+  "tip": "Lembre-se sempre de colocar a palavra 'the' antes do seu adjetivo superlativo. Nós dizemos 'the biggest', e não apenas 'biggest'.",
+  "quiz": [
+    {
+      "ask": "Escolha a forma superlativa correta",
+      "en": "Mount Everest is ___ mountain in the world.",
+      "choices": [
+        "the higher",
+        "highest",
+        "the highest",
+        "most high"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta para um adjetivo longo",
+      "en": "That was ___ movie I have ever seen.",
+      "choices": [
+        "the most boring",
+        "the boringest",
+        "more boring",
+        "boring"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha o superlativo irregular correto",
+      "en": "She is ___ player on the tennis team.",
+      "choices": [
+        "the goodest",
+        "the best",
+        "best",
+        "the better"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Complete a frase com a forma correta",
+      "en": "Yesterday was ___ day of my summer holiday.",
+      "choices": [
+        "the hot",
+        "hotter",
+        "the hottest",
+        "hottest"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a forma irregular negativa correta",
+      "en": "This is ___ coffee I have ever tasted.",
+      "choices": [
+        "the worst",
+        "the baddest",
+        "worst",
+        "the worse"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha o superlativo de adjetivo longo correto",
+      "en": "Chemistry is ___ subject in high school.",
+      "choices": [
+        "difficult",
+        "the most difficult",
+        "the difficulter",
+        "most difficult"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

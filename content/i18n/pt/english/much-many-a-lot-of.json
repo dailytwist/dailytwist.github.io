@@ -1,0 +1,164 @@
+{
+  "date": "2026-10-24",
+  "slug": "much-many-a-lot-of",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🛒",
+  "title": "Much, Many e A Lot Of",
+  "summary": "Aprenda a falar sobre quantidades em inglês. Descubra quando usar much, many e a lot of.",
+  "sections": [
+    {
+      "h": "O que é 'A Lot Of'?",
+      "p": "Usamos 'a lot of' quando temos uma grande quantidade de alguma coisa. O legal do 'a lot of' é que você pode usá-lo tanto com substantivos contáveis (como maçãs ou amigos) quanto com incontáveis (como água ou dinheiro). Ele é super comum no inglês do dia a dia, especialmente em frases afirmativas.",
+      "ex": [
+        {
+          "en": "I have a lot of friends.",
+          "mean": "I have many friends."
+        },
+        {
+          "en": "She drinks a lot of water every day.",
+          "mean": "She drinks a big amount of water."
+        },
+        {
+          "en": "We need a lot of time for this project.",
+          "mean": "We need much time."
+        }
+      ]
+    },
+    {
+      "h": "Quando usar 'Many'",
+      "p": "Usamos 'many' com substantivos contáveis. Substantivos contáveis são coisas que você consegue contar como itens separados, como livros, carros, cadeiras ou maçãs. A gente costuma usar 'many' em perguntas e frases negativas, mas não com muita frequência em frases afirmativas.",
+      "ex": [
+        {
+          "en": "How many brothers do you have?",
+          "mean": "Asking about the number of brothers."
+        },
+        {
+          "en": "I don't have many books at home.",
+          "mean": "I have a small number of books."
+        },
+        {
+          "en": "Are there many restaurants in this town?",
+          "mean": "Asking if there are a big number of restaurants."
+        }
+      ]
+    },
+    {
+      "h": "Quando usar 'Much'",
+      "p": "Usamos 'much' com substantivos incontáveis. Substantivos incontáveis são coisas que não conseguimos contar individualmente, como água, dinheiro, tempo, leite ou açúcar. Assim como o 'many', costumamos usar 'much' em frases negativas e perguntas, em vez de em frases afirmativas.",
+      "ex": [
+        {
+          "en": "How much money do you need?",
+          "mean": "Asking about the amount of money."
+        },
+        {
+          "en": "I don't have much time today.",
+          "mean": "I have a small amount of time."
+        },
+        {
+          "en": "Is there much sugar in this coffee?",
+          "mean": "Asking about the amount of sugar."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "A lot of",
+      "mean": "uma grande quantidade"
+    },
+    {
+      "en": "Many",
+      "mean": "usado para coisas contáveis"
+    },
+    {
+      "en": "Much",
+      "mean": "usado para coisas incontáveis"
+    },
+    {
+      "en": "Countable",
+      "mean": "coisas que você pode contar"
+    },
+    {
+      "en": "Uncountable",
+      "mean": "coisas que você não pode contar"
+    },
+    {
+      "en": "Quantity",
+      "mean": "quanto ou quantos"
+    },
+    {
+      "en": "Negative sentence",
+      "mean": "uma frase com 'not'"
+    }
+  ],
+  "tip": "Lembre-se: 'Many' é para coisas que você pode contar uma a uma (many cats). 'Much' é para coisas que você mede (much milk). 'A lot of' serve para os dois em frases afirmativas!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I have ___ of homework to do tonight.",
+      "choices": [
+        "much",
+        "many",
+        "a lot",
+        "a lot of"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "How ___ apples do we need for the pie?",
+      "choices": [
+        "many",
+        "much",
+        "a lot",
+        "any"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "She doesn't drink ___ coffee in the evening.",
+      "choices": [
+        "many",
+        "much",
+        "a lot of",
+        "some"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "There are ___ nice people in my English class.",
+      "choices": [
+        "much",
+        "much of",
+        "a lot of",
+        "any"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "How ___ time do we have before the train leaves?",
+      "choices": [
+        "many",
+        "long",
+        "much",
+        "often"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I don't have ___ friends in this new city yet.",
+      "choices": [
+        "much",
+        "many",
+        "a lot",
+        "little"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

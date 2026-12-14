@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-28",
+  "slug": "money-and-banking",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "💳",
+  "title": "お金と銀行に関する会話",
+  "summary": "銀行でお金を管理するための便利な表現を学びましょう。貯金や支出、口座の利用について話す練習をします。",
+  "sections": [
+    {
+      "h": "大切なお金を守る",
+      "p": "お金ができたら、安全に保管する場所が必要です。銀行はお金を守ってくれる金融機関です。銀行口座を開設すると、あなた専用の保管場所を持つことができます。毎月、銀行から明細書が届くことがあります。これは、お金の出入りがすべて記録された紙やデジタルのファイルです。",
+      "ex": [
+        {
+          "en": "I need to open a new bank account today.",
+          "mean": "お金を保管するために、新しい銀行と取引を始めたいです。"
+        },
+        {
+          "en": "Please check your bank statement to see where your money went.",
+          "mean": "最近のお金の動きのリストを見てください。"
+        }
+      ]
+    },
+    {
+      "h": "お金の預け入れと引き出し",
+      "p": "働くと、雇用主から給料が支払われます。このお金を口座に入金（デポジット）することができます。つまり、お金を口座に入れるということです。食べ物や服を買うために現金が必要なときは、ATMや窓口係と話して、口座からお金を引き出す（ウィズロー）ことができます。",
+      "ex": [
+        {
+          "en": "I will deposit my paycheck into my savings account.",
+          "mean": "稼いだお金を銀行に預けに行きます。"
+        },
+        {
+          "en": "I need to withdraw some cash for the bus.",
+          "mean": "ATMから現金を引き出さなければなりません。"
+        }
+      ]
+    },
+    {
+      "h": "将来のための貯金",
+      "p": "将来のためにいくらかお金をとっておくのは、いつだって良いアイデアです。これを貯金と言います。余ったお金は貯蓄口座に入れることができます。ときどき、銀行に預けてくれているお礼として、銀行からちょっとしたおまけのお金がもらえることがあります。この追加のお金は利息と呼ばれます。",
+      "ex": [
+        {
+          "en": "I am trying to save money for a nice holiday.",
+          "mean": "今すぐ使ってしまわずに、お金をとっておいています。"
+        },
+        {
+          "en": "This account gives me a good rate of interest.",
+          "mean": "銀行口座を利用しているお礼として、銀行が少し多めにお金をくれます。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "bank account",
+      "mean": "銀行における個人用の保管場所"
+    },
+    {
+      "en": "deposit",
+      "mean": "お金を入れる"
+    },
+    {
+      "en": "withdraw",
+      "mean": "お金を取り出す"
+    },
+    {
+      "en": "savings account",
+      "mean": "貯金用の口座"
+    },
+    {
+      "en": "bank statement",
+      "mean": "お金の動きのリスト"
+    },
+    {
+      "en": "interest",
+      "mean": "銀行から得られる追加のお金"
+    },
+    {
+      "en": "ATM",
+      "mean": "現金自動預払機"
+    }
+  ],
+  "tip": "身の回りのものに英語の銀行用語のラベルを貼ってみましょう。例えば、現金自動預払機の絵に「ATM」と書いておくと、簡単に覚えられますよ。",
+  "quiz": [
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "I need to ___ some money out of the machine to buy lunch.",
+      "choices": [
+        "deposit",
+        "withdraw",
+        "save"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "She wants to open a new ___ at the local bank.",
+      "choices": [
+        "bank account",
+        "ATM",
+        "statement"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "Every month, I look at my ___ to see my spending.",
+      "choices": [
+        "interest",
+        "cash",
+        "bank statement"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "I will ___ my paycheck into the bank this afternoon.",
+      "choices": [
+        "deposit",
+        "withdraw",
+        "borrow"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "The bank pays me a little ___ on the money I keep there.",
+      "choices": [
+        "statement",
+        "interest",
+        "account"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "I need to find an ___ to get some paper money.",
+      "choices": [
+        "account",
+        "interest",
+        "ATM"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

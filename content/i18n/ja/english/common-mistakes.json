@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-28",
+  "slug": "common-mistakes",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "💡",
+  "title": "やりがちな3つの間違い、もう卒業しよう！",
+  "summary": "この短いレッスンでは、よくある3つの英語の間違いを避ける方法を学びます。読み終わる頃には、スピーキングもライティングもぐっと分かりやすくなりますよ。",
+  "sections": [
+    {
+      "h": "「I am agree」ではなく「I agree」と言う",
+      "p": "多くの学習者は「agree」を「happy」のような形容詞だと思って、「I am agree」と言ってしまいます。しかし「agree」は動詞です。英語では「agree」の前にbe動詞は使いません。相手と同じ意見のときは、シンプルに「I agree」と言いましょう。",
+      "ex": [
+        {
+          "en": "I agree with your idea.",
+          "mean": "あなたと同意見です。"
+        },
+        {
+          "en": "Do you agree?",
+          "mean": "あなたも同じ意見ですか？"
+        }
+      ]
+    },
+    {
+      "h": "「borrow」と「lend」を逆にしてしまう",
+      "p": "この2つの単語は本当に混同しやすいですよね。誰かから物を借りて、あとで返すときは「borrow」を使います。誰かに短期間だけ物を貸すときは「lend」を使います。覚え方は「borrowはもらう、lendはあげる」です。",
+      "ex": [
+        {
+          "en": "Can I borrow your pen?",
+          "mean": "あなたのペンを借りて、あとで返してもいい？"
+        },
+        {
+          "en": "Can you lend me ten dollars?",
+          "mean": "ちょっとの間、10ドル貸してくれない？"
+        }
+      ]
+    },
+    {
+      "h": "「fun」と「funny」をごちゃ混ぜにする",
+      "p": "同じ意味で使ってしまいがちですが、この2つは違います。「funny」は、お笑いのネタのように「笑える」という意味です。「fun」は、アクティビティが「楽しくて、夢中になれる」という意味になります。",
+      "ex": [
+        {
+          "en": "That comedy movie was very funny.",
+          "mean": "その映画は大爆笑だった。"
+        },
+        {
+          "en": "Learning English is fun.",
+          "mean": "英語を学ぶことは楽しいアクティビティだ。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "agree",
+      "mean": "同じ意見を持つ"
+    },
+    {
+      "en": "borrow",
+      "mean": "借りて、あとで返す"
+    },
+    {
+      "en": "lend",
+      "mean": "短期間だけ与える（貸す）"
+    },
+    {
+      "en": "fun",
+      "mean": "楽しい、面白い"
+    },
+    {
+      "en": "funny",
+      "mean": "笑いを誘う"
+    },
+    {
+      "en": "opinion",
+      "mean": "あなたの考え"
+    },
+    {
+      "en": "mistake",
+      "mean": "間違えてしてしまったこと"
+    }
+  ],
+  "tip": "片面に正しい組み合わせ、もう片面に母国語を書いたフラッシュカードを作りましょう。毎日5分だけ見直してみてください。",
+  "quiz": [
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "I ___ with you completely.",
+      "choices": [
+        "am agree",
+        "agree",
+        "am agreeing"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "Can I ___ your umbrella today?",
+      "choices": [
+        "borrow",
+        "lend",
+        "give"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "Please ___ me your jacket for the evening.",
+      "choices": [
+        "borrow",
+        "lend",
+        "take"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "The clown at the party was very ___.",
+      "choices": [
+        "fun",
+        "funny",
+        "boring"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "We had a lot of ___ at the beach yesterday.",
+      "choices": [
+        "funny",
+        "fun",
+        "laughed"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "次の文の間違いを見つけよう: 'She am agree with the plan.'",
+      "en": "She am agree with the plan.",
+      "choices": [
+        "Change 'am' to 'is'",
+        "Remove 'am'",
+        "Change 'agree' to 'agrees'"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

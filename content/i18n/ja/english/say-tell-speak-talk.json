@@ -1,0 +1,164 @@
+{
+  "date": "2026-10-28",
+  "slug": "say-tell-speak-talk",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "🗣️",
+  "title": "say、tell、speak、talkの使い分けをマスターしよう",
+  "summary": "よく使われる4つのコミュニケーション動詞の正しい使い方を学びましょう。日常会話にぐっと自信が持てるようになりますよ。",
+  "sections": [
+    {
+      "h": "Say",
+      "p": "「say」は、誰かが使った実際の言葉をそのまま表すときに使います。通常、動詞の直後に聞き手がこない場合に使われます。例えば、「hello」や「goodbye」と言うときがこれにあたります。また、何かが本当だと言ったり、自分の考えを述べたりするときにも使えます。",
+      "ex": [
+        {
+          "en": "She said she was very happy.",
+          "mean": "彼女が実際に口にした言葉です。"
+        },
+        {
+          "en": "Can you say that again, please?",
+          "mean": "もう一度おっしゃってください。"
+        }
+      ]
+    },
+    {
+      "h": "Tell",
+      "p": "「tell」は、誰かに情報を伝えるときに使います。「tell」の後には、ほとんどの場合「私に」「彼に」「先生に」のように聞き手を伴います。また、「tell a story（話をする）」や「tell a lie（嘘をつく）」のように、指示や物語を表すときにも使われます。",
+      "ex": [
+        {
+          "en": "Please tell me the truth.",
+          "mean": "本当のことを教えて。"
+        },
+        {
+          "en": "He told us an interesting story.",
+          "mean": "彼は私たちに話をシェアしてくれた。"
+        }
+      ]
+    },
+    {
+      "h": "Speak",
+      "p": "「speak」は、一方通行のコミュニケーションや、よりフォーマルに響かせたいときに使われます。「speak English」や「speak Spanish」のように言語について話すときにも使います。また、電話で話すときにも「speak」を使います。",
+      "ex": [
+        {
+          "en": "Do you speak French?",
+          "mean": "フランス語で話すことができますか？"
+        },
+        {
+          "en": "May I speak to the manager?",
+          "mean": "上司と話をしたいのですが。"
+        }
+      ]
+    },
+    {
+      "h": "Talk",
+      "p": "「talk」は、2人以上の人による双方向の会話に使われます。「speak」よりもカジュアルな表現です。友達同士が1日の出来事や悩み、今後の予定についておしゃべりするときに使います。",
+      "ex": [
+        {
+          "en": "We need to talk about our plans.",
+          "mean": "私たちは話し合いをする必要がある。"
+        },
+        {
+          "en": "She likes to talk on the phone.",
+          "mean": "彼女は友達とおしゃべりするのが好きだ。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "say",
+      "mean": "言葉で表現する"
+    },
+    {
+      "en": "tell",
+      "mean": "誰かに情報を伝える"
+    },
+    {
+      "en": "speak",
+      "mean": "声や言語を使う"
+    },
+    {
+      "en": "talk",
+      "mean": "会話をする"
+    },
+    {
+      "en": "truth",
+      "mean": "実際の事実"
+    },
+    {
+      "en": "language",
+      "mean": "言葉の体系"
+    },
+    {
+      "en": "conversation",
+      "mean": "一緒に話し合う"
+    },
+    {
+      "en": "listener",
+      "mean": "聞いている人"
+    }
+  ],
+  "tip": "この簡単なルールを覚えておいてね。人に「話しかける（tell a PERSON）」けれど、言葉を「言う（say words）」ときは対象が人とは限らない。そして何より、いろんな言語で話してみよう！",
+  "quiz": [
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "Can you ___ me your name?",
+      "choices": [
+        "say",
+        "tell",
+        "speak"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "She wants to ___ English fluently.",
+      "choices": [
+        "speak",
+        "tell",
+        "say"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "What did he ___ to you?",
+      "choices": [
+        "tell",
+        "say",
+        "talk"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "We sat down and had a nice ___.",
+      "choices": [
+        "say",
+        "speak",
+        "talk"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "Don't forget to ___ goodbye.",
+      "choices": [
+        "say",
+        "tell",
+        "speak"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "Can I ___ to the director, please?",
+      "choices": [
+        "tell",
+        "say",
+        "speak"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

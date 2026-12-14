@@ -1,0 +1,168 @@
+{
+  "date": "2026-10-24",
+  "slug": "countable-uncountable",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🍎",
+  "title": "Palavras sobre Comida: Contáveis e Incontáveis, Some e Any",
+  "summary": "Aprenda a falar sobre comida usando substantivos contáveis e incontáveis. Descubra quando usar 'some' e 'any' corretamente.",
+  "sections": [
+    {
+      "h": "Substantivos Contáveis",
+      "p": "Substantivos contáveis são coisas que podemos contar com números. Podemos usar 'a' ou 'an' antes deles no singular. Eles também têm uma forma no plural com um 's' no final, como maçãs ou bananas. Você pode perguntar 'How many?' para essas palavras.",
+      "ex": [
+        {
+          "en": "I have an apple in my bag.",
+          "mean": "Uma maçã que você pode contar."
+        },
+        {
+          "en": "Do you want two bananas?",
+          "mean": "Perguntando sobre um número específico de bananas."
+        },
+        {
+          "en": "We need to buy some carrots.",
+          "mean": "Mais de uma cenoura, em forma de plural."
+        }
+      ]
+    },
+    {
+      "h": "Substantivos Incontáveis",
+      "p": "Substantivos incontáveis são coisas que não podemos contar com números. Eles não têm forma de plural, então nunca dizemos 's' no final. Não podemos usar 'a' ou 'an' com eles. Você pode perguntar 'How much?' para essas palavras, como água, leite ou arroz.",
+      "ex": [
+        {
+          "en": "I drink water every day.",
+          "mean": "Água é incontável, não tem plural."
+        },
+        {
+          "en": "Can I have some milk, please?",
+          "mean": "Pedindo uma quantidade incontável de líquido."
+        },
+        {
+          "en": "There is no rice left in the kitchen.",
+          "mean": "Arroz é uma substância que você não conta um por um."
+        }
+      ]
+    },
+    {
+      "h": "Usando Some e Any",
+      "p": "Usamos 'some' em frases afirmativas tanto para substantivos contáveis quanto incontáveis quando temos uma certa quantidade. Usamos 'any' em frases negativas com 'not' e em perguntas. 'Any' significa zero ou que estamos perguntando se algo existe.",
+      "ex": [
+        {
+          "en": "I have some bread for breakfast.",
+          "mean": "Frase afirmativa com um substantivo incontável."
+        },
+        {
+          "en": "We do not have any apples.",
+          "mean": "Frase negativa usando 'any'."
+        },
+        {
+          "en": "Do you have any questions?",
+          "mean": "Pergunta usando 'any'."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "countable",
+      "mean": "coisas que você pode contar"
+    },
+    {
+      "en": "uncountable",
+      "mean": "coisas que você não pode contar"
+    },
+    {
+      "en": "some",
+      "mean": "uma quantidade em frases afirmativas"
+    },
+    {
+      "en": "any",
+      "mean": "usado em perguntas e negativas"
+    },
+    {
+      "en": "apple",
+      "mean": "uma fruta contável"
+    },
+    {
+      "en": "water",
+      "mean": "uma bebida incontável"
+    },
+    {
+      "en": "bread",
+      "mean": "um alimento incontável"
+    },
+    {
+      "en": "banana",
+      "mean": "uma fruta contável"
+    }
+  ],
+  "tip": "Lembre-se: se você puder colocar um número como 'um' ou 'dois' diretamente na frente do substantivo, ele é contável. Se soar estranho, provavelmente é incontável!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I want to buy ___ apple.",
+      "choices": [
+        "a",
+        "an",
+        "some",
+        "any"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Do we have ___ milk in the fridge?",
+      "choices": [
+        "some",
+        "a",
+        "any",
+        "an"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "She ate ___ rice for lunch.",
+      "choices": [
+        "a",
+        "an",
+        "any",
+        "some"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "There are not ___ oranges left.",
+      "choices": [
+        "any",
+        "some",
+        "an",
+        "a"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "He bought ___ new shoes yesterday.",
+      "choices": [
+        "any",
+        "some",
+        "water",
+        "milk"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Is there ___ coffee in the cup?",
+      "choices": [
+        "a",
+        "an",
+        "some",
+        "any"
+      ],
+      "answer_index": 3
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-28",
+  "slug": "linking-words",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🌉",
+  "title": "アイデアをつなぐ：接続詞",
+  "summary": "このレッスンでは、文と文をわかりやすくつなぐ方法を学びます。理由や反対の意見を表す表現を見ていきましょう。",
+  "sections": [
+    {
+      "h": "理由を表す：because と so",
+      "p": "「because」は、物事の理由を説明するときに使います。「なぜ？」という疑問に対する答えになります。一方、「so」は、ある行動の結果について話すときに使います。「because」は理由の前に置かれ、「so」は結果の前に置かれます。これらの言葉を使うと、スピーキングもライティングもぐっと自然になります。",
+      "ex": [
+        {
+          "en": "I stayed at home because it was raining.",
+          "mean": "家にいたのは雨が降っていたからだ。"
+        },
+        {
+          "en": "It was raining, so I took an umbrella.",
+          "mean": "雨が降っているため、傘を持っていく。"
+        }
+      ]
+    },
+    {
+      "h": "対比する：although",
+      "p": "「although」は、2つのアイデアの間に意外なギャップがあることを示します。困難な状況があったにもかかわらず、何かが起きたことを伝えます。通常、文の最初または中央に置かれます。",
+      "ex": [
+        {
+          "en": "Although he was tired, he finished his homework.",
+          "mean": "彼は疲れていたが、それでも働いた。"
+        },
+        {
+          "en": "She bought the shoes although they were expensive.",
+          "mean": "値段は高かったが、彼女はそれを買った。"
+        }
+      ]
+    },
+    {
+      "h": "フォーマルな対比・結論：however と therefore",
+      "p": "「however」や「therefore」のような言葉は、文章やフォーマルな会話でよく使われます。「however」は「although」に似ており、対比を表します。「therefore」は「so」に似ており、直接的な結果を表します。通常、これらの言葉の後にはカンマを置きます。",
+      "ex": [
+        {
+          "en": "The train was late. However, we arrived on time.",
+          "mean": "電車の遅れという問題はあったが、十分に早く到着できた。"
+        },
+        {
+          "en": "He studied very hard; therefore, he passed the exam.",
+          "mean": "彼の懸命な努力により、試験に合格した。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "because",
+      "mean": "理由を表す"
+    },
+    {
+      "en": "so",
+      "mean": "結果を表す"
+    },
+    {
+      "en": "although",
+      "mean": "対比を表す"
+    },
+    {
+      "en": "however",
+      "mean": "それにもかかわらず、だが"
+    },
+    {
+      "en": "therefore",
+      "mean": "その結果として"
+    },
+    {
+      "en": "result",
+      "mean": "次に起こること"
+    },
+    {
+      "en": "reason",
+      "mean": "物事が起こる理由"
+    }
+  ],
+  "tip": "自分の1日について本当のことの文を2つ書き、「because」や「so」を使ってつなげてみましょう。習うより慣れろです！",
+  "quiz": [
+    {
+      "ask": "正しい接続詞を選ぼう",
+      "en": "I wore a coat ___ it was very cold outside.",
+      "choices": [
+        "because",
+        "so",
+        "however"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい接続詞を選ぼう",
+      "en": "She missed the bus, ___ she was late for work.",
+      "choices": [
+        "although",
+        "so",
+        "because"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい接続詞を選ぼう",
+      "en": "___ the test was difficult, he got a good grade.",
+      "choices": [
+        "Therefore",
+        "Because",
+        "Although"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい接続詞を選ぼう",
+      "en": "The hotel was old. ___, it was very clean and comfortable.",
+      "choices": [
+        "However",
+        "So",
+        "Because"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい接続詞を選ぼう",
+      "en": "They practiced every day; ___, they won the match.",
+      "choices": [
+        "although",
+        "therefore",
+        "however"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい選択肢を選ぼう",
+      "en": "I love cooking, ___ I don't have much free time.",
+      "choices": [
+        "because",
+        "therefore",
+        "although"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

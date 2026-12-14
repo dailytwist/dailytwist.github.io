@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-24",
+  "slug": "like-love-hate-ing",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "❤️",
+  "title": "Falando Sobre o Que Você Gosta",
+  "summary": "Aprenda a usar like, love e hate para falar sobre suas coisas favoritas. Você também aprenderá a adicionar -ing a verbos de ação.",
+  "sections": [
+    {
+      "h": "Mostre O Que Você Sente",
+      "p": "Usamos as palavras like, love e hate para falar sobre coisas de que gostamos ou não gostamos. Love significa que você gosta muito de algo. Like significa que você acha algo bom. Hate significa que você não gosta de algo de jeito nenhum. Essas palavras ajudam você a compartilhar seus sentimentos com amigos todos os dias.",
+      "ex": [
+        {
+          "en": "I love pizza.",
+          "mean": "Pizza é a minha comida favorita absoluta."
+        },
+        {
+          "en": "I like tea.",
+          "mean": "Chá é uma boa bebida para mim."
+        },
+        {
+          "en": "I hate cold weather.",
+          "mean": "Tempo frio não é bom para mim."
+        }
+      ]
+    },
+    {
+      "h": "Falando Sobre Ações com -ing",
+      "p": "Quando você quiser falar sobre uma ação depois de like, love ou hate, você deve adicionar -ing ao verbo de ação. Por exemplo, read vira reading. Esta é uma maneira muito comum de falar sobre seus hobbies e atividades diárias de tempo livre em inglês.",
+      "ex": [
+        {
+          "en": "I love reading books.",
+          "mean": "Ler livros me deixa muito feliz."
+        },
+        {
+          "en": "She likes cooking dinner.",
+          "mean": "Cozinhar o jantar é divertido para ela."
+        },
+        {
+          "en": "They hate waiting.",
+          "mean": "Esperar os deixa muito infelizes."
+        }
+      ]
+    },
+    {
+      "h": "Fazendo Perguntas",
+      "p": "Você quer saber do que seu amigo gosta? Você pode fazer uma pergunta simples usando Do you like? seguido de uma ação com -ing. Esta é uma ótima maneira de iniciar uma conversa e encontrar pessoas que compartilham dos seus hobbies.",
+      "ex": [
+        {
+          "en": "Do you like swimming?",
+          "mean": "Nadar é uma atividade de que você gosta?"
+        },
+        {
+          "en": "What do you love doing?",
+          "mean": "Me diga sua atividade favorita."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "like",
+      "mean": "achar algo bom"
+    },
+    {
+      "en": "love",
+      "mean": "gostar muito"
+    },
+    {
+      "en": "hate",
+      "mean": "desgostar muito"
+    },
+    {
+      "en": "reading",
+      "mean": "olhar para palavras em livros"
+    },
+    {
+      "en": "cooking",
+      "mean": "preparar comida"
+    },
+    {
+      "en": "swimming",
+      "mean": "se mover na água"
+    },
+    {
+      "en": "waiting",
+      "mean": "ficar até que algo aconteça"
+    },
+    {
+      "en": "hobby",
+      "mean": "atividade de tempo livre"
+    }
+  ],
+  "tip": "Lembre-se sempre de adicionar -ing ao verbo de ação quando ele vier depois de like, love ou hate. Por exemplo: I like running, e não I like run.",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I ___ pizza very much. It is my favorite food.",
+      "choices": [
+        "hate",
+        "love",
+        "run"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a forma correta",
+      "en": "She likes ___ books in the evening.",
+      "choices": [
+        "read",
+        "reads",
+        "reading"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a resposta correta",
+      "en": "They ___ cold weather. They stay inside all day.",
+      "choices": [
+        "hate",
+        "love",
+        "like"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a pergunta correta",
+      "en": "___ you like swimming?",
+      "choices": [
+        "Are",
+        "Do",
+        "Does"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a forma correta",
+      "en": "He loves ___ football with his friends.",
+      "choices": [
+        "play",
+        "plays",
+        "playing"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I don't like waiting. I ___ it.",
+      "choices": [
+        "hate",
+        "love",
+        "want"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

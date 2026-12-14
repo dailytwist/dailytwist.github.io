@@ -1,0 +1,142 @@
+{
+  "date": "2026-10-28",
+  "slug": "social-media-english",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "📱",
+  "title": "ソーシャルメディアについて話す",
+  "summary": "オンライン生活について話すための4つの一般的な単語を学びましょう。投稿する、シェアする、フォローする、トレンドの話題を見つける方法を練習します。",
+  "sections": [
+    {
+      "h": "投稿とシェア",
+      "p": "インターネット上に新しい写真やメッセージを載せてみんなに見てもらうことを「投稿する（ポストする）」と言います。友達がネットに載せたものが気に入って、自分の友達にも見せたいときは「シェアする」を使います。この2つのアクションは、SNSで日々とやり取りする中で最も一般的な方法です。",
+      "ex": [
+        {
+          "en": "I want to post a picture of my cat.",
+          "mean": "新しいネコの写真をネットにアップしたいな。"
+        },
+        {
+          "en": "Please share my message with your friends.",
+          "mean": "私のメッセージも友達に見せてね。"
+        }
+      ]
+    },
+    {
+      "h": "フォロー",
+      "p": "SNSで誰かをフォローすると、その人の新しい投稿を毎日見られるようになります。友達や、お気に入りのミュージシャン、面白いアカウントをフォローできます。彼らの近況はいつもあなたのメイン画面に表示されます。",
+      "ex": [
+        {
+          "en": "I follow a lot of great travel bloggers.",
+          "mean": "たくさんの旅行アカウントから定期的に最新情報を受け取っているよ。"
+        },
+        {
+          "en": "Do you follow me on Instagram?",
+          "mean": "私のプロフィールや近況を見てくれる？"
+        }
+      ]
+    },
+    {
+      "h": "トレンド",
+      "p": "ある話題や動画がトレンドになっている時、それは今まさに多くの人がそれについて話していたり、視聴していたりすることを意味します。今日、インターネット上でとても人気があるということです。トレンドリストをチェックすれば、新しくてワクワクする情報が分かります。",
+      "ex": [
+        {
+          "en": "That funny video is trending today.",
+          "mean": "今、みんなあの面白い動画を見ているよ。"
+        },
+        {
+          "en": "What topics are trending in your country?",
+          "mean": "今ネットで一番話題になっているのは何？"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "post",
+      "mean": "ネットにコンテンツを載せる"
+    },
+    {
+      "en": "share",
+      "mean": "他の人に送る"
+    },
+    {
+      "en": "follow",
+      "mean": "最新情報の通知を受け取る"
+    },
+    {
+      "en": "trending",
+      "mean": "今とても人気がある"
+    },
+    {
+      "en": "social media",
+      "mean": "オンラインのネットワーク"
+    },
+    {
+      "en": "profile",
+      "mean": "個人ページ"
+    }
+  ],
+  "tip": "普段使っているリアルなアプリを思い浮かべてみましょう。今日そこに投稿したりシェアしたりしたいものを3つ挙げてみてください。",
+  "quiz": [
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "I want to ___ a nice photo of my dinner on my profile.",
+      "choices": [
+        "follow",
+        "post",
+        "trending"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "If you like my article, please ___ it on your page.",
+      "choices": [
+        "share",
+        "follow",
+        "post"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "I ___ my favorite singer to see all her new photos.",
+      "choices": [
+        "trending",
+        "share",
+        "follow"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "Look at the news! This topic is ___ all over the world.",
+      "choices": [
+        "trending",
+        "post",
+        "follow"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい意味を選んでください",
+      "en": "What does it mean when a video is trending?",
+      "choices": [
+        "It is very old.",
+        "Many people are watching it now.",
+        "It is hard to find."
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい意味を選んでください",
+      "en": "What do you do when you follow someone?",
+      "choices": [
+        "You block their account.",
+        "You see their new posts.",
+        "You delete their messages."
+      ],
+      "answer_index": 1
+    }
+  ]
+}

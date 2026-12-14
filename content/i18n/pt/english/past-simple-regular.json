@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-24",
+  "slug": "past-simple-regular",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⏳",
+  "title": "Falando Sobre o Passado: Verbos Regulares",
+  "summary": "Aprenda a falar sobre coisas que aconteceram ontem ou no ano passado. Você vai usar regras de soletração bem fáceis para os verbos regulares.",
+  "sections": [
+    {
+      "h": "O que é o Passado Simples?",
+      "p": "Usamos o passado simples para falar sobre ações concluídas no passado. Para os verbos regulares, formamos o passado com muita facilidade. Nós apenas adicionamos '-ed' ao final da palavra de ação. É igual para 'I', 'you', 'he', 'she', 'we' e 'they'.",
+      "ex": [
+        {
+          "en": "I walked to the store yesterday.",
+          "mean": "Eu fui à loja a pé no passado."
+        },
+        {
+          "en": "They played football last weekend.",
+          "mean": "Eles jogaram uma partida de futebol no passado."
+        }
+      ]
+    },
+    {
+      "h": "Regras de Soletração: Verbos Terminados em 'E'",
+      "p": "Algumas palavras de ação já terminam com a letra 'e'. Para esses verbos, você não precisa adicionar '-ed'. Você só precisa colocar a letra 'd' no final. Isso torna a escrita e a soletração muito mais rápidas e fáceis para você.",
+      "ex": [
+        {
+          "en": "She liked the new movie.",
+          "mean": "Ela curtiu o filme no passado."
+        },
+        {
+          "en": "We lived in London in 2020.",
+          "mean": "A nossa casa era em Londres durante o ano de 2020."
+        }
+      ]
+    },
+    {
+      "h": "Regras de Soletração: Verbos Terminados em Consoante + 'Y'",
+      "p": "Quando um verbo termina com uma letra consoante seguida da letra 'y', nós trocamos o 'y' por 'i'. Depois, adicionamos '-ed'. Por exemplo, 'study' vira 'studied'. Mas se houver uma vogal antes do 'y', como em 'play', basta adicionar '-ed'.",
+      "ex": [
+        {
+          "en": "He studied English last night.",
+          "mean": "Ele aprendeu inglês ontem à noite."
+        },
+        {
+          "en": "She cried when she was sad.",
+          "mean": "Lágrimas caíram dos olhos dela no passado."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "past simple",
+      "mean": "gramática para ações concluídas"
+    },
+    {
+      "en": "regular verb",
+      "mean": "verbo que usa -ed"
+    },
+    {
+      "en": "yesterday",
+      "mean": "o dia anterior a hoje"
+    },
+    {
+      "en": "last night",
+      "mean": "a noite anterior a hoje"
+    },
+    {
+      "en": "played",
+      "mean": "passado de play"
+    },
+    {
+      "en": "walked",
+      "mean": "passado de walk"
+    },
+    {
+      "en": "studied",
+      "mean": "passado de study"
+    },
+    {
+      "en": "lived",
+      "mean": "passado de live"
+    }
+  ],
+  "tip": "Fique de olho em palavras como 'yesterday' ou 'last week'. Quando as ver, lembre-se de mudar o verbo para a forma do passado simples!",
+  "quiz": [
+    {
+      "ask": "Escolha a forma correta no passado simples",
+      "en": "I ___ to music yesterday.",
+      "choices": [
+        "listen",
+        "listened",
+        "listens"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a forma correta no passado simples",
+      "en": "She ___ her friend last weekend.",
+      "choices": [
+        "visit",
+        "visits",
+        "visited"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a soletração correta",
+      "en": "They ___ in that house ten years ago.",
+      "choices": [
+        "lived",
+        "liveed",
+        "livd"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a forma correta no passado simples",
+      "en": "He ___ hard for the test last night.",
+      "choices": [
+        "studyed",
+        "studied",
+        "study"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a frase correta",
+      "en": "Select the correct past sentence:",
+      "choices": [
+        "We cook dinner yesterday.",
+        "We cooked dinner yesterday.",
+        "We cooking dinner yesterday."
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta para preencher a lacuna",
+      "en": "The baby ___ because he was tired.",
+      "choices": [
+        "cryed",
+        "cried",
+        "cries"
+      ],
+      "answer_index": 1
+    }
+  ]
+}
