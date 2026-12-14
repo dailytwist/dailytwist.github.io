@@ -60,6 +60,7 @@ KNOWN_EMAILS = {
     "noreply@anthropic.com",  # changes made by Claude for the owner
     "dailytwist@users.noreply.github.com",
     "bot@users.noreply.github.com",
+    "bot@mydailytwist.com",  # owner-approved Claude session commits (AdSense fix, Dec 2026)
     "noreply@github.com",
     "noreply@anthropic.com",
     "41898282+github-actions[bot]@users.noreply.github.com",
