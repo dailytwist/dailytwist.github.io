@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-27",
+  "slug": "gerunds-and-infinitives",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🎯",
+  "title": "الأفعال المتبوعة بـ ing أو To",
+  "summary": "تعلم كيفية استخدام فعلين معاً باللغة الإنجليزية. ستكتشف متى تستخدم صيغة -ing ومتى تستخدم to.",
+  "sections": [
+    {
+      "h": "الأفعال المتبوعة بـ -ing",
+      "p": "أحياناً، عندما تستخدم فعلين معاً، يحتاج الفعل الثاني إلى إضافة -ing في نهايته. عادة ما نقوم بذلك بعد الأفعال التي تعبر عن الإعجاب، أو الكراهية، أو إنهاء حدث ما. على سبيل المثال، أن تستمتع بفعل شيء ما أو تنتهي من عملك. تذكر أن الفعل الأول يتغير حسب الزمن الماضي أو المضارع، بينما يحتفظ الفعل الثاني دائماً بلاحقة -ing.",
+      "ex": [
+        {
+          "en": "I enjoy cooking dinner for my family.",
+          "mean": "أنا أحب فعل الطبخ."
+        },
+        {
+          "en": "She finished cleaning her room.",
+          "mean": "لقد انتهت من التنظيف."
+        },
+        {
+          "en": "Do you mind waiting a few minutes?",
+          "mean": "هل أنت مستعد للانتظار؟"
+        }
+      ]
+    },
+    {
+      "h": "الأفعال المتبوعة بـ to + المصدر",
+      "p": "في أوقات أخرى، يحتاج الفعل الثاني أن يأتي بعد كلمة 'to'. غالباً ما نستخدم هذا النمط بعد الأفعال التي تتحدث عن الخطط، أو الرغبات، أو الآمال المستقبلية. على سبيل المثال، أن ترغب في شراء شيء ما أو تأمل السفر قريباً. كلمة 'to' تربط الفعلين ببعضهما البعض بشكل طبيعي.",
+      "ex": [
+        {
+          "en": "I want to learn Spanish this year.",
+          "mean": "هذا هو هدفي دراسة الإسبانية."
+        },
+        {
+          "en": "We hope to visit Japan next summer.",
+          "mean": "نحن نخطط للذهاب إلى هناك."
+        },
+        {
+          "en": "He needs to buy a new phone.",
+          "mean": "من الضروري بالنسبة له الحصول على واحد."
+        }
+      ]
+    },
+    {
+      "h": "أفعال تقبل النمطين معاً",
+      "p": "أخبار سارة! بعض الأفعال يمكن أن يتبعها إما -ing أو to دون أي تغيُر يُذكر في المعنى. أفعال مثل start و begin و love مرحة للغاية. يمكنك أن تقول 'I love swimming' أو 'I love to swim'. كلا الجملتين صحيحتان تماماً وتؤديان نفس المعنى تماماً.",
+      "ex": [
+        {
+          "en": "It started raining outside.",
+          "mean": "بدأ المطر."
+        },
+        {
+          "en": "It started to rain outside.",
+          "mean": "بدأ المطر، نفس المعنى."
+        },
+        {
+          "en": "She likes reading books.",
+          "mean": "هي تستمتع بالكتب."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "enjoy",
+      "mean": "الاستمتاع بفعل شيء ما"
+    },
+    {
+      "en": "finish",
+      "mean": "إتمام إجراء أو فعل"
+    },
+    {
+      "en": "want",
+      "mean": "وجود رغبة في"
+    },
+    {
+      "en": "hope",
+      "mean": "التمني للمستقبل"
+    },
+    {
+      "en": "decide",
+      "mean": "اتخاذ قرار"
+    },
+    {
+      "en": "mind",
+      "mean": "الشعور بالإزعاج من"
+    },
+    {
+      "en": "plan",
+      "mean": "الاستعداد للقيام بـ"
+    }
+  ],
+  "tip": "عندما تتعلم فعلاً جديداً، احرص دائماً على معرفة ما يأتي بعده. اصنع قائمة بالأفعال التي يتبعها -ing وأفعال أخرى يتبعها to.",
+  "quiz": [
+    {
+      "ask": "اختر الشكل الصحيح",
+      "en": "I enjoy ___ football with my friends on Saturdays.",
+      "choices": [
+        "to play",
+        "playing",
+        "play"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الشكل الصحيح",
+      "en": "She wants ___ a new car next month.",
+      "choices": [
+        "buying",
+        "buy",
+        "to buy"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الشكل الصحيح",
+      "en": "They hope ___ their grandparents during the holidays.",
+      "choices": [
+        "to visit",
+        "visiting",
+        "visit"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الشكل الصحيح",
+      "en": "Please stop ___ so much noise while I am working.",
+      "choices": [
+        "to make",
+        "making",
+        "make"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الشكل الصحيح",
+      "en": "We decided ___ at home because it was raining.",
+      "choices": [
+        "staying",
+        "stay",
+        "to stay"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الشكل الصحيح",
+      "en": "Do you mind ___ the window, please?",
+      "choices": [
+        "closing",
+        "to close",
+        "close"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "date": "2026-10-27",
+  "slug": "second-conditional",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "✨",
+  "title": "احلم على نطاق واسع: الحالة الشرطية الثانية",
+  "summary": "تعلم كيفية التحدث عن مواقف خيالية في الحاضر أو المستقبل. وتدرب على استخدام \"إذا\" (if) مع زمن الماضي و\"would\".",
+  "sections": [
+    {
+      "h": "متى تستخدمها",
+      "p": "نستخدم الحالة الشرطية الثانية للحديث عن أمور غير حقيقية في الوقت الحالي. فهي مجرد أحلام، أو تخيلات، أو مواقف مستبعدة جداً. على سبيل المثال، أنت لست غنياً اليوم، ولكن يمكنك أن تتخيل ما كنت ستفعله لو ربحت فجأة الكثير من المال.",
+      "ex": [
+        {
+          "en": "If I had a million dollars, I would buy a big house.",
+          "mean": "ليس لدي مليون دولار الآن، لذا فهذا مجرد خيال."
+        },
+        {
+          "en": "If I lived in Spain, I would speak Spanish every day.",
+          "mean": "أنا لا أعيش في إسبانيا الآن."
+        }
+      ]
+    },
+    {
+      "h": "كيف تصوغ الجملة",
+      "p": "تتكون الجملة من جزأين. الجزء الأول يستخدم 'if' بالإضافة إلى فعل في الزمن الماضي (مثل had، lived، went). والجزء الثاني يستخدم 'would' بالإضافة إلى الفعل الأساسي (مثل buy، speak، go). يمكنك وضع جزء 'if' في البداية أو النهاية؛ فالمعنى يظل كما هو.",
+      "ex": [
+        {
+          "en": "If I had more time, I would learn the guitar.",
+          "mean": "فعل الماضي 'had' في الجزء الأول، و 'would learn' في الجزء الثاني."
+        },
+        {
+          "en": "I would travel the world if I had a magic plane.",
+          "mean": "يمكنك أيضاً أن تبدأ بـ 'would' وتضع 'if' في المنتصف."
+        }
+      ]
+    },
+    {
+      "h": "طرح الأسئلة",
+      "p": "لكي تسأل شخصاً ما عن موقف تخيلي، ابدأ بـ 'What would you do if...?'. تُعد هذه طريقة رائعة لبدء محادثات ممتعة مع الأصدقاء ومعرفة المزيد عن شخصياتهم وأحلامهم.",
+      "ex": [
+        {
+          "en": "What would you do if you saw a bear?",
+          "mean": "السؤال عن موقف خطير تخيلي."
+        },
+        {
+          "en": "Would you change your job if you could?",
+          "mean": "السؤال عما إذا كانوا يريدون وظيفة مختلفة في موقف تخيلي."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "imaginary",
+      "mean": "غير حقيقي"
+    },
+    {
+      "en": "unlikely",
+      "mean": "من المرجح ألا يحدث"
+    },
+    {
+      "en": "past tense",
+      "mean": "صيغة الفعل للماضي"
+    },
+    {
+      "en": "would",
+      "mean": "تُستخدم للنتائج التخيلية"
+    },
+    {
+      "en": "dream",
+      "mean": "أمنية متخيلة"
+    },
+    {
+      "en": "situation",
+      "mean": "شرط أو حالة"
+    }
+  ],
+  "tip": "اعتبر الشرط الثاني كقوتك الخارقة أحلام اليقظة. اربط دائماً بين 'if + فعل ماضٍ' و'would + فعل مجرد'.",
+  "quiz": [
+    {
+      "ask": "اختر الفعل الصحيح للفراغ",
+      "en": "If I ___ a car, I would drive to work.",
+      "choices": [
+        "have",
+        "had",
+        "would have"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الفعل الصحيح للفراغ",
+      "en": "She would travel more if she ___ more free time.",
+      "choices": [
+        "has",
+        "would have",
+        "had"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الفعل الصحيح للفراغ",
+      "en": "What would you do if you ___ the lottery?",
+      "choices": [
+        "win",
+        "won",
+        "would win"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمات الصحيحة للفراغ",
+      "en": "If I were you, I ___ take that job.",
+      "choices": [
+        "will",
+        "can",
+        "would"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الجملة الصحيحة",
+      "en": "Which sentence is correct?",
+      "choices": [
+        "If I lived in Paris, I would eat croissants.",
+        "If I live in Paris, I would eat croissants.",
+        "If I would live in Paris, I eat croissants."
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الفعل الصحيح للفراغ",
+      "en": "If he spoke English, he ___ get a better job.",
+      "choices": [
+        "will",
+        "would",
+        "can"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

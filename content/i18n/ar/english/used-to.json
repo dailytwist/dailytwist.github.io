@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-27",
+  "slug": "used-to",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🕰️",
+  "title": "الحديث عن الماضي باستخدام used to",
+  "summary": "تعلم كيف تتحدث عن أشياء كنت تفعلها بانتظام في الماضي ولكنك لم تعد تفعلها الآن. وتدرب على استخدام هذه القاعدة لتبادل قصص الطفولة.",
+  "sections": [
+    {
+      "h": "ما هي قاعدة used to؟",
+      "p": "نستخدم used to للحديث عن العادات القديمة أو الأمور التي كانت صحيحة في الماضي، لكنها تغيرت الآن. على سبيل المثال، إذا كنت تأكل الشوكولاتة كل يوم عندما كنت طفلاً، ولكنك لا تأكلها أبداً الآن، يمكنك أن تقول 'I used to eat chocolate'. تساعدنا هذه القاعدة في وصف الاختلافات في الحياة بين الماضي والحاضر بطريقة بسيطة للغاية.",
+      "ex": [
+        {
+          "en": "I used to live in a small town.",
+          "mean": "كنت أعيش في بلدة صغيرة في الماضي، لكني أعيش في مكان آخر الآن."
+        },
+        {
+          "en": "She used to have long hair.",
+          "mean": "في الماضي، كان شعرها طويلاً. أما الآن فشعرها قصير."
+        }
+      ]
+    },
+    {
+      "h": "تكوين الجمل المنفية",
+      "p": "عندما نريد أن نقول إن شيئاً لم يكن صحيحاً في الماضي، نستخدم didn't use to. لاحظ أن كلمة used تتحول إلى use بسبب الفعل المساعد did. هذا خطأ شائع، لذا تذكره جيداً: didn't use to وليس didn't used to. وهي ممتازة للحديث عن أشياء لم تكن تفعلها أبداً عندما كنت صغيراً.",
+      "ex": [
+        {
+          "en": "I didn't use to like vegetables.",
+          "mean": "في الماضي، لم أكن أحب الخضروات."
+        },
+        {
+          "en": "He didn't use to play video games.",
+          "mean": "في الماضي، لم يكن لعب ألعاب الفيديو من عاداته."
+        }
+      ]
+    },
+    {
+      "h": "طرح الأسئلة",
+      "p": "لنسأل عن عادات شخص ما في الماضي، نبدأ السؤال بـ Did ونستخدم use to. على سبيل المثال: 'Did you use to play outside؟'. هذه طريقة ممتعة لبدء المحادثات مع الأصدقاء حول شكل الحياة عندما كنتما أصغر سن بكثير.",
+      "ex": [
+        {
+          "en": "Did you use to have a bicycle?",
+          "mean": "هل كانت لديك عادة امتلاك دراجة في الماضي؟"
+        },
+        {
+          "en": "Where did you use to work?",
+          "mean": "ما هو مكان عملك المعتاد في الماضي؟"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "used to",
+      "mean": "عادات ماضية انتهت"
+    },
+    {
+      "en": "habit",
+      "mean": "روتين منتظم"
+    },
+    {
+      "en": "childhood",
+      "mean": "عندما كنت صغيراً"
+    },
+    {
+      "en": "change",
+      "mean": "يصبح مختلفاً"
+    },
+    {
+      "en": "didn't use to",
+      "mean": "عادة سلبية في الماضي"
+    },
+    {
+      "en": "past",
+      "mean": "قبل الآن"
+    },
+    {
+      "en": "now",
+      "mean": "في الوقت الحاضر"
+    }
+  ],
+  "tip": "فكر في شيء واحد كنت تفعلة كل يوم قبل عشر سنوات ولكنك لا تفعلة أبداً اليوم. قل بصوت عالٍ باستخدام 'I used to...'.",
+  "quiz": [
+    {
+      "ask": "اختر الصيغة الصحيحة للعادة في الماضي",
+      "en": "I ___ play tennis every weekend, but I stopped.",
+      "choices": [
+        "use to",
+        "used to",
+        "using to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الصيغة المنفية الصحيحة",
+      "en": "She ___ drink coffee, but now she loves it.",
+      "choices": [
+        "didn't use to",
+        "didn't used to",
+        "not use to"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر صيغة السؤال الصحيحة",
+      "en": "___ you use to live in Spain?",
+      "choices": [
+        "Did",
+        "Do",
+        "Were"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة المناسبة للفراغ",
+      "en": "We didn't ___ to have a television.",
+      "choices": [
+        "used",
+        "use",
+        "using"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "حدد معنى جملة 'I used to walk to school.'",
+      "en": "What does this sentence mean?",
+      "choices": [
+        "I am walking to school right now.",
+        "I walk to school every tomorrow.",
+        "I walked to school regularly in the past."
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الرد الأنسب",
+      "en": "Did he use to have a cat? - Yes, he ___.",
+      "choices": [
+        "did",
+        "used",
+        "had"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

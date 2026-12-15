@@ -1,0 +1,137 @@
+{
+  "date": "2026-10-27",
+  "slug": "phrasal-verbs-work",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "💼",
+  "title": "أفعال مركبة مفيدة للعمل",
+  "summary": "تعلم ثلاثة أفعال مركبة شائعة للحديث عن مهام المكتب اليومية. عزز مفرداتك الإنجليزية المهنية بسهولة.",
+  "sections": [
+    {
+      "h": "Set up",
+      "p": "عندما تبدأ شيئاً جديداً، مثل اجتماع، أو غرفة، أو نظام حاسوب، فإنك تقوم بإعداده (Set it up). وهذا يعني تجهيز أو ترتيب كل شيء ليكون جاهزاً للاستخدام.",
+      "ex": [
+        {
+          "en": "Can you please set up the projector for the meeting?",
+          "mean": "Please prepare the projector."
+        },
+        {
+          "en": "I need to set up a new email account for our new colleague.",
+          "mean": "I need to create and prepare a new email."
+        }
+      ]
+    },
+    {
+      "h": "Carry out",
+      "p": "تعني عبارة Carry out تنفيذ مهمة، أو خططة، أو دراسة من البداية إلى النهاية. وغالباً ما نستخدمها للأبحاث، أو الاختبارات، أو التعليمات.",
+      "ex": [
+        {
+          "en": "The team will carry out a survey to check customer happiness.",
+          "mean": "The team will do a survey."
+        },
+        {
+          "en": "She always carries out her manager's instructions quickly.",
+          "mean": "She always does what her manager asks."
+        }
+      ]
+    },
+    {
+      "h": "Follow up",
+      "p": "تعني عبارة Follow up متابعة التواصل مع شخص ما، أو اتخاذ إجراء إضافي بعد الاجتماع أو الرسالة الأولى. وهي تُظهر أنك نشط ومهتم.",
+      "ex": []
+    }
+  ],
+  "words": [
+    {
+      "en": "set up",
+      "mean": "prepare or arrange"
+    },
+    {
+      "en": "carry out",
+      "mean": "complete a task"
+    },
+    {
+      "en": "follow up",
+      "mean": "contact again"
+    },
+    {
+      "en": "projector",
+      "mean": "presentation machine"
+    },
+    {
+      "en": "survey",
+      "mean": "questions for research"
+    },
+    {
+      "en": "client",
+      "mean": "business customer"
+    },
+    {
+      "en": "colleague",
+      "mean": "work partner"
+    }
+  ],
+  "tip": "حاول ربط كل فعل مركب بمهمة حقيقية تقوم بها في عملك كل أسبوع. كتابة جُمل خاصتك تساعد عقلك على تذكرها بشكل أسرع.",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "We need to ___ a meeting room for our guests tomorrow morning.",
+      "choices": [
+        "carry out",
+        "set up",
+        "follow up"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "The technicians will ___ repairs on the office printer this afternoon.",
+      "choices": [
+        "carry out",
+        "set up",
+        "follow up"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Please ___ with the supplier to see if the goods have been shipped.",
+      "choices": [
+        "set up",
+        "carry out",
+        "follow up"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "It takes twenty minutes to ___ the computer before the presentation starts.",
+      "choices": [
+        "follow up",
+        "set up",
+        "carry out"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "The researchers plan to ___ interviews with fifty different employees.",
+      "choices": [
+        "follow up",
+        "set up",
+        "carry out"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "After sending the proposal, I will ___ with a phone call next week.",
+      "choices": [
+        "follow up",
+        "carry out",
+        "set up"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

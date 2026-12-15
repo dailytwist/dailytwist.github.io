@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-27",
+  "slug": "job-interview-english",
+  "cefr": "B1",
+  "cat": "phrases",
+  "emoji": "💼",
+  "title": "الإجابة عن أسئلة المقابلات الوظيفية الشائعة",
+  "summary": "تعلم كيفية الإجابة عن ثلاثة أسئلة شائعة في مقابلات العمل. ستتدرب على التحدث عن مهاراتك وأهدافك.",
+  "sections": [
+    {
+      "h": "حدثني عن نفسك",
+      "p": "هذا عادةً ما يكون السؤال الأول في المقابلة. يريد القائمون بالمقابلة ملخصاً موجزاً لحياتك المهنية. تحدث عن وظيفتك الحالية، وخبرتك السابقة، ولماذا أنت هنا اليوم. اجعل إجابتك في أقل من دقيقتين. ركز على العمل وليس على حياتك الشخصية.",
+      "ex": [
+        {
+          "en": "I have worked as a customer service agent for three years.",
+          "mean": "لدي ثلاث سنوات من الخبرة في مساعدة العملاء."
+        },
+        {
+          "en": "In my last job, I managed a team of five people.",
+          "mean": "سابقاً، كنت مديراً لخمسة عمال."
+        },
+        {
+          "en": "I am looking for a new challenge in marketing.",
+          "mean": "أريد وظيفة جديدة يمكنني فيها القيام بأعمال التسويق."
+        }
+      ]
+    },
+    {
+      "h": "ما هي نقاط قوتك؟",
+      "p": "عندما يسأل مسؤولو المقابلة عن نقاط قوتك، فإنهم يريدون معرفة ما تجيده حقاً. اختر مهاراتين أو ثلاث مهارات إيجابية تتناسب مع الوظيفة. اعطِ دائماً مثالاً سريعاً لإثبات أن نقطة قوتك حقيقية.",
+      "ex": [
+        {
+          "en": "I am very organized and I never miss a deadline.",
+          "mean": "أخطط لعملي جيداً وأنهيه دائماً في الموعد المحدد."
+        },
+        {
+          "en": "My greatest strength is problem-solving.",
+          "mean": "أنا بارع جداً في إيجاد حلول للمشكلات الصعبة."
+        },
+        {
+          "en": "I communicate well with different types of people.",
+          "mean": "من السهل علي التحدث والعمل مع الجميع."
+        }
+      ]
+    },
+    {
+      "h": "لماذا تريد هذه الوظيفة؟",
+      "p": "تريد الشركات توظيف أشخاص يهتمون حقاً بأعمالهم. ابحث عن الشركة قبل المقابلة. اشرح كيف تتوافق أهدافك مع أهداف الشركة ولماذا أنت متحمس للعمل هناك.",
+      "ex": [
+        {
+          "en": "I love your company's focus on green technology.",
+          "mean": "يعجبني أن شركتكم تهتم بالبيئة."
+        },
+        {
+          "en": "This role is a great match for my skills.",
+          "mean": "قدراتي مثالية لهذا المنصب."
+        },
+        {
+          "en": "I want to grow my career with your team.",
+          "mean": "أريد أن أتعلم وأتطور أثناء العمل هنا."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "strength",
+      "mean": "مهارة جيدة"
+    },
+    {
+      "en": "experience",
+      "mean": "معرفة العمل السابق"
+    },
+    {
+      "en": "deadline",
+      "mean": "وقت التسليم النهائي"
+    },
+    {
+      "en": "role",
+      "mean": "منصب وظيفي"
+    },
+    {
+      "en": "goal",
+      "mean": "ما تريد تحقيقه"
+    },
+    {
+      "en": "skill",
+      "mean": "القدرة على فعل شيء ما"
+    },
+    {
+      "en": "interview",
+      "mean": "مقابلة عمل"
+    },
+    {
+      "en": "current",
+      "mean": "يحصل الآن"
+    }
+  ],
+  "tip": "تدرب على إجاباتك بصوت عالٍ أمام المرآة. تسجيل صوتك على هاتفك يساعدك على التحدث ببطء ووضوح أكبر.",
+  "quiz": [
+    {
+      "ask": "اختر الإجابة الأفضل لسؤال 'حدثني عن نفسك'",
+      "en": "I have worked as a ___ for three years.",
+      "choices": [
+        "chef",
+        "happily",
+        "yesterday"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة لتعني مهارة جيدة",
+      "en": "My greatest ___ is problem-solving.",
+      "choices": [
+        "weak",
+        "strength",
+        "tired"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة لوقت الانتهاء",
+      "en": "I always finish my work before the ___.",
+      "choices": [
+        "deadline",
+        "start",
+        "lunch"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر العبارة الصحيحة لسبب رغبتك في الوظيفة",
+      "en": "I want to ___ my career with your team.",
+      "choices": [
+        "stop",
+        "lose",
+        "grow"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الطريقة الأفضل للحديث عن العمل السابق",
+      "en": "In my last job, I ___ a team of five.",
+      "choices": [
+        "managed",
+        "fly",
+        "eating"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة لمنصب وظيفي",
+      "en": "This ___ is a great match for my skills.",
+      "choices": [
+        "table",
+        "role",
+        "shoe"
+      ],
+      "answer_index": 1
+    }
+  ]
+}
