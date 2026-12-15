@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-27",
+  "slug": "giving-opinions",
+  "cefr": "B1",
+  "cat": "phrases",
+  "emoji": "🗣️",
+  "title": "مشاركة أفكارك: كيف تتفق وتختلف مع الآخرين",
+  "summary": "في هذا الدرس، ستتعلم كيف تشارك آرائك الشخصية باللغة الإنجليزية. ستتدرب أيضاً على كيفية الموافقة والاختلاف مع الآخرين بطريقة مهذبة.",
+  "sections": [
+    {
+      "h": "التعبير عن رأيك",
+      "p": "عندما تريد مشاركة ما تعتقد به باللغة الإنجليزية، من المفيد استخدام عبارات خاصة في بداية جملتك. هذا يوضح للآخرين أنك تشارك فكرتك الشخصية وليس حقيقة قاطعة. استخدام عبارات مثل 'أعتقد' (I think) أو 'في رأي' (In my opinion) يجعل حديثك يبدو طبيعياً ومهذباً.",
+      "ex": [
+        {
+          "en": "I think this movie is really exciting.",
+          "mean": "فكرتي الشخصية هي أن هذا الفيلم جيد."
+        },
+        {
+          "en": "In my opinion, we should leave early.",
+          "mean": "أؤمن بأن الذهاب مبكراً هو الخيار الأفضل."
+        },
+        {
+          "en": "From my point of view, English is fun to learn.",
+          "mean": "أرى الأمر هكذا: تعلم اللغة الإنجليزية ممتع."
+        }
+      ]
+    },
+    {
+      "h": "الموافقة بأدب",
+      "p": "عندما يشارك شخص رأياً وتشعر تماماً بنفس الشعور، يمكنك إظهار دعمك باستخدام عبارات الموافقة. قول 'أوافق تماماً' (I totally agree) أمر شائع جداً. يمكنك أيضاً استخدام عبارات أقصر مثل 'هذا صحيح حقاً' (That is so true) لتظهر أنك تستمع وتشاطره شعوره بدقة.",
+      "ex": [
+        {
+          "en": "I totally agree with you.",
+          "mean": "لدي نفس الفكرة التي لديك تماماً."
+        },
+        {
+          "en": "That is so true.",
+          "mean": "ما قمت بقوله للتو صحيح."
+        },
+        {
+          "en": "I feel the same way.",
+          "mean": "مشاعري تتطابق مع مشاعرك تماماً."
+        }
+      ]
+    },
+    {
+      "h": "الاختلاف بأدب",
+      "p": "من الطبيعي تماماً أن يكون لديك رأي مختلف عن أصدقائك! ومع ذلك، في اللغة الإنجليزية، عادة ما نخفف من حدة اختلافنا حتى لا نبدو فظين. بدلاً من قول 'أنت مخطئ' (You are wrong)، نبدأ بعبارات مهذبة مثل 'أتفهم وجهة نظرك، ولكن...' (I see your point, but...) أو 'لست متأكداً من ذلك' (I am not sure about that).",
+      "ex": [
+        {
+          "en": "I see your point, but I prefer the blue one.",
+          "mean": "أتفهم فكرتك، لكنني أعجبني الخيار الآخر."
+        },
+        {
+          "en": "I am not sure I agree with that.",
+          "mean": "على الأرجح أنني أفكّر بطريقة مختلفة."
+        },
+        {
+          "en": "Well, actually, I think it is quite cheap.",
+          "mean": "في الواقع، رأيي هو أن السعر منخفض."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "In my opinion",
+      "mean": "ما أؤمن به"
+    },
+    {
+      "en": "I think",
+      "mean": "فكرتي هي"
+    },
+    {
+      "en": "I totally agree",
+      "mean": "أعتقد نفس الشيء"
+    },
+    {
+      "en": "That is true",
+      "mean": "هذا صحيح"
+    },
+    {
+      "en": "I see your point",
+      "mean": "أتفهمك"
+    },
+    {
+      "en": "Polite",
+      "mean": "لطيف ومحترم"
+    },
+    {
+      "en": "Opinion",
+      "mean": "اعتقاد شخصي"
+    }
+  ],
+  "tip": "عندما تختلف في الرأي، ابدأ دائماً بقول شيء لطيف مثل 'أتفهم وجهة نظرك'. هذا يحافظ على المحادثة ودية وسعيدة!",
+  "quiz": [
+    {
+      "ask": "اختر العبارة الأفضل لبدء التعبير عن رأيك",
+      "en": "___ this restaurant is the best in town.",
+      "choices": [
+        "I think",
+        "I disagree",
+        "True"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر العبارة التي توضح الموافقة التامة",
+      "en": "A: It is a lovely day! B: ___",
+      "choices": [
+        "I see your point, but no",
+        "I totally agree with you",
+        "I am not sure"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الطريقة المهذبة للاختلاف",
+      "en": "___, but I like rainy days better.",
+      "choices": [
+        "You are totally wrong",
+        "I see your point",
+        "I hate you"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة المفقودة الصحيحة",
+      "en": "In my ___, cooking at home is better.",
+      "choices": [
+        "opinion",
+        "think",
+        "agree"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الاستجابة الأفضل للموافقة",
+      "en": "A: English grammar is useful. B: ___",
+      "choices": [
+        "That is so true",
+        "I have no idea",
+        "No, it is bad"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر العبارة الصحيحة لامتلاك فكرة مختلفة",
+      "en": "___ I think we need more time.",
+      "choices": [
+        "I totally agree",
+        "Well, actually",
+        "That is true"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

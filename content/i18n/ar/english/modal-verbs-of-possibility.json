@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-27",
+  "slug": "modal-verbs-of-possibility",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🔮",
+  "title": "التخمين واليقين: أفعال الاحتمال والتاكيد",
+  "summary": "في هذا الدرس، ستتعلم كيفية استخدام أفعال خاصة للتعبير عن مدى تأكدك من أمر ما. تساعدك هذه الكلمات على تخمين ما إذا كانت الأمور صحيحة الآن أو في المستقبل.",
+  "sections": [
+    {
+      "h": "التأكد من صحة الشيء: Must",
+      "p": "نستخدم 'must' عندما نكون متأكدين بنسبة مئوية تقارب 100 بالمئة من صحة أمر ما، ولدينا سبب وجيه جداً لهذه الفكرة. على سبيل المثال، إذا دخل شخص من مطر غزير وهو يرتدي معطفاً مبللاً، فنحن نعلم أنه ابتبل في الخارج.",
+      "ex": [
+        {
+          "en": "She must be tired after working for ten hours.",
+          "mean": "أنا متأكد تماماً تقريباً أنها متعبة بسبب يوم عملها الطويل."
+        },
+        {
+          "en": "Your keys must be in your bag.",
+          "mean": "أنا متأكد جداً أن مفاتيحك داخل حقيبتك بناءً على المكان الذي تركتها فيه."
+        }
+      ]
+    },
+    {
+      "h": "احتمال الصحة: Might, May, Could",
+      "p": "نستخدم 'might' و 'may' و 'could' عندما نعتقد أن شيئاً ما ممكن، لكننا لست متأكدين؛ ف الاحتمال بنسبة خمسين بالمئة، ربما يحدث وربما لا. ليس هناك فرق كبير بين 'might' و 'may'، لكن 'عCould' تبدو أحياناً أقل تأكيداً بدرجة بسيطة.",
+      "ex": [
+        {
+          "en": "I might go to the party, but I haven't decided yet.",
+          "mean": "من المحتمل أن أذهب، لكني لست متأكداً."
+        },
+        {
+          "en": "Take an umbrella because it may rain later.",
+          "mean": "هناك احتمال لسقط المطر اليوم."
+        },
+        {
+          "en": "We could visit Italy for our next holiday.",
+          "mean": "زيارة إيطاليا هي إحدى الخطط الممكنة لعطلتنا."
+        }
+      ]
+    },
+    {
+      "h": "التأكد من عدم صحة الشيء: Can't",
+      "p": "نستخدم 'can't' عندما نكون متأكدين بنسبة مئوية تقارب 100 بالمئة من استحالة أمر ما، إذ لا تتطابق الحقائق مع تلك الفكرة. على سبيل المثال، إذا تناول شخص للتو وجبة ضخمة، فمن المستحيل أن يكون جائعاً الآن.",
+      "ex": [
+        {
+          "en": "That can't be true! You are joking.",
+          "mean": "أنا متأكد تقريباً أن ذلك غير صحيح لأنه يبدو مستحيلاً."
+        },
+        {
+          "en": "He can't be hungry; he just ate two big pizzas.",
+          "mean": "من المستحيل أن يكون جائعاً في الوقت الحالي."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "possibility",
+      "mean": "شيء قد يحدث"
+    },
+    {
+      "en": "certain",
+      "mean": "متأكد تماماً"
+    },
+    {
+      "en": "impossible",
+      "mean": "لا يمكن أن يكون صحيحاً"
+    },
+    {
+      "en": "guess",
+      "mean": "فكرة بدون دليل كامل"
+    },
+    {
+      "en": "fact",
+      "mean": "معلومات صحيحة"
+    },
+    {
+      "en": "sure",
+      "mean": "واثق"
+    },
+    {
+      "en": "maybe",
+      "mean": "ربما"
+    }
+  ],
+  "tip": "فكر في هذه الكلمات وكأنها سلم لليقين؛ كلمة 'Must' في القمة (تأكيد بنعم)، و 'might' و 'may' و 'could' في المنتصف (ربما)، بينما تقبع 'can't' في القاع (تأكيد بالنفي).",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Look at the dark clouds! It ___ rain this afternoon.",
+      "choices": [
+        "must",
+        "might",
+        "can't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "He has lived in Spain for ten years. He ___ speak some Spanish.",
+      "choices": [
+        "must",
+        "can't",
+        "might not"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "That phone is only five dollars? It ___ be real, it is too cheap!",
+      "choices": [
+        "must",
+        "could",
+        "can't"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I am not sure what to do tonight. I ___ stay at home and watch a movie.",
+      "choices": [
+        "could",
+        "must",
+        "can't"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "She isn't answering her phone. She ___ be busy at work.",
+      "choices": [
+        "can't",
+        "may",
+        "must not"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "They just ate breakfast an hour ago. They ___ be hungry again already.",
+      "choices": [
+        "must",
+        "might",
+        "can't"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

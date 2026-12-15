@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-15",
+  "title": "Test de trivia diaria del 15 de diciembre de 2026",
+  "questions": [
+    {
+      "category": "geografía",
+      "question": "¿En qué país se encuentra ubicado por completo el monte Kilimanjaro, el pico más alto de África?",
+      "options": [
+        "Kenia",
+        "Uganda",
+        "Etiopía",
+        "Tanzania"
+      ],
+      "answer_index": 3,
+      "fun_fact": "El monte Kilimanjaro es un estratovolcán durmiente que cuenta con tres conos volcánicos: Kibo, Mawenzi y Shira."
+    },
+    {
+      "category": "ciencia",
+      "question": "¿Cuál es el símbolo químico del elemento metálico oro?",
+      "options": [
+        "Gd",
+        "Au",
+        "Go",
+        "Ag"
+      ],
+      "answer_index": 1,
+      "fun_fact": "El símbolo Au proviene de 'aurum', la palabra en latín para el oro, que se traduce como 'amanecer brillante'."
+    },
+    {
+      "category": "historia",
+      "question": "¿Durante qué campaña militar fue descubierta la Piedra de Rosetta, clave para descifrar los jeroglíficos egipcios?",
+      "options": [
+        "Las Cruzadas",
+        "La conquista de Persia por Alejandro Magno",
+        "La invasión de Napoleón a Egipto",
+        "La ocupación británica de Suez"
+      ],
+      "answer_index": 2,
+      "fun_fact": "La Piedra de Rosetta fue encontrada en 1799 por el soldado francés Pierre-François Bouchard en la ciudad de Rashid."
+    },
+    {
+      "category": "cine y cultura pop",
+      "question": "¿Qué película animada ganó el primer Óscar a la mejor película de animación de la historia?",
+      "options": [
+        "Shrek",
+        "La bella y la bestia",
+        "Monsters, Inc.",
+        "Toy Story"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Shrek ganó el Óscar inaugural a la mejor película de animación en la 74ª edición de los Premios Óscar celebrada en 2002."
+    },
+    {
+      "category": "comida",
+      "question": "¿Cuál es el ingrediente principal de la pasta de miso tradicional japonesa?",
+      "options": [
+        "Soja",
+        "Algas marinas",
+        "Arroz",
+        "Cebada"
+      ],
+      "answer_index": 0,
+      "fun_fact": "El miso se elabora fermentando soja con sal y koji, un hongo utilizado en muchos alimentos tradicionales japoneses."
+    },
+    {
+      "category": "animales",
+      "question": "¿Cuál es el animal terrestre más rápido del mundo en distancias cortas?",
+      "options": [
+        "Caballo cuarto de milla",
+        "León",
+        "Guepardo",
+        "Berrendo"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Un guepardo puede acelerar de 0 a 60 millas por hora en solo tres segundos, un rendimiento comparable al de los autos deportivos modernos."
+    },
+    {
+      "category": "deportes",
+      "question": "En el fútbol americano, ¿cuántos puntos vale un safety?",
+      "options": [
+        "2 puntos",
+        "1 punto",
+        "6 puntos",
+        "3 puntos"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Un safety ocurre cuando el jugador que lleva el balón es tacleado por el equipo contrario en su propia zona de anotación."
+    },
+    {
+      "category": "idioma",
+      "question": "¿Qué término se usa en lingüística para el estudio del origen y el desarrollo histórico de las palabras?",
+      "options": [
+        "Sintaxis",
+        "Etimología",
+        "Semántica",
+        "Morfología"
+      ],
+      "answer_index": 1,
+      "fun_fact": "La etimología ayuda a rastrear cómo han cambiado las palabras en su forma y significado a lo largo de cientos o miles de años."
+    },
+    {
+      "category": "espacio",
+      "question": "¿Qué planeta de nuestro sistema solar orbita más cerca del Sol?",
+      "options": [
+        "Marte",
+        "Tierra",
+        "Mercurio",
+        "Venus"
+      ],
+      "answer_index": 2,
+      "fun_fact": "A pesar de ser el más cercano al Sol, Mercurio no es el planeta más caliente debido a la falta de una atmósfera significativa."
+    },
+    {
+      "category": "geografía",
+      "question": "¿En qué país se encuentra el lago Baikal, el lago de agua dulce más profundo del mundo?",
+      "options": [
+        "Rusia",
+        "Canadá",
+        "Kazajistán",
+        "Mongolia"
+      ],
+      "answer_index": 0,
+      "fun_fact": "El lago Baikal contiene aproximadamente el 20 por ciento del agua dulce superficial no congelada del mundo."
+    }
+  ]
+}

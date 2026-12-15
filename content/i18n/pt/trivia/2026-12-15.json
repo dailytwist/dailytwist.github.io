@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-15",
+  "title": "Quiz de Conhecimentos Gerais de 15 de dezembro de 2026",
+  "questions": [
+    {
+      "category": "geografia",
+      "question": "O monte Kilimanjaro, o pico mais alto da África, está localizado inteiramente dentro das fronteiras de qual país?",
+      "options": [
+        "Quênia",
+        "Uganda",
+        "Etiópia",
+        "Tanzânia"
+      ],
+      "answer_index": 3,
+      "fun_fact": "O monte Kilimanjaro é um estratovulcão dormente que possui três cones vulcânicos: Kibo, Mawenzi e Shira."
+    },
+    {
+      "category": "ciência",
+      "question": "Qual é o símbolo químico para o elemento metálico ouro?",
+      "options": [
+        "Gd",
+        "Au",
+        "Go",
+        "Ag"
+      ],
+      "answer_index": 1,
+      "fun_fact": "O símbolo Au vem de 'aurum', a palavra em latim para ouro, que significa 'amanhecer brilhante'."
+    },
+    {
+      "category": "história",
+      "question": "A Pedra de Roseta, fundamental para decifrar os hieróglifos egípcios, foi descoberta durante qual campanha militar?",
+      "options": [
+        "As Cruzadas",
+        "A conquista da Pérsia por Alexandre, o Grande",
+        "A invasão do Egito por Napoleão",
+        "A ocupação britânica de Suez"
+      ],
+      "answer_index": 2,
+      "fun_fact": "A Pedra de Roseta foi encontrada em 1799 pelo soldado francês Pierre-François Bouchard na cidade de Rashid."
+    },
+    {
+      "category": "filmes e cultura pop",
+      "question": "Qual filme de animação ganhou o primeiro Oscar de Melhor Filme de Animação da história?",
+      "options": [
+        "Shrek",
+        "A Bela e a Fera",
+        "Monstros S.A.",
+        "Toy Story"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Shrek venceu o primeiro Oscar de Melhor Filme de Animação na 74ª edição do Oscar realizada em 2002."
+    },
+    {
+      "category": "culinária",
+      "question": "Qual é o ingrediente principal da tradicional pasta de missô japonesa?",
+      "options": [
+        "Soja",
+        "Alga marinha",
+        "Arroz",
+        "Cevada"
+      ],
+      "answer_index": 0,
+      "fun_fact": "O missô é feito pela fermentação da soja com sal e koji, um fungo usado em muitos alimentos tradicionais japoneses."
+    },
+    {
+      "category": "animais",
+      "question": "Qual é o animal terrestre mais rápido do mundo em curtas distâncias?",
+      "options": [
+        "Quarto de Milha",
+        "Leão",
+        "Guepardo",
+        "Antilocapra"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Um guepardo pode acelerar de 0 a 100 km/h em apenas três segundos, comparável aos carros esportivos modernos."
+    },
+    {
+      "category": "esportes",
+      "question": "No futebol americano, quantos pontos vale um safety?",
+      "options": [
+        "2 pontos",
+        "1 ponto",
+        "6 pontos",
+        "3 pontos"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Um safety ocorre quando o jogador com a bola é derrubado pela equipe adversária na sua própria end zone."
+    },
+    {
+      "category": "idiomas",
+      "question": "Qual termo é usado na linguística para o estudo da origem e do desenvolvimento histórico das palavras?",
+      "options": [
+        "Sintaxe",
+        "Etimologia",
+        "Semântica",
+        "Morfologia"
+      ],
+      "answer_index": 1,
+      "fun_fact": "A etimologia ajuda a rastrear como as palavras mudaram de forma e significado ao longo de centenas ou milhares de anos."
+    },
+    {
+      "category": "espaço",
+      "question": "Qual planeta do nosso sistema solar orbita mais próximo do Sol?",
+      "options": [
+        "Marte",
+        "Terra",
+        "Mercúrio",
+        "Vênus"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Apesar de ser o mais próximo do Sol, Mercúrio não é o planeta mais quente devido à falta de uma atmosfera significativa."
+    },
+    {
+      "category": "geografia",
+      "question": "O lago Baikal, o lago de água doce mais profundo do mundo, está localizado em qual país?",
+      "options": [
+        "Rússia",
+        "Canadá",
+        "Cazaquistão",
+        "Mongólia"
+      ],
+      "answer_index": 0,
+      "fun_fact": "O lago Baikal contém cerca de 20% da água doce de superfície não congelada do mundo."
+    }
+  ]
+}

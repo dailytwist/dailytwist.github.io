@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-24",
+  "slug": "present-continuous",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🌟",
+  "title": "O Que Você Está Fazendo Agora?",
+  "summary": "Aprenda a falar sobre ações que estão acontecendo neste exato momento. Use o presente contínuo para descrever a vida exatamente agora.",
+  "sections": [
+    {
+      "h": "O que é o Presente Contínuo?",
+      "p": "Usamos o presente contínuo para falar sobre coisas que estão acontecendo agora mesmo. Usamos o verbo 'to be' (am, is, are) mais uma palavra de ação terminada em '-ing'. Por exemplo, em vez de apenas dizer 'I read', dizemos 'I am reading' se o livro estiver aberto na nossa frente neste exato momento.",
+      "ex": [
+        {
+          "en": "I am eating lunch now.",
+          "mean": "a comida está na minha boca neste exato segundo"
+        },
+        {
+          "en": "She is listening to music.",
+          "mean": "a música está tocando nos ouvidos dela agora"
+        }
+      ]
+    },
+    {
+      "h": "Formando com 'I', 'He', 'She', 'It'",
+      "p": "Ao falar sobre você mesmo, use 'am' mais o verbo com '-ing'. Para outra pessoa ou coisa, como he, she ou it, use 'is' mais o verbo com '-ing'. Eles são ótimos para descrever o que as pessoas ao seu redor estão fazendo neste exato segundo.",
+      "ex": [
+        {
+          "en": "I am working at my desk.",
+          "mean": "eu estou fazendo o meu trabalho agora mesmo"
+        },
+        {
+          "en": "He is running in the park.",
+          "mean": "os pés dele estão se movendo rápido lá fora agora"
+        }
+      ]
+    },
+    {
+      "h": "Formando com 'We', 'You', 'They'",
+      "p": "Ao falar sobre grupos ou com a pessoa com quem você está conversando, use 'are' mais o verbo com '-ing'. Isso ajuda a descrever atividades em grupo e coisas que acontecem ao seu redor em tempo real.",
+      "ex": [
+        {
+          "en": "We are learning English together.",
+          "mean": "nós estamos estudando esta lição agora"
+        },
+        {
+          "en": "They are playing soccer outside.",
+          "mean": "aquelas pessoas estão chutando uma bola agora"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "am",
+      "mean": "usado com I"
+    },
+    {
+      "en": "is",
+      "mean": "usado com he, she, it"
+    },
+    {
+      "en": "are",
+      "mean": "usado com you, we, they"
+    },
+    {
+      "en": "now",
+      "mean": "neste momento"
+    },
+    {
+      "en": "eating",
+      "mean": "comendo"
+    },
+    {
+      "en": "reading",
+      "mean": "lendo palavras"
+    },
+    {
+      "en": "sleeping",
+      "mean": "descansando com os olhos fechados"
+    },
+    {
+      "en": "working",
+      "mean": "trabalhando"
+    }
+  ],
+  "tip": "Olhe em volta do seu quarto agora mesmo e crie três frases. Diga em voz alta o que você está fazendo, o que um amigo está fazendo e o que vocês dois estão vestindo!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I ___ reading a very good book.",
+      "choices": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "She ___ cooking dinner in the kitchen.",
+      "choices": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "We ___ learning English today.",
+      "choices": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a terminação correta",
+      "en": "They are play___ soccer outside.",
+      "choices": [
+        "ed",
+        "s",
+        "ing"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a frase correta",
+      "en": "Which sentence means it is happening now?",
+      "choices": [
+        "He is sleeping.",
+        "He sleeps every day.",
+        "He slept yesterday."
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "What ___ you doing right now?",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

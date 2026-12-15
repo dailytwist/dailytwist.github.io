@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-27",
+  "slug": "reported-speech",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🗣️",
+  "title": "نقل أقوال الآخرين",
+  "summary": "تعلم كيف تخبر شخصاً بما قال شخص آخر. هذا مفيد جداً لمشاركة الأخبار والقصص.",
+  "sections": [
+    {
+      "h": "ما هو الكلام المنقول؟",
+      "p": "في بعض الأحيان نريد أن نُخبر صديقاً بما قاله شخص آخر. نسمي هذا بالكلام المنقول. غالباً ما نستخدم كلمة 'that' (أن) بعد الفعل 'said' (قال). على سبيل المثال، إذا قالت آنا 'أنا متعبة'، يمكنك إخبار مارك لاحقاً: 'آنا قالت إنها متعبة.' لاحظ كيف تتغير الضمائر من 'أنا' إلى 'هي' لتتوافق مع الشخص.",
+      "ex": [
+        {
+          "en": "He said that he likes pizza.",
+          "mean": "أخبرني سابقاً: 'أنا أُحب البيتزا.'"
+        },
+        {
+          "en": "She said that she is busy today.",
+          "mean": "أخبرتني سابقاً: 'أنا مشغولة اليوم.'"
+        },
+        {
+          "en": "They said that they love this city.",
+          "mean": "أخبرونا سابقاً: 'نحن نُحب هذه المدينة.'"
+        }
+      ]
+    },
+    {
+      "h": "تغيير الضمائر",
+      "p": "عندما تنقل كلام شخص ما، تحتاج عادةً إلى تغيير الضمائر. إذا قال رجل 'لدي سيارة'، تقول 'قال إنه لديه سيارة'. وإذا قالت امرأة 'كلبي كبير'، تقول 'قالت إن كلبها كبير'. فكّر دائماً فيمن يتحدث ومن تتحدث إليه.",
+      "ex": [
+        {
+          "en": "John said that his phone is broken.",
+          "mean": "كلمات جون الدقيقة كانت: 'هاتفي مكسور.'"
+        },
+        {
+          "en": "Maria said that her brother is a doctor.",
+          "mean": "كلمات ماريا الدقيقة كانت: 'أخي طبيب.'"
+        }
+      ]
+    },
+    {
+      "h": "حذف كلمة 'That'",
+      "p": "في اللغة الإنجليزية المحكية، غالباً ما نحذف كلمة 'that'. إنه لصحم تماماً أن تقول 'قال إنه كان متعباً' بدون كلمة 'that'. كلي الطريقتين لهما المعنى نفسه تماماً، لكن حذف 'that' يجعل لغتك الإنجليزية تبدو أكثر طبيعية وسلاسة عندما تدردش مع أصدقائك.",
+      "ex": [
+        {
+          "en": "She said she wanted a coffee.",
+          "mean": "مثل جملة 'قالت إنها تريد قهوة.'"
+        },
+        {
+          "en": "Tom said he forgot his keys.",
+          "mean": "مثل جملة 'توم قال إنه نسي مفاتيحه.'"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "reported speech",
+      "mean": "مشاركة كلمات شخص ما"
+    },
+    {
+      "en": "he said that",
+      "mean": "نقل كلمات رجل"
+    },
+    {
+      "en": "she said that",
+      "mean": "نقل كلمات امرأة"
+    },
+    {
+      "en": "pronoun",
+      "mean": "كلمات مثل هو، هي، هم"
+    },
+    {
+      "en": "exact words",
+      "mean": "ما قيل حقاً"
+    },
+    {
+      "en": "drop",
+      "mean": "حذف كلمة"
+    },
+    {
+      "en": "natural",
+      "mean": "كيف يتحدث المتحدثون الأصليون"
+    }
+  ],
+  "tip": "عند تحويل الكلام المباشر إلى كلام منقول، تحقق دائماً من ضمائرك. اسأل نفسك: 'من يتحدث الآن؟'",
+  "quiz": [
+    {
+      "ask": "اختر الكلام المنقول الصحيح",
+      "en": "Anna: 'I live in London.' -> Anna said ___ she lives in London.",
+      "choices": [
+        "that",
+        "what",
+        "if",
+        "to"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الضمير الصحيح",
+      "en": "Tom: 'I am hungry.' -> Tom said that ___ is hungry.",
+      "choices": [
+        "she",
+        "he",
+        "they",
+        "we"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر صيغة الفعل الصحيحة",
+      "en": "Maria: 'I like apples.' -> Maria said that she ___ apples.",
+      "choices": [
+        "liked",
+        "like",
+        " liking",
+        "likes"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "اختر الضمير الصحيح",
+      "en": "David: 'My car is red.' -> David said that ___ car is red.",
+      "choices": [
+        "her",
+        "my",
+        "his",
+        "your"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر ما إذا كان بإمكانك حذف 'that'",
+      "en": "Can we say 'He said he was tired' without 'that'?",
+      "choices": [
+        "No, it is always wrong",
+        "Yes, it is very natural",
+        "Only in writing",
+        "Only with questions"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الجملة المنقولة الصحيحة",
+      "en": "Sophie: 'We are happy.' -> Sophie said that ___ are happy.",
+      "choices": [
+        "he",
+        "she",
+        "they",
+        "I"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

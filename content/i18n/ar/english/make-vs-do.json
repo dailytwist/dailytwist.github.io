@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-27",
+  "slug": "make-vs-do",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "🛠️",
+  "title": "إتقان استخدام Make و Do",
+  "summary": "تعلم القواعد البسيطة لاستخدام 'make' و 'do' بشكل صحيح. وتدرب على المتلازمات الشائعة في الحياة اليومية لتتحدث بطريقة أكثر طبيعية.",
+  "sections": [
+    {
+      "h": "متى تستخدم DO",
+      "p": "نستخدم عادةً 'do' للأنشطة العامة والوظائف والمهام. فكر في الأفعال التي تكون فيها مشغولاً بفعل شيء ما، ولكنك لا تنشئ عادةً شيئاً مادياً جديداً. على سبيل المثال: نقوم بأعمال المنزل (do housework)، ونؤدي الواجب المدرسي (do homework)، ونقوم بالأعمال التجارية (do business).",
+      "ex": [
+        {
+          "en": "I need to do my homework before I watch TV.",
+          "mean": "إنجاز مهامي المدرسية"
+        },
+        {
+          "en": "Can you do me a favor and help me?",
+          "mean": "ساعدني في أمر ما"
+        },
+        {
+          "en": "She likes to do yoga in the morning.",
+          "mean": "ممارسة اليوغا كتمارين رياضية"
+        }
+      ]
+    },
+    {
+      "h": "متى تستخدم MAKE",
+      "p": "نستخدم عادةً 'make' عندما نقوم بابتكار أو بناء أو إنتاج شيء جديد. بعد الانتهاء، سيكون لديك نتيجة مادية يمكنك لمسها أو تناولها أو رؤيتها. على سبيل المثال: نعد العشاء (make dinner)، ونخبز كعكة (make a cake)، ونضع خطة (make a plan).",
+      "ex": [
+        {
+          "en": "I want to make a cake for your birthday.",
+          "mean": "خبز كعكة جديدة"
+        },
+        {
+          "en": "Please make sure you lock the door.",
+          "mean": "أن تكون متأكداً من أمر ما"
+        },
+        {
+          "en": "He likes to make coffee in the morning.",
+          "mean": "تحضير قهوة ساخنة"
+        }
+      ]
+    },
+    {
+      "h": "تعبيرات شائعة",
+      "p": "بعض العبارات التي تحتوي على 'make' و 'do' لا تتبع قواعد صارمة، بل تحتاج إلى حفظها كأزواج ثابتة. على سبيل المثال، نقول 'make a mistake' (نرتكب خطأً) لأننا نحدث خطأً، ولكن نقول 'do the laundry' (نغسل الملابس) لأنه من الأعمال المنزلية.",
+      "ex": [
+        {
+          "en": "Try not to make any mistakes on the test.",
+          "mean": "تجنب ارتكاب الأخطاء"
+        },
+        {
+          "en": "I always do the laundry on Sundays.",
+          "mean": "غسل جميع الملابس المتسخة"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "make a decision",
+      "mean": "اختر شيئاً ما"
+    },
+    {
+      "en": "do your best",
+      "mean": "ابذل قصارى جهدك"
+    },
+    {
+      "en": "make a phone call",
+      "mean": "اتصل بشخص ما"
+    },
+    {
+      "en": "do the shopping",
+      "mean": "شراء الطعام والمنتجات"
+    },
+    {
+      "en": "make a mistake",
+      "mean": "ارتكب خطأ ما"
+    },
+    {
+      "en": "do housework",
+      "mean": "تنظيف المنزل"
+    },
+    {
+      "en": "make plans",
+      "mean": "تنظيم المستقبل"
+    }
+  ],
+  "tip": "اسأل نفسك: هل تم إنشاء شيء جديد؟ إذا كانت الإجابة بنعم، استخدم 'make'. هل هي مهمة عامة أو عمل روتيني؟ إذا كانت الإجابة بنعم، استخدم 'do'.",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I need to ___ a phone call to my boss.",
+      "choices": [
+        "do",
+        "make",
+        "take"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "She always tries to ___ her best at work.",
+      "choices": [
+        "make",
+        "have",
+        "do"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Can you help me ___ dinner tonight?",
+      "choices": [
+        "make",
+        "do",
+        "cook up"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I hate to ___ the washing up after a big meal.",
+      "choices": [
+        "make",
+        "do",
+        "clean"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "We need to ___ a decision about our holiday.",
+      "choices": [
+        "do",
+        "have",
+        "make"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "He forgot to ___ his homework yesterday.",
+      "choices": [
+        "do",
+        "make",
+        "write"
+      ],
+      "answer_index": 0
+    }
+  ]
+}
