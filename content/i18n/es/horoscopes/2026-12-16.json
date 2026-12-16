@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-16",
+  "signs": {
+    "aries": {
+      "overview": "El miércoles trae una furiosa ola de espíritu emprendedor directamente a tu puerta, Aries. Podrías encontrarte organizando la distribución de los muebles de toda tu sala a medianoche o redactando una propuesta brillante para un pasatiempo que empezaste ayer mismo. El cosmos te está entregando un megáfono, pero recuerda pasárselo de vez en cuando a alguien más en la habitación. Tu liderazgo natural brilla, pero el ingrediente secreto hoy es escuchar los giros de trama que tus amigos te presentan. Déjate llevar por el caos con tu sonrisa característica y mira con cuánta facilidad te ganas a todos los involucrados.",
+      "love": "Saltan chispas cuando retas a tu pareja a un juego de trivia amistoso y de alto riesgo. ¿Soltero? Una charla llena de ingenio en la fila del café podría llevar fácilmente a algo delicioso.",
+      "career": "Toma la iniciativa en esa sesión de lluvia de ideas; tu visión audaz es exactamente la chispa que tu equipo necesita en este momento.",
+      "wellness": "Canaliza esa energía cinética ilimitada en una sesión de cardio con baile rápido en tu sala.",
+      "lucky_number": 7,
+      "lucky_color": "crimson",
+      "mood": "imparable"
+    },
+    "taurus": {
+      "overview": "La comodidad es tu lenguaje del amor hoy, Tauro, y el universo apoya por completo tu agenda acogedora. Ya sea que estés mejorando tu ritual diario de té con un espumador nuevo y lujoso o por fin te decidas a enmarcar esas fotos de tus últimas vacaciones, tu ojo estético está más agudo que nunca. Tómate las cosas a un ritmo lujoso y deliberado mientras todos los demás corren como pollos sin cabeza. Tu naturaleza terrenal actúa como un ancla relajante para un compañero de trabajo dramático, convirtiéndote en el indiscutible MVP de la tarde. Saborea los pequeños detalles sensoriales.",
+      "love": "Una noche acogedora en casa con comida reconfortante casera y tu lista de reproducción favorita hace maravillas por la intimidad. El romance florece en los momentos más tranquilos.",
+      "career": "El progreso constante y meticuloso gana la carrera hoy; no dejes que nadie apresure tu proceso detallista.",
+      "wellness": "Mima tu piel con una mascarilla facial ultra hidratante mientras escuchas una relajante lista de reproducción acústica.",
+      "lucky_number": 14,
+      "lucky_color": "sage",
+      "mood": "sereno"
+    },
+    "gemini": {
+      "overview": "Tu cerebro opera a la velocidad de la luz hoy, Géminis, descargando ideas brillantes más rápido de lo que tus dedos pueden teclear. Eres la mariposa social por excelencia, aleteando entre chats grupales, sesiones improvisadas de lluvia de ideas y encuentros inesperados con viejos conocidos. Abraza a tu camaleón interior y disfruta de la gimnasia mental, ¡pero no olvides almorzar! Una curiosidad sorprendente que aprendiste por capricho la semana pasada resolverá milagrosamente un rompecabezas moderno hoy. Mantén tu curiosidad bien abierta.",
+      "love": "Las conversaciones profundas y nocturnas revelan una nueva capa sorprendente en tu relación. El coqueteo por texto alcanza su punto máximo.",
+      "career": "La multitarea es tu superpoder hoy, permitiéndote hacer malabares con tres proyectos diferentes con absoluta gracia.",
+      "wellness": "Dale a tus ojos un descanso muy necesario de las pantallas pasando veinte minutos contemplando vegetación real.",
+      "lucky_number": 23,
+      "lucky_color": "yellow",
+      "mood": "eléctrico"
+    },
+    "cancer": {
+      "overview": "Tu intuición está prácticamente tarareando hoy, Cáncer, actuando como un radar cósmico de buenas vibras y conexiones genuinas. Podrías sentir un fuerte impulso de acurrucarte en tu suéter extragrande favorito y armar la lista de reproducción nostálgica definitiva. Deja que tu lado sentimental aporte calidez a tu entorno en lugar de frenarte. Un mensaje sincero de un amigo lejano te alegrará por completo la semana. Confía en esa corazonada al elegir entre dos invitaciones sociales tentadoras.",
+      "love": "La vulnerabilidad es tu rasgo más magnético en este momento, acercando a tu persona favorita más que nunca. Expresa tu agradecimiento en voz alta.",
+      "career": "Tu enfoque empático ayuda a resolver una dinámica de equipo difícil con una suavidad y rapidez sorprendentes.",
+      "wellness": "Un baño largo y tibio con sales de Epsom de lavanda eliminará cualquier peso emocional persistente.",
+      "lucky_number": 2,
+      "lucky_color": "periwinkle",
+      "mood": "nostálgico"
+    },
+    "leo": {
+      "overview": "El centro de atención fue prácticamente fabricado solo para ti hoy, Leo, así que da un paso al frente hacia su cálido abrazo. Tu creatividad está desbordada y cada proyecto que tocas se convierte en una pequeña obra maestra de estilo y talento. No temas añadir un poco de drama teatral a tus atuendos o a tus historias; la gente anhela tu calidez radiante. Un cumplido espontáneo de un desconocido elevará tu confianza a alturas estratosféricas. Brilla con fuerza y recuerda compartir el escenario.",
+      "love": "Planifica una cita glamorosa en ese restaurante de moda que has estado mirando en las redes sociales. El romance merece un gesto grandioso.",
+      "career": "Tu presentación audaz deslumbra a los tomadores de decisiones; adueña de tu brillantez sin una sola pizca de vacilación.",
+      "wellness": "Adopta una pose de poder frente al espejo durante sesenta segundos para mejorar instantáneamente tu postura y tu estado de ánimo.",
+      "lucky_number": 19,
+      "lucky_color": "gold",
+      "mood": "radiante"
+    },
+    "virgo": {
+      "overview": "Tu organizador interior está dando un pequeño baile de felicidad hoy, Virgo, mientras optimizas sin esfuerzo tu horario y eliminas el desorden digital. Hay una inmensa satisfacción en codificar por colores tus carpetas digitales o por fin alcanzar la bandeja de entrada en cero. Usa esta concentración láser para abordar un proyecto creativo que requiera una atención minuciosa a los detalle. Solo recuerda dejar espacio para un poco de espontaneidad desordenada esta noche; no todo en la vida necesita viñetas.",
+      "love": "Los actos de servicio dicen mucho en este momento; sorprender a tu pareja con su café matutino favorito marca un tono maravilloso.",
+      "career": "Tu meticulosa atención al detalle detecta un error que todos los demás pasaron por alto por completo. Trabajo estelar.",
+      "wellness": "Dedica diez minutos a una rutina de estiramientos conscientes para liberar la tensión acumulada en tus hombros.",
+      "lucky_number": 5,
+      "lucky_color": "teal",
+      "mood": "enfocado"
+    },
+    "libra": {
+      "overview": "La armonía estética es tu misión absoluta hoy, Libra, y estás trabajando horas extra para curar belleza en cada rincón. Ya sea que estés reorganizando la pared de tus cuadros o actuando como el encantador mediador en un debate amistoso, tu gracia diplomática no tiene igual. Date el gusto de comprar algo visualmente impresionante simplemente porque te hace sonreír. Una colaboración inesperada con un colega creativo podría encender un nuevo proyecto hermoso que te mantendrá inspirado durante todo el invierno.",
+      "love": "La energía coqueta brota por todas partes a donde mires, haciendo que tu vida social se sienta como una comedia romántica. Disfruta de la encantadora atención.",
+      "career": "Tu habilidad natural para la negociación convierte un punto muerto en una situación en la que todos ganan.",
+      "wellness": "Difunde una mezcla calmante de aceites esenciales de bergamota y madera de cedro en tu espacio de trabajo para mantener el flujo zen.",
+      "lucky_number": 33,
+      "lucky_color": "rose",
+      "mood": "armonioso"
+    },
+    "scorpio": {
+      "overview": "Tu misterio magnético está al máximo volumen hoy, Escorpio. La gente se siente naturalmente atraída por tu energía intensa y perceptiva, incluso si no logran descifrar tus pensamientos secretos. Es un día fantástico para sumergirte profundamente en pasatiempos fascinantes, resolver acertijos complejos o escribir algo profundamente personal. Confía en tus instintos privados y guárdate tus cartas hasta que sea el momento perfecto para revelar tu gran plan.",
+      "love": "La intensidad alimenta tu vida romántica ahora mismo; una conversación a medianoche desbloquea un nivel profundo y nuevo de confianza.",
+      "career": "Tu enfoque estratégico atraviesa la política de oficina para llegar al corazón absoluto del asunto.",
+      "wellness": "Desconéctate de las redes sociales por la noche y acurrúcate con una novela de misterio emocionante.",
+      "lucky_number": 8,
+      "lucky_color": "obsidian",
+      "mood": "enigmático"
+    },
+    "sagittarius": {
+      "overview": "La aventura te llama desde lo desconocido, Sagitario, incluso si se trata solo de explorar un nuevo café de barrio durante tu hora del almuerzo. Tu optimismo es contagioso y levanta el ánimo de todos los que tienen la suerte de cruzarse en tu camino hoy. Reserva ese próximo viaje o sumérgete de cabeza en el aprendizaje de un idioma nuevo y fascinante; tu sed de expansión es insaciable. La risa es tu banda sonora definitiva hoy, así que rodéate de amigos que sepan cómo bromear.",
+      "love": "La espontaneidad es el ingrediente secreto de tu romance hoy; sorprende a tu pareja con un picnic improvisado en el suelo de la sala.",
+      "career": "Pensar en grande gana el día. Deja los detalles tediosos a otros y céntrate en la gran visión.",
+      "wellness": "Sal a dar una caminata rápida al aire libre para despejar tu mente y alimentar tu alma aventurera.",
+      "lucky_number": 11,
+      "lucky_color": "cobalt",
+      "mood": "aventurero"
+    },
+    "capricorn": {
+      "overview": "Tu ambición está haciendo maravillas en silencio tras bambalinas hoy, Capricornio. Mientras otros están ocupados haciendo ruido, tú estás construyendo un imperio ladrillo a ladrillo de manera constante. Tu seco ingenio es más afilado que nunca, lanzando frases que toman a la gente completamente por sorpresa de la mejor manera posible. Tómate un momento para reconocer hasta dónde te ha traído tu arduo trabajo este año. Una figura mentora podría ofrecerte un consejo que mejore tu perspectiva.",
+      "love": "La confiabilidad es tu atributo más atractivo en este momento. Estar presente de manera constante para tu pareja profundiza el vínculo sin esfuerzo.",
+      "career": "Tu enfoque disciplinado impresiona a la alta gerencia, posicionándote favorablemente para futuras oportunidades.",
+      "wellness": "Prioriza una ergonomía adecuada en tu escritorio y toma un descanso para estirar cada hora.",
+      "lucky_number": 42,
+      "lucky_color": "charcoal",
+      "mood": "ambicioso"
+    },
+    "aquarius": {
+      "overview": "Tu imaginación futurista está a todo vapor hoy, Acuario. Estás viendo patrones y posibilidades que nadie más ha empezado a imaginar. Abraza tus excentricidades maravillosamente extravagantes en lugar de intentar fundirte con el fondo. Una sesión colaborativa de lluvia de ideas con visionarios afines dará como resultado un concepto que parece sacado directamente de la ciencia ficción. Comparte tus ideas extrañas con el mundo; el mundo por fin está listo para ponerse al día contigo.",
+      "love": "La conexión mental es tu máximo afrodisíaco hoy. Comparte tus teorías más locas con alguien que realmente las entienda.",
+      "career": "Una solución poco convencional a un viejo problema salva el día y demuestra la brillantez de tus métodos poco ortodoxos.",
+      "wellness": "Dale a tu mente una desintoxicación tecnológica contemplando las estrellas o dibujando en un bloc de papel durante veinte minutos.",
+      "lucky_number": 17,
+      "lucky_color": "turquoise",
+      "mood": "innovador"
+    },
+    "pisces": {
+      "overview": "El velo entre la realidad y la pura imaginación se siente deliciosamente delgado hoy, Piscis. Tus ensoñaciones son obras maestras en tecnicolor y tu musa artística te susurra dulces palabras directamente al oído. Ya sea que estés dibujando, escribiendo poesía o simplemente soñando despierto en tu trayecto, deja que tu espíritu creativo deambule libremente sin juzgarse. Tu corazón empático absorbe la belleza que te rodea, traduciéndola en pura magia para todos los que conoces. Déjate llevar por la corriente.",
+      "love": "Los sueños románticos se desbordan hacia la realidad, haciendo que los momentos cotidianos se sientan cinematográficos y maravillosamente dulces.",
+      "career": "Tu creatividad fuera de lo común resuelve un rompecabezas de diseño o comunicación que tenía a todos los demás completamente desconcertados.",
+      "wellness": "Deja que tus preocupaciones se desvanezcan escuchando olas oceánicas ambientales o música dream-pop instrumental.",
+      "lucky_number": 9,
+      "lucky_color": "lavender",
+      "mood": "soñador"
+    }
+  }
+}

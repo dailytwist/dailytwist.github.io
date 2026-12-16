@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-16",
+  "title": "Quiz quotidien de culture générale : 16 décembre 2026",
+  "questions": [
+    {
+      "category": "géographie",
+      "question": "Quel pays abrite la plus haute capitale du monde en termes d'altitude, à savoir La Paz ?",
+      "options": [
+        "Colombie",
+        "Équateur",
+        "Bolivie",
+        "Pérou"
+      ],
+      "answer_index": 2,
+      "fun_fact": "La Paz se dresse à une altitude impressionnante d'environ 3 650 mètres au-dessus du niveau de la mer."
+    },
+    {
+      "category": "science",
+      "question": "Quelle est la substance naturelle connue la plus dure sur l'échelle de dureté de Mohs ?",
+      "options": [
+        "Diamant",
+        "Corindon",
+        "Quartz",
+        "Topaze"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Le diamant détient la note maximale de 10 sur l'échelle de Mohs."
+    },
+    {
+      "category": "histoire",
+      "question": "La célèbre Magna Carta a été scellée par le roi Jean en l'an 1215 à quel endroit ?",
+      "options": [
+        "Runnymede",
+        "Canterbury",
+        "Londres",
+        "Windsor"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Runnymede est une prairie marécageuse située au bord de la Tamise, dans le Surrey, en Angleterre."
+    },
+    {
+      "category": "cinéma et pop culture",
+      "question": "Quel film d'action et de science-fiction de 1999 a popularisé l'effet visuel connu sous le nom de « bullet time » ?",
+      "options": [
+        "Dark City",
+        "The Matrix",
+        "Blade Runner",
+        "Le Cinquième Élément"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Les réalisatrices Lana et Lilly Wachowski ont contribué à introduire la chorégraphie des films d'action hong-kongais et les influences des anime dans le Hollywood grand public."
+    },
+    {
+      "category": "gastronomie",
+      "question": "Le roquefort, reconnu pour ses persillages caractéristiques et sa saveur prononcée, est traditionnellement fabriqué à partir du lait de quel animal ?",
+      "options": [
+        "Chèvre",
+        "Vache",
+        "Buffle d'eau",
+        "Brebis"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Le véritable roquefort est affiné dans les caves naturelles du Combalou, à Roquefort-sur-Soulzon, en France."
+    },
+    {
+      "category": "animaux",
+      "question": "Comment appelle-t-on communément un groupe de corbeaux ?",
+      "options": [
+        "Une harde",
+        "Une bande",
+        "Un parlement",
+        "Un meurtre"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Les corbeaux sont des oiseaux exceptionnellement intelligents, capables de reconnaître les visages humains et d'utiliser des outils."
+    },
+    {
+      "category": "sport",
+      "question": "Aux Jeux olympiques modernes, combien de points le vainqueur d'un décathlon marque-t-il à l'issue des dix épreuves d'athlétisme ?",
+      "options": [
+        "Les points varient selon une formule de calcul par épreuve",
+        "1 000 points",
+        "10 000 points",
+        "Il n'y a pas de score maximum fixe"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Le système de notation du décathlon utilise des formules statistiques spécifiques pour convertir les performances brutes en temps et en distances en valeurs de points."
+    },
+    {
+      "category": "langue",
+      "question": "Quel terme linguistique désigne des mots qui se prononcent de la même manière mais ont des sens et des orthographes différents, comme « vert », « ver » et « vers » ?",
+      "options": [
+        "Polysémie",
+        "Homophone",
+        "Homographe",
+        "Hétéronyme"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Le mot homophone vient de racines grecques signifiant « même son »."
+    },
+    {
+      "category": "espace",
+      "question": "Quel satellite de Saturne est le seul corps céleste connu en dehors de la Terre à posséder des lacs stables de liquide à sa surface, plus précisément de méthane et d'éthane ?",
+      "options": [
+        "Japet",
+        "Encelade",
+        "Mimas",
+        "Titan"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Titan possède une atmosphère dense riche en azote et un cycle météorologique basé sur des hydrocarbures plutôt que sur l'eau."
+    },
+    {
+      "category": "science",
+      "question": "Quel est le numéro atomique de l'élément chimique carbone ?",
+      "options": [
+        "8",
+        "12",
+        "14",
+        "6"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Le numéro atomique 6 du carbone signifie que chaque atome de carbone possède 6 protons dans son noyau."
+    }
+  ]
+}
