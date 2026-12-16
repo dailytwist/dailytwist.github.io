@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-27",
+  "slug": "giving-opinions",
+  "cefr": "B1",
+  "cat": "phrases",
+  "emoji": "🗣️",
+  "title": "自分の考えを伝える：賛成と反対の言い方",
+  "summary": "このレッスンでは、英語で自分の意見を伝える方法を学びます。また、相手に失礼のないように、同意したり反対したりする練習もしましょう。",
+  "sections": [
+    {
+      "h": "自分の意見を言う",
+      "p": "英語で自分の考えを伝えたいときは、文の最初に特別なフレーズを使うと便利です。これにより、それが確実な事実ではなく、自分の個人的なアイデアであることを相手に伝えることができます。「I think」や「In my opinion」のようなフレーズを使うと、話し方が自然で丁寧になります。",
+      "ex": [
+        {
+          "en": "I think this movie is really exciting.",
+          "mean": "個人的には、この映画は面白いと思います。"
+        },
+        {
+          "en": "In my opinion, we should leave early.",
+          "mean": "早めに行くのが一番の選択肢だと信じています。"
+        },
+        {
+          "en": "From my point of view, English is fun to learn.",
+          "mean": "私にはこう見えます：英語を学ぶのは楽しいです。"
+        }
+      ]
+    },
+    {
+      "h": "丁寧に同意する",
+      "p": "誰かが意見を述べたとき、あなたも全く同感であれば、同意のフレーズを使って共感を示すことができます。「I totally agree（完全に同意します）」と言うのはとても一般的です。「That is so true（本当にその通りだね）」のような短いフレーズを使って、しっかり話を聞いていて相手と同じ気持ちであることを示すこともできます。",
+      "ex": [
+        {
+          "en": "I totally agree with you.",
+          "mean": "あなたと全く同じ意見です。"
+        },
+        {
+          "en": "That is so true.",
+          "mean": "今あなたが言ったことはその通りです。"
+        },
+        {
+          "en": "I feel the same way.",
+          "mean": "私の気持ちはあなたと完全に一致しています。"
+        }
+      ]
+    },
+    {
+      "h": "丁寧に反対する",
+      "p": "友達と意見が違っても全然大丈夫です！ただし英語では、失礼にならないように反対する気持ちを和らげるのが一般的です。「You are wrong（間違っているよ）」と言う代わりに、「I see your point, but...（おっしゃることは分かりますが…）」や「I am not sure about that（それはどうかなあ）」といった丁寧なフレーズから始めます。",
+      "ex": [
+        {
+          "en": "I see your point, but I prefer the blue one.",
+          "mean": "あなたの考えは分かりますが、私は別のほうが好きです。"
+        },
+        {
+          "en": "I am not sure I agree with that.",
+          "mean": "私はおそらく違う考え方をしていると思います。"
+        },
+        {
+          "en": "Well, actually, I think it is quite cheap.",
+          "mean": "実のところ、私の意見では価格は安いと思います。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "In my opinion",
+      "mean": "私が信じること"
+    },
+    {
+      "en": "I think",
+      "mean": "私の考えは"
+    },
+    {
+      "en": "I totally agree",
+      "mean": "私も同じように思う"
+    },
+    {
+      "en": "That is true",
+      "mean": "それは正しい"
+    },
+    {
+      "en": "I see your point",
+      "mean": "あなたの言うことは分かる"
+    },
+    {
+      "en": "Polite",
+      "mean": "感じが良くて礼儀正しい"
+    },
+    {
+      "en": "Opinion",
+      "mean": "個人的な信念"
+    }
+  ],
+  "tip": "反対意見を言うときは、まず「I see your point（おっしゃることは分かります）」のような優しい言葉から始めましょう。これで会話が楽しく友好な雰囲気に保たれます！",
+  "quiz": [
+    {
+      "ask": "自分の意見を言い始めるときに最も適したフレーズを選んでください",
+      "en": "___ this restaurant is the best in town.",
+      "choices": [
+        "I think",
+        "I disagree",
+        "True"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "完全に同意する気持ちを示すフレーズを選んでください",
+      "en": "A: It is a lovely day! B: ___",
+      "choices": [
+        "I see your point, but no",
+        "I totally agree with you",
+        "I am not sure"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "丁寧に反対する言い方を選んでください",
+      "en": "___, but I like rainy days better.",
+      "choices": [
+        "You are totally wrong",
+        "I see your point",
+        "I hate you"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "抜けている正しい単語を選んでください",
+      "en": "In my ___, cooking at home is better.",
+      "choices": [
+        "opinion",
+        "think",
+        "agree"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "同意するための最も適切な返答を選んでください",
+      "en": "A: English grammar is useful. B: ___",
+      "choices": [
+        "That is so true",
+        "I have no idea",
+        "No, it is bad"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "異なるアイデアを持っていることを表す正しいフレーズを選んでください",
+      "en": "___ I think we need more time.",
+      "choices": [
+        "I totally agree",
+        "Well, actually",
+        "That is true"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

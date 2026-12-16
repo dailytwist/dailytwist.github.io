@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-27",
+  "slug": "reported-speech",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🗣️",
+  "title": "他人の発言を伝える方法",
+  "summary": "他の人が言ったことを別の人に伝える方法を学びましょう。ニュースや話をシェアする時にとても役立ちます。",
+  "sections": [
+    {
+      "h": "間接話法（Reported Speech）とは？",
+      "p": "友達に「他の人がこう言っていたよ」と伝えたい時がありますよね。これを間接話法と言います。多くの場合、said という動詞のあとに that を使います。例えば、アンナが「私は疲れた（I am tired）」と言った場合、あとでマークに「アンナは疲れていると言っていたよ（Anna said that she is tired.）」と伝えられます。その人にあわせて、代名詞が「I」から「she」に変わっていることに注目しましょう。",
+      "ex": [
+        {
+          "en": "He said that he likes pizza.",
+          "mean": "彼はさっき「ピザが好きだ」と言っていた。"
+        },
+        {
+          "en": "She said that she is busy today.",
+          "mean": "彼女はさっき「今日は忙しい」と言っていた。"
+        },
+        {
+          "en": "They said that they love this city.",
+          "mean": "彼らはさっき「この街が大好きだ」と言っていた。"
+        }
+      ]
+    },
+    {
+      "h": "代名詞の変更",
+      "p": "誰かの言葉を伝える時は、通常代名詞を変える必要があります。男性が「車を持っている（I have a car）」と言ったら、「彼は車を持っていると言っていた（He said that he has a car）」と言います。女性が「私の犬は大きい（My dog is big）」と言ったら、「彼女は自分の犬が大きいと言っていた（She said that her dog is big）」と言います。誰が話していて、誰に話しているのかを常に意識しましょう。",
+      "ex": [
+        {
+          "en": "John said that his phone is broken.",
+          "mean": "ジョンの実際の言葉：「僕のスマホは壊れている」"
+        },
+        {
+          "en": "Maria said that her brother is a doctor.",
+          "mean": "マリアの実際の言葉：「私の兄は医者です」"
+        }
+      ]
+    },
+    {
+      "h": "「That」を省略する",
+      "p": "日常会話では、that を省略することがよくあります。「that」なしで「He said he was tired」と言っても完全に文法的に正しいです。どちらも意味はまったく同じですが、that を省くことで、友達とおしゃべりする時により自然でテンポのよい英語に聞こえます。",
+      "ex": [
+        {
+          "en": "She said she wanted a coffee.",
+          "mean": "「She said that she wanted a coffee.」と同じ意味。"
+        },
+        {
+          "en": "Tom said he forgot his keys.",
+          "mean": "「Tom said that he forgot his keys.」と同じ意味。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "reported speech",
+      "mean": "誰かの言葉を伝えること"
+    },
+    {
+      "en": "he said that",
+      "mean": "男性の言葉を伝えること"
+    },
+    {
+      "en": "she said that",
+      "mean": "女性の言葉を伝えること"
+    },
+    {
+      "en": "pronoun",
+      "mean": "he、she、they などの言葉"
+    },
+    {
+      "en": "exact words",
+      "mean": "実際に話された言葉"
+    },
+    {
+      "en": "drop",
+      "mean": "単語を省略する"
+    },
+    {
+      "en": "natural",
+      "mean": "ネイティブスピーカーの話し方"
+    }
+  ],
+  "tip": "直接話法を間接話法に変える時は、必ず代名詞を確認しましょう。「今話しているのは誰だっけ？」と自分に問いかけてみてください。",
+  "quiz": [
+    {
+      "ask": "正しい間接話法を選ぼう",
+      "en": "Anna: 'I live in London.' -> Anna said ___ she lives in London.",
+      "choices": [
+        "that",
+        "what",
+        "if",
+        "to"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい代名詞を選ぼう",
+      "en": "Tom: 'I am hungry.' -> Tom said that ___ is hungry.",
+      "choices": [
+        "she",
+        "he",
+        "they",
+        "we"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい動詞の形を選ぼう",
+      "en": "Maria: 'I like apples.' -> Maria said that she ___ apples.",
+      "choices": [
+        "liked",
+        "like",
+        " liking",
+        "likes"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "正しい代名詞を選ぼう",
+      "en": "David: 'My car is red.' -> David said that ___ car is red.",
+      "choices": [
+        "her",
+        "my",
+        "his",
+        "your"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "「that」を省略できるか選ぼう",
+      "en": "Can we say 'He said he was tired' without 'that'?",
+      "choices": [
+        "No, it is always wrong",
+        "Yes, it is very natural",
+        "Only in writing",
+        "Only with questions"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい間接話法の文を選ぼう",
+      "en": "Sophie: 'We are happy.' -> Sophie said that ___ are happy.",
+      "choices": [
+        "he",
+        "she",
+        "they",
+        "I"
+      ],
+      "answer_index": 2
+    }
+  ]
+}
