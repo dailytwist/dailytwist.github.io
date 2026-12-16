@@ -1,13 +1,12 @@
 {
  "day": "2026-12-16",
  "test": {
-  "error": 401,
-  "body": "{\"errors\": [\"Access denied.  Please include an 'Authorization: ...' header with a valid API key (https://documentation.onesignal.com/docs/en/keys-and-ids#api-keys).\"]}\n",
-  "auth": "Basic"
+  "id": "330031c3-91d6-4a0b-8402-ff40d94a156a",
+  "external_id": null
  },
  "key_shape": {
-  "len": 110,
+  "len": 113,
   "starts": "os_v2_a",
-  "v2": false
+  "v2": true
  }
 }
