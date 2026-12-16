@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-27",
+  "slug": "gerunds-and-infinitives",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🎯",
+  "title": "-ingとtoの使い方",
+  "summary": "英語で2つの動詞を続けて使う方法を学びましょう。-ing形を使う場合とtoを使う場合の区別がわかるようになります。",
+  "sections": [
+    {
+      "h": "-ingが続く動詞",
+      "p": "2つの動詞を続けて使うとき、2番目の動詞に-ingをつけなければならない場合があります。これは主に、好き嫌いや、動作の完了を表す動詞の後ろで使われます。例えば、何かをするのが好き（enjoy doing）や、仕事を終える（finish doing）などです。最初の動詞は過去形や現在形に変化しますが、2番目の動詞は常に-ingの形を保つので覚えておきましょう。",
+      "ex": [
+        {
+          "en": "I enjoy cooking dinner for my family.",
+          "mean": "私は料理をするという行為が好きです。"
+        },
+        {
+          "en": "She finished cleaning her room.",
+          "mean": "彼女は掃除を終えました。"
+        },
+        {
+          "en": "Do you mind waiting a few minutes?",
+          "mean": "待っても大丈夫ですか？"
+        }
+      ]
+    },
+    {
+      "h": "to＋動詞の原形が続く動詞",
+      "p": "また別のケースでは、2番目の動詞の前に「to」を置く必要があります。このパターンは、計画や願望、将来の希望を表す動詞の後ろによく使われます。例えば、何かを買いたい（want to buy）や、近いうちに旅行したい（hope to travel）などです。「to」があることで、2つの動詞が自然につながります。",
+      "ex": [
+        {
+          "en": "I want to learn Spanish this year.",
+          "mean": "スペイン語を勉強することが私の目標です。"
+        },
+        {
+          "en": "We hope to visit Japan next summer.",
+          "mean": "私たちはそこに行く予定です。"
+        },
+        {
+          "en": "He needs to buy a new phone.",
+          "mean": "彼が1つ手に入れる必要があります。"
+        }
+      ]
+    },
+    {
+      "h": "どちらも使える動詞",
+      "p": "朗報です！動詞の中には、意味がほとんど変わらずに-ingとtoのどちらも取れるものがあります。start、begin、loveといった動詞はとても使いやすいです。「I love swimming」と言っても「I love to swim」と言っても、どちらの文も完全に正しく、まったく同じ意味になります。",
+      "ex": [
+        {
+          "en": "It started raining outside.",
+          "mean": "雨が降り始めました。"
+        },
+        {
+          "en": "It started to rain outside.",
+          "mean": "雨が降り始めました（同じ意味です）。"
+        },
+        {
+          "en": "She likes reading books.",
+          "mean": "彼女は本が好きです。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "enjoy",
+      "mean": "何かをするのが好きである"
+    },
+    {
+      "en": "finish",
+      "mean": "動作を完了する"
+    },
+    {
+      "en": "want",
+      "mean": "〜したいという欲求がある"
+    },
+    {
+      "en": "hope",
+      "mean": "将来の願いを抱く"
+    },
+    {
+      "en": "decide",
+      "mean": "選択をする"
+    },
+    {
+      "en": "mind",
+      "mean": "〜をわずらわしく思う"
+    },
+    {
+      "en": "plan",
+      "mean": "〜の準備をする"
+    }
+  ],
+  "tip": "新しい動詞を学ぶときは、その後にどんな形が来るかも一緒に覚えましょう。-ingを取る動詞とtoを取る動詞のリストを作ってみてください。",
+  "quiz": [
+    {
+      "ask": "正しい形を選んでね",
+      "en": "I enjoy ___ football with my friends on Saturdays.",
+      "choices": [
+        "to play",
+        "playing",
+        "play"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい形を選んでね",
+      "en": "She wants ___ a new car next month.",
+      "choices": [
+        "buying",
+        "buy",
+        "to buy"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい形を選んでね",
+      "en": "They hope ___ their grandparents during the holidays.",
+      "choices": [
+        "to visit",
+        "visiting",
+        "visit"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい形を選んでね",
+      "en": "Please stop ___ so much noise while I am working.",
+      "choices": [
+        "to make",
+        "making",
+        "make"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい形を選んでね",
+      "en": "We decided ___ at home because it was raining.",
+      "choices": [
+        "staying",
+        "stay",
+        "to stay"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい形を選んでね",
+      "en": "Do you mind ___ the window, please?",
+      "choices": [
+        "closing",
+        "to close",
+        "close"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

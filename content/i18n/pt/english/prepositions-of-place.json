@@ -1,0 +1,142 @@
+{
+  "date": "2026-10-23",
+  "slug": "prepositions-of-place",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "📦",
+  "title": "Onde Está? Preposições de Lugar",
+  "summary": "Aprenda a usar palavras simples para dizer onde as coisas estão. Você vai falar sobre objetos do cotidiano na sua casa.",
+  "sections": [
+    {
+      "h": "In, On e Under (Em, Sobre e Sob)",
+      "p": "Usamos 'in' quando algo está dentro de um espaço ou de uma caixa. Usamos 'on' quando algo está tocando a superfície superior de uma mesa ou do chão. Usamos 'under' quando algo está abaixo de outro objeto, como o chão debaixo de uma mesa. Estas são as palavras mais comuns para lugares do dia a dia.",
+      "ex": [
+        {
+          "en": "The pen is in the bag.",
+          "mean": "A caneta está dentro da bolsa."
+        },
+        {
+          "en": "The book is on the table.",
+          "mean": "O livro está tocando a parte de cima da mesa."
+        },
+        {
+          "en": "The cat is under the chair.",
+          "mean": "O gato está debaixo da cadeira."
+        }
+      ]
+    },
+    {
+      "h": "Next To e Between (Ao Lado e Entre)",
+      "p": "Usamos 'next to' quando algo está ao lado de outra coisa, sem espaço entre elas. Usamos 'between' quando algo está no meio de outras duas coisas. Olhe ao redor do seu quarto para praticar essas posições agora mesmo.",
+      "ex": [
+        {
+          "en": "The lamp is next to the bed.",
+          "mean": "O abajur está ao lado da cama."
+        },
+        {
+          "en": "The phone is between the cups.",
+          "mean": "O telefone está no meio de dois copos."
+        }
+      ]
+    },
+    {
+      "h": "Behind (Atrás)",
+      "p": "Usamos 'behind' quando algo está na parte de trás de outro objeto. O objeto na frente esconde parte dele. Isso ajuda você a descrever cômodos onde as coisas estão escondidas ou colocadas no fundo.",
+      "ex": [
+        {
+          "en": "The shoes are behind the door.",
+          "mean": "Os sapatos estão atrás da porta."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "in",
+      "mean": "dentro"
+    },
+    {
+      "en": "on",
+      "mean": "em cima de"
+    },
+    {
+      "en": "under",
+      "mean": "debaixo de"
+    },
+    {
+      "en": "next to",
+      "mean": "ao lado de"
+    },
+    {
+      "en": "between",
+      "mean": "no meio"
+    },
+    {
+      "en": "behind",
+      "mean": "atrás"
+    }
+  ],
+  "tip": "Olhe para a sua escrivaninha agora mesmo. Diga em voz alta onde três coisas estão usando 'in', 'on' ou 'next to'.",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "The apple is ___ the bowl.",
+      "choices": [
+        "in",
+        "on",
+        "under"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "My keys are ___ the table.",
+      "choices": [
+        "in",
+        "on",
+        "behind"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "The rug is ___ the sofa.",
+      "choices": [
+        "in",
+        "between",
+        "under"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "The chair is ___ the desk.",
+      "choices": [
+        "next to",
+        "in",
+        "on"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "The table is ___ the two chairs.",
+      "choices": [
+        "next to",
+        "between",
+        "under"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "The dog is ___ the curtain.",
+      "choices": [
+        "on",
+        "next to",
+        "behind"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

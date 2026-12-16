@@ -1,0 +1,142 @@
+{
+  "date": "2026-10-27",
+  "slug": "passive-voice",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🔄",
+  "title": "動作に注目：現在・過去の受動態",
+  "summary": "現在形と過去形の受動態の使い方を学びましょう。動作を行った人が重要ではない場合に、どのように物事を説明するのかを見ていきます。",
+  "sections": [
+    {
+      "h": "受動態を使う場面",
+      "p": "私たちは時々、動作を行った人よりも、その対象や動作そのものに関心を持ちます。例えば、車が盗まれた場合、気になるのは泥棒ではなく車ですよね。受動態の文では、その対象が文の新しい主語になります。作り方は、「be動詞」に動詞の3変化である「過去分詞」を続けます。",
+      "ex": [
+        {
+          "en": "Coffee is grown in Colombia.",
+          "mean": "コロンビアではコーヒーノキが栽培されている。"
+        },
+        {
+          "en": "English is spoken all over the world.",
+          "mean": "英語は世界中で話されている。"
+        }
+      ]
+    },
+    {
+      "h": "現在の受動態",
+      "p": "現在の受動態を作るには、am、is、または are に過去分詞を続けます。この時制は、一般的な事実、習慣、または定期的に起こる出来事について話すときに使います。普段買う製品や職場のルールなどを思い浮かべてみてください。今または普段、何がその動作を受けているのかに常に焦点が当てられます。",
+      "ex": [
+        {
+          "en": "My car is washed every weekend.",
+          "mean": "毎週週末に私の車が洗われている。"
+        },
+        {
+          "en": "New employees are trained on Mondays.",
+          "mean": "新入社員は月曜日に会社で研修を受ける。"
+        }
+      ]
+    },
+    {
+      "h": "過去の受動態",
+      "p": "過去の受動態を作るには、was または were に過去分詞を続けます。この時制は、動作を行った人が不明である、明白である、あるいは重要ではない場合に、過去に完了した出来事について話すときに使います。この形はニュースや歴史の文脈で非常によく使われます。",
+      "ex": [
+        {
+          "en": "The window was broken yesterday.",
+          "mean": "昨日、窓が割られた。"
+        },
+        {
+          "en": "These photos were taken in Paris.",
+          "mean": "これらの写真はパリで撮影された。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "passive voice",
+      "mean": "対象に焦点を当てる文法形式"
+    },
+    {
+      "en": "past participle",
+      "mean": "動詞の3変化の形"
+    },
+    {
+      "en": "is grown",
+      "mean": "単数形の名詞に対する現在の受動態"
+    },
+    {
+      "en": "are made",
+      "mean": "複数形の名詞に対する現在の受動態"
+    },
+    {
+      "en": "was built",
+      "mean": "単数形の名詞に対する過去の受動態"
+    },
+    {
+      "en": "were invited",
+      "mean": "複数の人に対する過去の受動態"
+    }
+  ],
+  "tip": "常に自分に問いかけてみましょう：「誰がその動作をしたの？」もしその答えが重要でないなら、be動詞の正しい形を使った受動態を使いましょう。",
+  "quiz": [
+    {
+      "ask": "正しい現在の受動態を選んでください",
+      "en": "This book ___ in 2020.",
+      "choices": [
+        "is written",
+        "was written",
+        "wrote"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい過去の受動態を選んでください",
+      "en": "Many houses ___ by the storm last night.",
+      "choices": [
+        "were damaged",
+        "are damaged",
+        "damaged"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでください",
+      "en": "Spanish ___ in many countries.",
+      "choices": [
+        "is spoken",
+        "speaks",
+        "spoke"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい過去の受動態を選んでください",
+      "en": "My phone ___ from my bag at the party.",
+      "choices": [
+        "is stolen",
+        "was stolen",
+        "stole"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい現在の受動態を選んでください",
+      "en": "Letters ___ delivered every morning.",
+      "choices": [
+        "is",
+        "was",
+        "are"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい受動態の文を選んでください",
+      "en": "The cake was ___ by the chef.",
+      "choices": [
+        "bake",
+        "baking",
+        "baked"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

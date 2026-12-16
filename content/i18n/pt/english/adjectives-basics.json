@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-23",
+  "slug": "adjectives-basics",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🎨",
+  "title": "Descrevendo Coisas: Adjetivos Comuns",
+  "summary": "Aprenda a usar adjetivos comuns para descrever pessoas e coisas. Descubra o lugar correto para colocá-los em uma frase.",
+  "sections": [
+    {
+      "h": "O que é um Adjetivo?",
+      "p": "Um adjetivo é uma palavra que descreve um substantivo. Um substantivo é uma pessoa, lugar ou coisa. Os adjetivos nos dão mais informações. Por exemplo, eles nos dizem sobre o tamanho, a cor ou como algo se sente. Palavras como grande, vermelho e feliz são todas adjetivos.",
+      "ex": [
+        {
+          "en": "The car is red.",
+          "mean": "The color of the car is red."
+        },
+        {
+          "en": "She is happy.",
+          "mean": "Her feeling is happy."
+        }
+      ]
+    },
+    {
+      "h": "Onde os Adjetivos ficam?",
+      "p": "Em inglês, os adjetivos geralmente ficam antes do substantivo. Você diz a cor ou o tamanho primeiro e, depois, a coisa. Por exemplo, dizemos 'a big dog', e não 'a dog big'. Esta é uma regra muito importante para lembrar quando você fala inglês.",
+      "ex": [
+        {
+          "en": "I have a small cat.",
+          "mean": "My cat is small in size."
+        },
+        {
+          "en": "He wears a blue shirt.",
+          "mean": "The color of his shirt is blue."
+        }
+      ]
+    },
+    {
+      "h": "Adjetivos com o 'To Be'",
+      "p": "Você também pode colocar adjetivos depois do verbo 'to be' (am, is, are). Quando você faz isso, o adjetivo descreve o sujeito no início da frase. Isso é ótimo para falar sobre como as coisas parecem, como você se sente ou como elas estão agora.",
+      "ex": [
+        {
+          "en": "The food is hot.",
+          "mean": "The temperature of the food is high."
+        },
+        {
+          "en": "They are tired.",
+          "mean": "Their physical state is tired."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "big",
+      "mean": "grande em tamanho"
+    },
+    {
+      "en": "small",
+      "mean": "pequeno em tamanho"
+    },
+    {
+      "en": "happy",
+      "mean": "sentindo-se bem"
+    },
+    {
+      "en": "sad",
+      "mean": "sentindo-se mal"
+    },
+    {
+      "en": "hot",
+      "mean": "temperatura alta"
+    },
+    {
+      "en": "cold",
+      "mean": "temperatura baixa"
+    },
+    {
+      "en": "new",
+      "mean": "feito recentemente"
+    }
+  ],
+  "tip": "Desenhe figuras de objetos e escreva a cor e o tamanho deles ao lado. Conectar palavras a imagens reais ajuda seu cérebro a lembrá-las mais rápido!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "The sun is ___ today.",
+      "choices": [
+        "hot",
+        "tall",
+        "old"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I have a ___ car. It is blue.",
+      "choices": [
+        "fast",
+        "big",
+        "sad"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a frase correta",
+      "en": "Where do adjectives usually go?",
+      "choices": [
+        "After the noun",
+        "Before the noun",
+        "At the end of the sentence"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "She is a ___ student. She smiles a lot.",
+      "choices": [
+        "cold",
+        "happy",
+        "heavy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "My coffee is very ___.",
+      "choices": [
+        "small",
+        "hot",
+        "sad"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a frase correta",
+      "en": "Select the correct English sentence.",
+      "choices": [
+        "The house is big.",
+        "The big is house.",
+        "Is big the house."
+      ],
+      "answer_index": 0
+    }
+  ]
+}

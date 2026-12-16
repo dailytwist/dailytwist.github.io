@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-23",
+  "slug": "house-and-rooms",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "🏠",
+  "title": "Cômodos e Móveis",
+  "summary": "Aprenda os nomes dos diferentes cômodos de uma casa. Você também aprenderá palavras comuns sobre móveis.",
+  "sections": [
+    {
+      "h": "Cômodos de uma Casa",
+      "p": "Uma casa tem diferentes cômodos. Fazemos coisas diferentes em cada cômodo. Por exemplo, dormimos no quarto e cozinhamos na cozinha. Aprender esses cômodos ajuda você a falar sobre sua casa em inglês.",
+      "ex": [
+        {
+          "en": "This is my bedroom.",
+          "mean": "Aqui eu durmo."
+        },
+        {
+          "en": "The kitchen is big.",
+          "mean": "O cômodo para cozinhar é grande."
+        },
+        {
+          "en": "We watch TV in the living room.",
+          "mean": "Nós sentamos e assistimos à televisão aqui."
+        }
+      ]
+    },
+    {
+      "h": "Móveis no Quarto",
+      "p": "Todo cômodo tem móveis. Móveis são as coisas que colocamos dentro de um cômodo para torná-lo útil. No quarto, temos uma cama para dormir e um guarda-roupa para manter nossas roupas protegidas e organizadas.",
+      "ex": [
+        {
+          "en": "My bed is soft.",
+          "mean": "Meu lugar para dormir é bem aconchegante."
+        },
+        {
+          "en": "The clothes are in the wardrobe.",
+          "mean": "Minhas camisas e calças estão dentro do armário."
+        }
+      ]
+    },
+    {
+      "h": "Móveis na Sala de Estar",
+      "p": "A sala de estar é um lugar para relaxar com a família e os amigos. Geralmente temos um sofá confortável para sentar e uma pequena mesa para o nosso café ou livros. É um espaço muito aconchegante.",
+      "ex": [
+        {
+          "en": "The sofa is red.",
+          "mean": "O assento comprido é vermelho."
+        },
+        {
+          "en": "There is a table in the room.",
+          "mean": "Uma peça de mobília com quatro pernas está aqui."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "bedroom",
+      "mean": "cômodo para dormir"
+    },
+    {
+      "en": "kitchen",
+      "mean": "cômodo para cozinhar"
+    },
+    {
+      "en": "living room",
+      "mean": "cômodo para relaxar"
+    },
+    {
+      "en": "bathroom",
+      "mean": "cômodo para se lavar"
+    },
+    {
+      "en": "bed",
+      "mean": "móvel para dormir"
+    },
+    {
+      "en": "sofa",
+      "mean": "assento confortável"
+    },
+    {
+      "en": "table",
+      "mean": "móvel plano com pernas"
+    },
+    {
+      "en": "wardrobe",
+      "mean": "armário para roupas"
+    }
+  ],
+  "tip": "Ande pela sua casa e toque em cada móvel. Diga o nome dele em inglês em voz alta três vezes.",
+  "quiz": [
+    {
+      "ask": "Escolha o cômodo correto",
+      "en": "We cook food in the ___.",
+      "choices": [
+        "bedroom",
+        "kitchen",
+        "bathroom"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha o móvel correto",
+      "en": "You sleep in a ___ at night.",
+      "choices": [
+        "bed",
+        "table",
+        "sofa"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha o cômodo correto",
+      "en": "We watch television in the ___ room.",
+      "choices": [
+        "bed",
+        "living",
+        "bath"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha o móvel correto",
+      "en": "Put your clothes in the ___.",
+      "choices": [
+        "table",
+        "lamp",
+        "wardrobe"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha o cômodo correto",
+      "en": "You take a shower in the ___.",
+      "choices": [
+        "kitchen",
+        "bedroom",
+        "bathroom"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha o móvel correto",
+      "en": "Sit on the comfortable ___ and watch TV.",
+      "choices": [
+        "sofa",
+        "bed",
+        "wardrobe"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-27",
+  "slug": "modal-verbs-of-possibility",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🔮",
+  "title": "推測と確信：Might、May、Could、Must、Can'tの使い方",
+  "summary": "このレッスンでは、物事に対する確信の度合いを表す特別な動詞の使い方を学びます。これらの言葉を使うことで、現在や未来のことが本当かどうかを推測できるようになります。",
+  "sections": [
+    {
+      "h": "確実に正しいと言えるとき：Must",
+      "p": "「must」は、何かが本当であるとほぼ100％確信しているときに使います。そう考えるだけの十分な理由があります。例えば、大雨の中を濡れたコートを着て部屋に入ってきた人がいれば、外で濡れたのだとわかります。",
+      "ex": [
+        {
+          "en": "She must be tired after working for ten hours.",
+          "mean": "彼女は長時間の勤務だったから、きっと疲れているに違いない。"
+        },
+        {
+          "en": "Your keys must be in your bag.",
+          "mean": "君が置いた場所から考えて、鍵は絶対にカバンの中にあるはずだ。"
+        }
+      ]
+    },
+    {
+      "h": "もしかすると正しいとき：Might、May、Could",
+      "p": "「might」「may」「could」は、何か可能性があると思うものの、確信がないときに使います。確率は五分五分です。起こるかもしれないし、起こらないかもしれません。「might」と「may」の間に大きな違いはありませんが、「could」は少しだけ確信の度合いが低く感じられることがあります。",
+      "ex": [
+        {
+          "en": "I might go to the party, but I haven't decided yet.",
+          "mean": "行くかもしれないけれど、まだ決まっていない。"
+        },
+        {
+          "en": "Take an umbrella because it may rain later.",
+          "mean": "今日は雨が降るかもしれない。"
+        },
+        {
+          "en": "We could visit Italy for our next holiday.",
+          "mean": "イタリアを訪れることは、私たちの休暇の計画の一つになり得る。"
+        }
+      ]
+    },
+    {
+      "h": "絶対に正しくないと言えるとき：Can't",
+      "p": "「can't」は、何かが不可能であるとほぼ100％確信しているときに使います。事実と推測が矛盾しています。例えば、たった今大盛り料理を食べたばかりの人が、今お腹が空いているはずはありません。",
+      "ex": [
+        {
+          "en": "That can't be true! You are joking.",
+          "mean": "あり得ない話なので、それはほぼ間違いなく嘘だ。"
+        },
+        {
+          "en": "He can't be hungry; he just ate two big pizzas.",
+          "mean": "彼が今お腹を空かせているなんて絶対にあり得ない。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "possibility",
+      "mean": "起こるかもしれないこと"
+    },
+    {
+      "en": "certain",
+      "mean": "完全に確信している"
+    },
+    {
+      "en": "impossible",
+      "mean": "本当であるはずがない"
+    },
+    {
+      "en": "guess",
+      "mean": "完全な証拠のないアイデア"
+    },
+    {
+      "en": "fact",
+      "mean": "確かな情報"
+    },
+    {
+      "en": "sure",
+      "mean": "自信がある"
+    },
+    {
+      "en": "maybe",
+      "mean": "ひょっとすると"
+    }
+  ],
+  "tip": "これらの言葉を確実性のハシゴのように考えてみましょう。「Must」が一番上（絶対にYES）、中間に「might」「may」「could」（もしかしたら）、そして一番下が「can't」（絶対にNO）となります。",
+  "quiz": [
+    {
+      "ask": "正しい言葉を選んでください",
+      "en": "Look at the dark clouds! It ___ rain this afternoon.",
+      "choices": [
+        "must",
+        "might",
+        "can't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい言葉を選んでください",
+      "en": "He has lived in Spain for ten years. He ___ speak some Spanish.",
+      "choices": [
+        "must",
+        "can't",
+        "might not"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい言葉を選んでください",
+      "en": "That phone is only five dollars? It ___ be real, it is too cheap!",
+      "choices": [
+        "must",
+        "could",
+        "can't"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい言葉を選んでください",
+      "en": "I am not sure what to do tonight. I ___ stay at home and watch a movie.",
+      "choices": [
+        "could",
+        "must",
+        "can't"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい言葉を選んでください",
+      "en": "She isn't answering her phone. She ___ be busy at work.",
+      "choices": [
+        "can't",
+        "may",
+        "must not"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい言葉を選んでください",
+      "en": "They just ate breakfast an hour ago. They ___ be hungry again already.",
+      "choices": [
+        "must",
+        "might",
+        "can't"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

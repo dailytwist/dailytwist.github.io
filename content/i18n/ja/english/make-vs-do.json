@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-27",
+  "slug": "make-vs-do",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "🛠️",
+  "title": "makeとdoをマスターしよう",
+  "summary": "「make」と「do」を正しく使い分けるためのシンプルなルールを学びましょう。日常的なよくある組み合わせを練習して、より自然な英語を話せるようになりましょう。",
+  "sections": [
+    {
+      "h": "DOを使うとき",
+      "p": "「do」は通常、一般的な活動、仕事、作業に使います。何かで忙しく動いているけれど、通常は新しい物理的な物を作らないような行動をイメージしてください。例えば、家事をする（do housework）、宿題をする（do homework）、ビジネスをする（do business）などです。",
+      "ex": [
+        {
+          "en": "I need to do my homework before I watch TV.",
+          "mean": "学校の課題を終わらせる"
+        },
+        {
+          "en": "Can you do me a favor and help me?",
+          "mean": "何かを手伝う"
+        },
+        {
+          "en": "She likes to do yoga in the morning.",
+          "mean": "エクササイズとしてヨガをする"
+        }
+      ]
+    },
+    {
+      "h": "MAKEを使うとき",
+      "p": "「make」は通常、何か新しいものを作ったり、組み立てたり、生み出したりするときに使います。作業が終わった後に、触ったり、食べたり、目に見えたりする物理的な結果が残ります。例えば、夕食を作る（make dinner）、ケーキを作る（make a cake）、計画を立てる（make a plan）などです。",
+      "ex": [
+        {
+          "en": "I want to make a cake for your birthday.",
+          "mean": "新しいケーキを焼く"
+        },
+        {
+          "en": "Please make sure you lock the door.",
+          "mean": "何かについて確信する"
+        },
+        {
+          "en": "He likes to make coffee in the morning.",
+          "mean": "温かいコーヒーを淹れる"
+        }
+      ]
+    },
+    {
+      "h": "よくある表現",
+      "p": "「make」や「do」を使った表現の中には、厳密なルールに従わないものもあります。これらは決まったセットとして覚える必要があります。例えば、エラーを作り出すから「間違いをする（make a mistake）」と言いますが、家事だから「洗濯をする（do the laundry）」と言います。",
+      "ex": [
+        {
+          "en": "Try not to make any mistakes on the test.",
+          "mean": "間違いをしないようにする"
+        },
+        {
+          "en": "I always do the laundry on Sundays.",
+          "mean": "汚れた服をすべて洗う"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "make a decision",
+      "mean": "何かを選ぶ"
+    },
+    {
+      "en": "do your best",
+      "mean": "できる限り全力を尽くす"
+    },
+    {
+      "en": "make a phone call",
+      "mean": "誰かに電話をかける"
+    },
+    {
+      "en": "do the shopping",
+      "mean": "食料品や日用品を買う"
+    },
+    {
+      "en": "make a mistake",
+      "mean": "間違いを犯す"
+    },
+    {
+      "en": "do housework",
+      "mean": "家を掃除する"
+    },
+    {
+      "en": "make plans",
+      "mean": "将来の計画を立てる"
+    }
+  ],
+  "tip": "自分に問いかけてみましょう：「何か新しいものが作られる？」Yesなら「make」を使います。「一般的な作業や家事？」Yesなら「do」を使います。",
+  "quiz": [
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "I need to ___ a phone call to my boss.",
+      "choices": [
+        "do",
+        "make",
+        "take"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "She always tries to ___ her best at work.",
+      "choices": [
+        "make",
+        "have",
+        "do"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "Can you help me ___ dinner tonight?",
+      "choices": [
+        "make",
+        "do",
+        "cook up"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "I hate to ___ the washing up after a big meal.",
+      "choices": [
+        "make",
+        "do",
+        "clean"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "We need to ___ a decision about our holiday.",
+      "choices": [
+        "do",
+        "have",
+        "make"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "He forgot to ___ his homework yesterday.",
+      "choices": [
+        "do",
+        "make",
+        "write"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

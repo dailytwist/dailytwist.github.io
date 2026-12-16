@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-23",
+  "slug": "telling-the-time",
+  "cefr": "A1",
+  "cat": "phrases",
+  "emoji": "⏰",
+  "title": "Que Horas São?",
+  "summary": "Aprenda a perguntar as horas em inglês. Você também vai aprender a dizer as horas com facilidade.",
+  "sections": [
+    {
+      "h": "Perguntando as Horas",
+      "p": "Quando você quiser saber as horas, pode fazer uma pergunta simples. Geralmente usamos 'What time is it?'. É super educado e útil quando você está na rua, no trabalho ou conversando com amigos. As pessoas vão te entender em qualquer lugar.",
+      "ex": [
+        {
+          "en": "Excuse me, what time is it?",
+          "mean": "Um jeito educado de perguntar as horas."
+        },
+        {
+          "en": "Do you have the time?",
+          "mean": "Outra forma comum de perguntar as horas."
+        }
+      ]
+    },
+    {
+      "h": "Dizendo as Horas: Horas em Ponto",
+      "p": "Quando o ponteiro grande está no topo do relógio, é uma hora exata. Usamos a palavra 'o'clock'. Por exemplo, se o ponteiro pequeno está no sete e o grande no doze, são sete em ponto.",
+      "ex": [
+        {
+          "en": "It is three o'clock.",
+          "mean": "São exatamente 3:00."
+        },
+        {
+          "en": "It is ten o'clock.",
+          "mean": "São exatamente 10:00."
+        }
+      ]
+    },
+    {
+      "h": "De Manhã ou de Tarde?",
+      "p": "O dia tem 24 horas, mas o relógio só mostra números até o doze. Para não haver dúvida, podemos adicionar algumas palavrinhas. Usamos 'in the morning', 'in the afternoon' ou 'at night' para diferenciar.",
+      "ex": [
+        {
+          "en": "It is eight o'clock in the morning.",
+          "mean": "Hora de acordar e tomar café da manhã."
+        },
+        {
+          "en": "It is nine o'clock at night.",
+          "mean": "Hora de ir dormir."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "What time is it?",
+      "mean": "Perguntando as horas"
+    },
+    {
+      "en": "O'clock",
+      "mean": "Hora exata"
+    },
+    {
+      "en": "Clock",
+      "mean": "Objeto que mostra as horas"
+    },
+    {
+      "en": "Morning",
+      "mean": "Primeira parte do dia"
+    },
+    {
+      "en": "Afternoon",
+      "mean": "Parte do meio do dia"
+    },
+    {
+      "en": "Night",
+      "mean": "Parte escura do dia"
+    },
+    {
+      "en": "Hour",
+      "mean": "Sessenta minutos"
+    }
+  ],
+  "tip": "Olhe para o seu relógio ou celular várias vezes hoje e diga as horas em voz alta em inglês!",
+  "quiz": [
+    {
+      "ask": "Escolha a pergunta correta para saber as horas.",
+      "en": "___, what time is it?",
+      "choices": [
+        "Excuse me",
+        "Hello you",
+        "Thank you"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Complete a frase para 5:00.",
+      "en": "It is five ___.",
+      "choices": [
+        "time",
+        "o'clock",
+        "clock"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a expressão de tempo correta para o sol nascendo.",
+      "en": "It is seven o'clock in the ___.",
+      "choices": [
+        "night",
+        "afternoon",
+        "morning"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha o verbo correto.",
+      "en": "What time ___ it?",
+      "choices": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a expressão de tempo correta para a hora de dormir.",
+      "en": "It is ten o'clock at ___.",
+      "choices": [
+        "night",
+        "morning",
+        "afternoon"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha outra forma de perguntar as horas.",
+      "en": "Do you ___ the time?",
+      "choices": [
+        "make",
+        "see",
+        "have"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

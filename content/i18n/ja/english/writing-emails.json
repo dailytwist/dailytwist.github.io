@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-27",
+  "slug": "writing-emails",
+  "cefr": "B1",
+  "cat": "phrases",
+  "emoji": "✉️",
+  "title": "わかりやすいフォーマル・インフォーマルメールの書き方",
+  "summary": "友達や職場の人へ送る、素敵なメールの書き方を学びましょう。どんな場面でも適切な言葉づかいができるように練習します。",
+  "sections": [
+    {
+      "h": "フォーマルとインフォーマルを使い分けるタイミング",
+      "p": "英語では、誰が読むかによって書き方を変えます。インフォーマルなメールは、友人や家族にあてたものです。短い文や親しみやすい挨拶を使って構いません。フォーマルなメールは、上司や先生、取引先企業にあてたものです。礼儀正しく、完全な文を使う必要があります。適切なスタイルを選ぶことは相手への敬意を示し、要件をすばやく理解してもらう助けになります。",
+      "ex": [
+        {
+          "en": "Dear Mr. Davis, I am writing to ask about the job.",
+          "mean": "ビジネスメールにおける、丁寧でプロフェッショナルな書き出し。"
+        },
+        {
+          "en": "Hi Sarah, hope you are having a great week!",
+          "mean": "プライベートなメールにおける、親しみやすく温かみのある書き出し。"
+        }
+      ]
+    },
+    {
+      "h": "挨拶と書き出し",
+      "p": "メールの書き出しでトーンが決まります。フォーマルなメールでは、'Dear' のあとに相手の敬称と苗字を続けます。相手の名前がわからない場合は 'Dear Sir or Madam' を使います。インフォーマルなメールなら、ファーストネームと一緒に 'Hi' や 'Hello' と言えば十分です。挨拶のすぐあとに、書く用件を必ず述べましょう。",
+      "ex": [
+        {
+          "en": "Dear Dr. Smith, thank you for your message.",
+          "mean": "肩書のある相手に対するフォーマルな挨拶。"
+        },
+        {
+          "en": "Hey Tom, thanks for getting back to me!",
+          "mean": "友人や親しい同僚に対するインフォーマルな挨拶。"
+        }
+      ]
+    },
+    {
+      "h": "結びの言葉と締めくくり",
+      "p": "メールの終わり方は、始め方と同じくらい重要です。フォーマルなメールには、'Sincerely' や 'Best regards' のようなプロフェッショナルな締めくくりと、そのあとにフルネームが必要です。インフォーマルなメールは、'Best'、'Cheers'、'Talk soon' といった気軽なフレーズのあとに、ファーストネームだけでも問題ありません。",
+      "ex": [
+        {
+          "en": "Best regards, Maria Garcia",
+          "mean": "仕事のメールを締めくくるプロフェッショナルな表現。"
+        },
+        {
+          "en": "See you soon, Leo",
+          "mean": "友人へのメールを締めくくる、フレンドリーでカジュアルな表現。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "formal",
+      "mean": "真面目でプロフェッショナルな"
+    },
+    {
+      "en": "informal",
+      "mean": "リラックスした、親しみやすい"
+    },
+    {
+      "en": "greeting",
+      "mean": "冒頭の挨拶"
+    },
+    {
+      "en": "sign-off",
+      "mean": "結びのフレーズ"
+    },
+    {
+      "en": "sincerely",
+      "mean": "フォーマルな終わりの言葉"
+    },
+    {
+      "en": "cheers",
+      "mean": "カジュアルなお別れの挨拶"
+    },
+    {
+      "en": "subject line",
+      "mean": "メールの件名"
+    }
+  ],
+  "tip": "書き始める前に、読者である相手のことを考えましょう。その人に会うときにスーツを着るような関係なら、フォーマルなメールを使いましょう！",
+  "quiz": [
+    {
+      "ask": "上司にあてた最適な挨拶を選んでください",
+      "en": "___ Mr. Johnson, I have a question about the schedule.",
+      "choices": [
+        "Dear",
+        "Hey",
+        "What's up"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しいインフォーマルな結びの言葉を選んでください",
+      "en": "___ , Anna",
+      "choices": [
+        "Sincerely",
+        "Best regards",
+        "Cheers"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "短く親しみやすい文を使うメールの種類はどれですか？",
+      "en": "Is this email formal or informal: 'Hi Mark, let's grab lunch tomorrow!'?",
+      "choices": [
+        "Informal",
+        "Formal",
+        "Academic"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しいフォーマルな締めくくりを選んでください",
+      "en": "___ , David Brown",
+      "choices": [
+        "Talk soon",
+        "Best regards",
+        "See ya"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "相手の名前がわからないときに使う正しい言葉を選んでください",
+      "en": "Dear ___ or Madam,",
+      "choices": [
+        "Man",
+        "Sir",
+        "Friend"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "求人応募に最も適した件名を選んでください",
+      "en": "Email topic: ___",
+      "choices": [
+        "Hey look at this",
+        "Job Application - Anna Smith",
+        "Lunch today"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

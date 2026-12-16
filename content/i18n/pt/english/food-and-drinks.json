@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-23",
+  "slug": "food-and-drinks",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "🍎",
+  "title": "Comidas e Bebidas",
+  "summary": "Aprenda a nomear comidas e bebidas comuns em inglês. Pratique como pedir o que você gosta de comer e beber.",
+  "sections": [
+    {
+      "h": "Falando Sobre Comida",
+      "p": "Nós comemos todos os dias. Quando falamos sobre a comida que gostamos, usamos palavras simples. No café da manhã, no almoço ou no jantar, podemos comer frutas, pão ou arroz. Vamos aprender os nomes de alguns alimentos muito populares que as pessoas consomem no mundo todo.",
+      "ex": [
+        {
+          "en": "I eat an apple every day.",
+          "mean": "As maçãs são uma fruta saudável que eu como diariamente."
+        },
+        {
+          "en": "Do you like bread?",
+          "mean": "Uma pergunta para saber se você acha o pão gostoso."
+        }
+      ]
+    },
+    {
+      "h": "Falando Sobre Bebidas",
+      "p": "Quando você está com sede, precisa de uma bebida. A água é a melhor bebida para o seu corpo. Muita gente também toma chá ou café de manhã, e suco gelado quando o tempo está quente. Vamos aprender a falar sobre essas bebidas.",
+      "ex": [
+        {
+          "en": "I want a glass of water, please.",
+          "mean": "Uma forma educada de pedir água."
+        },
+        {
+          "en": "She drinks tea with breakfast.",
+          "mean": "O chá é a bebida favorita dela pela manhã."
+        }
+      ]
+    },
+    {
+      "h": "Dizendo o Que Você Gosta",
+      "p": "É fácil falar sobre o que você quer comer ou beber. Você pode dizer 'I like' para coisas de que gosta, ou 'I want' ao pedir comida em uma loja ou restaurante. Palavras de cortesia como 'please' são muito importantes.",
+      "ex": [
+        {
+          "en": "I like bananas.",
+          "mean": "As bananas são uma fruta que eu gosto de comer."
+        },
+        {
+          "en": "Coffee, please.",
+          "mean": "Uma maneira curta e educada de pedir café."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "apple",
+      "mean": "uma fruta redonda vermelha ou verde"
+    },
+    {
+      "en": "bread",
+      "mean": "alimento assado feito de farinha"
+    },
+    {
+      "en": "water",
+      "mean": "líquido transparente que bebemos"
+    },
+    {
+      "en": "tea",
+      "mean": "uma bebida quente feita com folhas"
+    },
+    {
+      "en": "coffee",
+      "mean": "uma bebida quente e escura para a manhã"
+    },
+    {
+      "en": "rice",
+      "mean": "pequenos grãos brancos ou marrons"
+    },
+    {
+      "en": "milk",
+      "mean": "líquido branco das vacas"
+    },
+    {
+      "en": "banana",
+      "mean": "uma fruta comprida, doce e amarela"
+    }
+  ],
+  "tip": "Olhe para a comida na sua cozinha e diga os nomes em inglês em voz alta. Isso ajuda você a lembrar rapidinho!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta para preencher a lacuna",
+      "en": "I drink a glass of ___ when I am thirsty.",
+      "choices": [
+        "water",
+        "bread",
+        "apple",
+        "rice"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para preencher a lacuna",
+      "en": "An ___ is a red or green fruit.",
+      "choices": [
+        "milk",
+        "apple",
+        "coffee",
+        "tea"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta para preencher a lacuna",
+      "en": "She drinks hot ___ in the morning.",
+      "choices": [
+        "water",
+        "banana",
+        "coffee",
+        "bread"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta para preencher a lacuna",
+      "en": "A ___ is a long yellow fruit.",
+      "choices": [
+        "banana",
+        "apple",
+        "rice",
+        "water"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para preencher a lacuna",
+      "en": "We eat white ___ with our dinner.",
+      "choices": [
+        "tea",
+        "milk",
+        "water",
+        "rice"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Escolha a palavra correta para preencher a lacuna",
+      "en": "Cats and babies like to drink ___.",
+      "choices": [
+        "bread",
+        "milk",
+        "apple",
+        "coffee"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

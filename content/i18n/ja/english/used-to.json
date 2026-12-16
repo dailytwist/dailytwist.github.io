@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-27",
+  "slug": "used-to",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🕰️",
+  "title": "used to で過去を語ろう",
+  "summary": "昔はよくやっていたけれど、今はもうやっていないことについて話す方法を学びます。この文法を使って、子供の頃の思い出をシェアしてみましょう。",
+  "sections": [
+    {
+      "h": "「used to」とは？",
+      "p": "「used to」は、過去の習慣や、昔はそうだったけれど今は変わってしまったことについて話すときに使います。たとえば、子供の頃は毎日チョコレートを食べていたけれど、今は全く食べない場合、「I used to eat chocolate.（昔はよくチョコレートを食べたものだ）」と言います。これを使うと、昔と今の生活の違いをとてもシンプルに表現できます。",
+      "ex": [
+        {
+          "en": "I used to live in a small town.",
+          "mean": "昔は小さな町に住んでいたけれど、今は別の場所に住んでいる。"
+        },
+        {
+          "en": "She used to have long hair.",
+          "mean": "昔は彼女の髪は長かった。今は髪が短い。"
+        }
+      ]
+    },
+    {
+      "h": "否定文の作り方",
+      "p": "過去にそんな習慣はなかったと言いたいときは、「didn't use to」を使います。助動詞の「did」があるため、「used」が「use」になることに注意してください。これはよくある間違いなので、「didn't used to」ではなく「didn't use to」と覚えましょう。子供の頃に全然しなかったことについて話すのにぴったりです。",
+      "ex": [
+        {
+          "en": "I didn't use to like vegetables.",
+          "mean": "昔は野菜が嫌いだった。"
+        },
+        {
+          "en": "He didn't use to play video games.",
+          "mean": "昔はテレビゲームをする習慣が彼にはなかった。"
+        }
+      ]
+    },
+    {
+      "h": "疑問文の作り方",
+      "p": "相手の過去の習慣について尋ねるときは、文の最初に「Did」を置き、「use to」を使います。たとえば、「Did you use to play outside?（昔はよく外で遊んでいたの？）」のように聞きます。お互いにもっと小さかった頃の生活について、友達との会話を弾ませる楽しい方法です。",
+      "ex": [
+        {
+          "en": "Did you use to have a bicycle?",
+          "mean": "昔は自転車を持っていたの？"
+        },
+        {
+          "en": "Where did you use to work?",
+          "mean": "昔は普段どこで働いていたの？"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "used to",
+      "mean": "もう終わった過去の習慣"
+    },
+    {
+      "en": "habit",
+      "mean": "決まったルーティン"
+    },
+    {
+      "en": "childhood",
+      "mean": "子供の頃"
+    },
+    {
+      "en": "change",
+      "mean": "変わる"
+    },
+    {
+      "en": "didn't use to",
+      "mean": "過去の否定の習慣"
+    },
+    {
+      "en": "past",
+      "mean": "今より前"
+    },
+    {
+      "en": "now",
+      "mean": "現在"
+    }
+  ],
+  "tip": "10年前に毎日やっていたけれど、今はもう絶対にやっていないことを1つ思い出してみましょう。「I used to...」を使って声に出して言ってみてください。",
+  "quiz": [
+    {
+      "ask": "過去の習慣を表す正しい形を選んでください",
+      "en": "I ___ play tennis every weekend, but I stopped.",
+      "choices": [
+        "use to",
+        "used to",
+        "using to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい否定の形を選んでください",
+      "en": "She ___ drink coffee, but now she loves it.",
+      "choices": [
+        "didn't use to",
+        "didn't used to",
+        "not use to"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい疑問文の形を選んでください",
+      "en": "___ you use to live in Spain?",
+      "choices": [
+        "Did",
+        "Do",
+        "Were"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでください",
+      "en": "We didn't ___ to have a television.",
+      "choices": [
+        "used",
+        "use",
+        "using"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "「I used to walk to school.」の意味を答えてください",
+      "en": "What does this sentence mean?",
+      "choices": [
+        "I am walking to school right now.",
+        "I walk to school every tomorrow.",
+        "I walked to school regularly in the past."
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "最適な返事を選んでください",
+      "en": "Did he use to have a cat? - Yes, he ___.",
+      "choices": [
+        "did",
+        "used",
+        "had"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

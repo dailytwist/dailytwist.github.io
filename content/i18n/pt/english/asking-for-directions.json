@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-23",
+  "slug": "asking-for-directions",
+  "cefr": "A1",
+  "cat": "phrases",
+  "emoji": "🗺️",
+  "title": "Pedindo e Dando Direções",
+  "summary": "Nesta lição, você aprenderá a perguntar onde ficam os lugares em uma cidade. Você também aprenderá a indicar o caminho para as pessoas.",
+  "sections": [
+    {
+      "h": "Perguntando Onde Ficam os Lugares",
+      "p": "Quando você está em uma cidade nova e quer encontrar um lugar, precisa pedir ajuda. Uma maneira educada de começar é dizendo 'Com licença'. Depois, você pode perguntar onde fica um lugar específico. Usamos o verbo 'fica' (ou 'é') para um único lugar. Por exemplo, você pode perguntar sobre um banco, um hotel ou uma estação. As pessoas ficarão felizes em ajudar se você for educado.",
+      "ex": [
+        {
+          "en": "Excuse me, where is the train station?",
+          "mean": "Pedindo com educação para encontrar a estação."
+        },
+        {
+          "en": "Excuse me, is there a bank near here?",
+          "mean": "Perguntando se um banco fica perto de onde você está."
+        },
+        {
+          "en": "Where is the supermarket, please?",
+          "mean": "Uma maneira simples de perguntar pela loja."
+        }
+      ]
+    },
+    {
+      "h": "Dando Direções Básicas",
+      "p": "Quando alguém pede ajuda, você precisa dar instruções claras. Você pode dizer para seguir em frente, virar à esquerda ou virar à direita. Essas três frases simples são muito importantes. Você também pode usar palavras como 'ao lado' ou 'em frente' para mostrar onde fica um prédio.",
+      "ex": [
+        {
+          "en": "Go straight.",
+          "mean": "Caminhar para a frente sem virar."
+        },
+        {
+          "en": "Turn left at the corner.",
+          "mean": "Ir para o lado esquerdo."
+        },
+        {
+          "en": "Turn right.",
+          "mean": "Ir para o lado direito."
+        }
+      ]
+    },
+    {
+      "h": "Lugares na Cidade",
+      "p": "Para pedir direções, você precisa saber os nomes de lugares comuns em uma cidade. Uma cidade tem muitos prédios e áreas úteis. Saber essas palavras ajuda você a entender as respostas que as pessoas dão. Por exemplo, você pode precisar de um hospital, um parque ou uma cafeteria.",
+      "ex": [
+        {
+          "en": "The hotel is next to the park.",
+          "mean": "O hotel e o parque ficam lado a lado."
+        },
+        {
+          "en": "The cafe is opposite the museum.",
+          "mean": "A cafeteria fica do outro lado da rua em relação ao museu."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Excuse me",
+      "mean": "maneira educada de começar a falar com um estranho"
+    },
+    {
+      "en": "Where is",
+      "mean": "pedir a localização de algo"
+    },
+    {
+      "en": "Go straight",
+      "mean": "caminhar para a frente"
+    },
+    {
+      "en": "Turn left",
+      "mean": "ir para o lado esquerdo"
+    },
+    {
+      "en": "Turn right",
+      "mean": "ir para o lado direito"
+    },
+    {
+      "en": "Next to",
+      "mean": "ao lado de algo"
+    },
+    {
+      "en": "Opposite",
+      "mean": "em frente a algo"
+    },
+    {
+      "en": "Station",
+      "mean": "lugar para trens ou ônibus"
+    }
+  ],
+  "tip": "Use as mãos ao apontar para a esquerda ou para a direita para ajudar as pessoas a entenderem melhor. Comece sempre com um sorriso e um 'Com licença'.",
+  "quiz": [
+    {
+      "ask": "Escolha a frase correta para começar a fazer uma pergunta.",
+      "en": "___ , where is the hotel?",
+      "choices": [
+        "Excuse me",
+        "Thank you",
+        "Goodbye"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a direção correta para caminhar para a frente.",
+      "en": "Go ___ down this street.",
+      "choices": [
+        "left",
+        "straight",
+        "right"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta para mudar de direção para o lado da sua mão que escreve.",
+      "en": "Turn ___ at the traffic lights.",
+      "choices": [
+        "straight",
+        "stop",
+        "right"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a preposição correta quando um lugar fica do outro lado da rua.",
+      "en": "The shop is ___ the park.",
+      "choices": [
+        "opposite",
+        "under",
+        "in"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha o verbo correto para perguntar sobre um lugar.",
+      "en": "Where ___ the train station?",
+      "choices": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a frase correta quando um lugar fica ao lado de outro.",
+      "en": "The bank is ___ the post office.",
+      "choices": [
+        "on",
+        "next to",
+        "over"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

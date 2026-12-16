@@ -1,0 +1,142 @@
+{
+  "date": "2026-10-27",
+  "slug": "second-conditional",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "✨",
+  "title": "大きな夢を描こう：仮定法過去（第二条件文）",
+  "summary": "現在や将来のあり得ない空想について話す方法を学びます。「if」と過去形、そして「would」の使い方を練習しましょう。",
+  "sections": [
+    {
+      "h": "使う場面",
+      "p": "仮定法過去は、今実際には起こっていないことについて話すときに使います。これらはただの夢や想像、あるいはめったに起こりそうにない状況です。例えば、あなたは現在お金持ちではありませんが、もし急に大金を手に入れたらどうするかを想像することができます。",
+      "ex": [
+        {
+          "en": "If I had a million dollars, I would buy a big house.",
+          "mean": "今100万ドルを持っているわけではないので、これは単なる想像です。"
+        },
+        {
+          "en": "If I lived in Spain, I would speak Spanish every day.",
+          "mean": "私は現在スペインに住んでいません。"
+        }
+      ]
+    },
+    {
+      "h": "文の作り方",
+      "p": "この文は2つのパーツからできています。前半では「if」と過去形の動詞（had、lived、wentなど）を使います。後半では「would」と動詞の原形（buy、speak、goなど）を使います。「if」のパーツを最初に来るようにしても、2番目に来るようにしても、意味は変わりません。",
+      "ex": [
+        {
+          "en": "If I had more time, I would learn the guitar.",
+          "mean": "前半に過去形の動詞「had」、後半に「would learn」を使っています。"
+        },
+        {
+          "en": "I would travel the world if I had a magic plane.",
+          "mean": "「would」から始めて、真ん中に「if」を置くこともできます。"
+        }
+      ]
+    },
+    {
+      "h": "質問のしかた",
+      "p": "架空のシチュエーションについて誰かに尋ねるには、「What would you do if...?（もし〜なら、どうする？）」から始めましょう。これは友達と楽しい会話を弾ませ、相手の性格や夢についてもっと知るための素晴らしい方法です。",
+      "ex": [
+        {
+          "en": "What would you do if you saw a bear?",
+          "mean": "想像上の危険な状況について尋ねています。"
+        },
+        {
+          "en": "Would you change your job if you could?",
+          "mean": "もしもの世界で別の仕事をしたいか尋ねています。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "imaginary",
+      "mean": "現実ではない"
+    },
+    {
+      "en": "unlikely",
+      "mean": "おそらく起こらない"
+    },
+    {
+      "en": "past tense",
+      "mean": "過去を表す動詞の形"
+    },
+    {
+      "en": "would",
+      "mean": "想像上の結果を表すのに使う"
+    },
+    {
+      "en": "dream",
+      "mean": "心の中の願い"
+    },
+    {
+      "en": "situation",
+      "mean": "条件や状態"
+    }
+  ],
+  "tip": "仮定法過去は、白昼夢を見るためのあなたの超能力だと思ってください。「if ＋ 過去形」と「would ＋ 動詞の原形」は必ずセットで使いましょう。",
+  "quiz": [
+    {
+      "ask": "空欄に入る正しい動詞を選びなさい",
+      "en": "If I ___ a car, I would drive to work.",
+      "choices": [
+        "have",
+        "had",
+        "would have"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "空欄に入る正しい動詞を選びなさい",
+      "en": "She would travel more if she ___ more free time.",
+      "choices": [
+        "has",
+        "would have",
+        "had"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "空欄に入る正しい動詞を選びなさい",
+      "en": "What would you do if you ___ the lottery?",
+      "choices": [
+        "win",
+        "won",
+        "would win"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "空欄に入る正しい単語を選びなさい",
+      "en": "If I were you, I ___ take that job.",
+      "choices": [
+        "will",
+        "can",
+        "would"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい文を選びなさい",
+      "en": "Which sentence is correct?",
+      "choices": [
+        "If I lived in Paris, I would eat croissants.",
+        "If I live in Paris, I would eat croissants.",
+        "If I would live in Paris, I eat croissants."
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "空欄に入る正しい動詞を選びなさい",
+      "en": "If he spoke English, he ___ get a better job.",
+      "choices": [
+        "will",
+        "would",
+        "can"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-27",
+  "slug": "relative-clauses",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🔗",
+  "title": "関係代名詞でアイデアをつなぐ",
+  "summary": "このレッスンでは、2つのアイデアをスムーズな1つの文にまとめる方法を学びます。who、which、that、whereを使って、人、もの、場所についてより詳しく説明できるようになりましょう。",
+  "sections": [
+    {
+      "h": "人について話す：Who と That",
+      "p": "人について話したいときは、「who」や「that」を使います。これらは he、she、they などの代わりの働きをします。文を新しく区切らなくても、誰かについての説明を付け加えることができます。例えば、「She is a teacher. She helps me a lot.」と言う代わりに、「She is a teacher who helps me a lot.」と言うことができます。人に対しては、「who」も「that」も両方使えます。",
+      "ex": [
+        {
+          "en": "I have a friend who speaks four languages.",
+          "mean": "私には、4つの言語を話す知人がいます。"
+        },
+        {
+          "en": "She is the doctor that cured my cough.",
+          "mean": "彼女は私を元気にしてくれた、まさにその医療従事者です。"
+        }
+      ]
+    },
+    {
+      "h": "ものについて話す：Which と That",
+      "p": "モノ、動物、アイデアについて話したいときは、「which」や「that」を使います。これらを使うことで、聞き手により詳しい情報を伝えることができます。例えば、「I bought a car. It is electric.」と言う代わりに、「I bought a car which is electric.」と言うことができます。モノに対しても「that」が使えるので、会話がとても簡単で自然になります。",
+      "ex": [
+        {
+          "en": "This is the phone which I bought yesterday.",
+          "mean": "こちらが最近購入したモバイル端末です。"
+        },
+        {
+          "en": "I love books that have happy endings.",
+          "mean": "私はすべてがハッピーエンドで終わる物語を読むのが好きです。"
+        }
+      ]
+    },
+    {
+      "h": "場所について話す：Where",
+      "p": "場所について話したいときは、「where」という単語を使います。場所と、そこで何が起こるかを結びつけてくれます。例えば、「This is the restaurant. We ate dinner there.」と言う代わりに、「This is the restaurant where we ate dinner.」とまとめることができます。時間の節約になり、英語がぐっと自然で流暢に聞こえるようになります。",
+      "ex": [
+        {
+          "en": "That is the hotel where we stayed last summer.",
+          "mean": "あの建物は、私たちが過去に休暇で滞在した宿泊施設です。"
+        },
+        {
+          "en": "Show me the park where you play football.",
+          "mean": "スポーツの試合をするための屋外エリアを指し示してください。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "relative clause",
+      "mean": "説明を加える文のパーツ"
+    },
+    {
+      "en": "connect",
+      "mean": "つなぎ合わせる"
+    },
+    {
+      "en": "describe",
+      "mean": "人柄や特徴を説明する"
+    },
+    {
+      "en": "location",
+      "mean": "特定の場所"
+    },
+    {
+      "en": "smooth",
+      "mean": "自然で流れるような"
+    },
+    {
+      "en": "replace",
+      "mean": "〜の代わりをする"
+    },
+    {
+      "en": "fluent",
+      "mean": "流暢で上手く話せること"
+    }
+  ],
+  "tip": "関係代名詞は「橋」のようなものだと考えてみてください。2つの短い文を、1つのステキで長い文につなげてくれます！",
+  "quiz": [
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "She is the artist ___ painted this amazing picture.",
+      "choices": [
+        "which",
+        "who",
+        "where"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "I lost the keys ___ opened the front door.",
+      "choices": [
+        "that",
+        "who",
+        "where"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "This is the cafe ___ we drink coffee every morning.",
+      "choices": [
+        "who",
+        "which",
+        "where"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "He has a dog ___ can do cool tricks.",
+      "choices": [
+        "who",
+        "which",
+        "where"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "Is this the town ___ you grew up as a child?",
+      "choices": [
+        "where",
+        "that",
+        "who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "I met a man ___ works at the airport.",
+      "choices": [
+        "which",
+        "where",
+        "who"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

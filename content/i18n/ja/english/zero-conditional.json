@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-27",
+  "slug": "zero-conditional",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "☀️",
+  "title": "事実について話す：ゼロ条件文（零条件文）",
+  "summary": "このレッスンでは、確実な事実や常に真実であることについて話す方法を学びます。簡単な文法を使って原因と結果を結びつける練習をしましょう。",
+  "sections": [
+    {
+      "h": "ゼロ条件文とは？",
+      "p": "ゼロ条件文は、一般的な真実、科学的事実、または何かをしたときに必ず起こる事柄について話すときに使います。例えば、「氷を温めると、溶ける」といった具合です。結果が常に変わらないため、文の両方の部分で現在形を使います。",
+      "ex": [
+        {
+          "en": "If you mix blue and yellow, you get green.",
+          "mean": "この2つの色を混ぜると、必ず緑色になります。"
+        },
+        {
+          "en": "Plants die if they do not get enough water.",
+          "mean": "水が不足すると、植物は必ず枯れます。"
+        }
+      ]
+    },
+    {
+      "h": "文の組み立て方",
+      "p": "ゼロ条件文は「if（もし〜なら）」の節と主節の2つの部分で構成されます。「if」から始めてもよいし、主節を先に出しても構いません。意味は同じです。「if」が文の中央に来る場合、カンマ（,）を使わないことに注意してください。",
+      "ex": [
+        {
+          "en": "If you touch fire, you burn your finger.",
+          "mean": "火に触れると、必ず火傷をします。"
+        },
+        {
+          "en": "You burn your finger if you touch fire.",
+          "mean": "結果が先に来ても、ルールの仕組みは同じです。"
+        }
+      ]
+    },
+    {
+      "h": "「if」の代わりに「when」を使う",
+      "p": "ゼロ条件文では、「if」の代わりに「when」をよく使うことができます。これは、その動作が起こることが100％確実なわかっている場合に行います。日常のルーティンや自然の法則を説明するときに、英語がとても自然に聞こえるようになります。",
+      "ex": [
+        {
+          "en": "When it rains, the grass gets wet.",
+          "mean": "雨が降るたびに、芝生が濡れます。"
+        },
+        {
+          "en": "I feel tired when I sleep less than six hours.",
+          "mean": "睡眠不足になると、私は必ず疲労を感じます。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "zero conditional",
+      "mean": "現実の事実を表す文法"
+    },
+    {
+      "en": "general truth",
+      "mean": "常に真実であること"
+    },
+    {
+      "en": "present simple",
+      "mean": "動詞の基本形・現在形"
+    },
+    {
+      "en": "result",
+      "mean": "その次に起こること"
+    },
+    {
+      "en": "clause",
+      "mean": "文の一部、節"
+    },
+    {
+      "en": "scientific fact",
+      "mean": "証明された自然の法則"
+    },
+    {
+      "en": "comma",
+      "mean": "句読点のカンマ ,"
+    }
+  ],
+  "tip": "未来の可能性ではなく事実について話しているため、文の両方のパートで現在形を使うことを忘れないようにしましょう。",
+  "quiz": [
+    {
+      "ask": "事実を完成させるために正しい単語を選んでください。",
+      "en": "If you heat water to 100 degrees, it ___.",
+      "choices": [
+        "boil",
+        "boils",
+        "boiled",
+        "boiling"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "この科学的な真実に適した正しい動詞を選んでください。",
+      "en": "Ice melts if you ___ it in the sun.",
+      "choices": [
+        "put",
+        "puts",
+        "putting",
+        "will put"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "この文を始めるのにふさわしい正しい単語を選んでください。",
+      "en": "___ you mix red and white, you get pink.",
+      "choices": [
+        "When",
+        "Will",
+        "Did",
+        "Would"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "この条件に対する正しい結果を見つけてください。",
+      "en": "If my dog sees the mailman, he ___.",
+      "choices": [
+        "bark",
+        "barking",
+        "barks",
+        "barked"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい文構造を選んでください。",
+      "en": "Dogs ___ if they are hungry.",
+      "choices": [
+        "whine",
+        "whines",
+        "whined",
+        "is whine"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "自然の事実を完成させてください。",
+      "en": "Plants grow fast if they ___ a lot of sunlight.",
+      "choices": [
+        "gets",
+        "getting",
+        "got",
+        "get"
+      ],
+      "answer_index": 3
+    }
+  ]
+}

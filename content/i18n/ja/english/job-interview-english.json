@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-27",
+  "slug": "job-interview-english",
+  "cefr": "B1",
+  "cat": "phrases",
+  "emoji": "💼",
+  "title": "よくある面接の質問への答え方",
+  "summary": "面接でよくある3つの質問への答え方を学びます。自分のスキルや目標について話す練習をしましょう。",
+  "sections": [
+    {
+      "h": "自己紹介をお願いします",
+      "p": "これは面接で一番最初に出されることが多い質問です。面接官は、あなたの経歴についての簡単な要約を知りたがっています。現在の仕事やこれまでの経験、そして今日ここにいる理由について話しましょう。答えは2分以内にまとめ、プライベートではなく仕事の話に焦点を当ててください。",
+      "ex": [
+        {
+          "en": "I have worked as a customer service agent for three years.",
+          "mean": "カスタマーサポートの経験が3年あります。"
+        },
+        {
+          "en": "In my last job, I managed a team of five people.",
+          "mean": "以前は、5人の部下をまとめる立場でした。"
+        },
+        {
+          "en": "I am looking for a new challenge in marketing.",
+          "mean": "マーケティングの仕事ができる新しい職場を探しています。"
+        }
+      ]
+    },
+    {
+      "h": "あなたの長所は何ですか？",
+      "p": "長所について聞かれたときは、あなたが何を得意としているのかを知りたいと思っています。仕事内容に合った長所を2、3個選びましょう。その長所が本物であることを証明するために、必ず簡単な具体例を挙げてください。",
+      "ex": [
+        {
+          "en": "I am very organized and I never miss a deadline.",
+          "mean": "仕事の計画を立てるのが得意で、いつも時間通りに終わらせます。"
+        },
+        {
+          "en": "My greatest strength is problem-solving.",
+          "mean": "難しい問題の解決策を見つけるのが得意です。"
+        },
+        {
+          "en": "I communicate well with different types of people.",
+          "mean": "誰とでもスムーズにコミュニケーションを取り、協力して仕事ができます。"
+        }
+      ]
+    },
+    {
+      "h": "なぜこの仕事に応募したのですか？",
+      "p": "企業は、自社のビジネスに本当に興味を持っている人を採用したいと考えています。面接の前に会社について調べておきましょう。あなたの目標が会社の目標とどのように一致しているか、そしてなぜそこで働きたいのかを熱意を持って伝えてください。",
+      "ex": [
+        {
+          "en": "I love your company's focus on green technology.",
+          "mean": "貴社が環境問題に配慮しているところに惹かれました。"
+        },
+        {
+          "en": "This role is a great match for my skills.",
+          "mean": "私のスキルはこのポジションにぴったりだと思います。"
+        },
+        {
+          "en": "I want to grow my career with your team.",
+          "mean": "ここで働きながら、スキルアップして成長したいです。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "strength",
+      "mean": "得意なこと、長所"
+    },
+    {
+      "en": "experience",
+      "mean": "これまでの業務知識"
+    },
+    {
+      "en": "deadline",
+      "mean": "締め切り時刻"
+    },
+    {
+      "en": "role",
+      "mean": "職種、ポジション"
+    },
+    {
+      "en": "goal",
+      "mean": "達成したい目標"
+    },
+    {
+      "en": "skill",
+      "mean": "何かをする能力"
+    },
+    {
+      "en": "interview",
+      "mean": "採用面接"
+    },
+    {
+      "en": "current",
+      "mean": "現在起きている、今の"
+    }
+  ],
+  "tip": "鏡の前に立って、答えを声に出して練習してみましょう。スマホで自分の声を録音すると、ゆっくりハッキリ話せるようになりますよ。",
+  "quiz": [
+    {
+      "ask": "「自己紹介をお願いします」に対する最も良い答えを選んでください",
+      "en": "I have worked as a ___ for three years.",
+      "choices": [
+        "chef",
+        "happily",
+        "yesterday"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "長所を表す正しい言葉を選んでください",
+      "en": "My greatest ___ is problem-solving.",
+      "choices": [
+        "weak",
+        "strength",
+        "tired"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "締め切り時間を表す正しい言葉を選んでください",
+      "en": "I always finish my work before the ___.",
+      "choices": [
+        "deadline",
+        "start",
+        "lunch"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "志望動機を表す正しいフレーズを選んでください",
+      "en": "I want to ___ my career with your team.",
+      "choices": [
+        "stop",
+        "lose",
+        "grow"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "過去の仕事について話す最も良い方法を選んでください",
+      "en": "In my last job, I ___ a team of five.",
+      "choices": [
+        "managed",
+        "fly",
+        "eating"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "職種を表す正しい言葉を選んでください",
+      "en": "This ___ is a great match for my skills.",
+      "choices": [
+        "table",
+        "role",
+        "shoe"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

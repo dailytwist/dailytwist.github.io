@@ -1,0 +1,164 @@
+{
+  "date": "2026-10-23",
+  "slug": "weather",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "☀️",
+  "title": "Falando Sobre o Clima",
+  "summary": "Aprenda a perguntar sobre o clima e a falar sobre dias ensolarados, chuvosos ou frios. Esta lição ajuda você a puxar conversa facilmente todos os dias.",
+  "sections": [
+    {
+      "h": "Como está o tempo?",
+      "p": "Quando você quer saber como está o tempo hoje, você pode fazer uma pergunta simples. Usamos 'It is' para falar sobre o clima. Por exemplo, quando você olha para fora e vê o sol, você pode dizer 'It is sunny'. É muito fácil e as pessoas usam isso todos os dias para começar um papo amigável.",
+      "ex": [
+        {
+          "en": "How is the weather today?",
+          "mean": "Perguntando como está o tempo agora."
+        },
+        {
+          "en": "It is sunny today.",
+          "mean": "Há muito sol lá fora."
+        },
+        {
+          "en": "It is raining now.",
+          "mean": "A água está caindo do céu."
+        }
+      ]
+    },
+    {
+      "h": "Clima Quente e Frio",
+      "p": "O clima muda bastante. Às vezes está muito quente no verão, e às vezes está muito frio no inverno. Usamos 'It is' com essas palavras também. Você também pode falar sobre o vento quando o ar se move rapidamente ao seu redor.",
+      "ex": [
+        {
+          "en": "It is very hot today.",
+          "mean": "Temperatura alta, como no verão."
+        },
+        {
+          "en": "It is cold outside.",
+          "mean": "Temperatura baixa, vista uma jaqueta."
+        },
+        {
+          "en": "It is windy today.",
+          "mean": "Há um vento forte soprando."
+        }
+      ]
+    },
+    {
+      "h": "Nuvens e Neve",
+      "p": "Quando o céu está cinzento e coberto, dizemos que está nublado. Em países de inverno, a água se transforma em neve branca. Você pode olhar pela janela e descrever o que vê usando essas palavras simples.",
+      "ex": [
+        {
+          "en": "It is cloudy today.",
+          "mean": "Você não consegue ver o sol claramente."
+        },
+        {
+          "en": "It is snowing in winter.",
+          "mean": "Neve branca está caindo."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "weather",
+      "mean": "sol, chuva e vento"
+    },
+    {
+      "en": "sunny",
+      "mean": "com sol forte"
+    },
+    {
+      "en": "raining",
+      "mean": "água caindo do céu"
+    },
+    {
+      "en": "hot",
+      "mean": "temperatura alta"
+    },
+    {
+      "en": "cold",
+      "mean": "temperatura baixa"
+    },
+    {
+      "en": "windy",
+      "mean": "ar em movimento"
+    },
+    {
+      "en": "cloudy",
+      "mean": "céu cinzento"
+    },
+    {
+      "en": "snowing",
+      "mean": "gelo branco caindo"
+    }
+  ],
+  "tip": "Olhe pela janela todas as manhãs e diga o clima em inglês. Por exemplo, diga 'It is sunny' ou 'It is raining'.",
+  "quiz": [
+    {
+      "ask": "Escolha a pergunta correta",
+      "en": "___ is the weather today?",
+      "choices": [
+        "How",
+        "What",
+        "Where",
+        "Who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para sol forte",
+      "en": "It is ___ today.",
+      "choices": [
+        "cold",
+        "rainy",
+        "sunny",
+        "snowing"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta para temperatura alta",
+      "en": "It is very ___ in summer.",
+      "choices": [
+        "hot",
+        "snowy",
+        "cold",
+        "cloudy"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para água caindo",
+      "en": "Take an umbrella because it is ___.",
+      "choices": [
+        "sunny",
+        "raining",
+        "hot",
+        "windy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta para céu cinzento",
+      "en": "I cannot see the sun because it is ___.",
+      "choices": [
+        "cloudy",
+        "hot",
+        "sunny",
+        "raining"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para gelo de inverno",
+      "en": "Put on a warm coat because it is ___.",
+      "choices": [
+        "sunny",
+        "hot",
+        "cold",
+        "windy"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

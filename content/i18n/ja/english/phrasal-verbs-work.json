@@ -1,0 +1,137 @@
+{
+  "date": "2026-10-27",
+  "slug": "phrasal-verbs-work",
+  "cefr": "B1",
+  "cat": "vocab",
+  "emoji": "💼",
+  "title": "仕事で役立つ句動詞",
+  "summary": "毎日のオフィス業務について話すためによく使われる3つの句動詞を学びましょう。ビジネス英語の語彙力を簡単にアップさせます。",
+  "sections": [
+    {
+      "h": "Set up",
+      "p": "会議、部屋、コンピュータシステムなど、新しく何かを開始する時は set up（準備する／設置する）を使います。すぐに使えるようにすべてを準備したり手配したりすることを意味します。",
+      "ex": [
+        {
+          "en": "Can you please set up the projector for the meeting?",
+          "mean": "プロジェクターの準備をお願いします。"
+        },
+        {
+          "en": "I need to set up a new email account for our new colleague.",
+          "mean": "新しいメールを作成して準備する必要があります。"
+        }
+      ]
+    },
+    {
+      "h": "Carry out",
+      "p": "carry out は、タスク、計画、調査などを最初から最後までやり遂げることを意味します。調査、テスト、指示などの場面でよく使われます。",
+      "ex": [
+        {
+          "en": "The team will carry out a survey to check customer happiness.",
+          "mean": "チームが調査を実施します。"
+        },
+        {
+          "en": "She always carries out her manager's instructions quickly.",
+          "mean": "彼女はいつもマネージャーの指示を実行します。"
+        }
+      ]
+    },
+    {
+      "h": "Follow up",
+      "p": "follow up とは、再度連絡を取ること、あるいは最初の会議やメッセージの後に追加の行動を起こすことを指します。積極的で関心があることを示す表現です。",
+      "ex": []
+    }
+  ],
+  "words": [
+    {
+      "en": "set up",
+      "mean": "準備する、手配する"
+    },
+    {
+      "en": "carry out",
+      "mean": "タスクをやり遂げる"
+    },
+    {
+      "en": "follow up",
+      "mean": "再度連絡する"
+    },
+    {
+      "en": "projector",
+      "mean": "プレゼンテーション用機器"
+    },
+    {
+      "en": "survey",
+      "mean": "調査のための質問"
+    },
+    {
+      "en": "client",
+      "mean": "ビジネスの顧客"
+    },
+    {
+      "en": "colleague",
+      "mean": "仕事のパートナー"
+    }
+  ],
+  "tip": "それぞれの句動詞を、あなたが毎週職場でやっている実際のタスクと結びつけてみましょう。自分で例文を書くと、脳に定着しやすくなりますよ。",
+  "quiz": [
+    {
+      "ask": "正しい言葉を選んでください",
+      "en": "We need to ___ a meeting room for our guests tomorrow morning.",
+      "choices": [
+        "carry out",
+        "set up",
+        "follow up"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい言葉を選んでください",
+      "en": "The technicians will ___ repairs on the office printer this afternoon.",
+      "choices": [
+        "carry out",
+        "set up",
+        "follow up"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい言葉を選んでください",
+      "en": "Please ___ with the supplier to see if the goods have been shipped.",
+      "choices": [
+        "set up",
+        "carry out",
+        "follow up"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい言葉を選んでください",
+      "en": "It takes twenty minutes to ___ the computer before the presentation starts.",
+      "choices": [
+        "follow up",
+        "set up",
+        "carry out"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい言葉を選んでください",
+      "en": "The researchers plan to ___ interviews with fifty different employees.",
+      "choices": [
+        "follow up",
+        "set up",
+        "carry out"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい言葉を選んでください",
+      "en": "After sending the proposal, I will ___ with a phone call next week.",
+      "choices": [
+        "follow up",
+        "carry out",
+        "set up"
+      ],
+      "answer_index": 0
+    }
+  ]
+}
