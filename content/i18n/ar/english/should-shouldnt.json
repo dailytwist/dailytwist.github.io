@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-26",
+  "slug": "should-shouldnt",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "💡",
+  "title": "تقديم النصائح الجيدة: استخدام should و shouldn't",
+  "summary": "تعلم كيفية استخدام should و shouldn't لتقديم النصائح لأصدقائك. ستدرب على تقديم اقتراحات مفيدة في المواقف اليومية.",
+  "sections": [
+    {
+      "h": "متى تستخدم كلمة 'should'",
+      "p": "نستخدم كلمة 'should' عندما نريد أن نخبر شخصاً ما أن شيئاً ما فكرة جيدة. إنها مؤدبة وودودة. بعد كلمة 'should'، نستخدم دائماً الصيغة الأساسية للفعل بدون 'to'. على سبيل المثال، يمكنك أن تقول 'You should sleep' أو 'She should eat fruit'. إنها تساعد الناس على اتخاذ خيارات صيحة.",
+      "ex": [
+        {
+          "en": "You should drink some water.",
+          "mean": "من الجيد شرب الماء."
+        },
+        {
+          "en": "He should study for the test.",
+          "mean": "من الجيد له أن يدرس."
+        },
+        {
+          "en": "We should leave now.",
+          "mean": "إنه وقت مناسب لنا لنذهب."
+        }
+      ]
+    },
+    {
+      "h": "متى تستخدم كلمة 'shouldn't'",
+      "p": "نستخدم كلمة 'shouldn't' (والتي تعني يجب ألا) عندما يكون هناك شيء فكرة سيئة. نريد أن نمنع شخصاً من ارتكاب خطأ أو التعرض للأذى. تماماً مثل 'should'، نستخدم الفعل الأساسي مباشرة بعدها. على سبيل المثال، 'You shouldn't stay up late' أو 'They shouldn't eat that'.",
+      "ex": [
+        {
+          "en": "You shouldn't eat so much sugar.",
+          "mean": "تناول الكثير من السكر فكرة سيئة."
+        },
+        {
+          "en": "She shouldn't drive too fast.",
+          "mean": "القيادة بسرعة أمر خطير بالنسبة لها."
+        },
+        {
+          "en": "They shouldn't watch TV all day.",
+          "mean": "مشاهدة التلفزيون طوال اليوم أمر غير جيد."
+        }
+      ]
+    },
+    {
+      "h": "طلب النصيحة باستخدام 'should'",
+      "p": "يمكنك أيضاً استخدام 'should' لطلب النصيحة من الآخرين عندما لست متأكداً مما يجب عليك فعله. تضع كلمة 'Should' في بداية الجملة تماماً، يتبعها 'I' أو 'we' أو 'you'. ثم تضيف الفعل الرئيسي.",
+      "ex": [
+        {
+          "en": "Should I wear a jacket today?",
+          "mean": "هل من الجيد أن أرتدي سترة؟"
+        },
+        {
+          "en": "What should we buy for dinner?",
+          "mean": "هل يمكنك إعطائي فكرة جيدة للعشاء؟"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "should",
+      "mean": "إنه فكرة جيدة"
+    },
+    {
+      "en": "shouldn't",
+      "mean": "إنه فكرة سيئة"
+    },
+    {
+      "en": "advice",
+      "mean": "اقتراحات مفيدة"
+    },
+    {
+      "en": "drink water",
+      "mean": "تناول الماء للشرب"
+    },
+    {
+      "en": "stay up late",
+      "mean": "الذهاب إلى الفراش متأخراً"
+    },
+    {
+      "en": "wear a jacket",
+      "mean": "ارتداء ملابس دافئة"
+    },
+    {
+      "en": "good idea",
+      "mean": "شيء ذكي ينبغي فعله"
+    }
+  ],
+  "tip": "تذكر أن الفعل بعد should أو shouldn't لا يتغير أبداً! استخدم دائماً الفعل البسيط، مثل go أو eat أو sleep.",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة للنصيحة الجيدة",
+      "en": "You ___ eat more vegetables because they are healthy.",
+      "choices": [
+        "should",
+        "shouldn't",
+        "are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة للنصيحة السيئة",
+      "en": "He ___ touch that hot stove!",
+      "choices": [
+        "should",
+        "shouldn't",
+        "do"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "أكمل السؤال",
+      "en": "___ I call a doctor?",
+      "choices": [
+        "Do",
+        "Are",
+        "Should"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر النصيحة المناسبة للامتحان",
+      "en": "They ___ study tonight for the big exam tomorrow.",
+      "choices": [
+        "shouldn't",
+        "should",
+        "does"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر النصيحة المناسبة للنوم",
+      "en": "You ___ go to bed so late on a school night.",
+      "choices": [
+        "should",
+        "shouldn't",
+        "can"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر النصيحة المناسبة للمطر",
+      "en": "It is raining. We ___ take an umbrella.",
+      "choices": [
+        "should",
+        "shouldn't",
+        "am"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

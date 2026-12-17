@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-26",
+  "slug": "past-continuous",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⏳",
+  "title": "الحديث عن الماضي: الماضي المستمر",
+  "summary": "تعلم كيف تتحدث عن أفعال كانت تحدث في وقت محدد في الماضي. سيساعدك هذا على سرد قصص أفضل عن يومك.",
+  "sections": [
+    {
+      "h": "ما هو الماضي المستمر؟",
+      "p": "نستخدم الماضي المستمر للحديث عن فعل كان قيد الاستمرار في وقت محدد في الماضي. لتكوين هذا الزمن، نستخدم صيغة الماضي من الفعل 'to be' (أي was أو was) مضافاً إليها الفعل الأساسي متبوعاً بـ '-ing' في النهاية. استخدم 'was' مع الضمائر I و he و she و it. واستخدم 'were' مع you و we و they.",
+      "ex": [
+        {
+          "en": "I was sleeping at 10 PM last night.",
+          "mean": "في تمام الساعة 10 ليلة البارحة، كان فعلي المتمثل في النوم مستمراً."
+        },
+        {
+          "en": "They were watching a movie at that time.",
+          "mean": "في تلك اللحظة من الماضي، كانوا في منتصف مشاهدة فيلم."
+        }
+      ]
+    },
+    {
+      "h": "طرح الأسئلة",
+      "p": "لكي تطرح سؤالاً في الماضي المستمر، نقوم بتغيير ترتيب الكلمات. نضع 'Was' أو 'Were' أولاً، ثم الفاعل (مثل you أو he)، وبعد ذلك الفعل مضافاً إليه '-ing'. هذا مفيد جداً عندما تريد أن تسأل عما كان يفعله شخص ما بالأمس.",
+      "ex": [
+        {
+          "en": "What were you doing at 8 o'clock?",
+          "mean": "أريد أن أعرف ما فعلتَه في ذلك الوقت الماضي."
+        },
+        {
+          "en": "Was she working late yesterday?",
+          "mean": "هل كان لديها فعل العمل لوقت متأخر يحدث بالأمس؟"
+        }
+      ]
+    },
+    {
+      "h": "النفي",
+      "p": "لكي تقول ما لم تكن فعله في الماضي، أضف كلمة 'not' مباشرة بعد 'was' أو 'were'. يمكنك أيضاً استخدام الصيغ المختصرة 'wasn't' أو 'weren't'. يساعدك هذا على تصحيح الأخطاء أو توضيح أفعالك السابقة بوضوح.",
+      "ex": [
+        {
+          "en": "I was not listening to music.",
+          "mean": "فعلي في ذلك الوقت لم يتضمن الاستماع إلى الموسيقى."
+        },
+        {
+          "en": "They weren't paying attention.",
+          "mean": "لم يكونوا ينظرون أو يستمعون في تلك اللحظة."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "was",
+      "mean": "الماضي من 'is' (مع I/he/she/it)"
+    },
+    {
+      "en": "were",
+      "mean": "الماضي من 'are' (مع you/we/they)"
+    },
+    {
+      "en": "-ing form",
+      "mean": "نهاية الفعل للاستمرارية"
+    },
+    {
+      "en": "in progress",
+      "mean": "يحدث الآن أو آنذاك"
+    },
+    {
+      "en": "at that time",
+      "mean": "في لحظة محددة"
+    },
+    {
+      "en": "wasn't",
+      "mean": "لم يكن"
+    },
+    {
+      "en": "weren't",
+      "mean": "لم يكونوا"
+    }
+  ],
+  "tip": "تذكر دائماً الجزأين: was/were + الفعل مضافاً إليه ing-. اعتبر 'was/were' بمثابة المساعد و'-ing' بمثابة محرك الفعل!",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I ___ reading a book when you called.",
+      "choices": [
+        "were",
+        "was",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "They ___ playing football at 4 PM.",
+      "choices": [
+        "was",
+        "is",
+        "were"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "What ___ you doing last night?",
+      "choices": [
+        "were",
+        "was",
+        "did"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "She wasn't ___ TV; she was studying.",
+      "choices": [
+        "watch",
+        "watched",
+        "watching"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "___ it raining when you went outside?",
+      "choices": [
+        "Was",
+        "Were",
+        "Did"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "We ___ sleeping when the phone rang.",
+      "choices": [
+        "wasn't",
+        "weren't",
+        "aren't"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

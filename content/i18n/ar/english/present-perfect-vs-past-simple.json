@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-26",
+  "slug": "present-perfect-vs-past-simple",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "⏱️",
+  "title": "الpast simple في مقابل الpresent perfect",
+  "summary": "تعلم كيف تختار بين زمن الماضي البسيط والمضارع الت تام. ستتمكن من التحدث عن تجارب حياتك والأفعال الماضية المنتهية بكل سهولة.",
+  "sections": [
+    {
+      "h": "الماضي البسيط: وقت منتهٍ",
+      "p": "استخدم الماضي البسيط عندما تتحدث عن حدث وقع في وقت محدد في الماضي. وغالباً ما يُذكر الوقت، مثل أمس، الأسبوع الماضي، أو في عام 2010. الحدث يكون منتهياً تماماً، وما يهمنا هو متى حدث أكثر من النتيجة اليوم.",
+      "ex": [
+        {
+          "en": "I visited Paris last year.",
+          "mean": "الرحلة حدثت في وقت محدد في الماضي وقد انتهت."
+        },
+        {
+          "en": "She bought a new car yesterday.",
+          "mean": "الحدث وقع في وقت معروف في الماضي."
+        }
+      ]
+    },
+    {
+      "h": "المضارع التام: تجارب الحياة",
+      "p": "استخدم المضارع التام للحديث عن تجارب في حياتك دون تحديد متى حدثت بالضبط. نستخدم have أو has متبوعة بالتصريف الثالث للفعل. الوقت الدقيق ليس مهمناً، لكن التجربة مهمة بالنسبة لك الآن.",
+      "ex": [
+        {
+          "en": "I have visited Paris three times.",
+          "mean": "هذه تجربة حياتية حتى الآن، والتواريخ الدقيقة لا تهم."
+        },
+        {
+          "en": "She has lost her keys.",
+          "mean": "حدث في الماضي له ارتباط باللحظة الحالية."
+        }
+      ]
+    },
+    {
+      "h": "كلمات دالة توساعدك",
+      "p": "بعض الكلمات يمكن أن تساعدك في اختيار الزمن الصحيح. كلمات مثل yesterday و ago و last تشير إلى الماضي البسيط. أما كلمات مثل ever و never و already و yet و just و since و for فغالباً ما تشير إلى المضارع التام لأنها تربط الماضي بالحاضر.",
+      "ex": [
+        {
+          "en": "Have you ever eaten sushi?",
+          "mean": "السؤال عن أي وقت في حياتك حتى اللحظة الحالية."
+        },
+        {
+          "en": "I haven't finished my homework yet.",
+          "mean": "حدث لم يكتمل حتى هذه اللحظة بالذات."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "past simple",
+      "mean": "زمن الماضي المنتهي"
+    },
+    {
+      "en": "present perfect",
+      "mean": "الماضي المرتبط بالحاضر"
+    },
+    {
+      "en": "experience",
+      "mean": "شيء قمت به"
+    },
+    {
+      "en": "yesterday",
+      "mean": "اليوم الذي يسبق اليوم"
+    },
+    {
+      "en": "ever",
+      "mean": "في أي وقت في الحياة"
+    },
+    {
+      "en": "never",
+      "mean": "ليس في أي وقت"
+    },
+    {
+      "en": "yet",
+      "mean": "حتى الآن"
+    },
+    {
+      "en": "already",
+      "mean": "أسرع من المتوقع"
+    }
+  ],
+  "tip": "اسأل نفسك: 'هل يهمني متى حدث ذلك؟' إذا كانت الإجابة نعم، فاستخدم الماضي البسيط. وإذا كنت تهتم فقط بأنه حدث في حياتك، فاستخدم المضارع التام.",
+  "quiz": [
+    {
+      "ask": "اختر صيغة الفعل الصحيحة",
+      "en": "I ___ to Spain in 2018.",
+      "choices": [
+        "have gone",
+        "went",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر صيغة الفعل الصحيحة",
+      "en": "She ___ never seen snow in her life.",
+      "choices": [
+        "has",
+        "did",
+        "was"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر كلمة الوقت الصحيحة",
+      "en": "Have you ___ eaten Mexican food?",
+      "choices": [
+        "yesterday",
+        "ago",
+        "ever"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر صيغة الفعل الصحيحة",
+      "en": "They ___ a great movie last night.",
+      "choices": [
+        "saw",
+        "have seen",
+        "see"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الجملة الصحيحة",
+      "en": "Which sentence is correct for an unfinished action up to now?",
+      "choices": [
+        "I didn't eat breakfast yet.",
+        "I haven't eaten breakfast yet.",
+        "I don't eat breakfast yet."
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر صيغة الفعل الصحيحة",
+      "en": "He ___ lived in this city for five years.",
+      "choices": [
+        "did",
+        "has",
+        "had"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

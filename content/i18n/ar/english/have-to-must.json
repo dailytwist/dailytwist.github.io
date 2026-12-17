@@ -1,0 +1,168 @@
+{
+  "date": "2026-10-26",
+  "slug": "have-to-must",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "📋",
+  "title": "استخدام Have To و Must للتعبير عن الإلزام",
+  "summary": "تعلم كيفية التحدث عن القواعد والأشياء التي يجب عليك القيام بها. واكتشف الفرق البسيط بين have to و must.",
+  "sections": [
+    {
+      "h": "استخدام Have To",
+      "p": "نستخدم have to عندما يكون الأمر قاعدة مفروضة. شخص آخر أو قانون يضع هذه القاعدة لك. على سبيل المثال، يضع مديرك في العمل أو المدرسة هذه القاعدة. وتتغير الصيغة مع الضمائر he و she و it لتصبح has to. في الجمل المنفية، نستخدم don't have to أو doesn't have to.",
+      "ex": [
+        {
+          "en": "I have to work on Monday.",
+          "mean": "تتطلب مني وظيفتي أن أعمل."
+        },
+        {
+          "en": "She has to wear a uniform.",
+          "mean": "تفرض مدرسة هاردي زيًا رسمياً."
+        },
+        {
+          "en": "You don't have to pay.",
+          "mean": "الأمر مجاني."
+        }
+      ]
+    },
+    {
+      "h": "استخدام Must",
+      "p": "نستخدم must عندما يعتقد المتحدث أن شيئاً ما مهم للغاية. وغالباً ما ينبع ذلك من مشاعرك الشخصية، وليس من قاعدة خارجية. تبقى كلمة must كما هي مع جميع الضمائر مثل I و you و he و she. صيغة النفي هي mustn't، والتي تعني أنه من المهم جداً ألا تفعل شيئاً ما.",
+      "ex": [
+        {
+          "en": "I must call my mother today.",
+          "mean": "أريد حقاً أن أفعل هذا."
+        },
+        {
+          "en": "You must see this movie!",
+          "mean": "أوصي به بشدة."
+        },
+        {
+          "en": "We mustn't be late.",
+          "mean": "من المهم جداً الحضور في الموعد المحدد."
+        }
+      ]
+    },
+    {
+      "h": "الفرق بين Have To و Must",
+      "p": "غالباً ما يستخدم المتحدثون الأصليون have力和 must بطرق متشابهة في الحياة اليومية. ومع ذلك، تذكر أن have to تشير غالباً إلى قاعدة عامة من العالم الخارجي. بينما تعبر must غالباً عن شعور شخصي قوي أو قاعدة صارمة مكتوبة على لافتة.",
+      "ex": [
+        {
+          "en": "I have to clean my room.",
+          "mean": "يريد والداي مني أن أبدأ."
+        },
+        {
+          "en": "I must clean my room.",
+          "mean": "أشعر أنه متسخ للغاية وأريد تنظيفه."
+        }
+      ]
+    },
+    {
+      "h": "تكوين الأسئلة بـ Have To",
+      "p": "غالباً ما نصيغ الأسئلة المتعلقة بالقواعد باستخدام have to. ونستخدم do و does لتكوين الأسئلة في زمن المضارع. وعادة لا نستخدم must في الأسئلة المتعلقة بقواعد الحياة اليومية.",
+      "ex": [
+        {
+          "en": "Do you have to work tomorrow?",
+          "mean": "هل هو يوم عمل بالنسبة لك؟"
+        },
+        {
+          "en": "What time does she have to leave?",
+          "mean": "متى هو وقت المغادرة المطلوب منها؟"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "have to",
+      "mean": "إلزام خارجي"
+    },
+    {
+      "en": "has to",
+      "mean": "إلزام لـ هو/هي"
+    },
+    {
+      "en": "don't have to",
+      "mean": "غير ضروري"
+    },
+    {
+      "en": "must",
+      "mean": "إلزام قوي"
+    },
+    {
+      "en": "mustn't",
+      "mean": "ممنوع"
+    },
+    {
+      "en": "rule",
+      "mean": "قانون أو تعليمات"
+    },
+    {
+      "en": "uniform",
+      "mean": "ملابس عمل خاصة"
+    }
+  ],
+  "tip": "تذكر أن mustn't تعني 'إياك أن تفعل ذلك'، بينما don't have to تعني 'لديك حرية الاختيار'.",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I ___ finish this report today. My boss said it is urgent.",
+      "choices": [
+        "have to",
+        "has to",
+        "don't have to"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Tomorrow is Saturday, so I ___ get up early.",
+      "choices": [
+        "must",
+        "don't have to",
+        "mustn't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "She ___ wear a coat. It is very cold outside.",
+      "choices": [
+        "have to",
+        "has to",
+        "don't have to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "You ___ touch that wire! It is dangerous.",
+      "choices": [
+        "must",
+        "mustn't",
+        "have to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "___ you have to work on weekends?",
+      "choices": [
+        "Does",
+        "Do",
+        "Are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "This food is delicious. You ___ try it!",
+      "choices": [
+        "must",
+        "mustn't",
+        "has to"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

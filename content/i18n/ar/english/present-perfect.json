@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-26",
+  "slug": "present-perfect",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "✈️",
+  "title": "تجارب الحياة والأخبار الأخيرة: Ever, Already, Yet, Just",
+  "summary": "في هذا الدرس، ستتعلم كيف تتحدث عن تجارب الحياة والأحداث الأخيرة باستخدام المضارع الت تام. سنلقي نظرة على أربع كلمات خاصة: ever و already و yet و just.",
+  "sections": [
+    {
+      "h": "التحدث عن تجارب الحياة باستخدام 'Ever'",
+      "p": "نستخدم 'ever' في الأسئلة للسؤال عن تجارب الحياة حتى الآن. وهي تعني 'في أي وقت في حياتك'. نضع 'ever' قبل الفعل الرئيسي مباشرة بعد الفاعل. وغالباً ما تكون الإجابة في زمن المضارع التام مع 'have' أو 'has'، وغالباً ما نستخدم 'never' للنفي.",
+      "ex": [
+        {
+          "en": "Have you ever eaten sushi?",
+          "mean": "هل أكلت السوشي مرة واحدة على الأقل طوال حياتك؟"
+        },
+        {
+          "en": "She has never traveled to another country.",
+          "mean": "لم تسافر إلى الخارج أبداً في أي وقت من حياتها."
+        }
+      ]
+    },
+    {
+      "h": "إظهار السرعة باستخدام 'Already' و 'Just'",
+      "p": "نستخدم 'already' لنقول إن شيئاً ما حدث أسرع مما متوقعنا. ونستخدم 'just' للحديث عن فعل انتهى قبل وقت قصير جداً. الكلمتان عادة ما توضعان بين 'have' وفعل الحركة الرئيسي.",
+      "ex": [
+        {
+          "en": "I have already finished my homework.",
+          "mean": "لقد أنهيت ذلك أسرع مما كان متوقعاً."
+        },
+        {
+          "en": "He has just left the office.",
+          "mean": "لقد غادر قبل دقيقة أو دقيقتين."
+        }
+      ]
+    },
+    {
+      "h": "انتظار الأمور باستخدام 'Yet'",
+      "p": "نستخدم 'yet' في الأسئلة والجمل المنفية للحديث عن شيء نتوقع حدوثه قريباً، لكنه لم يحدث حتى الآن. تأتي كلمة 'yet' دائماً في نهاية الجملة تماماً.",
+      "ex": [
+        {
+          "en": "Have you cooked dinner yet?",
+          "mean": "أنا أنتظر العشاء، هل هو جاهز الآن؟"
+        },
+        {
+          "en": "They haven't arrived yet.",
+          "mean": "هم ليسوا هنا الآن، لكننا نتوقع وصولهم قريباً."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "ever",
+      "mean": "في أي وقت"
+    },
+    {
+      "en": "never",
+      "mean": "في أي وقت مضى"
+    },
+    {
+      "en": "already",
+      "mean": "أسرع مما كان متوقعاً"
+    },
+    {
+      "en": "just",
+      "mean": "قبل لحظة"
+    },
+    {
+      "en": "yet",
+      "mean": "حتى الآن"
+    },
+    {
+      "en": "present perfect",
+      "mean": "have مضافاً إليه التصريف الثالث للفعل"
+    },
+    {
+      "en": "experience",
+      "mean": "شيء تفعله"
+    }
+  ],
+  "tip": "تذكر أن كلمة 'yet' تحب الجلوس في نهاية الجمل المنفية والأسئلة، بينما تحب 'just' و 'already' البقاء براحة في المنتصف بجانب 'have' مباشرة!",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة للفراغ",
+      "en": "Have you ___ seen a kangaroo?",
+      "choices": [
+        "ever",
+        "yet",
+        "just",
+        "already"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة للفراغ",
+      "en": "I don't need a coffee, thanks. I have ___ had one.",
+      "choices": [
+        "yet",
+        "ever",
+        "already",
+        "never"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة للفراغ",
+      "en": "Where is Mark? He has ___ stepped out of the room.",
+      "choices": [
+        "yet",
+        "ever",
+        "just",
+        "never"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة للفراغ",
+      "en": "Has the bus arrived ___?",
+      "choices": [
+        "already",
+        "just",
+        "ever",
+        "yet"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة للفراغ",
+      "en": "We haven't decided where to go on holiday ___.",
+      "choices": [
+        "yet",
+        "already",
+        "just",
+        "ever"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة للفراغ",
+      "en": "She has ___ been to Paris, and she wants to go again.",
+      "choices": [
+        "yet",
+        "already",
+        "ever",
+        "just"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

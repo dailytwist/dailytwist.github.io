@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-26",
+  "slug": "technology-words",
+  "cefr": "A2",
+  "cat": "vocab",
+  "emoji": "📱",
+  "title": "مصطلحات التكنولوجيا اليومية",
+  "summary": "تعلم أربع كلمات شائعة عن التكنولوجيا نستخدمها كل يوم. وتدرب على كيفية التحدث عن هاتفك، وتطبيقاتك، وشاحنك، وكلمة المرور الخاصة بك.",
+  "sections": [
+    {
+      "h": "الهاتف والتطبيق",
+      "p": "الهاتف هو جهاز نستخدمه للاتصال بالأصدقاء وإرسال الرسائل. أما التطبيق فهو برنامج صغير على هاتفك. يمكنك استخدام التطبيقات لتلعب الألعاب، أو تستمع إلى الموسيقى، أو تلتقط الصور. نحن نستخدم الهواتف والتطبيقات كل يوم لنبقى على اتصال.",
+      "ex": [
+        {
+          "en": "I need to buy a new phone.",
+          "mean": "أريد الحصول على هاتف مختلف."
+        },
+        {
+          "en": "Can you download this app?",
+          "mean": "من فضلك ثبت هذا البرنامج على هاتفك."
+        }
+      ]
+    },
+    {
+      "h": "الشاحن",
+      "p": "الشاحن هو كابل أو جهاز يمد هاتفك بالطاقة. عندما تكون بطارية هاتفك منخفضة، تحتاج إلى شاحن لجعله يعمل مرة أخرى. تقوم بتوصيله بالحائط وبالهاتف.",
+      "ex": [
+        {
+          "en": "My phone battery is dead. Where is my charger?",
+          "mean": "هاتفي نفذت طاقته. أتحتاج إلى الكابل لشحنه."
+        },
+        {
+          "en": "Do you have an iPhone charger?",
+          "mean": "هل يمكنني استعارة كابل لهاتفي من نوع Apple؟"
+        }
+      ]
+    },
+    {
+      "h": "كلمة المرور",
+      "p": "كلمة المرور هي كلمة سرية أو أرقام. تستخدم كلمة المرور لفتح هاتفك أو تسجيل الدخول إلى التطبيق. إنها تحافظ على أمان معلوماتك الشخصية من الآخرين حتى لا يتمكنوا من رؤية رسائلك.",
+      "ex": [
+        {
+          "en": "Type your password to unlock the screen.",
+          "mean": "أدخل كلمتك السرية لرؤية هاتفك."
+        },
+        {
+          "en": "I forgot my password.",
+          "mean": "لا يمكنني تذكر أرقامي السرية."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "phone",
+      "mean": "جهاز محمول"
+    },
+    {
+      "en": "app",
+      "mean": "برنامج الهاتف"
+    },
+    {
+      "en": "charger",
+      "mean": "كابل شحن البطارية"
+    },
+    {
+      "en": "password",
+      "mean": "كلمة سرية"
+    },
+    {
+      "en": "battery",
+      "mean": "طاقة الهاتف"
+    },
+    {
+      "en": "download",
+      "mean": "الحصول على تطبيق"
+    },
+    {
+      "en": "unlock",
+      "mean": "فتح الشاشة"
+    }
+  ],
+  "tip": "اكتب كلماتك التقنية على قصاصات ورقية لاصقة وضعها على هاتفك الفعلي أو شاحن حاسوبك لتتذكرها بشكل أسرع!",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I use my ___ to call my mother every Sunday.",
+      "choices": [
+        "charger",
+        "phone",
+        "password",
+        "app"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "My battery is at 2%. Where is my ___?",
+      "choices": [
+        "charger",
+        "password",
+        "app",
+        "phone"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "You need to type your ___ to open this secure app.",
+      "choices": [
+        "phone",
+        "charger",
+        "password",
+        "battery"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I want to download a new fitness ___ to count my steps.",
+      "choices": [
+        "password",
+        "charger",
+        "phone",
+        "app"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Keep your ___ a secret so no one can open your device.",
+      "choices": [
+        "password",
+        "app",
+        "phone",
+        "charger"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "This small ___ helps me edit my photos easily.",
+      "choices": [
+        "charger",
+        "app",
+        "password",
+        "battery"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

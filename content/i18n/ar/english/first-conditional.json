@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-26",
+  "slug": "first-conditional",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🔮",
+  "title": "الحديث عن المستقبل: الحالة الشرطية الأولى",
+  "summary": "ستتعلم كيفية الحديث عن مواقف مستقبلية محتملة ونتائجها. يساعدك هذا على وضع الخطط والوعود باللغة الإنجليزية اليومية.",
+  "sections": [
+    {
+      "h": "ما هي الحالة الشرطية الأولى؟",
+      "p": "نستخدم الحالة الشرطية الأولى للحديث عن موقف حقيقي ومحتمل في المستقبل وما سيحدث نتيجة له. على سبيل المثال، إذا كان الطقس جيداً غداً، فسذهبان إلى الحديقة. تتكون الجملة من جزأين: جزء 'إذا' (if) مع فعل مضارع، وجزء النتيجة مع 'will' متبوعة بفعل مجرد.",
+      "ex": [
+        {
+          "en": "If it rains, I will stay at home.",
+          "mean": "إذا هطل المطر، فخطتي هي البقاء في المنزل."
+        },
+        {
+          "en": "If you study hard, you will pass the test.",
+          "mean": "الدراسة تؤدي إلى اجتياز الامتحان."
+        }
+      ]
+    },
+    {
+      "h": "ترتيب الجملة",
+      "p": "يمكنك تغيير ترتيب الجملة دون تغيير المعنى. عندما تأتي جملة 'إذا' أولاً، يجب عليك استخدام فاصلة في المنتصف. أما عندما تأتي جملة النتيجة أولاً، فلا داعي لاستخدام الفاصلة. الطريقتان شائعتان جداً وطبيعيتان في اللغة الإنجليزية المحكية والمكتوبة.",
+      "ex": [
+        {
+          "en": "If I wake up early, I will make coffee.",
+          "mean": "جزء 'إذا' يأتي أولاً، لذلك نستخدم فاصلة."
+        },
+        {
+          "en": "I will make coffee if I wake up early.",
+          "mean": "جزء النتيجة يأتي أولاً، لذا لا حاجة للفاصلة."
+        }
+      ]
+    },
+    {
+      "h": "تكوین النفي",
+      "p": "يمكنك أيضاً تكوين جمل منفية في الحالة الشرطية الأولى. يمكنك جعل إما جزء 'إذا' منفياً باستخدام 'don't' أو 'doesn't'، أو جعل جزء النتيجة منفياً باستخدام 'won't'. هذا مفيد جداً عندما تريد الحديث عن أشياء قد لا تحدث.",
+      "ex": [
+        {
+          "en": "If you don't hurry, we will miss the bus.",
+          "mean": "التاخر وعدم الاستعجال يؤدي إلى تفويت الحافلة."
+        },
+        {
+          "en": "If I am tired tonight, I won't go to the party.",
+          "mean": "الشعور بالتعب يعني أنني سأبقى في المنزل."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "first conditional",
+      "mean": "قواعد لنتائج المستقبل"
+    },
+    {
+      "en": "if",
+      "mean": "بافتراض أن"
+    },
+    {
+      "en": "will",
+      "mean": "تُستخدم لنتائج المستقبل"
+    },
+    {
+      "en": "won't",
+      "mean": "لن (للنفي في المستقبل)"
+    },
+    {
+      "en": "result",
+      "mean": "ما يحدث بعد ذلك"
+    },
+    {
+      "en": "present tense",
+      "mean": "صيغة الفعل للحاضر"
+    },
+    {
+      "en": "comma",
+      "mean": "علامة ترقيم (,)"
+    }
+  ],
+  "tip": "تذكر المعادلة: 'If + مضارع، will + فعل'. لا تضع أبداً كلمة 'will' مباشرة بعد كلمة 'if'.",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة لإكمال الجملة",
+      "en": "If it ___ sunny tomorrow, we will go to the beach.",
+      "choices": [
+        "is",
+        "will be",
+        "be"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة لإكمال الجملة",
+      "en": "I will call you if I ___ any news.",
+      "choices": [
+        "will get",
+        "got",
+        "get"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر العبارة الصحيحة لإكمال الجملة",
+      "en": "If you don't eat breakfast, you ___ hungry later.",
+      "choices": [
+        "are",
+        "will be",
+        "were"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة لإكمال الجملة",
+      "en": "She will buy a new phone if she ___ enough money.",
+      "choices": [
+        "saves",
+        "will save",
+        "save"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر العبارة الصحيحة لإكمال الجملة",
+      "en": "If they miss the train, they ___ take a taxi.",
+      "choices": [
+        "take",
+        "took",
+        "will"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الجملة الصحيحة",
+      "en": "Which sentence is grammatically correct?",
+      "choices": [
+        "If I will see him, I will say hello.",
+        "If I see him, I will say hello.",
+        "If I see him, I say hello tomorrow."
+      ],
+      "answer_index": 1
+    }
+  ]
+}
