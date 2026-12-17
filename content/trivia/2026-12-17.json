@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-17",
+  "title": "December 17, 2026 Daily Trivia Quiz",
+  "questions": [
+    {
+      "category": "geography",
+      "question": "Which country boasts the longest coastline in the world?",
+      "options": [
+        "Indonesia",
+        "Australia",
+        "Russia",
+        "Canada"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Canada is bordered by three different oceans and has tens of thousands of islands, giving it the longest coastline of any nation.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "science",
+      "question": "What is the chemical symbol for the element iron?",
+      "options": [
+        "I",
+        "Ir",
+        "In",
+        "Fe"
+      ],
+      "answer_index": 3,
+      "fun_fact": "The symbol Fe comes from 'ferrum', the Latin word for iron.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "history",
+      "question": "In what year did the Titanic sink in the North Atlantic Ocean on its maiden voyage?",
+      "options": [
+        "1914",
+        "1910",
+        "1916",
+        "1912"
+      ],
+      "answer_index": 3,
+      "fun_fact": "The RMS Titanic struck an iceberg on the night of April 14, 1912, and sank just a few hours later.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "movies & pop culture",
+      "question": "Which 1977 epic space opera film introduced iconic cinematic characters like Han Solo and Princess Leia?",
+      "options": [
+        "Close Encounters of the Third Kind",
+        "Blade Runner",
+        "Star Wars",
+        "Alien"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Star Wars (later subtitled Episode IV: A New Hope) became a massive cultural phenomenon and revolutionized the science fiction genre.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "food",
+      "question": "Parmigiano-Reggiano cheese originates from which specific region in Italy?",
+      "options": [
+        "Tuscany",
+        "Emilia-Romagna",
+        "Sicily",
+        "Campania"
+      ],
+      "answer_index": 1,
+      "fun_fact": "True Parmigiano-Reggiano can only be produced in designated provinces within Emilia-Romagna and Lombardy under strict regulations.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "animals",
+      "question": "What is the primary diet of a giant panda?",
+      "options": [
+        "Eucalyptus leaves",
+        "Bamboo",
+        "Small rodents",
+        "Insects"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Giant pandas spend up to 12 hours a day eating bamboo to meet their daily nutritional requirements.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "sports",
+      "question": "How many players are on the field for a single team in a standard association football (soccer) match?",
+      "options": [
+        "12",
+        "9",
+        "11",
+        "10"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Each team fields 11 players, including one goalkeeper, during a standard match.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "language",
+      "question": "What is the term for a word formed from the initial letters of other words, such as NASA or scuba?",
+      "options": [
+        "Portmanteau",
+        "Acronym",
+        "Homonym",
+        "Synonym"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Unlike initialisms which are spelled out letter by letter (like FBI), true acronyms are pronounced as new words.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "space",
+      "question": "Which planet in our solar system has the most prominent and complex ring system visible from Earth?",
+      "options": [
+        "Uranus",
+        "Neptune",
+        "Jupiter",
+        "Saturn"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Saturn's rings are composed mostly of chunks of water ice ranging from microscopic dust particles to boulder-sized objects.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "history",
+      "question": "The Code of Hammurabi, one of the oldest deciphered writings of significant length in the world, originated in which ancient civilization?",
+      "options": [
+        "Ancient Greece",
+        "Ancient Egypt",
+        "Babylonia",
+        "The Roman Republic"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Inscribed on a large basalt stele, the Code of Hammurabi established some of the earliest known laws and the principle of 'an eye for an eye'.",
+      "difficulty": "hard"
+    }
+  ]
+}

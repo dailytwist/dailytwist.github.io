@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-23",
+  "slug": "can-and-cant",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🌟",
+  "title": "Can e Can't para Habilidade e Permissão",
+  "summary": "Aprenda a falar sobre o que você é capaz de fazer. Você também aprenderá a pedir e dar permissão.",
+  "sections": [
+    {
+      "h": "O que é 'Can'?",
+      "p": "Usamos a palavra 'can' para falar sobre coisas que sabemos fazer. A isso chamamos de habilidade. A palavra 'can' é igual para todas as pessoas: I can, you can, he can, she can, it can, we can, they can. Depois de 'can', usamos uma palavra de ação simples como nadar, cozinhar ou falar. É muito fácil de usar e ajuda você a compartilhar suas habilidades com os amigos.",
+      "ex": [
+        {
+          "en": "I can speak a little English.",
+          "mean": "Eu sei falar um pouco de inglês."
+        },
+        {
+          "en": "She can swim very fast.",
+          "mean": "Ela tem a capacidade de nadar rápido."
+        },
+        {
+          "en": "Can you cook dinner?",
+          "mean": "Você sabe como fazer o jantar?"
+        }
+      ]
+    },
+    {
+      "h": "O que é 'Can't'?",
+      "p": "Quando não conseguimos fazer algo, usamos 'can't'. 'Can't' significa 'não poder' ou 'não saber'. Nós o usamos para coisas que não sabemos fazer ou coisas que não são permitidas. Assim como o 'can', a palavra 'can't' permanece a mesma para todos. É uma ótima maneira de dizer não educadamente ou explicar seus limites.",
+      "ex": [
+        {
+          "en": "I can't play the guitar.",
+          "mean": "Eu não sei tocar violão."
+        },
+        {
+          "en": "Cats can't fly.",
+          "mean": "É impossível os gatos voarem."
+        },
+        {
+          "en": "He can't come to the party.",
+          "mean": "Ele não pode vir à festa."
+        }
+      ]
+    },
+    {
+      "h": "Pedindo Permissão",
+      "p": "Também usamos 'can' para perguntar se temos permissão para fazer algo. Isso se chama permissão. Quando você quiser fazer algo em um lugar público ou na casa de alguém, comece sua pergunta com 'Can I...'. As pessoas responderão com 'Yes, you can' ou 'No, you can't'. Isso é muito útil para a vida diária.",
+      "ex": [
+        {
+          "en": "Can I open the window, please?",
+          "mean": "Eu posso abrir a janela?"
+        },
+        {
+          "en": "Yes, you can.",
+          "mean": "Você tem permissão para fazer isso."
+        },
+        {
+          "en": "Can I use your phone?",
+          "mean": "Eu posso usar o seu telefone?"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "can",
+      "mean": "ter a habilidade"
+    },
+    {
+      "en": "can't",
+      "mean": "não poder fazer algo"
+    },
+    {
+      "en": "ability",
+      "mean": "habilidade para fazer algo"
+    },
+    {
+      "en": "permission",
+      "mean": "ser permitido"
+    },
+    {
+      "en": "swim",
+      "mean": "mover-se na água"
+    },
+    {
+      "en": "cook",
+      "mean": "preparar comida"
+    },
+    {
+      "en": "please",
+      "mean": "palavra educada"
+    }
+  ],
+  "tip": "Lembre-se de que o 'can' nunca muda! Nós nunca adicionamos um 's' a ele, então sempre dizemos 'He can', e nunca 'He cans'.",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta para habilidade",
+      "en": "I ___ swim very well.",
+      "choices": [
+        "can",
+        "cans",
+        "to can"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a forma negativa correta",
+      "en": "Birds can fly, but fish ___ fly.",
+      "choices": [
+        "can",
+        "can't",
+        "is not"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a pergunta correta para permissão",
+      "en": "___ I borrow your pen, please?",
+      "choices": [
+        "Are",
+        "Do",
+        "Can"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a resposta curta correta",
+      "en": "Can she speak Spanish? Yes, she ___.",
+      "choices": [
+        "can",
+        "does",
+        "is"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "He ___ play the piano. He is a great musician.",
+      "choices": [
+        "can't",
+        "can",
+        "does"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a resposta correta para uma pergunta negativa",
+      "en": "Can I park here? No, you ___.",
+      "choices": [
+        "can",
+        "don't",
+        "can't"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-17",
+  "title": "Quiz de trivia diaria del 17 de diciembre de 2026",
+  "questions": [
+    {
+      "category": "geografía",
+      "question": "¿Qué país presume de tener la línea costera más larga del mundo?",
+      "options": [
+        "Indonesia",
+        "Australia",
+        "Rusia",
+        "Canadá"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Canadá está bañado por tres océanos diferentes y cuenta con decenas de miles de islas, lo que le otorga la costa más extensa de cualquier nación.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "ciencia",
+      "question": "¿Cuál es el símbolo químico del elemento hierro?",
+      "options": [
+        "I",
+        "Ir",
+        "In",
+        "Fe"
+      ],
+      "answer_index": 3,
+      "fun_fact": "El símbolo Fe proviene de «ferrum», la palabra en latín para el hierro.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "historia",
+      "question": "¿En qué año se hundió el Titanic en el Océano Atlántico Norte durante su viaje inaugural?",
+      "options": [
+        "1914",
+        "1910",
+        "1916",
+        "1912"
+      ],
+      "answer_index": 3,
+      "fun_fact": "El RMS Titanic chocó contra un iceberg en la noche del 14 de abril de 1912 y se hundió pocas horas después.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "cine y cultura pop",
+      "question": "¿Qué película épica de ópera espacial de 1977 presentó icónicos personajes cinematográficos como Han Solo y la Princesa Leia?",
+      "options": [
+        "Encuentros en la tercera fase",
+        "Blade Runner",
+        "Star Wars",
+        "Alien"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Star Wars (rebautizada más tarde como Episodio IV: Una nueva esperanza) se convirtió en un fenómeno cultural masivo y revolucionó el género de la ciencia ficción.",
+      "difficulty": "easy"
+    },
+    {
+      "category": "gastronomía",
+      "question": "¿De qué región específica de Italia es originario el queso Parmigiano-Reggiano?",
+      "options": [
+        "Toscana",
+        "Emilia-Romaña",
+        "Sicilia",
+        "Campania"
+      ],
+      "answer_index": 1,
+      "fun_fact": "El auténtico Parmigiano-Reggiano solo puede producirse en provincias designadas dentro de Emilia-Romaña y Lombardía bajo estrictas normativas.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "animales",
+      "question": "¿Cuál es la dieta principal de un panda gigante?",
+      "options": [
+        "Hojas de eucalipto",
+        "Bambú",
+        "Pequeños roedores",
+        "Insectos"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Los pandas gigantes pasan hasta 12 horas al día comiendo bambú para cubrir sus necesidades nutricionales diarias.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "deportes",
+      "question": "¿Cuántos jugadores hay en el campo por un solo equipo en un partido estándar de fútbol (soccer)?",
+      "options": [
+        "12",
+        "9",
+        "11",
+        "10"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Cada equipo alinea a 11 jugadores, incluido un portero, durante un partido estándar.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "lenguaje",
+      "question": "¿Cómo se llama una palabra formada a partir de las letras iniciales de otras palabras, como NASA o scuba?",
+      "options": [
+        "Palabra maleta",
+        "Acrónimo",
+        "Homónimo",
+        "Sinónimo"
+      ],
+      "answer_index": 1,
+      "fun_fact": "A diferencia de las siglas que se leen letra por letra (como FBI), los acrónimos verdaderos se pronuncian como nuevas palabras.",
+      "difficulty": "medium"
+    },
+    {
+      "category": "espacio",
+      "question": "¿Qué planeta de nuestro sistema solar tiene el sistema de anillos más prominente y complejo visible desde la Tierra?",
+      "options": [
+        "Urano",
+        "Neptuno",
+        "Júpiter",
+        "Saturno"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Los anillos de Saturno están compuestos principalmente por fragmentos de hielo de agua que van desde partículas de polvo microscópicas hasta objetos del tamaño de rocas.",
+      "difficulty": "hard"
+    },
+    {
+      "category": "historia",
+      "question": "El Código de Hammurabi, uno de los escritos decodificados de considerable longitud más antiguos del mundo, se originó en ¿qué civilización antigua?",
+      "options": [
+        "Antigua Grecia",
+        "Antiguo Egipto",
+        "Babilonia",
+        "La República Romana"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Inscrito en una gran estela de basalto, el Código de Hammurabi estableció algunas de las leyes más antiguas que se conocen y el principio de «ojo por ojo».",
+      "difficulty": "hard"
+    }
+  ]
+}

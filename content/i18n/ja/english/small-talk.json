@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-27",
+  "slug": "small-talk",
+  "cefr": "B1",
+  "cat": "phrases",
+  "emoji": "💬",
+  "title": "スモールトークの極意",
+  "summary": "初対面の人と楽しく会話を始める方法を学びましょう。自然にチャットを盛り上げる簡単な質問を見つけてみませんか。",
+  "sections": [
+    {
+      "h": "会話の切り出し方",
+      "p": "パーティーやバス停などで誰かに話しかけたいときは、上手なきっかけの言葉が必要です。一番簡単なのは、その場所や天気、あるいは二人でいるイベントについて話題にすることです。フレンドリーな声のトーンで、笑顔を忘れずに！挨拶をした後は、相手が話しやすいようにオープンな質問を投げかけましょう。",
+      "ex": [
+        {
+          "en": "Nice weather today, isn't it?",
+          "mean": "晴れの日に使える、定番で安心の会話の切り出し方。"
+        },
+        {
+          "en": "Is this your first time at this event?",
+          "mean": "パーティーや会議で誰かに話しかけるのにぴったりの質問。"
+        }
+      ]
+    },
+    {
+      "h": "会話を弾ませるコツ",
+      "p": "最初の文が終わったら、話をしっかり聞いて共感していることを示しましょう。相手が言ったことについて、さらに突っ込んだ質問をするのがポイントです。「本当に？」や「それは面白そう！」といった言葉は、興味を持っている証拠になります。食べ物や映画、趣味など、お互いに好きな共通の話題を見つけて、あと数分だけ話を広げてみましょう。",
+      "ex": [
+        {
+          "en": "What do you like to do in your free time?",
+          "mean": "相手の趣味について手軽に知る方法。"
+        },
+        {
+          "en": "Have you seen any good movies lately?",
+          "mean": "ほとんどの人が楽しく語り合える盛り上がりやすい話題。"
+        }
+      ]
+    },
+    {
+      "h": "スマートな終わらせ方",
+      "p": "スモールトークは基本的に短く済ませるものです。お別れの時間になったら、丁寧に会話を締めくくりましょう。「飲み物を取りに行く」や「バスに乗り遅れないようにする」など、その場を離れる自然な理由を伝えます。いつも笑顔で、「お話しできて楽しかったです」と伝え、素晴らしい一日を過ごせるよう願いましょう。",
+      "ex": [
+        {
+          "en": "It was really nice talking to you!",
+          "mean": "会話を楽しんだことを伝える、温かくて丁寧な表現。"
+        },
+        {
+          "en": "I need to grab a drink, but let's talk again soon.",
+          "mean": "さりげなく会話を終わらせるための口実。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Small talk",
+      "mean": "親しみやすく気軽な会話"
+    },
+    {
+      "en": "Opening line",
+      "mean": "会話を始めるための最初の一言"
+    },
+    {
+      "en": "Weather",
+      "mean": "太陽、雨、風、気温"
+    },
+    {
+      "en": "Follow-up",
+      "mean": "次の質問やアクション"
+    },
+    {
+      "en": "Hobbies",
+      "mean": "楽しく取り組んでいること"
+    },
+    {
+      "en": "Polite",
+      "mean": "礼儀正しいこと"
+    },
+    {
+      "en": "Grab a drink",
+      "mean": "飲み物を一杯手に入れる"
+    }
+  ],
+  "tip": "スモールトークは、キャッチボールに似ていると考えてみましょう。あなたがボールを投げたら、相手が返事をして投げ返してくれるのを待つのです！",
+  "quiz": [
+    {
+      "ask": "会話を始めるのに最も適した方法を選んでください。",
+      "en": "___ weather today, isn't it?",
+      "choices": [
+        "Bad",
+        "Nice",
+        "Angry"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "趣味に関する質問として最も適切なものを選んでください。",
+      "en": "What do you like to do in your ___?",
+      "choices": [
+        "work",
+        "office",
+        "free time"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "丁寧なさよならを言うための、空欄に入る言葉を選んでください。",
+      "en": "It was really nice ___ to you!",
+      "choices": [
+        "talking",
+        "saying",
+        "speaking"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "見知らぬ人とする気軽な雑談のことを何と呼びますか？",
+      "en": "We are just making ___.",
+      "choices": [
+        "big talk",
+        "small talk",
+        "loud talk"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "会話の中で良いニュースを聞いたときの最適なリアクションを選んでください。",
+      "en": "___ that's very interesting!",
+      "choices": [
+        "Oh,",
+        "No,",
+        "Why,"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "会話を終わらせるための良い口実を選んでください。",
+      "en": "I need to ___ a drink.",
+      "choices": [
+        "take",
+        "grab",
+        "hold"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-26",
+  "slug": "transport-and-travel",
+  "cefr": "A2",
+  "cat": "vocab",
+  "emoji": "✈️",
+  "title": "السفر والمواصلات",
+  "summary": "تعلم كيفية التحدث عن التنقل والذهاب إلى الأماكن باللغة الإنجليزية. ستكتشف مفردات جديدة خاصة بالمركبات والسفر.",
+  "sections": [
+    {
+      "h": "السفر براً",
+      "p": "نستخدم كلمات مختلفة عندما نسافر على الطرق. السيارة مخصصة للعائلات الصغيرة. الحافلة أكبر وتستوعب العديد من الأشخاص. أما سيارة الأجرة فهي سيارة تستأجرها لتوصيلك إلى وجهتك.",
+      "ex": [
+        {
+          "en": "I go to work by bus every morning.",
+          "mean": "أستخدم الحافلة للذهاب إلى عملي يومياً."
+        },
+        {
+          "en": "Let us take a taxi to the hotel.",
+          "mean": "يجب علينا استئجار سيارة لتنقلنا إلى مكان إقامتنا."
+        },
+        {
+          "en": "My father drives a red car.",
+          "mean": "هو يقود مركبة صغيرة حمراء اللون."
+        }
+      ]
+    },
+    {
+      "h": "القطارات والمحطات",
+      "p": "تتحرك القطارات على قضبان معدنية. وهي ممتازة للسفر إلى بلدات ومدن أخرى. تذهب إلى محطة القطار لشراء تذكرة والانتظار حتى يصل قطارك.",
+      "ex": [
+        {
+          "en": "The train leaves at nine o'clock.",
+          "mean": "يغادر قطار السكك الحديدية في تمام الساعة 9:00."
+        },
+        {
+          "en": "We need to buy our tickets now.",
+          "mean": "يجب علينا شراء تذاكر السفر الخاصة بنا فوراً."
+        }
+      ]
+    },
+    {
+      "h": "الطيران في السماء",
+      "p": "عندما ترغب في زيارة بلد آخر بعيد، فإنك تتوجه إلى المطار. تطير الطائرة في السماء وتنقلك عبر العالم بسرعة فائقة.",
+      "ex": [
+        {
+          "en": "She works at the airport.",
+          "mean": "تتوظف في المكان الذي تهبط فيه الطائرات وتُقلع منه."
+        },
+        {
+          "en": "I am flying to Spain tomorrow.",
+          "mean": "سأستقل طائرة متجهة إلى إسبانيا في اليوم التالي."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "car",
+      "mean": "مركبة برية"
+    },
+    {
+      "en": "bus",
+      "mean": "مركبة ركاب كبيرة"
+    },
+    {
+      "en": "taxi",
+      "mean": "سيارة أجرة مدفوعة الثمن"
+    },
+    {
+      "en": "train",
+      "mean": "النقل بالسكك الحديدية"
+    },
+    {
+      "en": "ticket",
+      "mean": "تذكرة سفر"
+    },
+    {
+      "en": "station",
+      "mean": "مكان استقلال القطارات"
+    },
+    {
+      "en": "airport",
+      "mean": "مكان مخصص للطائرات"
+    },
+    {
+      "en": "airplane",
+      "mean": "مركبة طائرة"
+    }
+  ],
+  "tip": "ارسم رسومات صغيرة بجانب كلمات المواصلات الجديدة لتساعد عقلك على تذكرها بشكل أسرع!",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "We wait for the train at the train ___.",
+      "choices": [
+        "station",
+        "car",
+        "airport"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I need to buy a ___ before I get on the bus.",
+      "choices": [
+        "taxi",
+        "ticket",
+        "road"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "An ___ flies high in the sky.",
+      "choices": [
+        "car",
+        "bus",
+        "airplane"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "My family has a small blue ___ to drive to the shop.",
+      "choices": [
+        "car",
+        "station",
+        "ticket"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "We take a ___ when we need a quick ride in the city.",
+      "choices": [
+        "train",
+        "taxi",
+        "airport"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Planes take off and land at the ___.",
+      "choices": [
+        "bus stop",
+        "station",
+        "airport"
+      ],
+      "answer_index": 2
+    }
+  ]
+}
