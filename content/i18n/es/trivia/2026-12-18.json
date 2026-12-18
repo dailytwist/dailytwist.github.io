@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-18",
+  "title": "Desafío de Trivia Diario del 18 de diciembre de 2026",
+  "questions": [
+    {
+      "category": "Geografía",
+      "question": "¿Qué país está completamente rodeado por Sudáfrica?",
+      "options": [
+        "Lesoto",
+        "Zimbabue",
+        "Botsuana",
+        "Namibia"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Lesoto es una de las únicas tres naciones soberanas en el mundo que están completamente enclavadas dentro de otro único país."
+    },
+    {
+      "category": "Ciencia",
+      "question": "¿Cuál es el motor de la célula, responsable de generar la mayor parte de la energía química necesaria?",
+      "options": [
+        "Aparato de Golgi",
+        "Ribosoma",
+        "Mitocondria",
+        "Núcleo"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Las mitocondrias poseen su propio ADN distintivo, el cual se hereda completamente de la madre."
+    },
+    {
+      "category": "Historia",
+      "question": "¿A qué estado actual de EE. UU. llevó el famoso viaje del Mayflower en 1620 a los colonos ingleses?",
+      "options": [
+        "Nueva York",
+        "Virginia",
+        "Massachusetts",
+        "Pensilvania"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Los peregrinos originalmente tenían la intención de desembarcar cerca del río Hudson, en el actual estado de Nueva York, pero el mal tiempo los obligó a fondear cerca de Cape Cod."
+    },
+    {
+      "category": "Cine y cultura pop",
+      "question": "¿Qué película de Steven Spielberg de 1993 presenta dinosaurios resucitados genéticamente en un parque temático en una isla?",
+      "options": [
+        "Jurassic Park",
+        "Tiburón",
+        "Encuentros en la tercera fase",
+        "E.T., el extraterrestre"
+      ],
+      "answer_index": 0,
+      "fun_fact": "A pesar de ser la estrella de la película, el Tyrannosaurus rex solo aparece en pantalla durante unos 15 minutos de la duración del metraje."
+    },
+    {
+      "category": "Comida",
+      "question": "¿Cuál es el ingrediente principal de la salsa tradicional griega conocida como tzatziki?",
+      "options": [
+        "Aguacate",
+        "Yogur",
+        "Berenjena",
+        "Garbanzos"
+      ],
+      "answer_index": 1,
+      "fun_fact": "El tzatziki se elabora tradicionalmente con yogur espeso de leche de oveja o cabra mezclado con pepinos, ajo, sal y aceite de oliva."
+    },
+    {
+      "category": "Animales",
+      "question": "¿Cuál es la clasificación principal del grupo de animales que incluye a las ranas, los sapos y las salamandras?",
+      "options": [
+        "Anfibios",
+        "Peces",
+        "Mamíferos",
+        "Reptiles"
+      ],
+      "answer_index": 0,
+      "fun_fact": "La mayoría de los anfibios comienzan su ciclo de vida en el agua con branquias antes de desarrollar pulmones para vivir parcialmente en la tierra."
+    },
+    {
+      "category": "Deportes",
+      "question": "En el juego del tenis, ¿qué término se utiliza para denotar una puntuación de cero?",
+      "options": [
+        "Nil",
+        "Cero",
+        "Duck",
+        "Love"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Se cree ampliamente que el término 'love' en el tenis proviene de la palabra francesa 'l'oeuf', que significa 'huevo', simbolizando un cero debido a su forma ovalada."
+    },
+    {
+      "category": "Idioma",
+      "question": "¿Qué término lingüístico se utiliza para una palabra que se lee igual de izquierda a derecha que de derecha a izquierda, como 'radar'?",
+      "options": [
+        "Homónimo",
+        "Acrónimo",
+        "Sinónimo",
+        "Palíndromo"
+      ],
+      "answer_index": 3,
+      "fun_fact": "A menudo se considera que el palíndromo de una sola palabra más largo en los diccionarios de inglés estándar es 'rotator'."
+    },
+    {
+      "category": "Espacio",
+      "question": "¿Qué planeta de nuestro sistema solar se conoce como el Planeta Rojo debido al óxido de hierro predominante en su superficie?",
+      "options": [
+        "Júpiter",
+        "Marte",
+        "Venus",
+        "Saturno"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Marte alberga el Monte Olimpo, el volcán más grande conocido en todo el sistema solar."
+    },
+    {
+      "category": "Historia",
+      "question": "¿En la costa de qué país africano actual se encontraba la antigua ciudad de Cartago, una gran rival de la República romana?",
+      "options": [
+        "Túnez",
+        "Libia",
+        "Egipto",
+        "Marruecos"
+      ],
+      "answer_index": 0,
+      "fun_fact": "En su apogeo, Cartago fue el centro de un vasto imperio fenicio en el Mediterráneo antes de ser completamente destruida por Roma en el 146 a. C."
+    }
+  ]
+}
