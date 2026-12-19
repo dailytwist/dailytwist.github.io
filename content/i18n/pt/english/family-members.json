@@ -1,0 +1,166 @@
+{
+  "date": "2026-10-22",
+  "slug": "family-members",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "👨‍👩‍",
+  "title": "Falando Sobre a Sua Família",
+  "summary": "Aprenda como nomear os membros da sua família em inglês. Pratique dizer quem faz parte da sua família usando palavras simples.",
+  "sections": [
+    {
+      "h": "Pais e Irmãos",
+      "p": "Em inglês, usamos palavras especiais para as pessoas da nossa família. Sua mãe e seu pai são seus pais. Um irmão é um menino dos seus pais. Uma irmã é uma menina dos seus pais. Usamos o verbo 'have' para falar sobre nossa família. Por exemplo, você pode dizer 'I have one brother' ou 'I have a sister'.",
+      "ex": [
+        {
+          "en": "This is my mother.",
+          "mean": "Apresentando sua mãe."
+        },
+        {
+          "en": "I have one brother.",
+          "mean": "Dizendo que você tem um irmão."
+        },
+        {
+          "en": "She is my sister.",
+          "mean": "Mostrando sua irmã."
+        }
+      ]
+    },
+    {
+      "h": "Marido, Esposa e Filhos",
+      "p": "Quando as pessoas se casam, o homem é um marido e a mulher é uma esposa. Seu filho é sua criança do sexo masculino. Sua filha é sua criança do sexo feminino. Juntos, eles são seus filhos. Você pode dizer 'I have two children' para falar sobre seu filho e sua filha de forma simples e clara.",
+      "ex": [
+        {
+          "en": "He is my husband.",
+          "mean": "Apresentando seu homem casado."
+        },
+        {
+          "en": "We have a daughter.",
+          "mean": "Dizendo que você tem uma filha."
+        },
+        {
+          "en": "This is my son.",
+          "mean": "Apresentando seu filho."
+        }
+      ]
+    },
+    {
+      "h": "Avós",
+      "p": "Os pais da sua mãe e os pais do seu pai são seus avós. O homem é seu avô e a mulher é sua avó. No inglês do dia a dia, muitas pessoas os chamam de 'grandpa' e 'grandma' porque soa amigável e carinhoso. Você pode dizer 'My grandparents are very nice'.",
+      "ex": [
+        {
+          "en": "This is my grandfather.",
+          "mean": "Apresentando o pai do seu pai ou da sua mãe."
+        },
+        {
+          "en": "My grandmother is kind.",
+          "mean": "Descrevendo a mãe do seu pai ou da sua mãe."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "mother",
+      "mean": "mãe"
+    },
+    {
+      "en": "father",
+      "mean": "pai"
+    },
+    {
+      "en": "brother",
+      "mean": "irmão"
+    },
+    {
+      "en": "sister",
+      "mean": "irmã"
+    },
+    {
+      "en": "husband",
+      "mean": "marido"
+    },
+    {
+      "en": "wife",
+      "mean": "esposa"
+    },
+    {
+      "en": "son",
+      "mean": "filho"
+    },
+    {
+      "en": "daughter",
+      "mean": "filha"
+    },
+    {
+      "en": "grandfather",
+      "mean": "avô"
+    },
+    {
+      "en": "grandmother",
+      "mean": "avó"
+    }
+  ],
+  "tip": "Olhe fotos da sua família no seu celular. Aponte para cada pessoa e diga o nome dela em inglês em voz alta.",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "My mother and father are my ___.",
+      "choices": [
+        "parents",
+        "brothers",
+        "children"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "A boy from your mother and father is your ___.",
+      "choices": [
+        "sister",
+        "brother",
+        "wife"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "This is my ___ . She is married to me.",
+      "choices": [
+        "husband",
+        "son",
+        "wife"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "My parent's mother is my ___.",
+      "choices": [
+        "grandmother",
+        "grandfather",
+        "daughter"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "A girl child is your ___.",
+      "choices": [
+        "son",
+        "daughter",
+        "brother"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I ___ one sister.",
+      "choices": [
+        "has",
+        "is",
+        "have"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

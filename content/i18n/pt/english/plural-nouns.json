@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-22",
+  "slug": "plural-nouns",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🍎",
+  "title": "Substantivos no Plural: Um e Vários",
+  "summary": "Nesta aula, você vai aprender a falar sobre mais de uma coisa. Vamos ver os substantivos plurais regulares e irregulares.",
+  "sections": [
+    {
+      "h": "Plurais Regulares: Adicione -s",
+      "p": "A maioria das palavras em inglês é regular. Quando você tem duas ou mais coisas, basta adicionar um 's' no final da palavra. Por exemplo, um gato vira dois gatos. Esta é a maneira mais fácil de colocar uma palavra no plural, e você vai usá-la todos os dias ao falar e escrever em inglês.",
+      "ex": [
+        {
+          "en": "I have one cat and two dogs.",
+          "mean": "one cat, plus two dogs"
+        },
+        {
+          "en": "Please buy three apples at the store.",
+          "mean": "more than one apple"
+        },
+        {
+          "en": "My books are on the table.",
+          "mean": "more than one book"
+        }
+      ]
+    },
+    {
+      "h": "Palavras Terminadas em -ch, -sh, -s, -x",
+      "p": "Algumas palavras terminam com sons especiais como ch, sh, s ou x. Você não pode simplesmente adicionar um 's' a essas palavras. Em vez disso, você deve adicionar '-es' no final para que fique fácil de falar. Por exemplo, uma caixa vira duas caixas, e um ônibus vira dois ônibus.",
+      "ex": [
+        {
+          "en": "I wash the dishes every evening.",
+          "mean": "more than one dish"
+        },
+        {
+          "en": "There are two buses on the street.",
+          "mean": "more than one bus"
+        },
+        {
+          "en": "She has three boxes of shoes.",
+          "mean": "more than one box"
+        }
+      ]
+    },
+    {
+      "h": "Plurais Irregulares",
+      "p": "Algumas palavras comuns em inglês não seguem as regras. Elas mudam de grafia completamente quando vão para o plural! Por exemplo, uma criança vira duas crianças, e um homem vira dois homens. Você precisa memorizar essas palavras especiais porque as pessoas as usam o tempo todo.",
+      "ex": [
+        {
+          "en": "The children are playing in the park.",
+          "mean": "more than one child"
+        },
+        {
+          "en": "I see two men near the door.",
+          "mean": "more than one man"
+        },
+        {
+          "en": "My feet are cold today.",
+          "mean": "both of my feet"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "cat",
+      "mean": "pequeno animal de estimação peludo"
+    },
+    {
+      "en": "cats",
+      "mean": "mais de um gato"
+    },
+    {
+      "en": "bus",
+      "mean": "veículo grande para passageiros"
+    },
+    {
+      "en": "buses",
+      "mean": "mais de um ônibus"
+    },
+    {
+      "en": "child",
+      "mean": "pessoa jovem"
+    },
+    {
+      "en": "children",
+      "mean": "mais de uma criança"
+    },
+    {
+      "en": "man",
+      "mean": "homem adulto"
+    },
+    {
+      "en": "men",
+      "mean": "mais de um homem"
+    }
+  ],
+  "tip": "Faça um cartão de memória para palavras irregulares como child e children. Pratique pronunciá-las em voz alta todos os dias!",
+  "quiz": [
+    {
+      "ask": "Escolha a forma correta do plural",
+      "en": "I have two ___ in my bag.",
+      "choices": [
+        "book",
+        "books",
+        "bookes"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a forma correta do plural",
+      "en": "The ___ are waiting for the bus.",
+      "choices": [
+        "man",
+        "mans",
+        "men"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a forma correta do plural",
+      "en": "Please clean the ___ after dinner.",
+      "choices": [
+        "dishs",
+        "dishes",
+        "dish"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a forma correta do plural",
+      "en": "I see three ___ playing outside.",
+      "choices": [
+        "childs",
+        "childes",
+        "children"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a forma correta do plural",
+      "en": "She bought four ___ at the market.",
+      "choices": [
+        "apple",
+        "apples",
+        "applese"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a forma correta do plural",
+      "en": "My ___ hurt after walking all day.",
+      "choices": [
+        "feets",
+        "foot",
+        "feet"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

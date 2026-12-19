@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-22",
+  "slug": "numbers-1-100",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "🔢",
+  "title": "Números, Idade e Números de Telefone",
+  "summary": "Nesta aula divertida, você vai aprender os números de 1 a 100. Você também vai aprender a dizer a sua idade e o seu número de telefone.",
+  "sections": [
+    {
+      "h": "Números de 1 a 20",
+      "p": "Primeiro, vamos aprender os números básicos. Os números de um a dez são fáceis: um, dois, três, quatro, cinco, seis, sete, oito, nove, dez. Os números de onze a vinte são palavras especiais que você precisa memorizar, como onze, doze, quinze e vinte.",
+      "ex": [
+        {
+          "en": "I have three cats.",
+          "mean": "O número é três."
+        },
+        {
+          "en": "She is twenty years old.",
+          "mean": "O número é vinte."
+        }
+      ]
+    },
+    {
+      "h": "Dezenas (de 30 a 100)",
+      "p": "Para contar de dez em dez, adicionamos 'ta' no final em inglês. Para fazer números como 35 ou 42, basta dizer a dezena primeiro e depois o número menor: trinta e cinco, quarenta e dois.",
+      "ex": [
+        {
+          "en": "The book costs fifty dollars.",
+          "mean": "O número é cinquenta."
+        },
+        {
+          "en": "My grandfather is seventy-five.",
+          "mean": "O número é setenta e cinco."
+        }
+      ]
+    },
+    {
+      "h": "Dizendo sua Idade e Número de Telefone",
+      "p": "Para dizer quantos anos você tem, use o verbo 'to be'. Diga 'I am' e depois a sua idade. Para compartilhar seu número de telefone, diga cada dígito um por um. Por exemplo, 555-1234 é cinco-cinco-cinco, um-dois-três-quatro.",
+      "ex": [
+        {
+          "en": "I am twenty-five years old.",
+          "mean": "É assim que você diz a sua idade."
+        },
+        {
+          "en": "My phone number is 555-4321.",
+          "mean": "É assim que você compartilha o seu número de telefone."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "one",
+      "mean": "número 1"
+    },
+    {
+      "en": "ten",
+      "mean": "número 10"
+    },
+    {
+      "en": "twenty",
+      "mean": "número 20"
+    },
+    {
+      "en": "fifty",
+      "mean": "número 50"
+    },
+    {
+      "en": "one hundred",
+      "mean": "número 100"
+    },
+    {
+      "en": "age",
+      "mean": "quantos anos você tem"
+    },
+    {
+      "en": "phone number",
+      "mean": "dígitos para ligar para alguém"
+    }
+  ],
+  "tip": "Pratique os números dizendo os preços das coisas que você vê quando for fazer compras! Além disso, diga o seu número de telefone em voz alta todos os dias para não esquecer.",
+  "quiz": [
+    {
+      "ask": "Escolha o número correto para 30",
+      "en": "I have ___ pens.",
+      "choices": [
+        "thirteen",
+        "thirty",
+        "three",
+        "third"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a maneira correta de dizer a idade",
+      "en": "I ___ twenty years old.",
+      "choices": [
+        "have",
+        "am",
+        "do",
+        "make"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha o número correto para 100",
+      "en": "The maximum score is ___.",
+      "choices": [
+        "ten",
+        "fifty",
+        "one hundred",
+        "one thousand"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a grafia correta para 15",
+      "en": "She is ___ years old.",
+      "choices": [
+        "fiveteen",
+        "fifteen",
+        "fifti",
+        "fivety"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta para contato telefônico",
+      "en": "What is your phone ___?",
+      "choices": [
+        "number",
+        "age",
+        "name",
+        "house"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha o número correto para 80",
+      "en": "He is ___ years old.",
+      "choices": [
+        "eight",
+        "eighty",
+        "eighteen",
+        "Eighty-eight"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

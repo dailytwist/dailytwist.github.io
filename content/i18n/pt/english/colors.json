@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-22",
+  "slug": "colors",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "🎨",
+  "title": "Cores e Como Descrever Coisas",
+  "summary": "Aprenda palavras básicas de cores em inglês. Pratique o uso de cores para descrever objetos do dia a dia.",
+  "sections": [
+    {
+      "h": "Cores Básicas",
+      "p": "As cores nos ajudam a descrever o mundo ao nosso redor. Em inglês, usamos o verbo 'to be' com as cores. Por exemplo, dizemos 'It is red' (É vermelho) ou 'The pen is blue' (A caneta é azul). As palavras de cor geralmente vêm antes dos substantivos, como 'a red car' (um carro vermelho), ou depois do verbo 'is', como 'The car is red' (O carro é vermelho).",
+      "ex": [
+        {
+          "en": "The apple is red.",
+          "mean": "A fruta tem uma cor vermelha."
+        },
+        {
+          "en": "The sky is blue.",
+          "mean": "O céu tem uma cor azul."
+        },
+        {
+          "en": "I have a yellow bag.",
+          "mean": "Minha bolsa é amarela."
+        }
+      ]
+    },
+    {
+      "h": "Perguntando sobre Cores",
+      "p": "Para perguntar sobre a cor de algo, usamos a pergunta 'What color is...?'. A resposta geralmente começa com 'It is' ou 'They are' seguido pela cor. Isso é muito útil ao fazer compras ou procurar suas coisas.",
+      "ex": [
+        {
+          "en": "What color is your car?",
+          "mean": "Perguntando sobre a cor de um carro."
+        },
+        {
+          "en": "It is black.",
+          "mean": "O carro tem uma cor preta."
+        },
+        {
+          "en": "What color are your shoes?",
+          "mean": "Perguntando sobre a cor dos sapatos."
+        }
+      ]
+    },
+    {
+      "h": "Cores no Plural",
+      "p": "Quando falamos de mais de uma coisa, mudamos 'is' para 'are'. Dizemos 'The cats are white' (Os gatos são brancos) ou 'The books are green' (Os livros são verdes). A palavra da cor continua a mesma, mesmo que haja muitas coisas.",
+      "ex": [
+        {
+          "en": "The flowers are yellow.",
+          "mean": "Mais de uma flor é amarela."
+        },
+        {
+          "en": "These pens are green.",
+          "mean": "Mais de uma caneta é verde."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "red",
+      "mean": "cor de sangue"
+    },
+    {
+      "en": "blue",
+      "mean": "cor do céu"
+    },
+    {
+      "en": "yellow",
+      "mean": "cor do sol"
+    },
+    {
+      "en": "green",
+      "mean": "cor da grama"
+    },
+    {
+      "en": "black",
+      "mean": "cor escura"
+    },
+    {
+      "en": "white",
+      "mean": "cor da neve"
+    },
+    {
+      "en": "What color",
+      "mean": "perguntando sobre a cor"
+    },
+    {
+      "en": "bag",
+      "mean": "coisa para carregar itens"
+    }
+  ],
+  "tip": "Olhe ao redor do seu quarto agora mesmo. Diga a cor de três coisas em voz alta em inglês, como 'The door is brown.'",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "The sun is ___.",
+      "choices": [
+        "blue",
+        "yellow",
+        "red"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "What ___ is your pen?",
+      "choices": [
+        "color",
+        "name",
+        "dog"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a resposta correta",
+      "en": "The grass is green. -> Grass is ___.",
+      "choices": [
+        "blue",
+        "black",
+        "green"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Snow is ___.",
+      "choices": [
+        "white",
+        "red",
+        "green"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha o verbo correto",
+      "en": "The flowers ___ yellow.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a frase correta",
+      "en": "Which sentence is correct?",
+      "choices": [
+        "The car is red.",
+        "Red is car the.",
+        "Car is the red."
+      ],
+      "answer_index": 0
+    }
+  ]
+}

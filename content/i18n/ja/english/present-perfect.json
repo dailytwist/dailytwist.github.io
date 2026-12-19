@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-26",
+  "slug": "present-perfect",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "✈️",
+  "title": "人生経験と最近のニュース：Ever、Already、Yet、Justの使い方",
+  "summary": "このレッスンでは、現在完了形を使って人生の経験や最近の出来事について話す方法を学びます。ever、already、yet、justという4つの特別な単語に注目しましょう。",
+  "sections": [
+    {
+      "h": "「Ever」を使った人生経験の表現",
+      "p": "これまでの人生経験について尋ねる疑問文には 'ever' を使います。「これまでの人生で一度でも」という意味になります。'ever' は主語のすぐ後、動詞の前に置きます。返答には通常 'have' や 'has' を使った現在完了形が使われ、「いいえ」と答えるときはよく 'never' を使います。",
+      "ex": [
+        {
+          "en": "Have you ever eaten sushi?",
+          "mean": "これまでの人生で、お寿司を食べたことがありますか？"
+        },
+        {
+          "en": "She has never traveled to another country.",
+          "mean": "彼女はこれまでに一度も海外に行ったことがありません。"
+        }
+      ]
+    },
+    {
+      "h": "「Already」と「Just」でスピード感を表現する",
+      "p": "予想よりも早く何かが起きたときは 'already' を使います。ごく最近完了したばかりの行動について話すときは 'just' を使います。どちらの単語も、通常は 'have' と動詞の間に挟むように置きます。",
+      "ex": [
+        {
+          "en": "I have already finished my homework.",
+          "mean": "予想よりも早くそれを終わらせました。"
+        },
+        {
+          "en": "He has just left the office.",
+          "mean": "彼は1、2分前に出かけたところです。"
+        }
+      ]
+    },
+    {
+      "h": "「Yet」を使って何かを待ち受ける",
+      "p": "まもなく起こると期待しているものの、まだ起きていないことについて話すときは、疑問文や否定文で 'yet' を使います。'yet' は常に文の最後に置かれます。",
+      "ex": [
+        {
+          "en": "Have you cooked dinner yet?",
+          "mean": "夕食を待っているのですが、もうできましたか？"
+        },
+        {
+          "en": "They haven't arrived yet.",
+          "mean": "彼らはまだここにいませんが、まもなく来る予定です。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "ever",
+      "mean": "いつの時点でも、かつて"
+    },
+    {
+      "en": "never",
+      "mean": "一度も…ない"
+    },
+    {
+      "en": "already",
+      "mean": "予想よりも早く"
+    },
+    {
+      "en": "just",
+      "mean": "たった今、ついさっき"
+    },
+    {
+      "en": "yet",
+      "mean": "これまでに、今に至るまで"
+    },
+    {
+      "en": "present perfect",
+      "mean": "have＋過去分詞"
+    },
+    {
+      "en": "experience",
+      "mean": "あなたのしたこと、行動"
+    }
+  ],
+  "tip": "「yet」は否定文や疑問文の最後尾に置きたがり、一方「just」や「already」は「have」のすぐ隣の心地よい真ん中ポジションが好きなことを覚えておこう！",
+  "quiz": [
+    {
+      "ask": "空欄に入る正しい単語を選んでください",
+      "en": "Have you ___ seen a kangaroo?",
+      "choices": [
+        "ever",
+        "yet",
+        "just",
+        "already"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでください",
+      "en": "I don't need a coffee, thanks. I have ___ had one.",
+      "choices": [
+        "yet",
+        "ever",
+        "already",
+        "never"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでください",
+      "en": "Where is Mark? He has ___ stepped out of the room.",
+      "choices": [
+        "yet",
+        "ever",
+        "just",
+        "never"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでください",
+      "en": "Has the bus arrived ___?",
+      "choices": [
+        "already",
+        "just",
+        "ever",
+        "yet"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでください",
+      "en": "We haven't decided where to go on holiday ___.",
+      "choices": [
+        "yet",
+        "already",
+        "just",
+        "ever"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでください",
+      "en": "She has ___ been to Paris, and she wants to go again.",
+      "choices": [
+        "yet",
+        "already",
+        "ever",
+        "just"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

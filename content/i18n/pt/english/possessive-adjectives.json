@@ -1,0 +1,144 @@
+{
+  "date": "2026-10-22",
+  "slug": "possessive-adjectives",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🎒",
+  "title": "Adjetivos Possessivos: Meu, Seu, Dele, Dela, Nosso, Dels",
+  "summary": "Aprenda a indicar a quem pertence algo usando palavras como meu, seu e dele. Elas deixam o seu inglês natural e claro.",
+  "sections": [
+    {
+      "h": "O que são Adjetivos Possessivos?",
+      "p": "Os adjetivos possessivos mostram a quem pertence alguma coisa. Nós colocamos essas palavras bem antes de um substantivo. Por exemplo, dizemos 'my pen' (minha caneta) ou 'your bag' (sua bolsa). Eles mudam dependendo de quem possui a coisa. Usamos 'my' para I (eu), 'your' para you (você), 'his' para um homem e 'her' para uma mulher.",
+      "ex": [
+        {
+          "en": "This is my book.",
+          "mean": "O livro pertence a mim."
+        },
+        {
+          "en": "Where is your coat?",
+          "mean": "O casaco pertence a você."
+        },
+        {
+          "en": "His car is red.",
+          "mean": "O carro pertence a ele."
+        },
+        {
+          "en": "Her name is Anna.",
+          "mean": "O nome pertence a ela."
+        }
+      ]
+    },
+    {
+      "h": "Falando sobre Animais, Grupos e Todo Mundo",
+      "p": "Usamos 'its' para animais ou coisas, como um cachorro ou um telefone. Usamos 'our' quando algo pertence a você e a mim juntos. Usamos 'their' quando algo pertence a um grupo de outras pessoas. Sempre combine a palavra com o dono, e não com o objeto.",
+      "ex": [
+        {
+          "en": "The dog wags its tail.",
+          "mean": "A cauda pertence ao cachorro."
+        },
+        {
+          "en": "This is our classroom.",
+          "mean": "A sala de aula pertence a nós."
+        },
+        {
+          "en": "Their house is big.",
+          "mean": "A casa pertence a eles."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "my",
+      "mean": "pertence a mim"
+    },
+    {
+      "en": "your",
+      "mean": "pertence a você"
+    },
+    {
+      "en": "his",
+      "mean": "pertence a um homem"
+    },
+    {
+      "en": "her",
+      "mean": "pertence a uma mulher"
+    },
+    {
+      "en": "its",
+      "mean": "pertence a um animal ou coisa"
+    },
+    {
+      "en": "our",
+      "mean": "pertence a nós"
+    },
+    {
+      "en": "their",
+      "mean": "pertence a eles"
+    }
+  ],
+  "tip": "Observe a pessoa que possui a coisa para escolher a palavra certa. Lembre-se: He = his, She = her, They = their!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I have a cat. ___ name is Luna.",
+      "choices": [
+        "His",
+        "Its",
+        "Her"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "You are a student. Where is ___ backpack?",
+      "choices": [
+        "your",
+        "my",
+        "our"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "John is here. This is ___ jacket.",
+      "choices": [
+        "her",
+        "their",
+        "his"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "Maria loves ___ new shoes.",
+      "choices": [
+        "its",
+        "her",
+        "his"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "We live in this city. ___ street is quiet.",
+      "choices": [
+        "their",
+        "your",
+        "our"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "The children are playing with ___ toys.",
+      "choices": [
+        "their",
+        "our",
+        "its"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

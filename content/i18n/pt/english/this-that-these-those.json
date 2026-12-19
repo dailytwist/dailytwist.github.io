@@ -1,0 +1,138 @@
+{
+  "date": "2026-10-22",
+  "slug": "this-that-these-those",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "👉",
+  "title": "This, That, These, Those",
+  "summary": "Aprenda a apontar para coisas que estão perto ou longe de você. Você também vai aprender a falar sobre uma coisa ou várias coisas.",
+  "sections": [
+    {
+      "h": "This e These (Perto)",
+      "p": "Use 'this' quando estiver falando de uma coisa que está perto de você. Por exemplo, uma caneta na sua mão. Use 'these' quando estiver falando de duas ou mais coisas que estão perto de você. Ambas as palavras são para coisas próximas ao seu corpo ou bem na sua frente.",
+      "ex": [
+        {
+          "en": "This is my coffee.",
+          "mean": "O café está na minha mão ou bem aqui."
+        },
+        {
+          "en": "These shoes are new.",
+          "mean": "Os sapatos estão nos meus pés agora mesmo."
+        }
+      ]
+    },
+    {
+      "h": "That e Those (Longe)",
+      "p": "Use 'that' quando estiver falando de uma coisa que está longe de você. Por exemplo, um carro lá no fim da rua. Use 'those' quando estiver falando de duas ou mais coisas que estão longe. Ambas as palavras são para coisas que você não consegue tocar facilmente.",
+      "ex": [
+        {
+          "en": "That is a big house.",
+          "mean": "A casa está lá longe."
+        },
+        {
+          "en": "Look at those birds in the tree.",
+          "mean": "Os pássaros estão lá no alto da árvore."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "this",
+      "mean": "uma coisa perto"
+    },
+    {
+      "en": "that",
+      "mean": "uma coisa longe"
+    },
+    {
+      "en": "these",
+      "mean": "muitas coisas perto"
+    },
+    {
+      "en": "those",
+      "mean": "muitas coisas longe"
+    },
+    {
+      "en": "near",
+      "mean": "perto de você"
+    },
+    {
+      "en": "far",
+      "mean": "não perto"
+    },
+    {
+      "en": "thing",
+      "mean": "um objeto"
+    }
+  ],
+  "tip": "Olhe para as suas mãos! Se você pode tocar, use 'this' ou 'these'. Se precisar apontar para longe, use 'that' ou 'those'.",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta para um item perto de você",
+      "en": "___ is my phone in my hand.",
+      "choices": [
+        "That",
+        "This",
+        "Those",
+        "These"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta para vários itens longe",
+      "en": "Look at ___ stars in the night sky.",
+      "choices": [
+        "this",
+        "that",
+        "those",
+        "these"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta para um item longe",
+      "en": "Whose car is ___ parked down the street?",
+      "choices": [
+        "that",
+        "these",
+        "this",
+        "those"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para vários itens perto de você",
+      "en": "I like ___ apples I am holding.",
+      "choices": [
+        "that",
+        "this",
+        "those",
+        "these"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Escolha a palavra correta para um objeto próximo",
+      "en": "Is ___ your jacket on the chair next to you?",
+      "choices": [
+        "these",
+        "this",
+        "those",
+        "that"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta para objetos no plural que estão longe",
+      "en": "I want to buy ___ shoes in the shop window across the street.",
+      "choices": [
+        "this",
+        "that",
+        "these",
+        "those"
+      ],
+      "answer_index": 3
+    }
+  ]
+}
