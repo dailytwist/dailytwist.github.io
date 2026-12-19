@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-26",
+  "slug": "past-continuous",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⏳",
+  "title": "過去についての話：過去進行形",
+  "summary": "過去の特定の時点に起きていた動作について話す方法を学びます。一日の出来事をより上手に語れるようになりますよ。",
+  "sections": [
+    {
+      "h": "過去進行形とは？",
+      "p": "過去進行形は、過去の特定の時点で継続中だった動作について話すときに使います。この時制を作るには、be動詞の過去形（wasまたはwere）に、動詞の原形に「-ing」をつけたものを組み合わせます。「I, he, she, it」には「was」を、「you, we, they」には「were」を使います。",
+      "ex": [
+        {
+          "en": "I was sleeping at 10 PM last night.",
+          "mean": "昨日の夜10時、私は眠っている最中だった。"
+        },
+        {
+          "en": "They were watching a movie at that time.",
+          "mean": "過去のその瞬間、彼らは映画を見ている真っ最中だった。"
+        }
+      ]
+    },
+    {
+      "h": "質問の作り方",
+      "p": "過去進行形で質問をするには、語順を変えます。「Was」または「Were」を最初に置き、その後に主語（youやheなど）、そして「-ing」のついた動詞を続けます。昨日のその時、誰が何タスクをしていたのか尋ねたいときにとても便利です。",
+      "ex": [
+        {
+          "en": "What were you doing at 8 o'clock?",
+          "mean": "過去のその時間にあなたがしていた行動を知りたい。"
+        },
+        {
+          "en": "Was she working late yesterday?",
+          "mean": "彼女は昨日、遅くまで仕事をする動作をしていたのだろうか？"
+        }
+      ]
+    },
+    {
+      "h": "否定文の作り方",
+      "p": "過去にしてい「なかった」ことを伝えるには、「was」や「were」のあとに「not」を付け加えるだけです。短縮形の「wasn't」や「weren't」を使うこともできます。勘違いを訂正したり、過去の行動をわかりやすく説明したりするときに役立ちます。",
+      "ex": [
+        {
+          "en": "I was not listening to music.",
+          "mean": "その時、私がしていたことに音楽を聴くことは含まれていなかった。"
+        },
+        {
+          "en": "They weren't paying attention.",
+          "mean": "その瞬間、彼らは見ていなかったし、聞いていなかった。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "was",
+      "mean": "isの過去形（I/he/she/it）"
+    },
+    {
+      "en": "were",
+      "mean": "areの過去形（you/we/they）"
+    },
+    {
+      "en": "-ing form",
+      "mean": "進行形を表す語尾"
+    },
+    {
+      "en": "in progress",
+      "mean": "今または当時起きている"
+    },
+    {
+      "en": "at that time",
+      "mean": "特定の瞬間に"
+    },
+    {
+      "en": "wasn't",
+      "mean": "wasではない"
+    },
+    {
+      "en": "weren't",
+      "mean": "wereではない"
+    }
+  ],
+  "tip": "「was/were ＋ 動詞-ing」という2つのパーツをいつも忘れないように！「was/were」はサポーター、「-ing」はアクションのエンジンだと思ってね！",
+  "quiz": [
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "I ___ reading a book when you called.",
+      "choices": [
+        "were",
+        "was",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "They ___ playing football at 4 PM.",
+      "choices": [
+        "was",
+        "is",
+        "were"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "What ___ you doing last night?",
+      "choices": [
+        "were",
+        "was",
+        "did"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "She wasn't ___ TV; she was studying.",
+      "choices": [
+        "watch",
+        "watched",
+        "watching"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "___ it raining when you went outside?",
+      "choices": [
+        "Was",
+        "Were",
+        "Did"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "We ___ sleeping when the phone rang.",
+      "choices": [
+        "wasn't",
+        "weren't",
+        "aren't"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

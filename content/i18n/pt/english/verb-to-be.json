@@ -1,0 +1,180 @@
+{
+  "date": "2026-10-21",
+  "slug": "verb-to-be",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🧩",
+  "title": "O verbo To Be: Am, Is, Are",
+  "summary": "O verbo 'to be' é o verbo mais importante do inglês. Aprenda quando usar am, is e are, e como fazer frases negativas e perguntas.",
+  "sections": [
+    {
+      "h": "Am, is, are",
+      "p": "Use 'am' apenas com I. Use 'is' com he, she, it e uma única pessoa ou coisa. Use 'are' com you, we, they e mais de uma pessoa ou coisa. Usamos o 'to be' para falar sobre nomes, idade, profissões, sentimentos, lugares e descrições.",
+      "ex": [
+        {
+          "en": "I am a student.",
+          "mean": "Dizendo o que você é."
+        },
+        {
+          "en": "She is happy today.",
+          "mean": "Descrevendo como uma mulher se sente."
+        },
+        {
+          "en": "They are at home.",
+          "mean": "Dizendo onde algumas pessoas estão."
+        }
+      ]
+    },
+    {
+      "h": "Formas contraídas",
+      "p": "Na fala e na escrita informal, costumamos juntar o pronome e o verbo: I'm, you're, he's, she's, it's, we're, they're. O significado é exatamente o mesmo, mas soa mais natural.",
+      "ex": [
+        {
+          "en": "I'm 25 years old.",
+          "mean": "Dizendo a sua idade (em inglês usamos o 'be' para idade)."
+        },
+        {
+          "en": "It's cold outside.",
+          "mean": "Descrevendo o clima."
+        },
+        {
+          "en": "We're friends.",
+          "mean": "Dizendo o que somos uns para os outros."
+        }
+      ]
+    },
+    {
+      "h": "Frases negativas",
+      "p": "Para formar a negativa, adicione 'not' depois de am, is ou are. As formas contraídas são 'I'm not', 'isn't' e 'aren't'. Não existe a forma contraída 'amn't'.",
+      "ex": [
+        {
+          "en": "I'm not tired.",
+          "mean": "Dizendo que você não está com cansaço."
+        },
+        {
+          "en": "He isn't a doctor.",
+          "mean": "Dizendo que um homem não tem essa profissão."
+        },
+        {
+          "en": "You aren't late.",
+          "mean": "Dizendo a alguém que eles chegaram na hora certa."
+        }
+      ]
+    },
+    {
+      "h": "Perguntas",
+      "p": "Para fazer uma pergunta, coloque am, is ou are antes do sujeito. Dê respostas curtas com o verbo: 'Yes, I am.' 'No, she isn't.' Em respostas curtas afirmativas, não use a forma contraída: diga 'Yes, I am', e não 'Yes, I'm'.",
+      "ex": [
+        {
+          "en": "Are you ready?",
+          "mean": "Perguntando se alguém está preparado."
+        },
+        {
+          "en": "Is it expensive?",
+          "mean": "Perguntando se algo custa caro."
+        },
+        {
+          "en": "Yes, it is.",
+          "mean": "Uma resposta curta afirmativa."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "am",
+      "mean": "be, com I"
+    },
+    {
+      "en": "is",
+      "mean": "be, com he/she/it"
+    },
+    {
+      "en": "are",
+      "mean": "be, com you/we/they"
+    },
+    {
+      "en": "isn't",
+      "mean": "is not"
+    },
+    {
+      "en": "aren't",
+      "mean": "are not"
+    },
+    {
+      "en": "happy",
+      "mean": "sentindo-se bem"
+    },
+    {
+      "en": "tired",
+      "mean": "precisando de descanso"
+    },
+    {
+      "en": "ready",
+      "mean": "preparado"
+    }
+  ],
+  "tip": "Lembre-se do padrão I-am, he-she-it-is, you-we-they-are. Diga como se fosse uma marolinha três vezes e vai grudar na sua cabeça.",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "I ___ from Brazil.",
+      "choices": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "My brothers ___ at school.",
+      "choices": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "It ___ a beautiful day.",
+      "choices": [
+        "am",
+        "are",
+        "is"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Passe para a negativa",
+      "en": "She ___ hungry.",
+      "choices": [
+        "not is",
+        "isn't",
+        "aren't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a pergunta correta",
+      "en": "Which question is correct?",
+      "choices": [
+        "You are tired?",
+        "Are you tired?",
+        "Is you tired?"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a resposta curta correta",
+      "en": "A: Are you a teacher? B: Yes, ___",
+      "choices": [
+        "I'm.",
+        "I am.",
+        "I is."
+      ],
+      "answer_index": 1
+    }
+  ]
+}
