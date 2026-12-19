@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-22",
+  "slug": "personal-pronouns",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "👥",
+  "title": "Pronomes Sujeito: Eu, Você, Ele, Ela, Ele/Ela (neutro), Nós, Eles/Elas",
+  "summary": "Aprenda a usar os pronomes sujeito em inglês. Essas palavras nos ajudam a falar sobre pessoas, animais e coisas com facilidade.",
+  "sections": [
+    {
+      "h": "Falando sobre Você e os Outros",
+      "p": "Quando você fala sobre si mesmo, use 'I'. Quando você fala com a pessoa na sua frente, use 'you'. Essas palavras são o início de muitas frases em inglês e são muito importantes para conversas do dia a dia.",
+      "ex": [
+        {
+          "en": "I am a student.",
+          "mean": "Falando sobre você mesmo"
+        },
+        {
+          "en": "You are my friend.",
+          "mean": "Falando com uma pessoa"
+        }
+      ]
+    },
+    {
+      "h": "Ele, Ela e 'It'",
+      "p": "Usamos 'he' para um homem ou menino. Usamos 'she' para uma mulher ou menina. Quando falamos sobre um animal ou uma coisa, usamos 'it'. Isso torna a fala e a escrita muito mais simples.",
+      "ex": [
+        {
+          "en": "He is a teacher.",
+          "mean": "Falando sobre um homem"
+        },
+        {
+          "en": "She is happy.",
+          "mean": "Falando sobre uma mulher"
+        },
+        {
+          "en": "It is a big dog.",
+          "mean": "Falando sobre um animal"
+        }
+      ]
+    },
+    {
+      "h": "Grupos de Pessoas e Coisas",
+      "p": "Use 'we' quando você faz parte de um grupo. Use 'they' quando você fala sobre outras pessoas, animais ou coisas em um grupo. Esses pronomes nos ajudam a falar sobre mais de uma pessoa ou coisa ao mesmo tempo.",
+      "ex": [
+        {
+          "en": "We are happy today.",
+          "mean": "Você e outras pessoas"
+        },
+        {
+          "en": "They are nice people.",
+          "mean": "Um grupo de outras pessoas"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "I",
+      "mean": "a pessoa que está falando"
+    },
+    {
+      "en": "You",
+      "mean": "a pessoa que está ouvindo"
+    },
+    {
+      "en": "He",
+      "mean": "uma pessoa do sexo masculino"
+    },
+    {
+      "en": "She",
+      "mean": "uma pessoa do sexo feminino"
+    },
+    {
+      "en": "It",
+      "mean": "uma coisa ou um animal"
+    },
+    {
+      "en": "We",
+      "mean": "eu e os outros"
+    },
+    {
+      "en": "They",
+      "mean": "mais de uma pessoa ou coisa"
+    }
+  ],
+  "tip": "Aponte para si mesmo para 'I' e para o seu amigo para 'you'. Conectar palavras a ações corporais ajuda seu cérebro a lembrá-las mais rápido!",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta para um homem.",
+      "en": "___ is a doctor.",
+      "choices": [
+        "She",
+        "He",
+        "It",
+        "They"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta para você mesmo.",
+      "en": "___ am learning English.",
+      "choices": [
+        "I",
+        "He",
+        "You",
+        "We"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para uma mulher.",
+      "en": "___ is my mother.",
+      "choices": [
+        "He",
+        "It",
+        "She",
+        "They"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a palavra correta para um gato.",
+      "en": "___ is sleeping.",
+      "choices": [
+        "You",
+        "He",
+        "They",
+        "It"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "Escolha a palavra correta para você e seu amigo.",
+      "en": "___ are going home.",
+      "choices": [
+        "We",
+        "He",
+        "She",
+        "It"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta para um grupo de pessoas.",
+      "en": "___ are playing football.",
+      "choices": [
+        "I",
+        "It",
+        "They",
+        "He"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

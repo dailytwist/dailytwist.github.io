@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-26",
+  "slug": "sports",
+  "cefr": "A2",
+  "cat": "vocab",
+  "emoji": "⚽",
+  "title": "プレイ、ゴー、ドゥ：スポーツの世界",
+  "summary": "play、go、doをさまざまなスポーツに合わせて使い分ける方法を学びましょう。趣味についての正しい文を作る練習ができます。",
+  "sections": [
+    {
+      "h": "playを使うとき",
+      "p": "チームスポーツやボールを使うゲームには動詞のplayを使います。こうしたスポーツには通常、勝敗があり、ボールを使い、チームでプレイします。たとえば、週末に友達とサッカーをするときはplay footballと言います。テニス、バスケットボール、コンピュータゲームなども同様です。",
+      "ex": [
+        {
+          "en": "I play football on Saturdays.",
+          "mean": "I take part in a football game every Saturday."
+        },
+        {
+          "en": "Do you play tennis?",
+          "mean": "Are you a tennis player?"
+        }
+      ]
+    },
+    {
+      "h": "goを使うとき",
+      "p": "-ingで終わるアクティビティには動詞のgoを使います。これらは通常、屋外で行うスポーツや激しく動き回るもので、一人または少人数で行うことがよくあります。たとえば、水泳（swimming）、ランニング（running）、サイクリング（cycling）などにはgoを使います。",
+      "ex": [
+        {
+          "en": "She likes to go swimming in summer.",
+          "mean": "She enjoys swimming when the weather is warm."
+        },
+        {
+          "en": "Let's go running this morning.",
+          "mean": "I want us to run together today."
+        }
+      ]
+    },
+    {
+      "h": "doを使うとき",
+      "p": "個人のエクササイズや武道には動詞のdoを使います。これらはボールを使わず、通常は-ingで終わらないフィットネス活動やスポーツです。たとえば、心身を強く健康に保つために、ヨガ（yoga）、空手（karate）、体操（gymnastics）などにはdoを使います。",
+      "ex": [
+        {
+          "en": "I do yoga every morning.",
+          "mean": "I practice yoga daily to feel relaxed."
+        },
+        {
+          "en": "He does judo at the school club.",
+          "mean": "He practices judo with his school."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "play",
+      "mean": "球技に使われる"
+    },
+    {
+      "en": "go",
+      "mean": "～ingの活動に使われる"
+    },
+    {
+      "en": "do",
+      "mean": "フィットネスや武道に使われる"
+    },
+    {
+      "en": "football",
+      "mean": "丸いボールを使うチームスポーツ"
+    },
+    {
+      "en": "swimming",
+      "mean": "水中を進むこと"
+    },
+    {
+      "en": "yoga",
+      "mean": "ストレッチやリラクゼーションの運動"
+    },
+    {
+      "en": "basketball",
+      "mean": "リングとボールを使うスポーツ"
+    }
+  ],
+  "tip": "覚えておいてね：球技は play、-ing で終わるスポーツは go、ジムや武道は do を使うよ！ ルールを声に出して3回言ってみよう！",
+  "quiz": [
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "I want to ___ basketball with my friends.",
+      "choices": [
+        "go",
+        "play",
+        "do"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "My brother likes to ___ swimming every weekend.",
+      "choices": [
+        "go",
+        "play",
+        "do"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "Do you ___ yoga to relax?",
+      "choices": [
+        "play",
+        "go",
+        "do"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "They ___ tennis on Tuesday evenings.",
+      "choices": [
+        "play",
+        "go",
+        "make"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "Let's ___ running in the park.",
+      "choices": [
+        "do",
+        "play",
+        "go"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "She wants to ___ karate after school.",
+      "choices": [
+        "play",
+        "do",
+        "go"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

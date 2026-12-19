@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-26",
+  "slug": "present-perfect-vs-past-simple",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "⏱️",
+  "title": "現在完了形 vs 過去形",
+  "summary": "過去形と現在完了形の使い分けを学びましょう。自分の人生経験や、過去に完了した出来事についてスムーズに話せるようになります。",
+  "sections": [
+    {
+      "h": "過去形：過去の完了した時点",
+      "p": "過去の特定の時点に起きた出来事について話すときは、過去形を使います。「昨日」「先週」「2010年」など、具体的な時間が一緒に使われるのが一般的です。動作はすでに完全に終わっており、今日の状態や結果よりも、いつ起きたかという点に焦点が置かれます。",
+      "ex": [
+        {
+          "en": "I visited Paris last year.",
+          "mean": "旅行は過去の特定の時期に起きており、すでに終わっている。"
+        },
+        {
+          "en": "She bought a new car yesterday.",
+          "mean": "動作が過去の特定のリズムで起きた。"
+        }
+      ]
+    },
+    {
+      "h": "現在完了形：人生の経験",
+      "p": "いつ起きたかを具体的に言わずに、これまでの人生経験について話すときは現在完了形を使います。haveまたはhasに動詞の過去分詞を組み合わせて表現します。正確な時間は重要ではなく、その経験が「今」の自分にとってどういう意味を持つかが大切です。",
+      "ex": [
+        {
+          "en": "I have visited Paris three times.",
+          "mean": "これは現在までの人生経験であり、正確な日付は問題ではない。"
+        },
+        {
+          "en": "She has lost her keys.",
+          "mean": "過去の出来事が現在の瞬間とつながっている。"
+        }
+      ]
+    },
+    {
+      "h": "選び方のヒントになる時間を示す言葉",
+      "p": "特定の言葉を手がかりにすると、正しい時制を選びやすくなります。「yesterday（昨日）」「ago（〜前）」「last（この前の）」などは過去形を示します。一方、「ever（これまでに）」「never（一度も〜ない）」「already（すでに）」「yet（まだ）」「just（ちょうど）」「since（〜以来）」「for（〜の間）」などは、過去と現在をつなぐため、通常は現在完了形を示します。",
+      "ex": [
+        {
+          "en": "Have you ever eaten sushi?",
+          "mean": "現在までの人生の中で、いつでもいいので経験があるか尋ねている。"
+        },
+        {
+          "en": "I haven't finished my homework yet.",
+          "mean": "まさにこの瞬間までまだ完了していない動作。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "past simple",
+      "mean": "完了した過去の時制"
+    },
+    {
+      "en": "present perfect",
+      "mean": "現在につながる過去"
+    },
+    {
+      "en": "experience",
+      "mean": "これまでに自分がしたこと"
+    },
+    {
+      "en": "yesterday",
+      "mean": "今日の前の日"
+    },
+    {
+      "en": "ever",
+      "mean": "人生のいつでも"
+    },
+    {
+      "en": "never",
+      "mean": "いかなる時も〜ない"
+    },
+    {
+      "en": "yet",
+      "mean": "今まで、現在まで"
+    },
+    {
+      "en": "already",
+      "mean": "予想よりも早く"
+    }
+  ],
+  "tip": "こう自問してみましょう。「いつ起きたかが重要か？」答えが「はい」なら過去形を使います。人生の中でそれが起きたという事実だけが大切なら、現在完了形を使いましょう。",
+  "quiz": [
+    {
+      "ask": "正しい動詞の形を選んでください",
+      "en": "I ___ to Spain in 2018.",
+      "choices": [
+        "have gone",
+        "went",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい動詞の形を選んでください",
+      "en": "She ___ never seen snow in her life.",
+      "choices": [
+        "has",
+        "did",
+        "was"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい時を表す言葉を選んでください",
+      "en": "Have you ___ eaten Mexican food?",
+      "choices": [
+        "yesterday",
+        "ago",
+        "ever"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい動詞の形を選んでください",
+      "en": "They ___ a great movie last night.",
+      "choices": [
+        "saw",
+        "have seen",
+        "see"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい文を選んでください",
+      "en": "Which sentence is correct for an unfinished action up to now?",
+      "choices": [
+        "I didn't eat breakfast yet.",
+        "I haven't eaten breakfast yet.",
+        "I don't eat breakfast yet."
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい動詞の形を選んでください",
+      "en": "He ___ lived in this city for five years.",
+      "choices": [
+        "did",
+        "has",
+        "had"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

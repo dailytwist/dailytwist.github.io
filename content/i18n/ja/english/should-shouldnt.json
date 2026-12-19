@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-26",
+  "slug": "should-shouldnt",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "💡",
+  "title": "アドバイス上手になろう：should と shouldn't の使い方",
+  "summary": "should と shouldn't を使って友達にアドバイスする方法を学びましょう。日常的な場面ですぐに使える役立つ提案の練習ができます。",
+  "sections": [
+    {
+      "h": "「should」を使うタイミング",
+      "p": "「should」は、相手に「〜するのがいいよ」とおすすめしたい時に使います。丁寧でフレンドリーな響きがあります。「should」の後には、必ず「to」をつけない動詞の原形が続きます。例えば、「You should sleep（寝たほうがいいよ）」や「She should eat fruit（彼女はフルーツを食べたほうがいいよ）」のように言います。相手が良い選択をする手助けになります。",
+      "ex": [
+        {
+          "en": "You should drink some water.",
+          "mean": "水分をとったほうがいい。"
+        },
+        {
+          "en": "He should study for the test.",
+          "mean": "彼は勉強したほうがいい。"
+        },
+        {
+          "en": "We should leave now.",
+          "mean": "私たちはいま出発したほうがいい。"
+        }
+      ]
+    },
+    {
+      "h": "「shouldn't」を使うタイミング",
+      "p": "「shouldn't」（should not の短縮形）は、何かをするのが「よくないこと（おすすめしないこと）」の時に使います。相手が失敗したり、ケガをしたりするのを防ぎたい時に使います。「should」と同じように、すぐ後ろに動詞の原形を置きます。例えば、「You shouldn't stay up late（夜更かししちゃダメだよ）」や「They shouldn't eat that（あれは食べないほうがいいよ）」などと言います。",
+      "ex": [
+        {
+          "en": "You shouldn't eat so much sugar.",
+          "mean": "砂糖をとりすぎるのはよくない。"
+        },
+        {
+          "en": "She shouldn't drive too fast.",
+          "mean": "スピードを出して運転するのは彼女にとって危険だ。"
+        },
+        {
+          "en": "They shouldn't watch TV all day.",
+          "mean": "一日中テレビを見ているのはよくない。"
+        }
+      ]
+    },
+    {
+      "h": "「should」を使ってアドバイスを求める",
+      "p": "どうすればいいか迷った時に、他の人にアドバイスを求めるためにも「should」使えます。文の最初に「Should」を置き、そのあとに「I」「we」「you」を続けます。そして、その後にメインの行動を表す言葉を置きます。",
+      "ex": [
+        {
+          "en": "Should I wear a jacket today?",
+          "mean": "ジャケットを着たほうがいいかな？"
+        },
+        {
+          "en": "What should we buy for dinner?",
+          "mean": "晩ごはん、何にしようか何かいいアイデアある？"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "should",
+      "mean": "いいアイデアだ、〜したほうがいい"
+    },
+    {
+      "en": "shouldn't",
+      "mean": "よくないアイデアだ、〜しないほうがいい"
+    },
+    {
+      "en": "advice",
+      "mean": "役立つ提案"
+    },
+    {
+      "en": "drink water",
+      "mean": "飲み水を用意する"
+    },
+    {
+      "en": "stay up late",
+      "mean": "夜遅くまで起きている"
+    },
+    {
+      "en": "wear a jacket",
+      "mean": "暖かい服を着る"
+    },
+    {
+      "en": "good idea",
+      "mean": "賢い選択、賢いやり方"
+    }
+  ],
+  "tip": "should や shouldn't の後ろの動詞の形は絶対に変わらないことを覚えておこう！go、eat、sleep のような、いつでもシンプルな動詞の原形を使おう。",
+  "quiz": [
+    {
+      "ask": "良いアドバイスに合う言葉を選ぼう",
+      "en": "You ___ eat more vegetables because they are healthy.",
+      "choices": [
+        "should",
+        "shouldn't",
+        "are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "悪いアドバイスに合う言葉を選ぼう",
+      "en": "He ___ touch that hot stove!",
+      "choices": [
+        "should",
+        "shouldn't",
+        "do"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "質問文を完成させよう",
+      "en": "___ I call a doctor?",
+      "choices": [
+        "Do",
+        "Are",
+        "Should"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "テストに向けた正しいアドバイスを選ぼう",
+      "en": "They ___ study tonight for the big exam tomorrow.",
+      "choices": [
+        "shouldn't",
+        "should",
+        "does"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "睡眠に関する正しいアドバイスを選ぼう",
+      "en": "You ___ go to bed so late on a school night.",
+      "choices": [
+        "should",
+        "shouldn't",
+        "can"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "雨の日の正しいアドバイスを選ぼう",
+      "en": "It is raining. We ___ take an umbrella.",
+      "choices": [
+        "should",
+        "shouldn't",
+        "am"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

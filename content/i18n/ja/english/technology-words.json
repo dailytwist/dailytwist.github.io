@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-26",
+  "slug": "technology-words",
+  "cefr": "A2",
+  "cat": "vocab",
+  "emoji": "📱",
+  "title": "日常のテクノロジー用語",
+  "summary": "私たちが毎日使う身近なテクノロジーの英単語を4つ学びましょう。スマホ、アプリ、充電器、パスワードについての話し方を練習します。",
+  "sections": [
+    {
+      "h": "スマートフォンとアプリ",
+      "p": "スマホは、友達に電話をかけたりメッセージを送ったりするためのデバイスです。アプリは、スマホの中にある小さなプログラムのことです。アプリを使ってゲームをしたり、音楽を聴いたり、写真を撮ったりできます。私たちは毎日スマホやアプリを使って、つながりを保っています。",
+      "ex": [
+        {
+          "en": "I need to buy a new phone.",
+          "mean": "別の携帯電話に買い換えたい。"
+        },
+        {
+          "en": "Can you download this app?",
+          "mean": "このプログラムをスマホに入れてください。"
+        }
+      ]
+    },
+    {
+      "h": "充電器",
+      "p": "充電器は、スマホに電気を供給するケーブルや機器のことです。スマホの充電が少なくなったら、また使えるようにするために充電器が必要です。コンセントとスマホに接続して使います。",
+      "ex": [
+        {
+          "en": "My phone battery is dead. Where is my charger?",
+          "mean": "スマホの充電が切れた。充電用のケーブルが必要だ。"
+        },
+        {
+          "en": "Do you have an iPhone charger?",
+          "mean": "iPhone用のケーブルを借りてもいいですか？"
+        }
+      ]
+    },
+    {
+      "h": "パスワード",
+      "p": "パスワードは、秘密の言葉や数字のことです。スマホを開いたり、アプリにログインしたりするときに使います。他の人に見られないように個人情報を守り、メッセージを見られないようにしてくれます。",
+      "ex": [
+        {
+          "en": "Type your password to unlock the screen.",
+          "mean": "スマホを見るには秘密の言葉を入力してください。"
+        },
+        {
+          "en": "I forgot my password.",
+          "mean": "暗証番号が思い出せない。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "phone",
+      "mean": "モバイル端末"
+    },
+    {
+      "en": "app",
+      "mean": "スマホのプログラム"
+    },
+    {
+      "en": "charger",
+      "mean": "充電ケーブル"
+    },
+    {
+      "en": "password",
+      "mean": "秘密の言葉"
+    },
+    {
+      "en": "battery",
+      "mean": "スマホの充電"
+    },
+    {
+      "en": "download",
+      "mean": "アプリを入手する"
+    },
+    {
+      "en": "unlock",
+      "mean": "画面ロックを解除する"
+    }
+  ],
+  "tip": "テクノロジー用語を付箋に書いて、実際のスマホやパソコンの充電器に貼っておくと、もっと早く覚えられますよ！",
+  "quiz": [
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "I use my ___ to call my mother every Sunday.",
+      "choices": [
+        "charger",
+        "phone",
+        "password",
+        "app"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "My battery is at 2%. Where is my ___?",
+      "choices": [
+        "charger",
+        "password",
+        "app",
+        "phone"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "You need to type your ___ to open this secure app.",
+      "choices": [
+        "phone",
+        "charger",
+        "password",
+        "battery"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "I want to download a new fitness ___ to count my steps.",
+      "choices": [
+        "password",
+        "charger",
+        "phone",
+        "app"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "Keep your ___ a secret so no one can open your device.",
+      "choices": [
+        "password",
+        "app",
+        "phone",
+        "charger"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "This small ___ helps me edit my photos easily.",
+      "choices": [
+        "charger",
+        "app",
+        "password",
+        "battery"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

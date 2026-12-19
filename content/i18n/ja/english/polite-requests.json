@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-26",
+  "slug": "polite-requests",
+  "cefr": "A2",
+  "cat": "phrases",
+  "emoji": "🙋",
+  "title": "丁寧なお願い：Could、Would、Mayの使い方",
+  "summary": "英語で丁寧にお願いする方法を学びましょう。日常生活で could、would、may を使いこなせるようになりますよ。",
+  "sections": [
+    {
+      "h": "丁寧な依頼を表すCouldの使い方",
+      "p": "「could」を使うと、何かを丁寧に頼むことができます。「can」と言うよりも柔らかく、親しみやすい響きになります。あまりよく知らない人と話すときや、お店やレストランなどで使うことができます。日常会話で非常によく使われ、とても役立つ表現です。",
+      "ex": [
+        {
+          "en": "Could you help me, please?",
+          "mean": "手伝っていただけますか。"
+        },
+        {
+          "en": "Could I have the menu?",
+          "mean": "メニューをいただけますでしょうか。"
+        }
+      ]
+    },
+    {
+      "h": "申し出や希望を表すWouldの使い方",
+      "p": "「would」を使うと、相手が何をしたいかについて丁寧に尋ねることができます。友人やお客様に食べ物、飲み物、あるいは手助けを提案するときには、よく「Would you like...?（〜はいかがですか？）」という表現を使います。とても丁寧で親切な話し方です。",
+      "ex": [
+        {
+          "en": "Would you like a cup of tea?",
+          "mean": "お茶はいかがですか。"
+        },
+        {
+          "en": "Would you open the window?",
+          "mean": "窓を開けていただけますか。"
+        }
+      ]
+    },
+    {
+      "h": "フォーマルな許可を表すMayの使い方",
+      "p": "「may」は、非常に丁寧あるいはフォーマルな表現で許可を求めたいときに使います。オフィスやホテル、あるいは先生や上司と話すときにぴったりです。「could」よりも少しお堅い響きですが、日常的に使われている表現です。",
+      "ex": [
+        {
+          "en": "May I use your phone?",
+          "mean": "お電話をお借りしてもよろしいでしょうか。"
+        },
+        {
+          "en": "May I come in?",
+          "mean": "入室してもよろしいでしょうか。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Could",
+      "mean": "～できたのに、～できた（丁寧な過去形）"
+    },
+    {
+      "en": "Would",
+      "mean": "（丁寧な申し出に使われる）"
+    },
+    {
+      "en": "May",
+      "mean": "とても丁寧な許可の表現"
+    },
+    {
+      "en": "Please",
+      "mean": "丁寧さを表す言葉"
+    },
+    {
+      "en": "Permission",
+      "mean": "何かを引き受ける時の返事"
+    },
+    {
+      "en": "Offer",
+      "mean": "手助けや食事を提供すること"
+    },
+    {
+      "en": "Formal",
+      "mean": "真面目で正しいこと"
+    }
+  ],
+  "tip": "「May」は大切な会議に着ていくきちんとしたスーツ、「Could」や「Would」は普段着のカジュアルな服、とイメージするとわかりやすいですよ！",
+  "quiz": [
+    {
+      "ask": "正しい丁寧語を選んでください",
+      "en": "___ you help me carry this heavy bag, please?",
+      "choices": [
+        "Could",
+        "Do",
+        "Are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "もっとも適切な丁寧な申し出を選んでください",
+      "en": "___ you like some water?",
+      "choices": [
+        "Do",
+        "Would",
+        "Can"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "許可を求めるフォーマルな表現を選んでください",
+      "en": "___ I leave the room now?",
+      "choices": [
+        "Must",
+        "Will",
+        "May"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "丁寧な疑問文を完成させてください",
+      "en": "Could I ___ the bill, please?",
+      "choices": [
+        "have",
+        "has",
+        "having"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "丁寧な申し出の正しい書き出しを選んでください",
+      "en": "Would you like ___ coffee?",
+      "choices": [
+        "an",
+        "a",
+        "some"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい丁寧な依頼表現を選んでください",
+      "en": "___ you please tell me the time?",
+      "choices": [
+        "Would",
+        "Could",
+        "Both are correct"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

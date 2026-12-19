@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-26",
+  "slug": "first-conditional",
+  "cefr": "B1",
+  "cat": "grammar",
+  "emoji": "🔮",
+  "title": "未来についての話：第一条件文（First Conditional）",
+  "summary": "起こりうる未来の状況とその結果について話す方法を学びます。日常生活での予定や約束を立てるときに役立ちます。",
+  "sections": [
+    {
+      "h": "第一条件文とは？",
+      "p": "第一条件文は、未来における現実的で可能性のある状況と、その結果どうなるかについて話すときに使います。例えば、「もし明日天気なら、公園に行きます」のように使います。この文は2つの部分から成り立っています。「if」を使う部分は現在形の動詞になり、結果を表す部分は「will」と動詞の原形を使います。",
+      "ex": [
+        {
+          "en": "If it rains, I will stay at home.",
+          "mean": "もし雨が降ったら、家にいる予定です。"
+        },
+        {
+          "en": "If you study hard, you will pass the test.",
+          "mean": "勉強すれば、試験に合格します。"
+        }
+      ]
+    },
+    {
+      "h": "文の順番",
+      "p": "意味を変えずに文の順番を入れ替えることができます。「if」の節が先に来る場合は、真ん中にカンマ（,）を置く必要があります。結果の節が先に来る場合は、カンマは不要です。どちらの言い方も、英語の話し言葉や書き言葉で非常によく使われ、自然です。",
+      "ex": [
+        {
+          "en": "If I wake up early, I will make coffee.",
+          "mean": "「if」の部分が先なので、カンマを使います。"
+        },
+        {
+          "en": "I will make coffee if I wake up early.",
+          "mean": "結果の部分が先なので、カンマは不要です。"
+        }
+      ]
+    },
+    {
+      "h": "否定文の作り方",
+      "p": "第一条件文では否定文を作ることもできます。「if」の部分を「don't」や「doesn't」で否定にしたり、結果の部分を「won't」で否定にしたりできます。起こらないかもしれないことについて話したいときに、とても便利です。",
+      "ex": [
+        {
+          "en": "If you don't hurry, we will miss the bus.",
+          "mean": "急がないと、バスに乗り遅れます。"
+        },
+        {
+          "en": "If I am tired tonight, I won't go to the party.",
+          "mean": "疲れているので、家にいます。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "first conditional",
+      "mean": "未来の結果を表す文法"
+    },
+    {
+      "en": "if",
+      "mean": "もし〜ならば"
+    },
+    {
+      "en": "will",
+      "mean": "未来の結果のために使われる"
+    },
+    {
+      "en": "won't",
+      "mean": "〜しないだろう"
+    },
+    {
+      "en": "result",
+      "mean": "次に起こること"
+    },
+    {
+      "en": "present tense",
+      "mean": "現在の状態を表す動詞の形"
+    },
+    {
+      "en": "comma",
+      "mean": "句読点のカンマ（,）"
+    }
+  ],
+  "tip": "公式を覚えましょう：「If ＋ 現在形, will ＋ 動詞の原形」。絶対におなじみの「if」のすぐ後ろに「will」を置かないでください。",
+  "quiz": [
+    {
+      "ask": "文を完成させるための正しい単語を選んでください",
+      "en": "If it ___ sunny tomorrow, we will go to the beach.",
+      "choices": [
+        "is",
+        "will be",
+        "be"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "文を完成させるための正しい単語を選んでください",
+      "en": "I will call you if I ___ any news.",
+      "choices": [
+        "will get",
+        "got",
+        "get"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "文を完成させるための正しいフレーズを選んでください",
+      "en": "If you don't eat breakfast, you ___ hungry later.",
+      "choices": [
+        "are",
+        "will be",
+        "were"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "文を完成させるための正しい単語を選んでください",
+      "en": "She will buy a new phone if she ___ enough money.",
+      "choices": [
+        "saves",
+        "will save",
+        "save"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "文を完成させるための正しいフレーズを選んでください",
+      "en": "If they miss the train, they ___ take a taxi.",
+      "choices": [
+        "take",
+        "took",
+        "will"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい文を選んでください",
+      "en": "Which sentence is grammatically correct?",
+      "choices": [
+        "If I will see him, I will say hello.",
+        "If I see him, I will say hello.",
+        "If I see him, I say hello tomorrow."
+      ],
+      "answer_index": 1
+    }
+  ]
+}

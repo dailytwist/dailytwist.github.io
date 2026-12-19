@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-26",
+  "slug": "imperatives",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🛑",
+  "title": "指示を出す：これをしよう！",
+  "summary": "命令形を使って人に何かをするよう伝える方法を学びます。簡単な道案内や命令の練習をしましょう。",
+  "sections": [
+    {
+      "h": "命令形とは？",
+      "p": "命令形は、誰かに何かをするよう指示するときに使います。とてもストレートな表現で、動詞の原形を使うだけです。「you」のような言葉を付け加える必要はありません。例えば、「You open the door」と言う代わりに、単に「Open the door」と言います。命令形は、レシピ、道案内、教室のルールなどで使われます。",
+      "ex": [
+        {
+          "en": "Open the window, please.",
+          "mean": "誰かに窓を開けてもらうよう頼む"
+        },
+        {
+          "en": "Sit down on the chair.",
+          "mean": "誰かに座るよう促す"
+        },
+        {
+          "en": "Listen to the teacher.",
+          "mean": "話している人に注意を向ける"
+        }
+      ]
+    },
+    {
+      "h": "否定の命令形",
+      "p": "誰かに「～してはいけない」と伝えるには、動詞の前に「Don't」を置きます。「Don't」は「Do not」の短縮形です。安全ルールや警告にとても便利で、家庭、職場、道路などで使えます。",
+      "ex": [
+        {
+          "en": "Don't touch that hot pan!",
+          "mean": "熱いフライパンに手を触れない"
+        },
+        {
+          "en": "Don't park your car here.",
+          "mean": "この場所に車を駐車してはいけない"
+        },
+        {
+          "en": "Don't be late for class.",
+          "mean": "時間通りに到着する"
+        }
+      ]
+    },
+    {
+      "h": "指示を丁寧にする",
+      "p": "命令形は、時々少しきつく聞こえることがあります。丁寧にするには、通常、文の最初か最後に「please」という言葉を添えます。「please」を加えることで、相手も気持ちよく手伝ってくれます。",
+      "ex": [
+        {
+          "en": "Please help me with this bag.",
+          "mean": "丁寧な表現で手助けを求める"
+        },
+        {
+          "en": "Turn off the lights, please.",
+          "mean": "部屋を暗くしてほしいという丁寧な頼み"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "imperative",
+      "mean": "命令や指示"
+    },
+    {
+      "en": "verb",
+      "mean": "動詞"
+    },
+    {
+      "en": "don't",
+      "mean": "～するな"
+    },
+    {
+      "en": "please",
+      "mean": "丁寧な言葉"
+    },
+    {
+      "en": "turn left",
+      "mean": "左側に行く"
+    },
+    {
+      "en": "stop",
+      "mean": "動かない"
+    },
+    {
+      "en": "open",
+      "mean": "開いた状態にする"
+    },
+    {
+      "en": "listen",
+      "mean": "注意して聞く"
+    }
+  ],
+  "tip": "料理のレシピ本やビデオゲームを思い浮かべてみてください。次に何をすべきかを伝えるために、必ず短い動作を表す言葉が使われています！",
+  "quiz": [
+    {
+      "ask": "正しい指示を選ぼう",
+      "en": "___ the door, it is cold outside.",
+      "choices": [
+        "Close",
+        "Closing",
+        "Closes"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい禁止の指示を選ぼう",
+      "en": "___ run in the hospital corridor.",
+      "choices": [
+        "Not",
+        "Don't",
+        "No"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "丁寧な頼み方を完成させよう",
+      "en": "Please ___ quiet during the test.",
+      "choices": [
+        "are",
+        "is",
+        "be"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "レシピにぴったりの動詞を選ぼう",
+      "en": "___ the eggs in a bowl.",
+      "choices": [
+        "Mix",
+        "Mixes",
+        "Mixed"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい警告を選ぼう",
+      "en": "___ feed the animals at the zoo.",
+      "choices": [
+        "No",
+        "Not",
+        "Don't"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "運転時の正しい指示を選ぼう",
+      "en": "___ at the red traffic light.",
+      "choices": [
+        "Go",
+        "Stop",
+        "Walk"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

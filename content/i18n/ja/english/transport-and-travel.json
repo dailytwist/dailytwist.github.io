@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-26",
+  "slug": "transport-and-travel",
+  "cefr": "A2",
+  "cat": "vocab",
+  "emoji": "✈️",
+  "title": "旅行と交通",
+  "summary": "英語でお出かけや移動について話す方法を学びましょう。乗り物や旅行に関する新しい単語が見つかります。",
+  "sections": [
+    {
+      "h": "道路での移動",
+      "p": "道路を移動するときは、さまざまな言葉を使います。車は少人数のお出かけに便利です。バスはもっと大きくて、たくさんの人を乗せます。タクシーは、お金を払って目的地まで連れていってもらう車です。",
+      "ex": [
+        {
+          "en": "I go to work by bus every morning.",
+          "mean": "私は毎日バスを使って仕事に通っています。"
+        },
+        {
+          "en": "Let us take a taxi to the hotel.",
+          "mean": "宿泊先まで運転してもらうために、車をレンタルするべきです。"
+        },
+        {
+          "en": "My father drives a red car.",
+          "mean": "彼は赤い小さな乗り物を運転しています。"
+        }
+      ]
+    },
+    {
+      "h": "電車と駅",
+      "p": "電車は金属の線路の上を走ります。他の町や都市へ旅行するのに最適です。駅に行って切符を買い、電車を待ちます。",
+      "ex": [
+        {
+          "en": "The train leaves at nine o'clock.",
+          "mean": "その列車は9:00に出発します。"
+        },
+        {
+          "en": "We need to buy our tickets now.",
+          "mean": "すぐに乗車券を買わなければなりません。"
+        }
+      ]
+    },
+    {
+      "h": "空を飛ぶ",
+      "p": "遠くの別の国に行きたいときは、空港に行きます。飛行機は空を飛び、世界中へとても速く連れていってくれます。",
+      "ex": [
+        {
+          "en": "She works at the airport.",
+          "mean": "彼女の仕事場は、飛行機が離着陸する場所にあります。"
+        },
+        {
+          "en": "I am flying to Spain tomorrow.",
+          "mean": "私は翌日、飛行機でスペインに向かいます。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "car",
+      "mean": "道路を走る乗り物"
+    },
+    {
+      "en": "bus",
+      "mean": "多くの乗客を乗せる大きな乗り物"
+    },
+    {
+      "en": "taxi",
+      "mean": "料金を払って利用するレンタル車"
+    },
+    {
+      "en": "train",
+      "mean": "鉄道交通"
+    },
+    {
+      "en": "ticket",
+      "mean": "乗車券"
+    },
+    {
+      "en": "station",
+      "mean": "電車に乗る場所"
+    },
+    {
+      "en": "airport",
+      "mean": "飛行機の場所"
+    },
+    {
+      "en": "airplane",
+      "mean": "空を飛ぶ乗り物"
+    }
+  ],
+  "tip": "新しい交通の単語の横に小さな絵を描くと、より早く覚えられるようになりますよ！",
+  "quiz": [
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "We wait for the train at the train ___.",
+      "choices": [
+        "station",
+        "car",
+        "airport"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "I need to buy a ___ before I get on the bus.",
+      "choices": [
+        "taxi",
+        "ticket",
+        "road"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "An ___ flies high in the sky.",
+      "choices": [
+        "car",
+        "bus",
+        "airplane"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "My family has a small blue ___ to drive to the shop.",
+      "choices": [
+        "car",
+        "station",
+        "ticket"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "We take a ___ when we need a quick ride in the city.",
+      "choices": [
+        "train",
+        "taxi",
+        "airport"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "Planes take off and land at the ___.",
+      "choices": [
+        "bus stop",
+        "station",
+        "airport"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

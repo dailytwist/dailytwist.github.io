@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-22",
+  "slug": "alphabet-and-spelling",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "🔤",
+  "title": "O Alfabeto Inglês e a soletração",
+  "summary": "Nesta lição, você vai aprender os nomes das letras em inglês. Você também vai aprender a soletrar o seu nome.",
+  "sections": [
+    {
+      "h": "O Alfabeto Inglês",
+      "p": "O alfabeto inglês tem vinte e seis letras. Há cinco vogais (A, E, I, O, U) e vinte e uma consoantes. Cada letra tem um nome especial. Quando as pessoas perguntam o seu nome em inglês, geralmente você precisa soletrá-lo em voz alta, letra por letra, para que elas possam anotá-lo corretamente.",
+      "ex": [
+        {
+          "en": "A, B, C, D, E are the first five letters.",
+          "mean": "O começo do alfabeto."
+        },
+        {
+          "en": "My name is Anna. A-N-N-A.",
+          "mean": "Como dizer e soletrar um nome."
+        }
+      ]
+    },
+    {
+      "h": "Como soletrar o seu nome",
+      "p": "Quando alguém pergunta 'How do you spell your name?', você diz cada letra uma por uma. Ouça com atenção os nomes das letras. Por exemplo, a letra 'I' soa como 'eye', e a letra 'Y' soa como 'why'. Pratique dizer o seu nome devagar.",
+      "ex": [
+        {
+          "en": "How do you spell that?",
+          "mean": "Por favor, me diga as letras."
+        },
+        {
+          "en": "It is J-O-H-N.",
+          "mean": "A soletração do nome John."
+        }
+      ]
+    },
+    {
+      "h": "Perguntas úteis",
+      "p": "No dia a dia, as pessoas frequentemente precisam de ajuda com a soletração. Você pode pedir para alguém repetir as letras se falar rápido demais. Frases educadas ajudam você a se comunicar claramente ao conhecer novos amigos, fazer check-in em um hotel ou falar ao telefone.",
+      "ex": [
+        {
+          "en": "Can you spell that, please?",
+          "mean": "Por favor, me dê as letras."
+        },
+        {
+          "en": "Could you repeat that slowly?",
+          "mean": "Diga de novo com mais calma."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "alphabet",
+      "mean": "todas as letras de A a Z"
+    },
+    {
+      "en": "letter",
+      "mean": "A, B, C, etc."
+    },
+    {
+      "en": "spell",
+      "mean": "dizer as letras em ordem"
+    },
+    {
+      "en": "name",
+      "mean": "como você é chamado"
+    },
+    {
+      "en": "vowel",
+      "mean": "A, E, I, O, U"
+    },
+    {
+      "en": "consonant",
+      "mean": "outras letras"
+    },
+    {
+      "en": "ask",
+      "mean": "quer saber"
+    },
+    {
+      "en": "repeat",
+      "mean": "dizer de novo"
+    }
+  ],
+  "tip": "Pratique soletrar o seu próprio nome e o nome dos seus amigos todos os dias. Dite as letras em voz alta para lembrar dos sons delas.",
+  "quiz": [
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "How do you ___ your name?",
+      "choices": [
+        "spell",
+        "read",
+        "write"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "There are twenty-six letters in the English ___.",
+      "choices": [
+        "book",
+        "alphabet",
+        "number"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a letra correta",
+      "en": "Which of these is a vowel?",
+      "choices": [
+        "B",
+        "Z",
+        "A"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "Escolha a pergunta correta",
+      "en": "When you do not understand, you say: 'Can you ___ that, please?'",
+      "choices": [
+        "spell",
+        "sing",
+        "run"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "Escolha o significado correto",
+      "en": "What does 'repeat' mean?",
+      "choices": [
+        "go home",
+        "say again",
+        "write down"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "Escolha a palavra correta",
+      "en": "My ___ is Maria.",
+      "choices": [
+        "pen",
+        "table",
+        "name"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "date": "2026-10-26",
+  "slug": "have-to-must",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "📋",
+  "title": "義務を表す have to と must",
+  "summary": "ルールや、どうしてもやらなければならないことについて話す方法を学びましょう。have to と must のちょっとした違いを発見します。",
+  "sections": [
+    {
+      "h": "Have To の使い方",
+      "p": "何かことがルールである場合、have to を使います。他の人や法律があなたのためにこのルールを作っています。例えば、上司や学校がルールを作ります。he、she、it の場合は形を変えて has to にします。否定文では、don't have to や doesn't have to を使います。",
+      "ex": [
+        {
+          "en": "I have to work on Monday.",
+          "mean": "仕事だから働かなければならない。"
+        },
+        {
+          "en": "She has to wear a uniform.",
+          "mean": "彼女の学校では制服の着用が義務付けられている。"
+        },
+        {
+          "en": "You don't have to pay.",
+          "mean": "無料です。"
+        }
+      ]
+    },
+    {
+      "h": "Must の使い方",
+      "p": "話し手が「とても重要だ」と考えているときには must を使います。外からのルールではなく、自分自身の気持ちから来ることが多いです。must は I、you、he、she などのすべての代名詞で同じ形です。否定形は mustn't で、何かをしてはいけないという強い禁止を意味します。",
+      "ex": [
+        {
+          "en": "I must call my mother today.",
+          "mean": "どうしてもこれをやりたい。"
+        },
+        {
+          "en": "You must see this movie!",
+          "mean": "強くおすすめします。"
+        },
+        {
+          "en": "We mustn't be late.",
+          "mean": "時間通りに着くことが非常に重要だ。"
+        }
+      ]
+    },
+    {
+      "h": "Have To と Must の違い",
+      "p": "日常会話では、ネイティブスピーカーは have to と must を似たような感覚で使うことがよくあります。しかし、have to は多くの場合、外の世界からの一般的なルールを表すということを覚えておいてください。一方 must は、強い個人的な感情や、貼り紙などに書かれた厳しいルールを表すことがよくあります。",
+      "ex": [
+        {
+          "en": "I have to clean my room.",
+          "mean": "両親がそれをやるように言っている。"
+        },
+        {
+          "en": "I must clean my room.",
+          "mean": "すごく汚れていると感じるので掃除したい。"
+        }
+      ]
+    },
+    {
+      "h": "Have To を使った疑問文",
+      "p": "ルールについて尋ねる疑問文には、よく have to を使います。現在形の疑問文を作るには do や does を使います。日常的なルールについて尋ねるとき、疑問文で must を使うことは通常ありません。",
+      "ex": [
+        {
+          "en": "Do you have to work tomorrow?",
+          "mean": "今日は仕事の日ですか？"
+        },
+        {
+          "en": "What time does she have to leave?",
+          "mean": "彼女の出発指定時刻はいつですか？"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "have to",
+      "mean": "外的な義務"
+    },
+    {
+      "en": "has to",
+      "mean": "he/she に対する義務"
+    },
+    {
+      "en": "don't have to",
+      "mean": "必要ない"
+    },
+    {
+      "en": "must",
+      "mean": "強い義務"
+    },
+    {
+      "en": "mustn't",
+      "mean": "禁止"
+    },
+    {
+      "en": "rule",
+      "mean": "法律や指示"
+    },
+    {
+      "en": "uniform",
+      "mean": "特別な作業服"
+    }
+  ],
+  "tip": "mustn't は「してはいけない」という意味ですが、don't have to は「しなくてもいい（選択権がある）」という意味になるので覚えておきましょう。",
+  "quiz": [
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "I ___ finish this report today. My boss said it is urgent.",
+      "choices": [
+        "have to",
+        "has to",
+        "don't have to"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "Tomorrow is Saturday, so I ___ get up early.",
+      "choices": [
+        "must",
+        "don't have to",
+        "mustn't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "She ___ wear a coat. It is very cold outside.",
+      "choices": [
+        "have to",
+        "has to",
+        "don't have to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "You ___ touch that wire! It is dangerous.",
+      "choices": [
+        "must",
+        "mustn't",
+        "have to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "___ you have to work on weekends?",
+      "choices": [
+        "Does",
+        "Do",
+        "Are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "This food is delicious. You ___ try it!",
+      "choices": [
+        "must",
+        "mustn't",
+        "has to"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

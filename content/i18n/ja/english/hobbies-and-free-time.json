@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-26",
+  "slug": "hobbies-and-free-time",
+  "cefr": "A2",
+  "cat": "vocab",
+  "emoji": "⚽",
+  "title": "趣味について話そう",
+  "summary": "自由な時間に何をするのが好きか、その話し方を学びます。簡単な単語を使って、お気に入りのアクティビティをシェアできるようになりましょう。",
+  "sections": [
+    {
+      "h": "「Like + 〜ing」の使い方",
+      "p": "趣味について話すとき、よく「like（好き）」という動詞のあとに「ing」で終わる動作を表す言葉を続けます。これは、週末や仕事の後に何をして楽しんでいるかを伝えるのにぴったりの表現です。例えば、サッカーが好きなら「I like playing football.」と言います。動作を表す単語には、必ず忘れずに「ing」をつけましょう。",
+      "ex": [
+        {
+          "en": "I like reading books in the evening.",
+          "mean": "夜に本を見たり読んだりするのが好きです。"
+        },
+        {
+          "en": "She likes listening to music.",
+          "mean": "彼女は歌や音楽を聴くのが好きです。"
+        }
+      ]
+    },
+    {
+      "h": "「Play」と「Do」の使い分け",
+      "p": "趣味の内容によって、使う動作の言葉が異なります。サッカーやテニスのようなチームスポーツやボールを使うゲームには「play」を使います。ヨガや空手のような、ボールを使わない個人的な運動やアクティビティには「do」を使います。「play」と「do」のどちらを使うべきかわかると、英語がとても自然に聞こえるようになります。",
+      "ex": [
+        {
+          "en": "I play tennis with my friend on Saturdays.",
+          "mean": "毎週土曜日に、友達と一緒にテニスをします。"
+        },
+        {
+          "en": "He does yoga to relax after work.",
+          "mean": "彼は仕事の後にリラックスするためにヨガをします。"
+        }
+      ]
+    },
+    {
+      "h": "趣味について質問する",
+      "p": "他の人の自由な時間の過ごし方について尋ねるときは、「What do you like doing?」や「Do you like...?」という質問を使います。これは、新しく出会った人と会話を始めるための親しみやすい方法です。「Yes, I do」や「No, I don't」と答えたあとに、自分の趣味について簡単な詳細を付け加えましょう。",
+      "ex": [
+        {
+          "en": "What do you like doing on the weekend?",
+          "mean": "土曜日と日曜日に好きな過ごし方を教えてください。"
+        },
+        {
+          "en": "Do you like cooking?",
+          "mean": "料理を作るのは好きですか？"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "hobby",
+      "mean": "趣味、余暇の活動"
+    },
+    {
+      "en": "like",
+      "mean": "楽しむ"
+    },
+    {
+      "en": "play",
+      "mean": "スポーツやゲームをする"
+    },
+    {
+      "en": "do",
+      "mean": "活動を行う"
+    },
+    {
+      "en": "reading",
+      "mean": "本を読むこと"
+    },
+    {
+      "en": "cooking",
+      "mean": "料理を作ること"
+    },
+    {
+      "en": "weekend",
+      "mean": "土曜日と日曜日"
+    },
+    {
+      "en": "music",
+      "mean": "心地よい音"
+    }
+  ],
+  "tip": "毎週やっていることを3つ書き出してみましょう。眠る前に「I like...」を使って、声に出して言ってみてくださいね。",
+  "quiz": [
+    {
+      "ask": "正しい単語を選びましょう",
+      "en": "I like ___ tennis with my brother.",
+      "choices": [
+        "play",
+        "playing",
+        "plays"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選びましょう",
+      "en": "Do you like ___ books?",
+      "choices": [
+        "read",
+        "reads",
+        "reading"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選びましょう",
+      "en": "She ___ yoga every morning.",
+      "choices": [
+        "does",
+        "plays",
+        "likes"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい質問を選びましょう",
+      "en": "___ do you like doing in your free time?",
+      "choices": [
+        "Where",
+        "What",
+        "Who"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選びましょう",
+      "en": "We ___ football on Sunday.",
+      "choices": [
+        "do",
+        "play",
+        "go"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい答えを選びましょう",
+      "en": "Yes, I ___.",
+      "choices": [
+        "do",
+        "like",
+        "playing"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

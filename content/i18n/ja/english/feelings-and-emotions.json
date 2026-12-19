@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-26",
+  "slug": "feelings-and-emotions",
+  "cefr": "A2",
+  "cat": "vocab",
+  "emoji": "😊",
+  "title": "今日の気分はどう？",
+  "summary": "英語で自分の気持ちや感情を表現する方法を学びましょう。自分や相手の気分について、簡単な質問をしたり答えたりできるようになります。",
+  "sections": [
+    {
+      "h": "自分の気持ちを伝える",
+      "p": "今どんな気持ちかを言うときは、be動詞（am, is, are）に感情を表す言葉を続けます。たとえば「I am happy（嬉しい）」や「I am tired（疲れた）」のように使います。過去のことについて話したいときは、代わりに「was」や「were」を使いましょう。こうした文を使えば、友達や家族に毎日の気分を分かってもらえます。",
+      "ex": [
+        {
+          "en": "I am happy today.",
+          "mean": "今、気分がいいよ。"
+        },
+        {
+          "en": "She is sad because it is raining.",
+          "mean": "彼女は雨のせいで機嫌が良くない。"
+        },
+        {
+          "en": "We were tired after work.",
+          "mean": "私たちは昨日仕事をした後、すっかりエネルギーを使い果たしてしまった。"
+        }
+      ]
+    },
+    {
+      "h": "気持ちを尋ねる",
+      "p": "相手の気分を知りたいときは、「How are you?」や「How do you feel?」と聞いてみましょう。他の人について尋ねるときは、「How is he?」や「How is she?」を使います。これらの丁寧な質問は、友達や家族、同僚に会ったとき、みんな毎日使っています。",
+      "ex": [
+        {
+          "en": "How are you today?",
+          "mean": "今のあなたの気持ちを教えて。"
+        },
+        {
+          "en": "How does he feel?",
+          "mean": "彼の感情はどうなっているのだろう？"
+        },
+        {
+          "en": "Are you okay?",
+          "mean": "気分はどうですか？"
+        }
+      ]
+    },
+    {
+      "h": "よく使われる感情の言葉",
+      "p": "さまざまな気分を表すのに便利な言葉がたくさんあります。「happy（嬉しい）」や「excited（ワクワクする）」のようにポジティブな言葉もあれば、「angry（怒っている）」や「sad（悲しい）」のようにネガティブな感情を示す言葉もあります。また、睡眠が必要なときの「tired（疲れた）」や、水分が欲しいときの「thirsty（喉が渇いた）」など、体の状態を表すこともできます。",
+      "ex": [
+        {
+          "en": "He is angry with the noise.",
+          "mean": "彼は大きな音のせいで腹を立てている。"
+        },
+        {
+          "en": "I am excited for the trip.",
+          "mean": "休暇に出かけるのが楽しみでとても嬉しい。"
+        },
+        {
+          "en": "They are hungry now.",
+          "mean": "彼らは食べ物を食べたがっている。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "happy",
+      "mean": "気分がいい"
+    },
+    {
+      "en": "sad",
+      "mean": "落ち込んでいる"
+    },
+    {
+      "en": "tired",
+      "mean": "睡眠が必要"
+    },
+    {
+      "en": "angry",
+      "mean": "怒っている"
+    },
+    {
+      "en": "excited",
+      "mean": "とても嬉しい"
+    },
+    {
+      "en": "hungry",
+      "mean": "お腹が空いている"
+    },
+    {
+      "en": "thirsty",
+      "mean": "喉が渇いている"
+    },
+    {
+      "en": "worried",
+      "mean": "緊張している"
+    }
+  ],
+  "tip": "ノートに簡単な絵文字の顔を描いて、その横に英語の単語を書いてみましょう。イラストを見ることで、脳が感情をより早く覚えられるようになります。",
+  "quiz": [
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "I ran for one hour, so now I am ___.",
+      "choices": [
+        "happy",
+        "tired",
+        "angry"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい質問を選んでください",
+      "en": "___ are you feeling today?",
+      "choices": [
+        "How",
+        "What",
+        "Who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "She has no food and her stomach hurts. She is ___.",
+      "choices": [
+        "thirsty",
+        "excited",
+        "hungry"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい動詞を選んでください",
+      "en": "Yesterday, we ___ very happy at the party.",
+      "choices": [
+        "are",
+        "were",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "He got a new job and a big smile. He is ___.",
+      "choices": [
+        "sad",
+        "worried",
+        "happy"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい答えを選んでください",
+      "en": "A: How are you? B: I ___ fine, thank you.",
+      "choices": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

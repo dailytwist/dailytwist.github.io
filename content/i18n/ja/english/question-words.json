@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-26",
+  "slug": "question-words",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "❓",
+  "title": "質問のしかた：「なに」「どこ」「いつ」「だれ」「なぜ」「どのように」",
+  "summary": "英語で大切な情報を尋ねるための疑問詞の使い方を学びます。日常会話で使える簡単な質問文を作ってみましょう。",
+  "sections": [
+    {
+      "h": "What、Where、When",
+      "p": "'what'は物事について尋ねる時に使います。'where'は場所について尋ねる時に使います。'when'は時間や曜日について尋ねる時に使います。知りたい情報を得るために、これらの疑問詞は文のいちばん最初、動詞の前に置きます。",
+      "ex": [
+        {
+          "en": "What is your name?",
+          "mean": "物事や事実を尋ねる。"
+        },
+        {
+          "en": "Where do you live?",
+          "mean": "場所について尋ねる。"
+        },
+        {
+          "en": "When is your birthday?",
+          "mean": "時間について尋ねる。"
+        }
+      ]
+    },
+    {
+      "h": "Who、Why、How",
+      "p": "'who'は人物について尋ねる時に使います。'why'は理由を尋ねる時に使い、答える時は通常'because'を使います。'how'は物事のやり方や、気分や健康状態について尋ねる時に使います。",
+      "ex": [
+        {
+          "en": "Who is that man?",
+          "mean": "人物について尋ねる。"
+        },
+        {
+          "en": "Why are you happy?",
+          "mean": "理由を尋ねる。"
+        },
+        {
+          "en": "How are you today?",
+          "mean": "健康や気分について尋ねる。"
+        }
+      ]
+    },
+    {
+      "h": "質問文の作り方",
+      "p": "質問文の正しい語順を覚えましょう。まずは疑問詞から始めて、次に'do'や'does'、'is'などの助動詞を置き、そのあとに主語とメインのアクションを続けます。こうすることで、相手に言いたいことがはっきりと伝わります。",
+      "ex": [
+        {
+          "en": "Where do you work?",
+          "mean": "疑問詞に、doと主語を組み合わせた形。"
+        },
+        {
+          "en": "How do you make this?",
+          "mean": "物事のやり方について尋ねる。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "What",
+      "mean": "物事について尋ねる"
+    },
+    {
+      "en": "Where",
+      "mean": "場所について尋ねる"
+    },
+    {
+      "en": "When",
+      "mean": "時間について尋ねる"
+    },
+    {
+      "en": "Who",
+      "mean": "人物について尋ねる"
+    },
+    {
+      "en": "Why",
+      "mean": "理由を尋ねる"
+    },
+    {
+      "en": "How",
+      "mean": "方法や様子について尋ねる"
+    },
+    {
+      "en": "Question word",
+      "mean": "質問のはじまり"
+    }
+  ],
+  "tip": "5W1Hを意識してみましょう。小さなカードに書いて毎朝見るようにすると、しっかり覚えられますよ。",
+  "quiz": [
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "___ is your favorite color?",
+      "choices": [
+        "What",
+        "Where",
+        "Who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "___ do you live?",
+      "choices": [
+        "When",
+        "Where",
+        "Why"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "___ is your English teacher?",
+      "choices": [
+        "Where",
+        "What",
+        "Who"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "___ do you go to sleep?",
+      "choices": [
+        "When",
+        "Who",
+        "How"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "___ are you sad?",
+      "choices": [
+        "How",
+        "Why",
+        "What"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "___ do you spell this word?",
+      "choices": [
+        "Who",
+        "What",
+        "How"
+      ],
+      "answer_index": 2
+    }
+  ]
+}
