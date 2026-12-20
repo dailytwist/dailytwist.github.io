@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-25",
+  "slug": "making-plans-with-friends",
+  "cefr": "A2",
+  "cat": "phrases",
+  "emoji": "🎉",
+  "title": "دعوة الآخرين: القبول والرفض",
+  "summary": "في هذا الدرس، ستتعلم كيف تدعو أصدقاءك للقيام ببعض الأنشطة. ستتمرن أيضاً على كيفية القبول أو الرفض بأدب.",
+  "sections": [
+    {
+      "h": "كيف توجه دعوة",
+      "p": "عندما ترغب في دعوة شخص ما لمشاركتك شيئاً، استخدم عبارة 'Would you like to...' أو 'Do you want to...'. تُعد هذه الطرق شائعة جداً ومؤدبة لدعوة صديق لحضور فيلم، أو تناول العشاء، أو الذهاب إلى حفلة. احرص دائماً على الابتسام والتحلي بالود عند توجيه الدعوة!",
+      "ex": [
+        {
+          "en": "Would you like to come to my party?",
+          "mean": "دعوة شخص ما بحرارة للانضمام إلى حفلتك"
+        },
+        {
+          "en": "Do you want to grab a coffee tomorrow?",
+          "mean": "دعوة صديق لتناول القهوة معاً"
+        }
+      ]
+    },
+    {
+      "h": "كيف تقبل الدعوة بأدب",
+      "p": "عندما يدعوك شخص ما وتكون متفرغاً، يجب أن تقبل بسعادة. قل شكراً أولاً! يمكنك استخدام عبارات مثل 'I'd love to' أو 'That sounds great' لتظهر حماسك لدعوته.",
+      "ex": [
+        {
+          "en": "I'd love to! Thank you.",
+          "mean": "الموافقة بحماس"
+        },
+        {
+          "en": "That sounds great! What time?",
+          "mean": "الموافقة والسؤال عن الموعد"
+        }
+      ]
+    },
+    {
+      "h": "كيف ترفض الدعوة بأدب",
+      "p": "أحياناً قد تعتذر عن الذهاب. عندما تحتاج إلى قول لا، كن مهذباً للغاية حتى لا تجرح مشاعر صديقك. ابدأ دائماً بشكره، ثم قدم سبباً بسيطاً مثل انشغالك، واعتذر.",
+      "ex": [
+        {
+          "en": "I'm sorry, I'm busy that day.",
+          "mean": "الاعتذار لوجود ارتباطات أخرى لديك"
+        },
+        {
+          "en": "Thank you, but I can't make it.",
+          "mean": "طريقة مؤدبة لرفض الدعوة"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Would you like to",
+      "mean": "دعوة مؤدبة"
+    },
+    {
+      "en": "Do you want to",
+      "mean": "دعوة عادية"
+    },
+    {
+      "en": "I'd love to",
+      "mean": "القبول بسعادة"
+    },
+    {
+      "en": "That sounds great",
+      "mean": "إظهار الحماس"
+    },
+    {
+      "en": "I'm sorry",
+      "mean": "اعتذار مهذب"
+    },
+    {
+      "en": "I'm busy",
+      "mean": "لدي خطط أخرى"
+    },
+    {
+      "en": "Thank you",
+      "mean": "إظهار الامتنان"
+    }
+  ],
+  "tip": "قل دائماً 'شكراً' قبل أن تقبل أو ترفض أي دعوة، فهذا يظهر تقديرك لدعوة صديقك لك!",
+  "quiz": [
+    {
+      "ask": "اختر الطريقة الأفضل لدعوة صديق.",
+      "en": "___ you like to go to the cinema tonight?",
+      "choices": [
+        "Would",
+        "Do",
+        "Are",
+        "Can"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة لإكمال العبارة.",
+      "en": "I'd love ___! Thank you.",
+      "choices": [
+        "go",
+        "to",
+        "too",
+        "do"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الطريقة المؤدبة للرفض.",
+      "en": "I'm sorry, I'm ___ that day.",
+      "choices": [
+        "free",
+        "good",
+        "busy",
+        "nice"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر العبارة المناسبة لإظهار الحماس.",
+      "en": "___ sounds great!",
+      "choices": [
+        "This",
+        "It",
+        "What",
+        "That"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "أكمل الدعوة العادية.",
+      "en": "___ you want to grab lunch?",
+      "choices": [
+        "Do",
+        "Would",
+        "Are",
+        "Did"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الرد المناسب على الاعتذار.",
+      "en": "That's okay, maybe ___ time!",
+      "choices": [
+        "next",
+        "other",
+        "future",
+        "later"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-25",
+  "slug": "object-pronouns",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🎁",
+  "title": "ضمائر المفعول به: أنا، أنت، هو، هي، هو/هي غير العاقل، نحن، هم",
+  "summary": "تعلم كيف تستخدم ضمائر المفعول به في اللغة الإنجليزية. هذه الكلمات تحل محل الأشخاص والأشياء بعد أفعال الحركة.",
+  "sections": [
+    {
+      "h": "ما هي ضمائر المفعول به؟",
+      "p": "نحن نستخدم ضمائر الفاعل مثل I و he و she قبل الفعل. ولكن عندما يقع الفعل على شخص ما أو شيء ما، فإننا نستخدم ضمائر المفعول به مثل me و him و her بعد الفعل. فهي تجعل جُملنا أقصر وأكثر طبيعية بكثير.",
+      "ex": [
+        {
+          "en": "I love my dog. I feed it every day.",
+          "mean": "نستخدم 'it' لنحل محل 'my dog' بعد الفعل"
+        },
+        {
+          "en": "Sarah is my friend. I like her a lot.",
+          "mean": "نستخدم 'her' لنحل محل 'Sarah' بعد الفعل"
+        }
+      ]
+    },
+    {
+      "h": "الضمائر المفردة: Me, You, Him, Her, It",
+      "p": "استخدم 'me' لنفسك، و 'you' للشخص الذي يستمع إليك، و 'him' للمذكر، و 'her' المؤنث، و 'it' للحيوان أو الشيء. فهي تأتي دائماً بعد فعل الحركة أو بعد حروف الجر مثل with أو to أو for.",
+      "ex": [
+        {
+          "en": "Can you help me please?",
+          "mean": "طلب المساعدة من شخص آخر للمتكلم"
+        },
+        {
+          "en": "John is nice. I work with him.",
+          "mean": "استخدام 'him' بعد حرف الجر 'with'"
+        },
+        {
+          "en": "Where is my phone? I need it.",
+          "mean": "استخدام 'it' للحديث عن الهاتف"
+        }
+      ]
+    },
+    {
+      "h": "الضمائر الجمع: Us و Them",
+      "p": "استخدم 'us' عندما يقع الفعل عليك وعلى أشخاص آخرين. واستخدم 'them' عندما يقع الفعل على شخصين أو حيوانات أو أشياء أو أكثر. وكتماماً مثل ضمائر المفرد، تأتي هذه دائماً بعد الفعل أو حرف الجر.",
+      "ex": [
+        {
+          "en": "Our teacher gives us a lot of homework.",
+          "mean": "المعلم يعطي الواجب للمتكلم وآخرين"
+        },
+        {
+          "en": "Those shoes are cool. I want them.",
+          "mean": "استخدام 'them' للحديث عن حذاء جمع"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "me",
+      "mean": "ضمير المفعول به العائد على I"
+    },
+    {
+      "en": "you",
+      "mean": "ضمير المفعول به العائد على you"
+    },
+    {
+      "en": "him",
+      "mean": "ضمير المفعول به العائد على he"
+    },
+    {
+      "en": "her",
+      "mean": "ضمير المفعول به العائد على she"
+    },
+    {
+      "en": "it",
+      "mean": "ضمير المفعول به العائد على الأشياء"
+    },
+    {
+      "en": "us",
+      "mean": "ضمير المفعول به العائد على we"
+    },
+    {
+      "en": "them",
+      "mean": "ضمير المفعول به العائد على they"
+    }
+  ],
+  "tip": "تخيل أن ضمائر المفعول به هي المستقبلة للفعل. فالفاعل يقوم بالفل، والمفعول به يتلقاه!",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Mary is talking to ___.",
+      "choices": [
+        "he",
+        "him",
+        "they"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I have a new cat. I love ___ very much.",
+      "choices": [
+        "it",
+        "her",
+        "us"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Can you help ___? I cannot carry this bag.",
+      "choices": [
+        "she",
+        "they",
+        "me"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "My parents are cooking dinner for ___.",
+      "choices": [
+        "we",
+        "us",
+        "he"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Look at those birds! Can you see ___?",
+      "choices": [
+        "them",
+        "it",
+        "him"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Tom is my best friend. I play tennis with ___ every weekend.",
+      "choices": [
+        "she",
+        "they",
+        "him"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

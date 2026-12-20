@@ -1,63 +1,72 @@
+- horoscopes 2026-12-20
 ::warning::Gemini models available: gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts, gemma-4-26b-a4b-it, gemma-4-31b-it, gemini-flash-latest, gemini-flash-lite-latest, gemini-pro-latest, gemini-2.5-pro, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3-pro-image-preview, gemini-3-pro-image, nano-banana-pro-preview, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-lite-image, gemini-nano-banana-2.1, gemini-nano-banana-3, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-omni-flash-preview, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, gemini-helium, gemini-4-helium, lyria-3-clip-preview
 ::warning::using Gemini model: gemini-3.5-flash-lite
+  saved content/horoscopes/2026-12-20.json
+- trivia 2026-12-20
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+  saved content/trivia/2026-12-20.json
+  saved content/i18n/es/horoscopes/2026-12-20.json
+  saved content/i18n/es/trivia/2026-12-20.json
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/names/lucas.json
-  saved content/i18n/pt/names/amine.json
-  saved content/i18n/pt/names/oliver.json
+  saved content/i18n/fr/horoscopes/2026-12-20.json
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+  saved content/i18n/fr/trivia/2026-12-20.json
+  saved content/i18n/de/horoscopes/2026-12-20.json
+  saved content/i18n/de/trivia/2026-12-20.json
+  saved content/i18n/pt/horoscopes/2026-12-20.json
+  saved content/i18n/pt/trivia/2026-12-20.json
+  saved content/i18n/pt/articles/real-madrid-history-legacy-and-global-appeal.json
+  saved content/i18n/it/horoscopes/2026-12-20.json
+  saved content/i18n/it/trivia/2026-12-20.json
+  JSON was broken, asking once more
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 2/4 in 20s
+::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
+::warning::translate horoscopes/2026-12-20.json -> ja failed: translated JSON has a different structure
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
+  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 2/4 in 20s
+  saved content/i18n/ja/trivia/2026-12-20.json
+  saved content/i18n/ja/names/zayd.json
+  saved content/i18n/ar/horoscopes/2026-12-20.json
+  saved content/i18n/ar/trivia/2026-12-20.json
+  saved content/i18n/ar/guides/birthday-february-23.json
+::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
+  JSON was broken, asking once more
+::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
+  saved content/i18n/ja/horoscopes/2026-12-20.json
+  saved content/i18n/ja/names/enzo.json
+  saved content/i18n/ja/names/fatima.json
+  saved content/i18n/ar/guides/birthday-february-21.json
+  saved content/i18n/ar/english/prepositions-of-time.json
+  saved content/i18n/ar/english/shopping.json
+::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
   JSON was broken, asking once more
   JSON was broken, asking once more
   JSON was broken, asking once more
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
-  saved content/i18n/ja/english/past-continuous.json
-  saved content/i18n/ja/names/malik.json
-  saved content/i18n/ja/names/salma.json
-  saved content/i18n/ar/guides/birthday-february-18.json
-  saved content/i18n/ar/guides/birthday-march-1.json
-  saved content/i18n/ar/guides/birthday-march-2.json
+  saved content/i18n/ja/names/oscar.json
+  saved content/i18n/ja/names/kaito.json
+  saved content/i18n/ja/names/rafael.json
+  saved content/i18n/ar/english/will-future.json
+  saved content/i18n/ar/english/at-the-hotel.json
+  saved content/i18n/ar/english/possessive-s.json
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/names/mohamed.json
-  saved content/i18n/pt/names/omar.json
-  saved content/i18n/pt/articles/why-do-cats-knead-the-science-and-affection-behind-paws.json
   JSON was broken, asking once more
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
-  saved content/i18n/ja/names/julian.json
-  saved content/i18n/ja/names/sota.json
-  saved content/i18n/ja/names/jacob.json
-  saved content/i18n/ar/guides/birthday-march-6.json
-  saved content/i18n/ar/guides/birthday-february-28.json
-  saved content/i18n/ar/guides/birthday-february-27.json
-  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
-::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/articles/how-does-soap-work-the-real-science-of-cleaning.json
-  saved content/i18n/pt/articles/arnold-schwarzenegger-bodybuilding-to-blockbusters.json
-  saved content/i18n/pt/english/greetings-and-introductions.json
   JSON was broken, asking once more
-::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
-  saved content/i18n/ja/names/aicha.json
-  saved content/i18n/ja/names/achraf.json
-  saved content/i18n/ja/names/aymane.json
-  saved content/i18n/ar/guides/birthday-march-5.json
-  saved content/i18n/ar/guides/birthday-february-19.json
-  saved content/i18n/ar/guides/birthday-february-24.json
-::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/english/present-simple.json
-  saved content/i18n/pt/english/verb-to-be.json
-  saved content/i18n/pt/names/sofia.json
-  JSON was broken, asking once more
-::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: Expecting ',' delimiter: line 27 column 242 (char 3109)
-  saved content/i18n/ja/names/hamid.json
-  saved content/i18n/ja/names/jamal.json
-  saved content/i18n/ja/names/pedro.json
-  AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
-  saved content/i18n/ar/guides/birthday-february-25.json
-  saved content/i18n/ar/guides/birthday-march-4.json
-  saved content/i18n/ar/guides/birthday-february-26.json
+  saved content/i18n/ja/names/khadija.json
+  saved content/i18n/ja/names/haruto.json
+  saved content/i18n/ja/names/jack.json
+  saved content/i18n/ar/english/object-pronouns.json
+  saved content/i18n/ar/english/adverbs-of-frequency.json
+  saved content/i18n/ar/english/making-plans-with-friends.json
   AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
   AI call failed (HTTP Error 503: Service Unavailable { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "status": "UNAVAILABLE" } }), retry 1/4 in 10s
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> es failed: translated JSON has a different structure
-  saved content/i18n/pt/names/adam.json
-  saved content/i18n/pt/names/yasmine.json
-  saved content/i18n/pt/articles/harry-kane-the-journey-of-a-modern-football-legend.json
 ::warning::translate articles/who-is-anthony-joshua-the-heavyweight-champion-s-journey.json -> it failed: translated JSON has a different structure
-  saved content/i18n/ja/names/ren.json
+  saved content/i18n/ja/names/william.json
+  saved content/i18n/ja/names/maryam.json
+  saved content/i18n/ja/names/yuto.json
+  saved content/i18n/ar/english/phone-calls.json
+  saved content/i18n/ar/english/at-the-airport.json
 Agent finished.

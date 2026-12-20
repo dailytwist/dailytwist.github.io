@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-20",
+  "title": "Test de trivia diario del 20 de diciembre de 2026",
+  "questions": [
+    {
+      "category": "Geografía",
+      "question": "¿Qué país cuenta con la segunda superficie terrestre más grande del mundo?",
+      "options": [
+        "Estados Unidos",
+        "Brasil",
+        "Canadá",
+        "China"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Canadá cubre un área total de aproximadamente 9,98 millones de kilómetros cuadrados, lo que lo sitúa solo por detrás de Rusia."
+    },
+    {
+      "category": "Ciencia",
+      "question": "¿Cuál es el símbolo químico del elemento oro?",
+      "options": [
+        "Go",
+        "Au",
+        "Ag",
+        "Gd"
+      ],
+      "answer_index": 1,
+      "fun_fact": "El símbolo 'Au' proviene de la palabra en latín 'aurum', que significa 'brillante amanecer'."
+    },
+    {
+      "category": "Historia",
+      "question": "¿Durante qué dinastía antigua comenzó principalmente la construcción de la Gran Muralla China?",
+      "options": [
+        "Dinastía Qin",
+        "Dinastía Ming",
+        "Dinastía Han",
+        "Dinastía Tang"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Aunque la dinastía Ming construyó las secciones más famosas y mejor conservadas, las primeras grandes murallas fueron ordenadas por el emperador Qin Shi Huang en el siglo III a. C."
+    },
+    {
+      "category": "Películas y cultura pop",
+      "question": "¿Qué película de animación estrenada en 2001 está protagonizada por un ogro gruñón que emprende una misión para rescatar a una princesa?",
+      "options": [
+        "Monsters, Inc.",
+        "Shrek",
+        "Ice Age",
+        "Toy Story 2"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Shrek ganó el primer premio Óscar a la mejor película de animación en la 74.ª edición de los premios de la Academia."
+    },
+    {
+      "category": "Comida",
+      "question": "¿Qué condimento tradicional japonés se elabora a partir de soja fermentada, cebada y koji de arroz?",
+      "options": [
+        "Tofu",
+        "Tempeh",
+        "Miso",
+        "Natto"
+      ],
+      "answer_index": 2,
+      "fun_fact": "La pasta de miso es un ingrediente básico de la cocina japonesa, famosa sobre todo por utilizarse para preparar la reconfortante sopa de miso."
+    },
+    {
+      "category": "Animales",
+      "question": "¿Cuál es el animal terrestre más rápido del mundo en distancias cortas?",
+      "options": [
+        "Berrendo",
+        "Galgo",
+        "León",
+        "Guepardo"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Un guepardo puede acelerar de 0 a 60 millas por hora en solo tres segundos, alcanzando velocidades máximas de hasta 70 mph."
+    },
+    {
+      "category": "Deportes",
+      "question": "¿Cuántos jugadores hay sobre el hielo de un mismo equipo de hockey sobre hielo durante el juego reglamentario estándar, excluyendo al portero?",
+      "options": [
+        "5",
+        "6",
+        "4",
+        "3"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Un equipo estándar juega con cinco patinadores (tres delanteros y dos defensas) más un portero, lo que hace un total de seis jugadores por equipo sobre el hielo."
+    },
+    {
+      "category": "Idioma",
+      "question": "¿Qué término lingüístico se utiliza para designar una palabra que suena igual que otra pero tiene un significado y origen diferentes, sin importar su ortografía?",
+      "options": [
+        "Acrónimo",
+        "Homónimo",
+        "Antónimo",
+        "Sinónimo"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Estrictamente hablando, los homónimos comparten la misma grafía o pronunciación, mientras que los homófonos comparten la pronunciación y los homógrafos comparten la grafía."
+    },
+    {
+      "category": "Espacio",
+      "question": "¿Cuál es el planeta más pequeño de nuestro sistema solar por masa y volumen?",
+      "options": [
+        "Mercurio",
+        "Neptuno",
+        "Venus",
+        "Marte"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Mercurio es solo un poco más grande que la Luna de la Tierra y es el que orbita más cerca del Sol."
+    },
+    {
+      "category": "Geografía",
+      "question": "¿En qué país se encuentra elif lago Baikal, el lago de agua dulce más profundo del mundo?",
+      "options": [
+        "Canadá",
+        "Mongolia",
+        "Kazajistán",
+        "Rusia"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Al albergar aproximadamente el 20% del agua dulce superficial no congelada del mundo, el lago Baikal también se considera el lago de agua dulce más antiguo del planeta."
+    }
+  ]
+}
