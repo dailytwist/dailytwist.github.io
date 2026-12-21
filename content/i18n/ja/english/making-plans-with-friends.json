@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-25",
+  "slug": "making-plans-with-friends",
+  "cefr": "A2",
+  "cat": "phrases",
+  "emoji": "🎉",
+  "title": "人を誘う：YESとNOの言い方",
+  "summary": "このレッスンでは、友達を遊びなどに誘う方法を学びます。また、丁寧な「はい」や「いいえ」の答え方も練習しましょう。",
+  "sections": [
+    {
+      "h": "お誘いの方法",
+      "p": "誰かを何かに誘いたい時は、「Would you like to...」や「Do you want to...」を使います。これらは、映画やディナー、パーティーに友達を誘う際によく使われる、とても自然で丁寧な表現です。誘う時はいつも笑顔で、フレンドリーに接しましょう！",
+      "ex": [
+        {
+          "en": "Would you like to come to my party?",
+          "mean": "パーティーに丁寧に誘う"
+        },
+        {
+          "en": "Do you want to grab a coffee tomorrow?",
+          "mean": "友達をコーヒーに誘う"
+        }
+      ]
+    },
+    {
+      "h": "丁寧に引き受ける方法",
+      "p": "友達から誘われて予定が空いているなら、喜んで引き受けましょう。まずは「ありがとう」とお礼を言います！「I'd love to（ぜひ行きたいです）」や「That sounds great（楽しそうだね）」といったフレーズを使って、誘ってもらえて嬉しい気持ちを伝えましょう。",
+      "ex": [
+        {
+          "en": "I'd love to! Thank you.",
+          "mean": "ワクワクしながら「はい」と答える"
+        },
+        {
+          "en": "That sounds great! What time?",
+          "mean": "「はい」と答えて時間を尋ねる"
+        }
+      ]
+    },
+    {
+      "h": "丁寧に断る方法",
+      "p": "どうしても行けない時もありますよね。断る時は、友達の気持ちを傷つけないよう、とても丁寧に接しましょう。まずは誘ってくれたことへの感謝から始めます。それから、忙しいなどの簡単な理由を添えて、ごめんねと伝えましょう。",
+      "ex": [
+        {
+          "en": "I'm sorry, I'm busy that day.",
+          "mean": "ほかの予定があって断る"
+        },
+        {
+          "en": "Thank you, but I can't make it.",
+          "mean": "誘いを断る時の丁寧な表現"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Would you like to",
+      "mean": "丁寧なお誘い"
+    },
+    {
+      "en": "Do you want to",
+      "mean": "カジュアルなお誘い"
+    },
+    {
+      "en": "I'd love to",
+      "mean": "喜んで引き受ける"
+    },
+    {
+      "en": "That sounds great",
+      "mean": "ワクワク感を伝える"
+    },
+    {
+      "en": "I'm sorry",
+      "mean": "丁寧な謝罪"
+    },
+    {
+      "en": "I'm busy",
+      "mean": "ほかの予定がある"
+    },
+    {
+      "en": "Thank you",
+      "mean": "感謝を表す"
+    }
+  ],
+  "tip": "誘いを受ける時も断る時も、まずは「ありがとう」と言いましょう。誘ってくれたことへの感謝の気持ちが伝わりますよ！",
+  "quiz": [
+    {
+      "ask": "友達を誘うのに最も適した表現を選んでください。",
+      "en": "___ you like to go to the cinema tonight?",
+      "choices": [
+        "Would",
+        "Do",
+        "Are",
+        "Can"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "フレーズを完成させる正しい言葉を選んでください。",
+      "en": "I'd love ___! Thank you.",
+      "choices": [
+        "go",
+        "to",
+        "too",
+        "do"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "丁寧な断り方を選んでください。",
+      "en": "I'm sorry, I'm ___ that day.",
+      "choices": [
+        "free",
+        "good",
+        "busy",
+        "nice"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "ワクワク感を表現する正しいフレーズを選んでください。",
+      "en": "___ sounds great!",
+      "choices": [
+        "This",
+        "It",
+        "What",
+        "That"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "カジュアルなお誘いの表現を完成させてください。",
+      "en": "___ you want to grab lunch?",
+      "choices": [
+        "Do",
+        "Would",
+        "Are",
+        "Did"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "断られたときの正しい返事を選んでください。",
+      "en": "That's okay, maybe ___ time!",
+      "choices": [
+        "next",
+        "other",
+        "future",
+        "later"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

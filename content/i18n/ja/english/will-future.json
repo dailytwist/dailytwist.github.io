@@ -1,0 +1,164 @@
+{
+  "date": "2026-10-25",
+  "slug": "will-future",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🔮",
+  "title": "「will」を使って未来について話そう",
+  "summary": "「will」を使って、その場の思いつきの決定、約束、予測をする方法を学びましょう。まだ起きていないことについても、簡単に話せるようになりますよ。",
+  "sections": [
+    {
+      "h": "その場の思いつきの決定",
+      "p": "「will」は、まさに今、話しているその瞬間に何かを決めるときに使います。例えば、誰かに質問されて、その場で即座に答えを出すようなときです。I、you、she、theyなどの代名詞の後ろでは、短縮形の「'll」をよく使います。友達や家族と話すときに、自然で親しみやすい響きになりますよ。",
+      "ex": [
+        {
+          "en": "I'm hungry. I will make a sandwich.",
+          "mean": "今ちょうど何かを作ろうと決めたところです。"
+        },
+        {
+          "en": "The phone is ringing. I'll get it!",
+          "mean": "まさにこの瞬間に電話に出ると決めています。"
+        },
+        {
+          "en": "It's cold in here. I'll close the window.",
+          "mean": "部屋を暖めようとパッと決断しています。"
+        }
+      ]
+    },
+    {
+      "h": "約束",
+      "p": "「will」は、未来に何かを必ずすると相手に伝えるときにも使います。自分が親切で、誠実で、頼りになることを示したいときにとてもよく使われます。友達を助けること、あとで電話をすること、秘密を守ることを約束できますね。否定形は「will not」または「won't」です。",
+      "ex": [
+        {
+          "en": "I will help you with your homework tomorrow.",
+          "mean": "あなたをサポートしに行くことを約束します。"
+        },
+        {
+          "en": "Don't worry, I won't tell anyone your secret.",
+          "mean": "この情報を絶対に守ることを約束します。"
+        },
+        {
+          "en": "I will call you when I arrive home.",
+          "mean": "あとであなたに電話することを約束します。"
+        }
+      ]
+    },
+    {
+      "h": "予測",
+      "p": "「will」は、未来に何が起きると思うか、推測するか、信じているかを言うときに使います。こうした文は、「I think」や「I hope」で始めることがよくあります。これらは通常、今目に見えている動かぬ事実ではなく、自分の意見や気持ちに基づいた推測です。",
+      "ex": [
+        {
+          "en": "I think it will rain this afternoon.",
+          "mean": "これは天気についての私の推測です。"
+        },
+        {
+          "en": "People will live on Mars in the future.",
+          "mean": "これはずっと未来についての私の予測です。"
+        },
+        {
+          "en": "She will love this birthday present!",
+          "mean": "彼女はそれをとても気に入ってくれると信じています。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "will",
+      "mean": "未来を表す言葉"
+    },
+    {
+      "en": "won't",
+      "mean": "〜しない"
+    },
+    {
+      "en": "decision",
+      "mean": "選択をする"
+    },
+    {
+      "en": "promise",
+      "mean": "必ず何かをすると言うこと"
+    },
+    {
+      "en": "prediction",
+      "mean": "未来を推測する"
+    },
+    {
+      "en": "I think",
+      "mean": "私の意見"
+    },
+    {
+      "en": "moment",
+      "mean": "まさに今"
+    }
+  ],
+  "tip": "「will」は、he、she、itであっても形が変わらないことに注意しましょう！ 誰が主語でも、いつだってただの「will」です。",
+  "quiz": [
+    {
+      "ask": "その場の思いつきの決定にぴったりの言葉を選ぼう",
+      "en": "The door is open. I ___ close it.",
+      "choices": [
+        "will",
+        "am",
+        "do",
+        "have"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "約束を表す正しい否定形を選ぼう",
+      "en": "I promise I ___ be late again.",
+      "choices": [
+        "will",
+        "won't",
+        "don't",
+        "am not"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "予測を表す正しい言葉を選ぼう",
+      "en": "I think robots ___ do all the housework one day.",
+      "choices": [
+        "are",
+        "did",
+        "will",
+        "do"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい短縮形を選ぼう",
+      "en": "It's heavy. ___ carry it for you.",
+      "choices": [
+        "I will",
+        "I'll",
+        "I am",
+        "I do"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "約束を完成させるための正しい言葉を選ぼう",
+      "en": "Thank you for the money. I ___ pay you back on Friday.",
+      "choices": [
+        "will",
+        "want",
+        "make",
+        "going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "予測を表す正しいフレーズを選ぼう",
+      "en": "Look at those dark clouds! It ___ rain soon.",
+      "choices": [
+        "will",
+        "is",
+        "has",
+        "does"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

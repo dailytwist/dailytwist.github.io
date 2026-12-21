@@ -1,0 +1,168 @@
+{
+  "date": "2026-10-25",
+  "slug": "shopping",
+  "cefr": "A2",
+  "cat": "phrases",
+  "emoji": "🛍️",
+  "title": "ショッピング：値段とサイズ",
+  "summary": "値段の尋ね方や、自分にぴったりの洋服のサイズの選び方を学びましょう。お買い物で役立つ便利な表現を練習します。",
+  "sections": [
+    {
+      "h": "値段を尋ねる",
+      "p": "商品の値段を知りたいときは、1点なら「How much is this?」、2点以上なら「How much are these?」と尋ねることができます。お会計のときには、店員さんが合計金額を教えてくれます。値段の話をするときは、数字や、ポンド、ドル、ユーロといった通貨の名前を使います。",
+      "ex": [
+        {
+          "en": "How much is this jacket?",
+          "mean": "このジャケット1着の値段はいくらですか？"
+        },
+        {
+          "en": "How much are these shoes?",
+          "mean": "この靴の合計金額はいくらですか？"
+        },
+        {
+          "en": "It is twenty pounds.",
+          "mean": "お値段は20ポンドです。"
+        }
+      ]
+    },
+    {
+      "h": "洋服のサイズ",
+      "p": "洋服にはさまざまなサイズがあります。最も一般的なサイズは、S（スモール／小）、M（ミディアム／中）、L（ラージ／大）といったアルファベットで表されます。もっと大きなサイズが必要な場合は、特大を意味する「XL」を尋ねることができます。よくわからないときは、必ずタグを確認するか、店員さんに聞いてみましょう。",
+      "ex": [
+        {
+          "en": "Do you have this in a medium?",
+          "mean": "このシャツのMサイズはありますか？"
+        },
+        {
+          "en": "This shirt is too small for me.",
+          "mean": "もっと大きいサイズが必要なんです。"
+        },
+        {
+          "en": "Where is the fitting room?",
+          "mean": "試着室はどこにありますか？"
+        }
+      ]
+    },
+    {
+      "h": "お支払い",
+      "p": "買うものが決まったら、レジに行って支払いをします。支払いは通常、紙幣や硬貨といった現金、またはプラスチック製のカードで支払うことができます。レジでは、買ったものが記載された紙である「レシート（領収書）」が必要かどうか尋ねられます。",
+      "ex": [
+        {
+          "en": "Can I pay by card?",
+          "mean": "銀行のカードで支払いはできますか？"
+        },
+        {
+          "en": "Here is your change.",
+          "mean": "現金のお釣りになります。"
+        },
+        {
+          "en": "Would you like a receipt?",
+          "mean": "レシートはお入り用ですか？"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "How much",
+      "mean": "値段を聞くこと"
+    },
+    {
+      "en": "Small",
+      "mean": "Sサイズ"
+    },
+    {
+      "en": "Medium",
+      "mean": "Mサイズ"
+    },
+    {
+      "en": "Large",
+      "mean": "Lサイズ"
+    },
+    {
+      "en": "Cash",
+      "mean": "紙幣と硬貨"
+    },
+    {
+      "en": "Card",
+      "mean": "銀行カードまたはクレジットカード"
+    },
+    {
+      "en": "Receipt",
+      "mean": "購入を証明する紙"
+    },
+    {
+      "en": "Fitting room",
+      "mean": "服を試着する場所"
+    }
+  ],
+  "tip": "値段を尋ねるときは、商品ジェスチャーをしながら笑顔で話しかけましょう。店員さんはいつでも喜んでぴったりのサイズ探しを手伝ってくれますよ！",
+  "quiz": [
+    {
+      "ask": "商品が1つのときの正しい質問を選びましょう",
+      "en": "___ is this red shirt?",
+      "choices": [
+        "How much",
+        "How many",
+        "What time",
+        "Where"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "「medium（中）」を表す正しいサイズの文字を選びましょう",
+      "en": "I need a medium. Do you have size ___?",
+      "choices": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "試着をするための正しい場所を選びましょう",
+      "en": "Where is the ___ room?",
+      "choices": [
+        "bedroom",
+        "living",
+        "fitting",
+        "waiting"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "カードで支払うときの正しい方法を選びましょう",
+      "en": "Can I pay by ___?",
+      "choices": [
+        "paper",
+        "coin",
+        "cash",
+        "card"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "商品が2つ以上あるときの正しい質問を選びましょう",
+      "en": "___ much are these shoes?",
+      "choices": [
+        "How",
+        "What",
+        "Where",
+        "Which"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "支払いのあとに受け取る紙の正しい名称を選びましょう",
+      "en": "Would you like a ___?",
+      "choices": [
+        "ticket",
+        "receipt",
+        "book",
+        "letter"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

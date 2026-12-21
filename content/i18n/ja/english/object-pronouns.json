@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-25",
+  "slug": "object-pronouns",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🎁",
+  "title": "目的格代名詞：Me、You、Him、Her、It、Us、Them",
+  "summary": "英語の目的格代名詞の使い方を学びましょう。これらの言葉は、動作を表す動詞のあとにくる人や物を指し示します。",
+  "sections": [
+    {
+      "h": "目的格代名詞とは？",
+      "p": "I、he、sheなどの主格代名詞は動詞の前に使います。しかし、誰かや何かが動作を受ける側になるときは、動詞の後にme、him、herといった目的格代名詞を使います。これを使うことで、文がすっきりし、より自然な響きになります。",
+      "ex": [
+        {
+          "en": "I love my dog. I feed it every day.",
+          "mean": "動詞の後に「my dog」の代わりに「it」を使用"
+        },
+        {
+          "en": "Sarah is my friend. I like her a lot.",
+          "mean": "動詞の後に「Sarah」の代わりに「her」を使用"
+        }
+      ]
+    },
+    {
+      "h": "単数の代名詞：Me, You, Him, Her, It",
+      "p": "自分自身には「me」、聞き手には「you」、男性には「him」、女性には「her」、動物やモノには「it」を使います。これらは常に、動作を表す動詞の後や、with、to、forといった前置詞の後にきます。",
+      "ex": [
+        {
+          "en": "Can you help me please?",
+          "mean": "話し手を手伝うよう別の人に頼んでいる"
+        },
+        {
+          "en": "John is nice. I work with him.",
+          "mean": "前置詞「with」の後に「him」を使用"
+        },
+        {
+          "en": "Where is my phone? I need it.",
+          "mean": "電話について話すために「it」を使用"
+        }
+      ]
+    },
+    {
+      "h": "複数の代名詞：Us と Them",
+      "p": "自分と他の人が動作を受けるときは「us」を使います。2人以上の人、動物、モノが動作を受けるときは「them」を使います。単数の代名詞と同様に、これらも常に動詞や前置詞の後にきます。",
+      "ex": [
+        {
+          "en": "Our teacher gives us a lot of homework.",
+          "mean": "先生が話し手とそのほかの人たちに宿題を出している"
+        },
+        {
+          "en": "Those shoes are cool. I want them.",
+          "mean": "複数の靴について話すために「them」を使用"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "me",
+      "mean": "私（目的格）"
+    },
+    {
+      "en": "you",
+      "mean": "あなた（目的格）"
+    },
+    {
+      "en": "him",
+      "mean": "彼（目的格）"
+    },
+    {
+      "en": "her",
+      "mean": "彼女（目的格）"
+    },
+    {
+      "en": "it",
+      "mean": "それ（目的格）"
+    },
+    {
+      "en": "us",
+      "mean": "私たち（目的格）"
+    },
+    {
+      "en": "them",
+      "mean": "彼ら／それら（目的格）"
+    }
+  ],
+  "tip": "目的語代名詞は、動作の「受け手」だと考えてみましょう。主語が動作を行い、目的語がそれを「受け取る」のです！",
+  "quiz": [
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "Mary is talking to ___.",
+      "choices": [
+        "he",
+        "him",
+        "they"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "I have a new cat. I love ___ very much.",
+      "choices": [
+        "it",
+        "her",
+        "us"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "Can you help ___? I cannot carry this bag.",
+      "choices": [
+        "she",
+        "they",
+        "me"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "My parents are cooking dinner for ___.",
+      "choices": [
+        "we",
+        "us",
+        "he"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "Look at those birds! Can you see ___?",
+      "choices": [
+        "them",
+        "it",
+        "him"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "Tom is my best friend. I play tennis with ___ every weekend.",
+      "choices": [
+        "she",
+        "they",
+        "him"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

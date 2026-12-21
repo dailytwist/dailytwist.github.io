@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-25",
+  "slug": "at-the-doctor",
+  "cefr": "A2",
+  "cat": "phrases",
+  "emoji": "🏥",
+  "title": "お医者さんにて：体調の伝え方",
+  "summary": "英語で体調や健康について話す方法を学びましょう。お医者さんに行ったとき、どこが悪いのかを英語で伝える練習をします。",
+  "sections": [
+    {
+      "h": "「I have a...」と言う",
+      "p": "具合が悪いときは、「have」という動詞を使って痛みや病気について話すことができます。「cold（風邪）」、「headache（頭痛）」、「stomachache（腹痛）」などの言葉と一緒に使うのが一般的です。とても簡単で便利な表現ですよ。「I have a headache」は頭が痛いという意味です。また、体が熱いときには「I have a fever」と言うこともできます。",
+      "ex": [
+        {
+          "en": "I have a headache today.",
+          "mean": "今日は頭が痛いです。"
+        },
+        {
+          "en": "She has a bad cold.",
+          "mean": "彼女は風邪を引いています。"
+        }
+      ]
+    },
+    {
+      "h": "My [体の部位] Hurts（〜が痛む）",
+      "p": "痛みを表現するもう一つの素晴らしい方法は、「hurt」という単語を使うことです。最初に体の部位を言って、そのあとに「hurts」を付け加えるだけです。例えば、脚（leg）、腕（arm）、背中（back）などですね。痛む場所が2カ所以上ある場合は、「s」を取って「hurt」と言います。例えば、「My legs hurt（両脚が痛い）」のように使います。これでお医者さんに、どこが悪いのか正確に伝えることができます。",
+      "ex": [
+        {
+          "en": "My arm hurts a lot.",
+          "mean": "腕に痛みがあります。"
+        },
+        {
+          "en": "My eyes hurt today.",
+          "mean": "両目に痛みがあります。"
+        }
+      ]
+    },
+    {
+      "h": "お医者さんとの会話",
+      "p": "お医者さんに行くと、あなたを診察するために質問をしてくれます。「What is the problem?（どうされましたか？）」や「How do you feel today?（今日の気分はいかがですか？）」と聞かれるかもしれません。先ほど学んだフレーズを使って、シンプルに答えることができます。例えば、「I feel tired（だるいです）」や「I feel sick（気分が悪いです）」などです。お医者さんが話を聞いてくれて、元気になるための薬を出してくれます。",
+      "ex": [
+        {
+          "en": "How do you feel today?",
+          "mean": "今のあなたの健康状態はどうですか？"
+        },
+        {
+          "en": "I feel very tired.",
+          "mean": "体が眠気を求めています。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "headache",
+      "mean": "頭の痛み"
+    },
+    {
+      "en": "stomachache",
+      "mean": "おなかの痛み"
+    },
+    {
+      "en": "cold",
+      "mean": "せきを伴う一般的な病気"
+    },
+    {
+      "en": "fever",
+      "mean": "体が熱すぎる状態"
+    },
+    {
+      "en": "hurt",
+      "mean": "痛みを感じること"
+    },
+    {
+      "en": "doctor",
+      "mean": "具合が悪いときに助けてくれる人"
+    },
+    {
+      "en": "medicine",
+      "mean": "治るための薬や液体"
+    },
+    {
+      "en": "sick",
+      "mean": "健康ではない状態"
+    }
+  ],
+  "tip": "英語の単語を言うときは、体のその部分に触れてみましょう。こうすることで、単語と実際の感覚が結びつき、より早く覚えることができますよ！",
+  "quiz": [
+    {
+      "ask": "頭痛を表す正しいフレーズを選びましょう。",
+      "en": "I have a ___.",
+      "choices": [
+        "headache",
+        "stomach",
+        "leg"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "体の痛みに対する正しい言葉を選びましょう。",
+      "en": "My back ___ today.",
+      "choices": [
+        "hurts",
+        "hurt",
+        "pain"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "お医者さんがする質問を完成させましょう。",
+      "en": "How ___ you feel today?",
+      "choices": [
+        "are",
+        "do",
+        "have"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "体が熱いときの言葉を選びましょう。",
+      "en": "I have a ___.",
+      "choices": [
+        "fever",
+        "cold",
+        "doctor"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "気分が悪いときの正しい言葉を選びましょう。",
+      "en": "I feel very ___ today.",
+      "choices": [
+        "happy",
+        "sick",
+        "tall"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "元気にするためにお医者さんがくれるものを選びましょう。",
+      "en": "Take this ___ twice a day.",
+      "choices": [
+        "food",
+        "water",
+        "medicine"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

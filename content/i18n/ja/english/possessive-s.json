@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-25",
+  "slug": "possessive-s",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🏠",
+  "title": "アポストロフィs（'s）とWhoseの使い方",
+  "summary": "何が誰のものかを表す方法と、持ち主について質問する方法を学びます。",
+  "sections": [
+    {
+      "h": "所有を表す 's の使い方",
+      "p": "人名や名詞の後にアポストロフィと s（'s）を付けることで、それが誰のものであるかを示します。例えば、そのスマホがアンナのものであれば Anna's phone と言います。姉（妹）のものであれば my sister's bag です。常に持ち主を先に置き、その直後に所有されているものを置きます。",
+      "ex": [
+        {
+          "en": "This is John's car.",
+          "mean": "その車はジョンの一台です。"
+        },
+        {
+          "en": "My brother's room is big.",
+          "mean": "その部屋は私の兄（弟）のものです。"
+        }
+      ]
+    },
+    {
+      "h": "Whoseを使った尋ね方",
+      "p": "何かの持ち主を尋ねるときには、疑問詞の「Whose」を使います。特定のアイテムの持ち主を知りたいときは、「Whose」のすぐ後ろに名詞を置きます。例えば、持ち主を突き止めるために 'Whose jacket is this?'（これは誰のジャケットですか？）や 'Whose keys are these?'（これらは誰の鍵ですか？）と尋ねます。",
+      "ex": [
+        {
+          "en": "Whose pen is this?",
+          "mean": "このペンの持ち主は誰ですか？"
+        },
+        {
+          "en": "Whose shoes are those?",
+          "mean": "あれらの靴は誰のものですか？"
+        }
+      ]
+    },
+    {
+      "h": "短い答え方",
+      "p": "「Whose」で質問されたときは、いくつかの異なる方法で答えることができます。名詞に所有格の 's を付けたり、「mine」「yours」「his」のような所有代名詞を使ったりできます。答えを短く分かりやすくすることで、日常会話でスムーズに意味が伝わります。",
+      "ex": [
+        {
+          "en": "It's Sarah's.",
+          "mean": "そのアイテムはサラのものです。"
+        },
+        {
+          "en": "They are mine.",
+          "mean": "それらのアイテムは私のものです。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "possessive 's",
+      "mean": "所有を表す"
+    },
+    {
+      "en": "whose",
+      "mean": "持ち主を尋ねる"
+    },
+    {
+      "en": "belong",
+      "mean": "〜の所有物である"
+    },
+    {
+      "en": "owner",
+      "mean": "それを所有している人"
+    },
+    {
+      "en": "mine",
+      "mean": "私のもの"
+    },
+    {
+      "en": "yours",
+      "mean": "あなたのもの"
+    },
+    {
+      "en": "item",
+      "mean": "もの"
+    }
+  ],
+  "tip": "コツ：持ち主の後に 's を付け、そのあとに持ち物を続けよう！例えば「Tom's cat（トムの猫）」みたいにね！",
+  "quiz": [
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "This is ___ book. (Maria)",
+      "choices": [
+        "Maria",
+        "Marias",
+        "Maria's"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "___ bag is this?",
+      "choices": [
+        "Whose",
+        "Who's",
+        "Who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "These are my ___ keys.",
+      "choices": [
+        "father",
+        "father's",
+        "fathers"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "___ phone is ringing?",
+      "choices": [
+        "Whose",
+        "Whoses",
+        "Who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "It is ___ laptop. (David)",
+      "choices": [
+        "Davids",
+        "David",
+        "David's"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "___ jacket is on the chair?",
+      "choices": [
+        "Who",
+        "Whose",
+        "What"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

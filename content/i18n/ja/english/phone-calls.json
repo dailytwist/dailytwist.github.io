@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-25",
+  "slug": "phone-calls",
+  "cefr": "A2",
+  "cat": "phrases",
+  "emoji": "📞",
+  "title": "電話をかけることと受けること",
+  "summary": "英語での電話の出方や、誰にとりついでほしい時、そして会話の締めくくり方を学びましょう。これらの簡単なフレーズを使えば、自信を持って英語で電話ができるようになります。",
+  "sections": [
+    {
+      "h": "電話に出る",
+      "p": "電話が鳴ったら、挨拶をして自分の名前を伝えます。手短かつフレンドリーに行いましょう。仕事のときは、会社名を言うこともできます。友だちと話すときは、もっとカジュアルな言葉を使って大丈夫です。",
+      "ex": [
+        {
+          "en": "Hello, this is Anna.",
+          "mean": "挨拶をして自分の名前を言う"
+        },
+        {
+          "en": "Hi, it is John.",
+          "mean": "誰からか伝えるフレンドリーな表現"
+        },
+        {
+          "en": "Good morning, Hotel Plaza.",
+          "mean": "仕事でのプロフェッショナルな電話対応"
+        }
+      ]
+    },
+    {
+      "h": "特定の個人を呼び出す",
+      "p": "特定の人と話したい場合は、丁寧にお願いする必要があります。「can」や「could」のような法助動詞を使うと、丁寧な印象になります。相手が不在の場合は、伝言をお願いすることもできます。",
+      "ex": [
+        {
+          "en": "Can I speak to Mr. Davis, please?",
+          "mean": "特定の人と話したいと丁寧に頼む"
+        },
+        {
+          "en": "Is Sarah there, please?",
+          "mean": "友だちに頼むときのもっとシンプルな表現"
+        },
+        {
+          "en": "Could I leave a message?",
+          "mean": "あとで伝言を伝えてもらうよう頼む"
+        }
+      ]
+    },
+    {
+      "h": "電話を切る",
+      "p": "会話が終わったら、丁寧に挨拶をして電話を切りましょう。受話器を置く前に、相手の時間や協力に対してお礼を言うと好印象です。そのあとでさようならを言います。",
+      "ex": [
+        {
+          "en": "Thank you for your help. Goodbye!",
+          "mean": "お礼を言って電話を切る"
+        },
+        {
+          "en": "Talk to you soon. Bye!",
+          "mean": "友だちとのチャットを終わらせるフレンドリーな表現"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "this is",
+      "mean": "名前を名乗ること"
+    },
+    {
+      "en": "speak to",
+      "mean": "誰かと話すこと"
+    },
+    {
+      "en": "leave a message",
+      "mean": "後で見られるように情報を送ること"
+    },
+    {
+      "en": "call back",
+      "mean": "あとでかけ直すこと"
+    },
+    {
+      "en": "wrong number",
+      "mean": "間違った番号に電話をかけること"
+    },
+    {
+      "en": "hold on",
+      "mean": "ちょっと待つこと"
+    },
+    {
+      "en": "hang up",
+      "mean": "電話を切ること"
+    }
+  ],
+  "tip": "鏡の前に立って、スマホに向かって声に出して話す練習をしてみましょう。本物の人と話しているところを想像すると、もっとリラックスできますよ。",
+  "quiz": [
+    {
+      "ask": "自宅で電話に出るときの、一番自然な言い方を選んでね。",
+      "en": "Hello, ___ is Maria.",
+      "choices": [
+        "this",
+        "that",
+        "here"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "誰かに丁寧に取り次いでもらうとき、空欄に入る言葉を選んでね。",
+      "en": "___ I speak to David, please?",
+      "choices": [
+        "Do",
+        "Can",
+        "Are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "「ちょっと待ってて」と言われたときの、ぴったりの返事を選んでね。",
+      "en": "Please hold ___ a minute.",
+      "choices": [
+        "up",
+        "in",
+        "on"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "「wrong number」の正しい意味を選んでね。",
+      "en": "You called the ___ person by mistake.",
+      "choices": [
+        "wrong",
+        "right",
+        "good"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "伝言をお願いするときの、丁寧な言い方を選んでね。",
+      "en": "Could I leave a ___?",
+      "choices": [
+        "letter",
+        "message",
+        "paper"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "友達との電話を楽しく終わらせるための、ベストなフレーズを選んでね。",
+      "en": "Talk to you ___! Bye!",
+      "choices": [
+        "later",
+        "soon",
+        "well"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-25",
+  "slug": "at-the-airport",
+  "cefr": "A2",
+  "cat": "phrases",
+  "emoji": "✈️",
+  "title": "空港と飛行機の中で",
+  "summary": "飛行機を使った旅行で役立つ、簡単で便利な英語を学びましょう。搭乗口の探し方や、客室乗務員との会話表現が身につきます。",
+  "sections": [
+    {
+      "h": "移動と搭乗口の探し方",
+      "p": "空港に到着したら、搭乗口（ゲート）を探す必要があります。ゲートとは、飛行機に乗る前に待機する場所のことです。大きな画面で自分の便名とゲート番号を確認しましょう。もし見つからない場合は、空港スタッフに尋ねてください。",
+      "ex": [
+        {
+          "en": "Where is gate number five?",
+          "mean": "搭乗口の場所を尋ねる"
+        },
+        {
+          "en": "My flight to Paris is at two o'clock.",
+          "mean": "フライトの時間と目的地を伝える"
+        }
+      ]
+    },
+    {
+      "h": "チェックインカウンターで",
+      "p": "飛行機に乗る前に、チェックインカウンターへ行く必要があります。ここでは、係員にパスポートとチケットを渡します。係員が荷物の確認をし、搭乗券（ボーディングパス）を渡してくれます。これは飛行機に乗る前に提示する必要がある特別な用紙です。",
+      "ex": [
+        {
+          "en": "Here is my passport and ticket.",
+          "mean": "旅行書類を係員に渡す"
+        },
+        {
+          "en": "I have one suitcase to check.",
+          "mean": "大きな荷物の数を係員に伝える"
+        }
+      ]
+    },
+    {
+      "h": "飛行機の中で",
+      "p": "飛行機に乗り込んだら、自分の座席番号を探しましょう。小さなカバンは前の座席の下か、頭上の荷物入れにしまいます。客室乗務員（フライトアテンダント）は機内で働くスタッフです。あなたをサポートし、安全を守るためにそこにいます。",
+      "ex": [
+        {
+          "en": "Can I have some water, please?",
+          "mean": "客室乗務員に飲み物を頼む"
+        },
+        {
+          "en": "Excuse me, where is seat twelve B?",
+          "mean": "自分の座席の場所を尋ねる"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "passport",
+      "mean": "身分証明のための公式な旅行用パスポート"
+    },
+    {
+      "en": "boarding pass",
+      "mean": "飛行機に乗るためのチケット"
+    },
+    {
+      "en": "gate",
+      "mean": "飛行機へ続くドア"
+    },
+    {
+      "en": "suitcase",
+      "mean": "旅行用の大きなカバン"
+    },
+    {
+      "en": "seat",
+      "mean": "座るための場所"
+    },
+    {
+      "en": "flight attendant",
+      "mean": "飛行機の中で働く人"
+    },
+    {
+      "en": "ticket",
+      "mean": "旅行に必要な書類"
+    }
+  ],
+  "tip": "旅行に出発する前に、これらのフレーズを声に出して練習しましょう。空港で実際のスタッフと話しているところを想像してみてね！",
+  "quiz": [
+    {
+      "ask": "飛行機へ続くドアを表す正しい単語を選ぼう",
+      "en": "Please go to ___ number four.",
+      "choices": [
+        "gate",
+        "seat",
+        "bag",
+        "desk"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい書類の名前を選ぼう",
+      "en": "Here is my ___ and my ticket.",
+      "choices": [
+        "water",
+        "passport",
+        "plane",
+        "flight"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい丁寧な質問を選ぼう",
+      "en": "___ I have some water, please?",
+      "choices": [
+        "Do",
+        "Are",
+        "Can",
+        "Is"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "飛行機で働く人を表す正しい単語を選ぼう",
+      "en": "The flight ___ helped me find my seat.",
+      "choices": [
+        "driver",
+        "teacher",
+        "attendant",
+        "doctor"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "提示する必要がある正しい用紙を選ぼう",
+      "en": "Show your ___ before you get on the plane.",
+      "choices": [
+        "boarding pass",
+        "suitcase",
+        "passport photo",
+        "money"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "座るための正しい場所を選ぼう",
+      "en": "My ___ number is ten A.",
+      "choices": [
+        "gate",
+        "seat",
+        "desk",
+        "bag"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

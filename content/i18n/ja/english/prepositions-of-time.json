@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-25",
+  "slug": "prepositions-of-time",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⏰",
+  "title": "時を表す前置詞：in、on、at",
+  "summary": "時間や日付に関する「in」「on」「at」の正しい使い方を学びましょう。毎日のスケジュールやお気に入りの日について自信を持って話せるようになります。",
+  "sections": [
+    {
+      "h": "正確な時刻には「AT」を使う",
+      "p": "特定の時刻について話すときには「at」を使います。たとえば、何時に起きるか、昼食をとるか、仕事を始めるかを言うときなどです。1日のスケジュールを正確に伝えるのに役立ちます。",
+      "ex": [
+        {
+          "en": "I wake up at 7 o'clock.",
+          "mean": "朝起きる正確な時間。"
+        },
+        {
+          "en": "The class starts at half past nine.",
+          "mean": "レッスンが始まる正確な時間。"
+        },
+        {
+          "en": "We eat dinner at night.",
+          "mean": "1日のうちの特定の時間。"
+        }
+      ]
+    },
+    {
+      "h": "曜日や日付には「ON」を使う",
+      "p": "月曜日や土曜日などの曜日には「on」を使います。また、誕生日や日付の決まった祝日など、カレンダー上の特定の日付を話すときにも「on」を使います。",
+      "ex": [
+        {
+          "en": "I have a test on Monday.",
+          "mean": "曜日の特定の日。"
+        },
+        {
+          "en": "My birthday is on July 12th.",
+          "mean": "カレンダー上の特定の日付。"
+        },
+        {
+          "en": "We relax on the weekend.",
+          "mean": "土曜日と日曜日。"
+        }
+      ]
+    },
+    {
+      "h": "月、年、長めの期間には「IN」を使う",
+      "p": "より長い期間には「in」を使います。これには月、年、季節、そして「朝」や「午後」といった時間の大まかな区切りが含まれます。「in」は、より大きな時間の箱の中に入っているイメージです。",
+      "ex": [
+        {
+          "en": "My holiday is in June.",
+          "mean": "特定の月。"
+        },
+        {
+          "en": "She was born in 2005.",
+          "mean": "特定の年。"
+        },
+        {
+          "en": "I drink coffee in the morning.",
+          "mean": "1日のうちの時間帯。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "at",
+      "mean": "正確な時刻に使われる"
+    },
+    {
+      "en": "on",
+      "mean": "曜日や日付に使われる"
+    },
+    {
+      "en": "in",
+      "mean": "月や年に使われる"
+    },
+    {
+      "en": "clock time",
+      "mean": "時間と分"
+    },
+    {
+      "en": "weekend",
+      "mean": "土曜日と日曜日"
+    },
+    {
+      "en": "morning",
+      "mean": "1日の早い時間帯"
+    },
+    {
+      "en": "birthday",
+      "mean": "生まれた日"
+    }
+  ],
+  "tip": "「at」は時計の上の小さな点、「on」はカレンダーの1ページ、「in」は時間の大きな箱としてイメージしよう！",
+  "quiz": [
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "I sleep ___ 10 PM every night.",
+      "choices": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "Her party is ___ Saturday.",
+      "choices": [
+        "on",
+        "at",
+        "in"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "We go to the beach ___ summer.",
+      "choices": [
+        "on",
+        "at",
+        "in"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "The shop opens ___ 8 o'clock.",
+      "choices": [
+        "in",
+        "at",
+        "on"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "His birthday is ___ October.",
+      "choices": [
+        "at",
+        "on",
+        "in"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "I play football ___ the afternoon.",
+      "choices": [
+        "in",
+        "at",
+        "on"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

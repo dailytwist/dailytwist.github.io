@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-25",
+  "slug": "adverbs-of-frequency",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⏰",
+  "title": "どれくらいの頻度でやる？",
+  "summary": "always、usually、neverといった言葉を使って毎日の習慣について話す方法を学びましょう。文の中でこれらの言葉を置く位置もわかります。",
+  "sections": [
+    {
+      "h": "頻度を表す副詞とは？",
+      "p": "頻度を表す副詞は、「どれくらいの頻度で何かをするの？」という質問に答えるときに使います。これらの言葉は、ある行動をどれくらいの回数行うかを示します。100パーセントからゼロパーセントまで、度合いに応じて言葉が変わります。play、eat、goのような一般的な動詞のほとんどでは、これらの言葉を動詞の前に置きます。これらを使うと、会話の中で自分の毎日のルーティンや習慣をとても簡単に相手に伝えられます。",
+      "ex": [
+        {
+          "en": "I always drink coffee in the morning.",
+          "mean": "私は毎朝欠かさずこれを行っています。"
+        },
+        {
+          "en": "She never eats meat.",
+          "mean": "彼女は決して肉を食べません。"
+        }
+      ]
+    },
+    {
+      "h": "alwaysからneverまで",
+      "p": "頻度が高い順から低い順に見ていきましょう。alwaysは100パーセントの時間を意味します。usuallyは約80パーセントです。oftenは約60パーセントです。sometimesは50パーセント、つまり半々の時間です。neverはゼロパーセントです。この順番を知っておくと、自分のスケジュールや趣味について正しく話せるようになります。",
+      "ex": [
+        {
+          "en": "We usually watch TV after dinner.",
+          "mean": "私たちはたいていの日でこれをしますが、毎日ではありません。"
+        },
+        {
+          "en": "They sometimes play tennis on Saturdays.",
+          "mean": "彼らはいくつかの土曜日にこれをしますが、すべてではありません。"
+        }
+      ]
+    },
+    {
+      "h": "その言葉はどこに置くの？",
+      "p": "簡単な文では、頻度を表す言葉をメインの動詞のすぐ前に置きます。例えば、「I often walk to work（私はよく歩いて仕事に行きます）」と言います。ただし、am、is、areといった「be動詞」には注意してください。「be動詞」を使う場合、頻度を表す言葉は動詞の後ろに置きます。例えば、「I am always happy（私はいつも幸せです）」や「He is never late（彼は決して遅刻しません）」と言います。",
+      "ex": [
+        {
+          "en": "You are often late for class.",
+          "mean": "あなたはよく遅刻します。"
+        },
+        {
+          "en": "He rarely eats fast food.",
+          "mean": "彼はファストフードをめったに食べません。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "always",
+      "mean": "100パーセントの時間"
+    },
+    {
+      "en": "usually",
+      "mean": "大半の時間"
+    },
+    {
+      "en": "often",
+      "mean": "何度も"
+    },
+    {
+      "en": "sometimes",
+      "mean": "半々の時間"
+    },
+    {
+      "en": "never",
+      "mean": "0パーセントの時間"
+    },
+    {
+      "en": "habit",
+      "mean": "よくすること"
+    },
+    {
+      "en": "routine",
+      "mean": "毎日のスケジュール"
+    }
+  ],
+  "tip": "ノートに小さな階段を描いてみましょう！一番上に「always」、一番下に「never」を書くと、順番が簡単に覚えられますよ！",
+  "quiz": [
+    {
+      "ask": "100パーセントを表す正しい言葉を選びましょう",
+      "en": "I ___ brush my teeth before bed.",
+      "choices": [
+        "never",
+        "sometimes",
+        "always"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "0パーセントを表す正しい言葉を選びましょう",
+      "en": "Fish can ___ fly in the sky.",
+      "choices": [
+        "never",
+        "often",
+        "usually"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "動詞「is」と一緒に使うときの正しい位置を選びましょう",
+      "en": "Maria ___ late for work.",
+      "choices": [
+        "always is",
+        "is always",
+        "sometimes is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "約50パーセントを表す正しい言葉を選びましょう",
+      "en": "I ___ eat fruit for breakfast.",
+      "choices": [
+        "always",
+        "sometimes",
+        "never"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "通常の動詞と一緒に使うときの正しい位置を選びましょう",
+      "en": "We ___ go to the park on Sundays.",
+      "choices": [
+        "often go",
+        "go often",
+        "are often"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "約80パーセントを表す正しい言葉を選びましょう",
+      "en": "He ___ drinks tea, but sometimes he drinks coffee.",
+      "choices": [
+        "never",
+        "always",
+        "usually"
+      ],
+      "answer_index": 2
+    }
+  ]
+}
