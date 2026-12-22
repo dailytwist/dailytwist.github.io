@@ -702,7 +702,7 @@ def build_lang(lang):
         path = u[len(pre):].lstrip("/") if pre and u.startswith(pre) else u.lstrip("/")
         im = section_img(path)
         if path.startswith(("horoscope", "zodiac")) and not im:
-            im = "/assets/signs/leo.webp"
+            im = "/assets/signs/" + ("leo" if path.startswith("zodiac") else "pisces" if path.startswith("horoscope-") else "aries") + ".webp"
         return (f'<img src="{im}" width="320" height="320" alt="" loading="lazy">' if im
                 else f'<span class="rc-emo" style="--c1:{c1};--c2:{c2}">{ic}</span>')
     by_path = {}
