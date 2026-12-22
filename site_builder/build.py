@@ -418,6 +418,21 @@ def is_thin(lang, path):
     return pg["words"] < THIN_MIN
 
 
+DROPPED = set()  # url paths of thin pages removed from the site entirely (Dec 2026: Google showed 0 impressions since Nov 20)
+_A_RE = re.compile(r'<a\b[^>]*?href="(/[^"#?]*)"[^>]*>(.*?)</a>', re.S)
+
+
+def strip_dropped_links(doc):
+    if not DROPPED:
+        return doc
+    def fix(m):
+        if m.group(1) not in DROPPED:
+            return m.group(0)
+        inner = m.group(2)
+        return "" if ("<img" in inner or "rc-emo" in inner or len(re.sub(r"<[^>]+>", "", inner).strip()) < 2) else re.sub(r"<[^>]+>", "", inner)
+    return _A_RE.sub(fix, doc)
+
+
 def render(lang, path, pg):
     thin = is_thin(lang, path)
     canonical = f"{URL}{P(lang)}/{pg.get('canonical') or path}"
@@ -532,6 +547,7 @@ def render(lang, path, pg):
         doc = doc.replace('href="/', f'href="{BASE}/').replace('src="/', f'src="{BASE}/')
     out = OUT / (pre.lstrip("/")) / path / "index.html" if not path.endswith(".html") else OUT / path
     out.parent.mkdir(parents=True, exist_ok=True)
+    doc = strip_dropped_links(doc)
     doc = re.sub(r'(["\'])(/assets/[\w./-]+\.(?:css|js))\1', lambda m: f'{m.group(1)}{m.group(2)}?v={ASSET_V}{m.group(1)}', doc)
     out.write_text(doc, encoding="utf-8")
     return (None if (pg.get("canonical") or thin) else canonical), pg["priority"], alts
@@ -1694,6 +1710,9 @@ def main():
         if im and p.count("/") == 1 and "/sections/" in im and "</h1>" in pg["body"] and "sechero" not in pg["body"]:
             i = pg["body"].index("</h1>") + 5
             pg["body"] = pg["body"][:i] + f'<img class="sechero" src="{im}" width="640" height="640" alt="{e(pg["title"])}">' + pg["body"][i:]
+    for (l, p) in [k for k in PAGES if is_thin(*k) and k[1] != "search/" and not k[1].startswith("articles/")]:  # articles stay (noindex) for Telegram/Pinterest visitors
+        DROPPED.add(f"{P(l)}/{p}")
+        del PAGES[(l, p)]
     for lang in LANGS:  # small per-language search index: title, url, short description
         idx = [[html.unescape(pg["title"]), f"{P(l)}/{p}", html.unescape(pg["desc"])[:110]]
                for (l, p), pg in PAGES.items() if l == lang and p not in ("search/", "")]
@@ -1777,8 +1796,7 @@ def main():
         '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
         f'xmlns:xhtml="http://www.w3.org/1999/xhtml">{"".join(urls)}</urlset>', encoding="utf-8")
     counts = ", ".join(f"{l}: {len(DATA[l]['articles'])} articles" for l in LANGS)
-    thin_n = sum(1 for (l, p) in PAGES if is_thin(l, p))
-    print(f"Hidden from Google (thin, < {THIN_MIN} words): {thin_n}")
+    print(f"Removed thin pages: {len(DROPPED)}")
     print(f"Built {len(PAGES)} pages in {len(LANGS)} language(s) ({counts})")
 
 
