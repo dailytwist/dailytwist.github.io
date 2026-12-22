@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-22",
+  "title": "Desafío de Trivia Diario: 22 de diciembre de 2026",
+  "questions": [
+    {
+      "category": "Geografía",
+      "question": "¿Qué país está completamente rodeado por tierra y limita en su totalidad con Italia?",
+      "options": [
+        "Liechtenstein",
+        "Ciudad del Vaticano",
+        "Andorra",
+        "Mónaco"
+      ],
+      "answer_index": 1,
+      "fun_fact": "La Ciudad del Vaticano es el Estado independiente más pequeño del mundo tanto en superficie como en población."
+    },
+    {
+      "category": "Ciencia",
+      "question": "¿Cuál es el número atómico del elemento carbono?",
+      "options": [
+        "5",
+        "8",
+        "7",
+        "6"
+      ],
+      "answer_index": 3,
+      "fun_fact": "El carbono tiene seis protones en su núcleo, lo que le otorga su número atómico de 6."
+    },
+    {
+      "category": "Historia",
+      "question": "¿En qué año firmó la Carta Magna el rey Juan?",
+      "options": [
+        "1066",
+        "1215",
+        "1492",
+        "1776"
+      ],
+      "answer_index": 1,
+      "fun_fact": "La Carta Magna estableció el principio de que todo el mundo, incluido el rey, estaba sujeto a la ley."
+    },
+    {
+      "category": "Películas y Cultura Popular",
+      "question": "¿Qué película de ciencia ficción de 1982 dirigida por Ridley Scott está protagonizada por Harrison Ford como Rick Deckard dando caza a replicantes renegados?",
+      "options": [
+        "Blade Runner",
+        "The Thing",
+        "Tron",
+        "E.T., el extraterrestre"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Blade Runner se basó libremente en la novela de Philip K. Dick de 1968 '¿Sueñan los androides con ovejas eléctricas?'."
+    },
+    {
+      "category": "Gastronomía",
+      "question": "¿Cuál es el ingrediente principal de almidón que se utiliza para elaborar el risotto italiano tradicional?",
+      "options": [
+        "Polenta",
+        "Ñoquis",
+        "Farro",
+        "Arroz arborio"
+      ],
+      "answer_index": 3,
+      "fun_fact": "El arroz arborio es un arroz italiano de grano corto que libera una gran cantidad de almidón durante la cocción, otorgando al risotto su textura cremosa característica."
+    },
+    {
+      "category": "Animales",
+      "question": "¿Cuál es la dieta principal de un panda gigante?",
+      "options": [
+        "Pescado",
+        "Insectos",
+        "Hojas de eucalipto",
+        "Bambú"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Los pandas gigantes pasan hasta 12 horas al día masticando bambú para satisfacer sus necesidades nutricionales diarias."
+    },
+    {
+      "category": "Deportes",
+      "question": "En el fútbol americano, ¿cuántos puntos vale un touchdown antes del punto extra o la conversión de dos puntos?",
+      "options": [
+        "4",
+        "7",
+        "6",
+        "3"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Un touchdown vale 6 puntos desde 1912."
+    },
+    {
+      "category": "Idioma",
+      "question": "¿Qué término se utiliza en lingüística para referirse a una palabra formada por las letras iniciales de otras palabras, como 'NASA'?",
+      "options": [
+        "Sinónimo",
+        "Homónimo",
+        "Antónimo",
+        "Acrónimo"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Aunque todos los acrónimos son abreviaturas, no todas las abreviaturas se pueden pronunciar como palabras, a diferencia de los acrónimos."
+    },
+    {
+      "category": "Espacio",
+      "question": "¿Qué planeta de nuestro sistema solar posee el sistema de anillos planetarios más prominente y complejo?",
+      "options": [
+        "Saturno",
+        "Neptuno",
+        "Júpiter",
+        "Urano"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Los anillos de Saturno están compuestos principalmente por fragmentos de hielo de agua que van desde partículas de polvo microscópicas hasta bloques del tamaño de rocas."
+    },
+    {
+      "category": "Ciencia",
+      "question": "¿Qué partícula subatómica porta una carga eléctrica negativa?",
+      "options": [
+        "Neutrón",
+        "Protón",
+        "Positrón",
+        "Electrón"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Los electrones orbitan alrededor del núcleo de un átomo en capas y son muchísimo más ligeros que los protones y los neutrones."
+    }
+  ]
+}
