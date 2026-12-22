@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-24",
+  "slug": "was-were",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⏳",
+  "title": "الحديث عن الماضي: Was و Were",
+  "summary": "تعلم كيفية استخدام 'was' و 'were' للحديث عن الماضي. ستتمكن من وصف المكان الذي كنت فيه ومشاعرك بالأمس.",
+  "sections": [
+    {
+      "h": "ما هي كلمة 'Was'؟",
+      "p": "كلمة 'Was' هي صيغة الماضي للفعلين 'am' و 'is'. نستخدم 'was' مع الضمائر والمفرد مثل I و he و she و it. استخدم 'was' عندما تتحدث عن شخص واحد، أو مكان واحد، أو شيء واحد في الماضي. على سبيل المثال، يمكنك التحدث عن المكان الذي كنت فيه بالأمس أو كيف كنت تشعر في الأسبوع الماضي.",
+      "ex": [
+        {
+          "en": "I was at home yesterday.",
+          "mean": "في منزلي في اليوم السابق لليوم"
+        },
+        {
+          "en": "She was happy with her gift.",
+          "mean": "تشعر بالرضا حيال حاضرها"
+        },
+        {
+          "en": "The weather was cold this morning.",
+          "mean": "درجة حرارة منخفضة في وقت سابق من اليوم"
+        }
+      ]
+    },
+    {
+      "h": "ما هي كلمة 'Were'؟",
+      "p": "كلمة 'Were' هي صيغة الماضي للفعل 'are'. نستخدم 'were' مع كلمات الجمع مثل we و you و they. استخدم 'were' عندما تتحدث عن شخصين أو أكثر، أو مكانين أو أكثر، أو شيئين أو أكثر في الماضي. تذكر أن تستخدم دائماً 'were' مع كلمة 'you'، حتى عندما تتحدث إلى شخص واحد فقط.",
+      "ex": [
+        {
+          "en": "We were at the park last night.",
+          "mean": "في الفضاء العام المفتوح مساء أمس"
+        },
+        {
+          "en": "You were late for the meeting.",
+          "mean": "وصلوا بعد الوقت المحدد"
+        },
+        {
+          "en": "They were very tired after work.",
+          "mean": "بحاجة إلى الراحة بعد أعمالهم"
+        }
+      ]
+    },
+    {
+      "h": "تكوین الجمل المنفية",
+      "p": "لتكوين جملة منفية، ما عليك سوى إضافة 'not' بعد 'was' أو 'were'. غالباً ما نستخدم الاختصارات لنتحدث بشكل أسرع وأكثر طبيعية في المحادثات اليومية. قل 'wasn't' بدلاً من 'was not'، وقل 'weren't' بدلاً من 'were not'.",
+      "ex": [
+        {
+          "en": "I wasn't hungry at lunch.",
+          "mean": "لم يكن يريد تناول الطعام"
+        },
+        {
+          "en": "They weren't ready for the test.",
+          "mean": "لم يستعدوا للامتحان"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "was",
+      "mean": "الماضي من am و is"
+    },
+    {
+      "en": "were",
+      "mean": "الماضي من are"
+    },
+    {
+      "en": "wasn't",
+      "mean": "لم يكن / لم أكن"
+    },
+    {
+      "en": "weren't",
+      "mean": "لم يكونوا / لم تكونوا"
+    },
+    {
+      "en": "yesterday",
+      "mean": "اليوم الذي يسبق اليوم"
+    },
+    {
+      "en": "last night",
+      "mean": "مساء أمس"
+    },
+    {
+      "en": "past",
+      "mean": "الوقت قبل الآن"
+    }
+  ],
+  "tip": "تخيل أن ضمائر 'I' و 'he' و 'she' و 'it' أصدقاء مفردون يحبون كلمة 'was'. وتخيل أن 'we' و 'you' و 'they' مجموعات تحب كلمة 'were'.",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I ___ very tired yesterday.",
+      "choices": [
+        "were",
+        "was",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "They ___ at the supermarket last night.",
+      "choices": [
+        "were",
+        "was",
+        "are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "She ___ not happy with the service.",
+      "choices": [
+        "were",
+        "are",
+        "was"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "We ___ late because of the traffic.",
+      "choices": [
+        "was",
+        "were",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "You ___ great at the presentation yesterday.",
+      "choices": [
+        "was",
+        "is",
+        "were"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "The weather ___ nice this morning.",
+      "choices": [
+        "was",
+        "were",
+        "are"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

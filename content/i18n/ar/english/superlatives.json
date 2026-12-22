@@ -1,0 +1,160 @@
+{
+  "date": "2026-10-24",
+  "slug": "superlatives",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⭐",
+  "title": "صفات التفضيل: الأكبر والأفضل",
+  "summary": "تعلم كيف تقارن بين ثلاثة أشياء أو أكثر باستخدام صفات التفضيل. واكتشف كلمات مثل الأكبر، والأجمل، والأفضل.",
+  "sections": [
+    {
+      "h": "ما هي صفة التفضيل؟",
+      "p": "نستخدم صفات التفضيل للحديث عن شيء واحد في مجموعة يكون هو الأول والأبرز. على سبيل المثال، إذا كان لديك ثلاث سيارات، وإحداهن كبيرة جداً جداً، فهي السيارة الأكبر. وغالباً ما نضيف أداة التعريف 'الـ' قبل الصفة ونهايتها بـ '-est' مع الكلمات القصيرة مثل سريع، أو صغيراً، أو طويلاً.",
+      "ex": [
+        {
+          "en": "My house is the biggest on this street.",
+          "mean": "منزلي هو الأكبر مقارنة بجميع المنازل الأخرى هنا."
+        },
+        {
+          "en": "Today is the coldest day of the year.",
+          "mean": "درجة الحرارة اليوم هي الأقل مقارنة بأي يوم آخر."
+        },
+        {
+          "en": "He is the tallest student in our class.",
+          "mean": "ليس هناك طالب آخر في الفصل أطول منه."
+        }
+      ]
+    },
+    {
+      "h": "الصفات الطويلة",
+      "p": "بالنسبة للصفات الطويلة التي تتكون من مقطع صوتي أو أكثر، فإننا لا نضيف '-est'. وبدلاً من ذلك، نستخدم عبارة 'the most' قبل الصفة. كلمات مثل غالي الثمن، أو جميل، أو خطير تحتاج إلى عبارة 'the most' لتصبح صيغة تفضيل. وتظل الصفة نفسها دون أي تغيير.",
+      "ex": [
+        {
+          "en": "This is the most beautiful painting in the museum.",
+          "mean": "هذه اللوحة هي الأكثر جمالاً مقارنة بجميع اللوحات الأخرى."
+        },
+        {
+          "en": "That was the most expensive meal we ever ate.",
+          "mean": "دفعنا مالاً أكثر لهذه الوجبة مقارنة بأي وجبة أخرى."
+        },
+        {
+          "en": "Mathematics is the most difficult subject for me.",
+          "mean": "الرياضيات هي الأكثر صعوبة بالنسبة لي مقارنة بأي مادة دراسية أخرى."
+        }
+      ]
+    },
+    {
+      "h": "صفات التفضيل الشاذة",
+      "p": "بعض الصفات الشائعة جداً لا تتبع القواعد العادية، بل يجب عليك حفظها عن ظهر قلب! كلمة 'good' تصبح 'the best'، وكلمة 'bad' تصبح 'the worst'. إنها تتغير بالكامل في شكلها، لذا عليك التدرب عليها مراراً وتكراراً لتتذكرها بشكل صحيح.",
+      "ex": [
+        {
+          "en": "Pizza is the best food in the world.",
+          "mean": "البيتزا هي طعامي المفضلة على الإطلاق."
+        },
+        {
+          "en": "Monday is the worst day of the week for me.",
+          "mean": "يوم الإثنين هو يومي الأقل تفضيلاً."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "superlative",
+      "mean": "الأعلى جودة"
+    },
+    {
+      "en": "the biggest",
+      "mean": "الأكبر حجماً"
+    },
+    {
+      "en": "the most beautiful",
+      "mean": "الأكثر جمالاً للرؤية"
+    },
+    {
+      "en": "the best",
+      "mean": "الجودة الأعلى"
+    },
+    {
+      "en": "the worst",
+      "mean": "الجودة الأدنى"
+    },
+    {
+      "en": "expensive",
+      "mean": "يكلف مالاً كثيراً"
+    },
+    {
+      "en": "tallest",
+      "mean": "الأعلى ارتفاعاً"
+    }
+  ],
+  "tip": "تذكر دائماً وضع كلمة 'the' قبل صفة التفضيل الخاصة بك. فنحن نقول 'the biggest' وليس فقط 'biggest'.",
+  "quiz": [
+    {
+      "ask": "اختر صيغة التفضيل الصحيحة",
+      "en": "Mount Everest is ___ mountain in the world.",
+      "choices": [
+        "the higher",
+        "highest",
+        "the highest",
+        "most high"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة للصفة الطويلة",
+      "en": "That was ___ movie I have ever seen.",
+      "choices": [
+        "the most boring",
+        "the boringest",
+        "more boring",
+        "boring"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر صيغة التفضيل الشاذة الصحيحة",
+      "en": "She is ___ player on the tennis team.",
+      "choices": [
+        "the goodest",
+        "the best",
+        "best",
+        "the better"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "أكمل الجملة بالشكل الصحيح",
+      "en": "Yesterday was ___ day of my summer holiday.",
+      "choices": [
+        "the hot",
+        "hotter",
+        "the hottest",
+        "hottest"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الشكل الشاذ المنفي الصحيح",
+      "en": "This is ___ coffee I have ever tasted.",
+      "choices": [
+        "the worst",
+        "the baddest",
+        "worst",
+        "the worse"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر صيغة التفضيل الصحيحة للصفة الطويلة",
+      "en": "Chemistry is ___ subject in high school.",
+      "choices": [
+        "difficult",
+        "the most difficult",
+        "the difficulter",
+        "most difficult"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

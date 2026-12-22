@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-24",
+  "slug": "comparatives",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⚖️",
+  "title": "صفات المقارنة: أكبر، أكثر جمالاً، أفضل",
+  "summary": "تعلم كيفية مقارنة شيئين باستخدام الكلمات القصيرة والطويلة. ستتمكن من قول أي شيء أكبر، أو أفضل، أو أكثر إثارة.",
+  "sections": [
+    {
+      "h": "الكلمات القصيرة",
+      "p": "عندما تكون الكلمة قصيرة، مثل 'big' أو 'tall'، فإننا نضيف '-er' إلى نهايتها للمقارنة بين شيئين. على سبيل المثال، المنزل كبير، لكن الفندق أكبر. وعادة ما نستخدم كلمة 'than' بعد صفة المقارنة لربط الشياء التي نقارن بينها.",
+      "ex": [
+        {
+          "en": "My car is faster than your car.",
+          "mean": "سيارتي أسرع من سيارتك."
+        },
+        {
+          "en": "Today is colder than yesterday.",
+          "mean": "درجة الحرارة أقل اليوم."
+        }
+      ]
+    },
+    {
+      "h": "الكلمات الطويلة",
+      "p": "عندما تكون الكلمة طويلة، مثل 'beautiful' أو 'expensive'، فإننا لا نضيف '-er'. فهذا يبدو غريباً! وبلاً من ذلك، نضع كلمة 'more' قبل الصفة. على سبيل المثال، نقول 'more expensive' أو 'more interesting'. هذا يجعل مقارنة الكلمات الكبيرة أمراً سهلاً للغاية.",
+      "ex": [
+        {
+          "en": "This book is more interesting than that one.",
+          "mean": "هذا الكتاب أفضل للقراءة."
+        },
+        {
+          "en": "Your city is more modern than my town.",
+          "mean": "مدينتك تضم مباني أحدث."
+        }
+      ]
+    },
+    {
+      "h": "الكلمات الشاذة",
+      "p": "بعض الكلمات الشائعة لا تتبع القواعد، بل تتغير تماماً! كلمة 'good' تصبح 'better'، وكلمة 'bad' تصبح 'worse'. كل ما عليك فعله هو حفظ هذه الكلمات الخاصة لأنك ستحتاجها طوال الوقت.",
+      "ex": [
+        {
+          "en": "Pizza is better than salad.",
+          "mean": "أنا أحب البيتزا أكثر من السلطة."
+        },
+        {
+          "en": "My English is better now.",
+          "mean": "أنا أتحدث الإنجليزية بشكل أفضل من ذي قبل."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "comparative",
+      "mean": "المقارنة بين شيئين"
+    },
+    {
+      "en": "than",
+      "mean": "تُستخدم للمقارنة"
+    },
+    {
+      "en": "bigger",
+      "mean": "أكبر حجماً"
+    },
+    {
+      "en": "more beautiful",
+      "mean": "تتمتع بجمال أكبر"
+    },
+    {
+      "en": "better",
+      "mean": "أفضل"
+    },
+    {
+      "en": "worse",
+      "mean": "أسوأ"
+    },
+    {
+      "en": "short word",
+      "mean": "مقطع لفظي واحد أو مقطعان"
+    },
+    {
+      "en": "long word",
+      "mean": "ثلاثة مقاطع لفظية أو أكثر"
+    }
+  ],
+  "tip": "تذكر: الكلمات القصيرة يأتي في نهايتها '-er'، بينما الكلمات الطويلة يسبقها 'more'. واحذر من تحول كلمة 'good' إلى 'better'!",
+  "quiz": [
+    {
+      "ask": "اختر صيغة المقارنة الصحيحة للكلمة القصيرة.",
+      "en": "My brother is ___ than me.",
+      "choices": [
+        "taller",
+        "more tall",
+        "taller than",
+        "tall"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة للصفة الطويلة.",
+      "en": "This phone is ___ than my old one.",
+      "choices": [
+        "expensiver",
+        "more expensive",
+        "expensive",
+        "most expensive"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر صيغة المقارنة الشاذة الصحيحة.",
+      "en": "Today's weather is ___ than yesterday.",
+      "choices": [
+        "gooder",
+        "more good",
+        "better",
+        "best"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "أي كلمة تأتي عادة بعد صفة المقارنة؟",
+      "en": "Her bag is bigger ___ mine.",
+      "choices": [
+        "then",
+        "that",
+        "as",
+        "than"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "اختر صيغة الصفة القصيرة الصحيحة.",
+      "en": "A bicycle is ___ than a car.",
+      "choices": [
+        "slower",
+        "slow",
+        "more slow",
+        "slowest"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر صيغة الصفة الطويلة الصحيحة.",
+      "en": "Action movies are ___ than comedies.",
+      "choices": [
+        "excitinger",
+        "more exciting",
+        "exciting",
+        "most exciting"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

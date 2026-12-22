@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-24",
+  "slug": "past-simple-regular",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⏳",
+  "title": "الحديث عن الماضي: الأفعال المنتظمة",
+  "summary": "تعلم كيف تتحدث عن أمور حدثت بالأمس أو في العام الماضي. ستستخدم قواعد إملاء سهلة للأفعال المنتظمة.",
+  "sections": [
+    {
+      "h": "ما هو الماضي البسيط؟",
+      "p": "نستخدم الماضي البسيط للتحدث عن أفعال انتهت في الماضي. بالنسبة للأفعال المنتظمة، نصاغ صيغة الماضي بسهولة شديدة. فنحن نضيف فقط '-ed' إلى نهاية الفعل. وهي نفس الصيغة مع ضمائر المتكلم والغائب والمخاطب.",
+      "ex": [
+        {
+          "en": "I walked to the store yesterday.",
+          "mean": "ذهبت إلى المتجر سيراً على الأقدام في الماضي."
+        },
+        {
+          "en": "They played football last weekend.",
+          "mean": "لعبوا مباراة كرة قدم في الماضي."
+        }
+      ]
+    },
+    {
+      "h": "قواعد الإملاء: الأفعال المنتهية بحرف 'E'",
+      "p": "بعض الأفعال تنتهى بالفعل بحرف 'e'. مع هذه الأفعال، لست بحاجة إلى إضافة '-ed'. بل يلزمك فقط إضافة حرف 'd' إلى النهاية. هذا يجعل الكتابة والتهجئة أسرع وأسهل بكثير بالنسبة لك.",
+      "ex": [
+        {
+          "en": "She liked the new movie.",
+          "mean": "استمتعت بالفيلم في الماضي."
+        },
+        {
+          "en": "We lived in London in 2020.",
+          "mean": "كان منزلنا في لندن خلال عام 2020."
+        }
+      ]
+    },
+    {
+      "h": "قواعد الإملاء: الأفعال المنتهية بحرف ساكن + 'Y'",
+      "p": "عندما ينتهي الفعل بحرف ساكن يليه حرف 'y'، فإننا نقوم بتغيير حرف الـ 'y' إلى 'i'. ثم نضيف '-ed'. على سبيل المثال، تصبح كلمة 'study' هكذا 'studied'. أما إذا كان هناك حرف علة قبل الـ 'y'، مثل كلمة 'play'، فأضف '-ed' فقط.",
+      "ex": [
+        {
+          "en": "He studied English last night.",
+          "mean": "تعلم الإنجليزية مساء أمس."
+        },
+        {
+          "en": "She cried when she was sad.",
+          "mean": "نزلت الدموع من عينيها في الماضي."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "past simple",
+      "mean": "قواعد الأفعال المنتهية"
+    },
+    {
+      "en": "regular verb",
+      "mean": "فعل يستخدم لاحقة -ed"
+    },
+    {
+      "en": "yesterday",
+      "mean": "اليوم الذي يسبق اليوم"
+    },
+    {
+      "en": "last night",
+      "mean": "المساء الذي يسبق اليوم"
+    },
+    {
+      "en": "played",
+      "mean": "الماضي من الفعل يلعب"
+    },
+    {
+      "en": "walked",
+      "mean": "الماضي من الفعل يمشي"
+    },
+    {
+      "en": "studied",
+      "mean": "الماضي من الفعل يدرس"
+    },
+    {
+      "en": "lived",
+      "mean": "الماضي من الفعل يعيش"
+    }
+  ],
+  "tip": "ابحث عن كلمات مثل 'yesterday' أو 'last week'. عندما تراها، تذكر أن تغير فعلك إلى صيغة الماضي البسيط!",
+  "quiz": [
+    {
+      "ask": "اختر صيغة الماضي البسيط الصحيحة",
+      "en": "I ___ to music yesterday.",
+      "choices": [
+        "listen",
+        "listened",
+        "listens"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر صيغة الماضي البسيط الصحيحة",
+      "en": "She ___ her friend last weekend.",
+      "choices": [
+        "visit",
+        "visits",
+        "visited"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الإملاء الصحيح",
+      "en": "They ___ in that house ten years ago.",
+      "choices": [
+        "lived",
+        "liveed",
+        "livd"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر صيغة الماضي البسيط الصحيحة",
+      "en": "He ___ hard for the test last night.",
+      "choices": [
+        "studyed",
+        "studied",
+        "study"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الجملة الصحيحة",
+      "en": "Select the correct past sentence:",
+      "choices": [
+        "We cook dinner yesterday.",
+        "We cooked dinner yesterday.",
+        "We cooking dinner yesterday."
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة للفراغ",
+      "en": "The baby ___ because he was tired.",
+      "choices": [
+        "cryed",
+        "cried",
+        "cries"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

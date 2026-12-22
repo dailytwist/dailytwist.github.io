@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-22",
+  "title": "Desafio de Trivia Diário: 22 de dezembro de 2026",
+  "questions": [
+    {
+      "category": "Geografia",
+      "question": "Qual país é completamente sem litoral e faz fronteira inteiramente com a Itália?",
+      "options": [
+        "Liechtenstein",
+        "Cidade do Vaticano",
+        "Andorra",
+        "Mônaco"
+      ],
+      "answer_index": 1,
+      "fun_fact": "A Cidade do Vaticano é o menor estado independente do mundo tanto em área quanto em população."
+    },
+    {
+      "category": "Ciência",
+      "question": "Qual é o número atômico do elemento carbono?",
+      "options": [
+        "5",
+        "8",
+        "7",
+        "6"
+      ],
+      "answer_index": 3,
+      "fun_fact": "O carbono tem seis prótons em seu núcleo, o que lhe confere o número atômico 6."
+    },
+    {
+      "category": "História",
+      "question": "A Magna Carta foi assinada pelo Rei João em que ano?",
+      "options": [
+        "1066",
+        "1215",
+        "1492",
+        "1776"
+      ],
+      "answer_index": 1,
+      "fun_fact": "A Magna Carta estabeleceu o princípio de que todos, incluindo o rei, estavam sujeitos à lei."
+    },
+    {
+      "category": "Filmes e Cultura Pop",
+      "question": "Qual filme de ficção científica de 1982 dirigido por Ridley Scott é estrelado por Harrison Ford como Rick Deckard caçando replicantes renegados?",
+      "options": [
+        "Blade Runner",
+        "O Enigma de Outro Mundo",
+        "Tron",
+        "E.T. O Extraterrestre"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Blade Runner foi vagamente baseado no romance de Philip K. Dick de 1968 'Andróides Sonham com Ovelhas Elétricas?'."
+    },
+    {
+      "category": "Comida",
+      "question": "Qual é o principal ingrediente rico em amido usado para fazer o tradicional risoto italiano?",
+      "options": [
+        "Polenta",
+        "Nhoque",
+        "Farro",
+        "Arroz arbóreo"
+      ],
+      "answer_index": 3,
+      "fun_fact": "O arroz arbóreo é um arroz italiano de grão curto que libera bastante amido durante o cozimento, dando ao risoto sua textura cremosa característica."
+    },
+    {
+      "category": "Animais",
+      "question": "Qual é a principal dieta de um panda-gigante?",
+      "options": [
+        "Peixe",
+        "Insetos",
+        "Folhas de eucalipto",
+        "Bambu"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Os pandas-gigantes passam até 12 horas por dia mastigando bambu para suprir suas necessidades nutricionais diárias."
+    },
+    {
+      "category": "Esportes",
+      "question": "No futebol americano, quantos pontos vale um touchdown antes do ponto extra ou daconversão de dois pontos?",
+      "options": [
+        "4",
+        "7",
+        "6",
+        "3"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Um touchdown vale 6 pontos desde 1912."
+    },
+    {
+      "category": "Linguagem",
+      "question": "Qual termo é usado na linguística para uma palavra formada a partir das letras iniciais de outras palavras, como 'NASA'?",
+      "options": [
+        "Sinônimo",
+        "Homônimo",
+        "Antônimo",
+        "Acrônimo"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Embora todos os acrônimos sejam abreviações, nem todas as abreviações podem ser pronunciadas como palavras, ao contrário de um acrônimo."
+    },
+    {
+      "category": "Espaço",
+      "question": "Qual planeta do nosso sistema solar possui o sistema de anéis planetários mais proeminente e complexo?",
+      "options": [
+        "Saturno",
+        "Netuno",
+        "Júpiter",
+        "Urano"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Os anéis de Saturno são feitos principalmente de pedaços de gelo de água que variam desde partículas microscópicas de poeira até blocos do tamanho de pedregulhos."
+    },
+    {
+      "category": "Ciência",
+      "question": "Qual partícula subatômica carrega uma carga elétrica negativa?",
+      "options": [
+        "Nêutron",
+        "Próton",
+        "Pósitron",
+        "Elétron"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Os elétrons orbitam o núcleo de um átomo em camadas e são imensamente mais leves do que os prótons e nêutrons."
+    }
+  ]
+}

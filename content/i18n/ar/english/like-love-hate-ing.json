@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-24",
+  "slug": "like-love-hate-ing",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "❤️",
+  "title": "الحديث عما تحبه",
+  "summary": "تعلم كيف تستخدم الكلمات like و love و hate للحديث عن أشيائك المفضلة. ستتعلم أيضاً كيف تضيف اللاحقة -ing إلى أفعال الحركة.",
+  "sections": [
+    {
+      "h": "عبّر عن مشاعرك",
+      "p": "نستخدم الكلمات like و love و hate للحديث عما نستمتع به أو لا نستمتع به. كلمة Love تعني أنك تحب شيئاً بشدة. كلمة Like تعني أنك تجد شيئاً جيداً. كلمة Hate تعني أنك لا تحب شيئاً على الإطلاق. تساعدك هذه الكلمات في مشاركة مشاعرك مع أصدقائك كل يوم.",
+      "ex": [
+        {
+          "en": "I love pizza.",
+          "mean": "البيتزا هي طعامي المفضل على الإطلاق."
+        },
+        {
+          "en": "I like tea.",
+          "mean": "الشاي مشروب رائع بالنسبة لي."
+        },
+        {
+          "en": "I hate cold weather.",
+          "mean": "الطقس البارد ليس جيداً بالنسبة لي."
+        }
+      ]
+    },
+    {
+      "h": "الحديث عن الأفعال باستخدام اللاحقة -ing",
+      "p": "عندما ترغب في التحدث عن فعل يأتي بعد like أو love أو hate، يجب عليك إضافة -ing إلى فعل الحركة. على سبيل المثال، الفعل read يصبح reading. هذه طريقة شائعة جداً للحديث عن هواياتك وأنشطة وقت فراغك اليومية باللغة الإنجليزية.",
+      "ex": [
+        {
+          "en": "I love reading books.",
+          "mean": "قراءة الكتب تجعلني سعيداً جداً."
+        },
+        {
+          "en": "She likes cooking dinner.",
+          "mean": "طبيخ العشاء ممتع بالنسبة لها."
+        },
+        {
+          "en": "They hate waiting.",
+          "mean": "الانتظار يجعلهم تعساء للغاية."
+        }
+      ]
+    },
+    {
+      "h": "طرح الأسئلة",
+      "p": "هل تريد أن تعرف ما يحبه صديقك؟ يمكنك طرح سؤال بسيط باستخدام Do you like؟ متبوعة بفعل مضاف إليه -ing. هذه طريقة رائعة لبدء محادثة والعثور على أشخاص يشاركونك هواياتك.",
+      "ex": [
+        {
+          "en": "Do you like swimming?",
+          "mean": "هل السباحة نشاط تستمتع به؟"
+        },
+        {
+          "en": "What do you love doing?",
+          "mean": "أخبرني بنشاطك المفضل."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "like",
+      "mean": "تجد شيئاً جيداً"
+    },
+    {
+      "en": "love",
+      "mean": "تحب شيئاً بشدة"
+    },
+    {
+      "en": "hate",
+      "mean": "تكره شيئاً بشدة"
+    },
+    {
+      "en": "reading",
+      "mean": "النظر إلى الكلمات في الكتب"
+    },
+    {
+      "en": "cooking",
+      "mean": "إعداد الطعام"
+    },
+    {
+      "en": "swimming",
+      "mean": "التحرك في الماء"
+    },
+    {
+      "en": "waiting",
+      "mean": "البقاء حتى يحدث شيء ما"
+    },
+    {
+      "en": "hobby",
+      "mean": "نشاط وقت الفراغ"
+    }
+  ],
+  "tip": "تذكر دائماً إضافة اللاحقة -ing إلى فعل الحركة عندما يأتي بعد like أو love أو hate. على سبيل المثال: I like running، وليس I like run.",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I ___ pizza very much. It is my favorite food.",
+      "choices": [
+        "hate",
+        "love",
+        "run"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الصيغة الصحيحة",
+      "en": "She likes ___ books in the evening.",
+      "choices": [
+        "read",
+        "reads",
+        "reading"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الإجابة الصحيحة",
+      "en": "They ___ cold weather. They stay inside all day.",
+      "choices": [
+        "hate",
+        "love",
+        "like"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر السؤال الصحيح",
+      "en": "___ you like swimming?",
+      "choices": [
+        "Are",
+        "Do",
+        "Does"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الصيغة الصحيحة",
+      "en": "He loves ___ football with his friends.",
+      "choices": [
+        "play",
+        "plays",
+        "playing"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I don't like waiting. I ___ it.",
+      "choices": [
+        "hate",
+        "love",
+        "want"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

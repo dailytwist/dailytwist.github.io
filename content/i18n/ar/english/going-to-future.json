@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-24",
+  "slug": "going-to-future",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🗓️",
+  "title": "الحديث عن المستقبل",
+  "summary": "تعلم كيف تستخدم صيغة 'be going to' للحديث عن خططك المستقبلية. ستتعلم أيضاً كيف تصوغ توقعات بسيطة عن الطقس أو أشياء يمكنك رؤيتها.",
+  "sections": [
+    {
+      "h": "الخطط المستقبلية",
+      "p": "نستخدم صيغة 'be going to' متبوعة بفعل حركي للحديث عن خطط قمنا بإعدادها مسبقاً للمستقبل. أولاً، قم بتغيير الفعل 'be' إلى 'am' أو 'is' أو 'are' بناءً على الفاعل لديك. ثم أضف 'going to' والفعل الرئيسي. على سبيل المثال، إذا كانت لديك خطة للسفر الأسبوع القادم، فإنك تقول 'I am going to travel.' هذا شائع جداً عند الحديث عن عطلات نهاية الأسبوع، والعطلات الرسمية، والاجتماعات.",
+      "ex": [
+        {
+          "en": "I am going to visit my grandmother this weekend.",
+          "mean": "لدي خطة لزيارة جدتي قريباً."
+        },
+        {
+          "en": "We are going to buy a new car tomorrow.",
+          "mean": "لقد قررنا وخططنا للحصول على سيارة."
+        },
+        {
+          "en": "She is going to study English tonight.",
+          "mean": "لديها خطة دراسية لهذا المساء."
+        }
+      ]
+    },
+    {
+      "h": "التوقعات المستقبلية",
+      "p": "نستخدم أيضاً صيغة 'be going to' عندما نتمكن من رؤية أو الشعور بشيء يحدث الآن ويخبرنا بما سيحدث في المستقبل القريب جداً. انظر إلى السماء! إذا رأيت سحباً داكنة وثقيلة، فأنت تعلم ما سيحدث بعد ذلك. نحن نستخدم 'is going to' أو 'are going to' لوصف هذه العلامات الواضحة من حولنا.",
+      "ex": [
+        {
+          "en": "Look at those dark clouds! It is going to rain.",
+          "mean": "أرى سحباً داكنة، لذا فإن المطر قادم قريباً جداً."
+        },
+        {
+          "en": "Be careful! You are going to drop that glass.",
+          "mean": "أستطيع أن أرى أنك تمسكه بطريقة سيئة."
+        }
+      ]
+    },
+    {
+      "h": "الخطط المنفية",
+      "p": "للحديث عن أمور لا تخطط للقيام بها، ما عليك سوى إضافة كلمة 'not' مباشرة بعد 'am' أو 'is' أو 'are'. هذا ينشئ جملة منفية. على سبيل المثال، جملة 'I am not going to work on Sunday' تعني أنك تخطط للبقاء في المنزل والراحة بدلاً من العمل.",
+      "ex": [
+        {
+          "en": "I am not going to cook dinner tonight.",
+          "mean": "ليس لدي خطة للطبخ؛ ربما سنطلب طعاماً."
+        },
+        {
+          "en": "They are not going to come to the party.",
+          "mean": "لقد قرروا البقاء في المنزل."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "be going to",
+      "mean": "عبارة الخطط المستقبلية"
+    },
+    {
+      "en": "plan",
+      "mean": "فكرة للمستقبل"
+    },
+    {
+      "en": "prediction",
+      "mean": "تخمين المستقبل"
+    },
+    {
+      "en": "tomorrow",
+      "mean": "اليوم التالي لليوم"
+    },
+    {
+      "en": "tonight",
+      "mean": "هذا المساء"
+    },
+    {
+      "en": "weekend",
+      "mean": "السبت والأحد"
+    },
+    {
+      "en": "rain",
+      "mean": "ماء من السحب"
+    }
+  ],
+  "tip": "تذكر دائماً الترتيب: الفاعل + am/is/are + going to + الفعل الأساسي. لا تنس أبداً حرف 'to'!",
+  "quiz": [
+    {
+      "ask": "اختر الشكل الصحيح للفعل 'be'",
+      "en": "I ___ going to visit my friend tomorrow.",
+      "choices": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "She is going ___ buy a new dress.",
+      "choices": [
+        "to",
+        "for",
+        "at",
+        "going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر جملة التنبؤ الصحيحة",
+      "en": "Look at the grey sky! It ___ going to rain.",
+      "choices": [
+        "am",
+        "be",
+        "is",
+        "are"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الصيغة المنفية الصحيحة",
+      "en": "We ___ going to watch TV tonight.",
+      "choices": [
+        "are not",
+        "is not",
+        "am not",
+        "not are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر كلمة السؤال الصحيحة",
+      "en": "___ you going to cook dinner?",
+      "choices": [
+        "Am",
+        "Is",
+        "Are",
+        "Do"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر شكل الفعل الصحيح",
+      "en": "They are going to ___ football on Saturday.",
+      "choices": [
+        "plays",
+        "playing",
+        "played",
+        "play"
+      ],
+      "answer_index": 3
+    }
+  ]
+}

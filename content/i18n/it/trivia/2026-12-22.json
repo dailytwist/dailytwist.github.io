@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-22",
+  "title": "Sfida Trivia Quotidiana: 22 Dicembre 2026",
+  "questions": [
+    {
+      "category": "Geografia",
+      "question": "Quale paese è completamente senza sosta al mare ed è interamente circondato dall'Italia?",
+      "options": [
+        "Liechtenstein",
+        "Città del Vaticano",
+        "Andorra",
+        "Monaco"
+      ],
+      "answer_index": 1,
+      "fun_fact": "La Città del Vaticano è lo stato indipendente più piccolo del mondo sia per estensione che per popolazione."
+    },
+    {
+      "category": "Scienza",
+      "question": "Qual è il numero atomico dell'elemento carbonio?",
+      "options": [
+        "5",
+        "8",
+        "7",
+        "6"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Il carbonio ha sei protoni nel suo nucleo, il che gli conferisce il numero atomico 6."
+    },
+    {
+      "category": "Storia",
+      "question": "In quale anno fu firmata la Magna Carta da Re Giovanni?",
+      "options": [
+        "1066",
+        "1215",
+        "1492",
+        "1776"
+      ],
+      "answer_index": 1,
+      "fun_fact": "La Magna Carta ha sancito il principio che chiunque, re incluso, è soggetto alla legge."
+    },
+    {
+      "category": "Cinema & Pop Culture",
+      "question": "Quale film di fantascienza del 1982 diretto da Ridley Scott vede Harrison Ford nei panni di Rick Deckard a caccia di replicanti ribelli?",
+      "options": [
+        "Blade Runner",
+        "La cosa",
+        "Tron",
+        "E.T. l'extra-terrestre"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Blade Runner è vagamente ispirato al romanzo del 1968 di Philip K. Dick 'Ma gli androidi sognano pecore elettriche?'."
+    },
+    {
+      "category": "Cucina",
+      "question": "Qual è l'ingrediente amidaceo principale utilizzato per preparare il tradizionale risotto italiano?",
+      "options": [
+        "Polenta",
+        "Gnocchi",
+        "Farro",
+        "Riso Arborio"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Il riso Arborio è un riso italiano a chicco corto che rilascia molto amido durante la cottura, conferendo al risotto la sua tipica consistenza cremosa."
+    },
+    {
+      "category": "Animali",
+      "question": "Qual è la dieta principale di un panda gigante?",
+      "options": [
+        "Pesce",
+        "Insetti",
+        "Foglie di eucalipto",
+        "Bambù"
+      ],
+      "answer_index": 3,
+      "fun_fact": "I panda giganti passano fino a 12 ore al giorno a masticare bambù per soddisfare il loro fabbisogno nutrizionale giornaliero."
+    },
+    {
+      "category": "Sport",
+      "question": "Nel football americano, quanti punti vale un touchdown prima del punto extra o della conversione da due punti?",
+      "options": [
+        "4",
+        "7",
+        "6",
+        "3"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Un touchdown vale 6 punti dal 1912."
+    },
+    {
+      "category": "Linguistica",
+      "question": "Quale termine viene usato in linguistica per una parola formata dalle lettere iniziali di altre parole, come 'NASA'?",
+      "options": [
+        "Sinonimo",
+        "Omonimo",
+        "Antonimo",
+        "Acronimo"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Anche se tutti gli acronimi sono abbreviazioni, non tutte le abbreviazioni possono essere pronunciate come parole, a differenza di un acronimo."
+    },
+    {
+      "category": "Spazio",
+      "question": "Quale pianeta del nostro sistema solare possiede il sistema di anelli planetari più evidente e complesso?",
+      "options": [
+        "Saturno",
+        "Nettuno",
+        "Giove",
+        "Urano"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Gli anelli di Saturno sono fatti principalmente di pezzi di ghiaccio d'acqua che vanno da particelle di polvere microscopiche a blocchi grandi come massi."
+    },
+    {
+      "category": "Scienza",
+      "question": "Quale particella subatomica trasporta una carica elettrica negativa?",
+      "options": [
+        "Neutrone",
+        "Protone",
+        "Positrone",
+        "Elettrone"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Gli elettroni orbitano attorno al nucleo di un atomo su gusci e sono immensamente più leggeri di protoni e neutroni."
+    }
+  ]
+}
