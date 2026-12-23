@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-23",
+  "title": "Test de Cultura General Diario del 23 de diciembre de 2026",
+  "questions": [
+    {
+      "category": "geografía",
+      "question": "¿Qué país africano tiene la costa más larga a lo largo del mar Mediterráneo?",
+      "options": [
+        "Libia",
+        "Argelia",
+        "Egipto",
+        "Túnez"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Libia cuenta con aproximadamente 1.770 kilómetros de costa mediterránea, la más larga de cualquier nación de África que bordee este mar."
+    },
+    {
+      "category": "ciencia",
+      "question": "¿Cuál es el orgánulo energético dentro de las células eucariotas responsable de generar la mayor parte de la energía química necesaria?",
+      "options": [
+        "Retículo endoplasmático",
+        "Aparato de Golgi",
+        "Mitocondria",
+        "Ribosoma"
+      ],
+      "answer_index": 2,
+      "fun_fact": "A las mitocondrias se les suele llamar las centrales energéticas de la célula porque producen trifosfato de adenosina (ATP)."
+    },
+    {
+      "category": "historia",
+      "question": "¿En qué país actual se encontraba la antigua ciudad de Cartago, una gran rival de la República romana?",
+      "options": [
+        "Grecia",
+        "Egipto",
+        "Turquía",
+        "Túnez"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Las ruinas de la antigua Cartago se encuentran justo a las afueras de la moderna ciudad de Túnez, la capital de Túnez."
+    },
+    {
+      "category": "cine y cultura pop",
+      "question": "¿Qué película de acción y ciencia ficción de 1999 popularizó el efecto visual conocido como «tiempo bala»?",
+      "options": [
+        "The Matrix",
+        "Blade Runner",
+        "The Terminator",
+        "Total Recall"
+      ],
+      "answer_index": 0,
+      "fun_fact": "The Matrix utilizó innovadoras matrices de cámaras fotográficas para crear sus característicos planos congelados y rotatorios."
+    },
+    {
+      "category": "comida",
+      "question": "¿Cuál es el ingrediente principal del hummus tradicional?",
+      "options": [
+        "Garbanzos",
+        "Lentejas",
+        "Frijoles negros",
+        "Piñones"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Los garbanzos se mezclan con tahini, aceite de oliva, zumo de limón y ajo para preparar el hummus."
+    },
+    {
+      "category": "animales",
+      "question": "¿Cuál es la dieta principal de la ballena azul, el animal más grande que se conoce que haya existido?",
+      "options": [
+        "Calamares",
+        "Pecces pequeños",
+        "Algas planctónicas",
+        "Krill"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Una sola ballena azul adulta puede consumir hasta 4 toneladas de pequeños crustáceos parecidos a los camarones llamados krill todos los días."
+    },
+    {
+      "category": "deportes",
+      "question": "En tenis, ¿qué término se utiliza para denotar un marcador de 40-40, que requiere que un jugador gane dos puntos consecutivos para llevarse el juego?",
+      "options": [
+        "Love",
+        "Deuce",
+        "Let",
+        "Ventaja"
+      ],
+      "answer_index": 1,
+      "fun_fact": "El término «deuce» (empate) proviene de la frase en francés «à deux le jeu», que significa «el juego es de ambos»."
+    },
+    {
+      "category": "lenguaje",
+      "question": "¿Qué término lingüístico describe palabras como «zumbar», «sisear» y «murmurar» que imitan fonéticamente los sonidos que describen?",
+      "options": [
+        "Anacronismo",
+        "Palíndromo",
+        "Oxímoron",
+        "Onomatopeya"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Las palabras onomatopéyicas varían según los diferentes idiomas, lo que refleja cómo las distintas culturas perciben y expresan los mismos sonidos."
+    },
+    {
+      "category": "espacio",
+      "question": "¿Cuál de las lunas galileanas de Júpiter se considera ampliamente que tiene un vasto océano de agua líquida oculto bajo su corteza helada?",
+      "options": [
+        "Ganímedes",
+        "Ío",
+        "Calisto",
+        "Europa"
+      ],
+      "answer_index": 3,
+      "fun_fact": "La superficie lisa y helada de Europa presenta muy pocos cráteres, lo que indica procesos geológicos activos impulsados por agua subterránea."
+    },
+    {
+      "category": "ciencia",
+      "question": "¿Cómo se llama específicamente la línea de falla geológica que recorre casi toda la longitud de California?",
+      "options": [
+        "Falla de Wasatch",
+        "Zona Sísmica de Nuevo Madrid",
+        "Falla de San Andrés",
+        "Zona de Subducción de Cascadia"
+      ],
+      "answer_index": 2,
+      "fun_fact": "La falla de San Andrés es una falla transformante continental que forma el límite tectónico entre la placa del Pacífico y la placa Norteamericana."
+    }
+  ]
+}

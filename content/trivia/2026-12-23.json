@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-23",
+  "title": "December 23, 2026 Daily Trivia Quiz",
+  "questions": [
+    {
+      "category": "geography",
+      "question": "Which African country has the longest coastline along the Mediterranean Sea?",
+      "options": [
+        "Libya",
+        "Algeria",
+        "Egypt",
+        "Tunisia"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Libya boasts approximately 1,770 kilometers of Mediterranean coastline, the longest of any nation bordering the sea in Africa."
+    },
+    {
+      "category": "science",
+      "question": "What is the powerhouse organelle within eukaryotic cells responsible for generating most of the chemical energy needed?",
+      "options": [
+        "Endoplasmic reticulum",
+        "Golgi apparatus",
+        "Mitochondria",
+        "Ribosome"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Mitochondria are often referred to as the powerhouses of the cell because they produce adenosine triphosphate (ATP)."
+    },
+    {
+      "category": "history",
+      "question": "The ancient city of Carthage, a major rival to the Roman Republic, was located in present-day which country?",
+      "options": [
+        "Greece",
+        "Egypt",
+        "Turkey",
+        "Tunisia"
+      ],
+      "answer_index": 3,
+      "fun_fact": "The ruins of ancient Carthage are located just outside the modern city of Tunis, the capital of Tunisia."
+    },
+    {
+      "category": "movies & pop culture",
+      "question": "Which 1999 sci-fi action film popularized the visual effect known as 'bullet time'?",
+      "options": [
+        "The Matrix",
+        "Blade Runner",
+        "The Terminator",
+        "Total Recall"
+      ],
+      "answer_index": 0,
+      "fun_fact": "The Matrix used innovative arrays of still cameras to create its signature frozen, rotating camera shots."
+    },
+    {
+      "category": "food",
+      "question": "What is the primary ingredient in traditional hummus?",
+      "options": [
+        "Chickpeas",
+        "Lentils",
+        "Black beans",
+        "Pine nuts"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Chickpeas, also known as garbanzo beans, are blended with tahini, olive oil, lemon juice, and garlic to make hummus."
+    },
+    {
+      "category": "animals",
+      "question": "What is the primary diet of the blue whale, the largest animal known to have ever lived?",
+      "options": [
+        "Squid",
+        "Small fish",
+        "Planktonic algae",
+        "Krill"
+      ],
+      "answer_index": 3,
+      "fun_fact": "A single adult blue whale can consume up to 4 tons of tiny shrimp-like crustaceans called krill every day."
+    },
+    {
+      "category": "sports",
+      "question": "In tennis, what term is used to denote a score of 40-40, requiring a player to win two consecutive points to win the game?",
+      "options": [
+        "Love",
+        "Deuce",
+        "Let",
+        "Advantage"
+      ],
+      "answer_index": 1,
+      "fun_fact": "The term 'deuce' is derived from the French phrase 'à deux le jeu', meaning 'to both is the game'."
+    },
+    {
+      "category": "language",
+      "question": "What linguistic term describes words like 'buzz', 'hiss', and 'murmur' that phonetically imitate the sounds they describe?",
+      "options": [
+        "Anachronism",
+        "Palindrome",
+        "Oxymoron",
+        "Onomatopoeia"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Onomatopoeic words vary across different languages, reflecting how different cultures perceive and voice the same sounds."
+    },
+    {
+      "category": "space",
+      "question": "Which of Jupiter's Galilean moons is widely considered to have a vast liquid water ocean hidden beneath its icy crust?",
+      "options": [
+        "Ganymede",
+        "Io",
+        "Callisto",
+        "Europa"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Europa's smooth, icy surface features very few craters, indicating active geological processes driven by subsurface water."
+    },
+    {
+      "category": "science",
+      "question": "What is the specific name of the geological fault line that runs nearly the entire length of California?",
+      "options": [
+        "Wasatch Fault",
+        "New Madrid Seismic Zone",
+        "San Andreas Fault",
+        "Cascadia Subduction Zone"
+      ],
+      "answer_index": 2,
+      "fun_fact": "The San Andreas Fault is a continental transform fault that forms the tectonic boundary between the Pacific Plate and the North American Plate."
+    }
+  ]
+}

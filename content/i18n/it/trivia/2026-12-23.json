@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-23",
+  "title": "Quiz a quiz giornaliero del 23 dicembre 2026",
+  "questions": [
+    {
+      "category": "geografia",
+      "question": "Quale Paese africano ha la costa più lunga lungo il Mar Mediterraneo?",
+      "options": [
+        "Libia",
+        "Algeria",
+        "Egitto",
+        "Tunisia"
+      ],
+      "answer_index": 0,
+      "fun_fact": "La Libia vanta circa 1.770 chilometri di costa mediterranea, la più lunga tra tutte le nazioni che si affacciano sul mare in Africa."
+    },
+    {
+      "category": "scienza",
+      "question": "Qual è l'organulo all'interno delle cellule eucariote responsabile della generazione della maggior parte dell'energia chimica necessaria?",
+      "options": [
+        "Reticolo endoplasmatico",
+        "Apparato di Golgi",
+        "Mitocondrio",
+        "Ribosoma"
+      ],
+      "answer_index": 2,
+      "fun_fact": "I mitocondri sono spesso definiti le centrali energetiche della cellula perché producono trifosfato di adenosina (ATP)."
+    },
+    {
+      "category": "storia",
+      "question": "L'antica città di Cartagine, grande rivale della Repubblica Romana, si trovava in quello che oggi è quale Paese?",
+      "options": [
+        "Grecia",
+        "Egitto",
+        "Turchia",
+        "Tunisia"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Le rovine dell'antica Cartagine si trovano appena fuori dalla moderna città di Tunisi, la capitale della Tunisia."
+    },
+    {
+      "category": "cinema e pop culture",
+      "question": "Quale film d'azione fantascientifico del 1999 ha reso celebre l'effetto visivo noto come 'bullet time'?",
+      "options": [
+        "The Matrix",
+        "Blade Runner",
+        "The Terminator",
+        "Atto di forza"
+      ],
+      "answer_index": 0,
+      "fun_fact": "The Matrix ha utilizzato file innovativi di fotocamere fisse per creare le sue tipiche inquadrature in cui la telecamera ruota attorno a soggetti congelati nel tempo."
+    },
+    {
+      "category": "cucina",
+      "question": "Qual è l'ingrediente principale dell'hummus tradizionale?",
+      "options": [
+        "Ceci",
+        "Lenticchie",
+        "Fagioli neri",
+        "Pinoli"
+      ],
+      "answer_index": 0,
+      "fun_fact": "I ceci, noti anche come ceci comuni, vengono frullati con tahina, olio d'oliva, succo di limone e aglio per preparare l'hummus."
+    },
+    {
+      "category": "animali",
+      "question": "Qual è la dieta principale della balenottera azzurra, il più grande animale mai vissuto sulla Terra?",
+      "options": [
+        "Calamari",
+        "Piccoli pesci",
+        "Alghe planctoniche",
+        "Krill"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Una singola balenottera azzurra adulta può consumare fino a 4 tonnellate di minuscoli crostacei simili a gamberetti chiamati krill ogni giorno."
+    },
+    {
+      "category": "sport",
+      "question": "Nel tennis, quale termine viene usato per indicare un punteggio di 40-40, che richiede a un giocatore di vincere due punti consecutivi per aggiudicarsi il game?",
+      "options": [
+        "Love",
+        "Deuce",
+        "Let",
+        "Vantaggio"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Il termine 'deuce' deriva dalla frase francese 'à deux le jeu', che significa 'il gioco è a due'."
+    },
+    {
+      "category": "linguistica",
+      "question": "Quale termine linguistico descrive parole come 'ronzio', 'sibilo' e 'mormorio' che imitano foneticamente i suoni che descrivono?",
+      "options": [
+        "Anacronismo",
+        "Palindromo",
+        "Ossimoro",
+        "Onomatopea"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Le parole onomatopeiche variano da una lingua all'altra, riflettendo come culture diverse percepiscono ed esprimono gli stessi suoni."
+    },
+    {
+      "category": "spazio",
+      "question": "Quale delle lune galileiane di Giove è ampiamente considerata avere un vasto oceano di acqua liquida nascosto sotto la sua crosta ghiacciata?",
+      "options": [
+        "Ganimede",
+        "Io",
+        "Callisto",
+        "Europa"
+      ],
+      "answer_index": 3,
+      "fun_fact": "La superficie liscia e ghiacciata di Europa presenta pochissimi crateri, il che indica processi geologici attivi guidati dall'acqua sotterranea."
+    },
+    {
+      "category": "scienza",
+      "question": "Qual è il nome specifico della faglia geologica che percorre quasi l'intera lunghezza della California?",
+      "options": [
+        "Faglia di Wasatch",
+        "Zona sismica di New Madrid",
+        "Faglia di Sant'Andrea",
+        "Zona di subduzione della Cascadia"
+      ],
+      "answer_index": 2,
+      "fun_fact": "La faglia di Sant'Andrea è una faglia trascorrente continentale che forma il confine tettonico tra la zolla del Pacifico e la zolla nordamericana."
+    }
+  ]
+}
