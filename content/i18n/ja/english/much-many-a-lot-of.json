@@ -1,0 +1,164 @@
+{
+  "date": "2026-10-24",
+  "slug": "much-many-a-lot-of",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🛒",
+  "title": "Much、Many、A Lot Ofの使い方",
+  "summary": "英語で数量の表し方を学びましょう。much、many、a lot ofを使い分けるコツを発見しよう。",
+  "sections": [
+    {
+      "h": "「A Lot Of」とは？",
+      "p": "「a lot of」は、何かがたくさんあるときに使います。「a lot of」の素晴らしいところは、数えられる名詞（りんごや友達など）と、数えられない名詞（水やお金など）の両方に使える点です。日常会話で非常によく使われ、特に肯定文でよく使われます。",
+      "ex": [
+        {
+          "en": "I have a lot of friends.",
+          "mean": "I have many friends."
+        },
+        {
+          "en": "She drinks a lot of water every day.",
+          "mean": "She drinks a big amount of water."
+        },
+        {
+          "en": "We need a lot of time for this project.",
+          "mean": "We need much time."
+        }
+      ]
+    },
+    {
+      "h": "「Many」の使い方",
+      "p": "「many」は数えられる名詞と一緒に使います。数えられる名詞とは、本、車、椅子、りんごのように、一つずつ数えられるもののことです。通常、「many」は疑問文や否定文で使いますが、肯定文ではあまり使われません。",
+      "ex": [
+        {
+          "en": "How many brothers do you have?",
+          "mean": "Asking about the number of brothers."
+        },
+        {
+          "en": "I don't have many books at home.",
+          "mean": "I have a small number of books."
+        },
+        {
+          "en": "Are there many restaurants in this town?",
+          "mean": "Asking if there are a big number of restaurants."
+        }
+      ]
+    },
+    {
+      "h": "「Much」の使い方",
+      "p": "「much」は数えられない名詞と一緒に使います。数えられない名詞とは、水、お金、時間、牛乳、砂糖のように、個別に数えられないもののことです。「many」と同様に、「much」も肯定文よりも、否定文や疑問文で使われることが多いです。",
+      "ex": [
+        {
+          "en": "How much money do you need?",
+          "mean": "Asking about the amount of money."
+        },
+        {
+          "en": "I don't have much time today.",
+          "mean": "I have a small amount of time."
+        },
+        {
+          "en": "Is there much sugar in this coffee?",
+          "mean": "Asking about the amount of sugar."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "A lot of",
+      "mean": "大量"
+    },
+    {
+      "en": "Many",
+      "mean": "数えられるものに使われる"
+    },
+    {
+      "en": "Much",
+      "mean": "数えられないものに使われる"
+    },
+    {
+      "en": "Countable",
+      "mean": "数えられるもの"
+    },
+    {
+      "en": "Uncountable",
+      "mean": "数えられないもの"
+    },
+    {
+      "en": "Quantity",
+      "mean": "どれくらいの量や数"
+    },
+    {
+      "en": "Negative sentence",
+      "mean": "「not」が含まれる文"
+    }
+  ],
+  "tip": "覚えておこう：「Many」は一つずつ数えられるもの（many cats）に使います。「Much」は測るもの（much milk）に使います。「A lot of」は肯定文なら両方に使えます！",
+  "quiz": [
+    {
+      "ask": "正しい言葉を選んでね",
+      "en": "I have ___ of homework to do tonight.",
+      "choices": [
+        "much",
+        "many",
+        "a lot",
+        "a lot of"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "正しい言葉を選んでね",
+      "en": "How ___ apples do we need for the pie?",
+      "choices": [
+        "many",
+        "much",
+        "a lot",
+        "any"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい言葉を選んでね",
+      "en": "She doesn't drink ___ coffee in the evening.",
+      "choices": [
+        "many",
+        "much",
+        "a lot of",
+        "some"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい言葉を選んでね",
+      "en": "There are ___ nice people in my English class.",
+      "choices": [
+        "much",
+        "much of",
+        "a lot of",
+        "any"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい言葉を選んでね",
+      "en": "How ___ time do we have before the train leaves?",
+      "choices": [
+        "many",
+        "long",
+        "much",
+        "often"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい言葉を選んでね",
+      "en": "I don't have ___ friends in this new city yet.",
+      "choices": [
+        "much",
+        "many",
+        "a lot",
+        "little"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

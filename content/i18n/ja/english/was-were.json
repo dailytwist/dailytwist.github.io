@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-24",
+  "slug": "was-were",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⏳",
+  "title": "過去の表現：wasとwere",
+  "summary": "「was」と「were」を使って過去のことについて話す方法を学びましょう。昨日の居場所や気分を英語で表現できるようになります。",
+  "sections": [
+    {
+      "h": "「was」とは？",
+      "p": "「was」は「am」と「is」の過去形です。I、he、she、itのような単数形の言葉と一緒に使います。過去の1人の人、1つの場所、または1つのものについて話すときは「was」を使いましょう。例えば、昨日の居場所や、先週の気分について話すときに使います。",
+      "ex": [
+        {
+          "en": "I was at home yesterday.",
+          "mean": "昨日の時点で私の家にいたこと"
+        },
+        {
+          "en": "She was happy with her gift.",
+          "mean": "彼女の現在について良い気持ちでいること"
+        },
+        {
+          "en": "The weather was cold this morning.",
+          "mean": "今日の前半に気温が低かったこと"
+        }
+      ]
+    },
+    {
+      "h": "「were」とは？",
+      "p": "「were」は「are」の過去形です。we、you、theyのような複数形の言葉と一緒に使います。過去の2人以上の人、場所、またはものについて話すときは「were」を使いましょう。相手が1人であっても、「you」と一緒に使うときは必ず「were」にするので覚えておいてください。",
+      "ex": [
+        {
+          "en": "We were at the park last night.",
+          "mean": "昨日の夕方に屋外の公共スペースにいたこと"
+        },
+        {
+          "en": "You were late for the meeting.",
+          "mean": "正しい時間より後に到着したこと"
+        },
+        {
+          "en": "They were very tired after work.",
+          "mean": "仕事の後に休息を必要としていたこと"
+        }
+      ]
+    },
+    {
+      "h": "否定文の作り方",
+      "p": "否定文を作るには、「was」または「were」のあとに「not」を置くだけです。日常会話でより自然に、速く話すために短縮形がよく使われます。「was not」の代わりに「wasn't」、「were not」の代わりに「weren't」を使いましょう。",
+      "ex": [
+        {
+          "en": "I wasn't hungry at lunch.",
+          "mean": "食べ物を食べたくなかつたこと"
+        },
+        {
+          "en": "They weren't ready for the test.",
+          "mean": "試験の準備をしなかったこと"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "was",
+      "mean": "am および is の過去形"
+    },
+    {
+      "en": "were",
+      "mean": "are の過去形"
+    },
+    {
+      "en": "wasn't",
+      "mean": "was not の短縮形"
+    },
+    {
+      "en": "weren't",
+      "mean": "were not の短縮形"
+    },
+    {
+      "en": "yesterday",
+      "mean": "きのう、昨日"
+    },
+    {
+      "en": "last night",
+      "mean": "昨日の夜、昨夕"
+    },
+    {
+      "en": "past",
+      "mean": "過去、昔"
+    }
+  ],
+  "tip": "「I」「he」「she」「it」は「was」が好きな一人の友達、「we」「you」「they」は「were」が好きなグループとして覚えよう！",
+  "quiz": [
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "I ___ very tired yesterday.",
+      "choices": [
+        "were",
+        "was",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "They ___ at the supermarket last night.",
+      "choices": [
+        "were",
+        "was",
+        "are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "She ___ not happy with the service.",
+      "choices": [
+        "were",
+        "are",
+        "was"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "We ___ late because of the traffic.",
+      "choices": [
+        "was",
+        "were",
+        "is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "You ___ great at the presentation yesterday.",
+      "choices": [
+        "was",
+        "is",
+        "were"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "The weather ___ nice this morning.",
+      "choices": [
+        "was",
+        "were",
+        "are"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-24",
+  "slug": "past-simple-regular",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⏳",
+  "title": "過去についての話：規則動詞",
+  "summary": "昨日や去年起きたことについて話す方法を学びましょう。規則動詞の簡単なつづりのルールを使います。",
+  "sections": [
+    {
+      "h": "過去形とは？",
+      "p": "過去の完了した動作について話すときは、過去形を使います。規則動詞の場合、過去形はとても簡単に作れます。動作を表す言葉の語尾に「-ed」を付けるだけです。「I」「you」「he」「she」「we」「they」のどれでも形は同じです。",
+      "ex": [
+        {
+          "en": "I walked to the store yesterday.",
+          "mean": "私は過去に歩いてお店に行きました。"
+        },
+        {
+          "en": "They played football last weekend.",
+          "mean": "彼らは過去にサッカーの試合をしました。"
+        }
+      ]
+    },
+    {
+      "h": "つづりのルール：「e」で終わる動詞",
+      "p": "動作を表す言葉の中には、すでに文字「e」で終わるものがあります。これらの動詞には、「-ed」を追加する必要はありません。語尾に文字「d」を1文字追加するだけです。これにより、ライティングやスペルの作業がずっと速く簡単になります。",
+      "ex": [
+        {
+          "en": "She liked the new movie.",
+          "mean": "彼女は過去にその映画を楽しみました。"
+        },
+        {
+          "en": "We lived in London in 2020.",
+          "mean": "私たちの家は2020年の間ロンドンにありました。"
+        }
+      ]
+    },
+    {
+      "h": "つづりのルール：子音 ＋「y」で終わる動詞",
+      "p": "動詞が子音字と「y」で終わる場合、「y」を「i」に変えます。そして、「-ed」を追加します。例えば、「study」は「studied」になります。ただし、「play」のように「y」の前に母音がある場合は、そのまま「-ed」を追加します。",
+      "ex": [
+        {
+          "en": "He studied English last night.",
+          "mean": "彼は昨日の夕方、英語を勉強しました。"
+        },
+        {
+          "en": "She cried when she was sad.",
+          "mean": "彼女の目から過去に涙があふれました。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "past simple",
+      "mean": "完了した動作を表す文法"
+    },
+    {
+      "en": "regular verb",
+      "mean": "-edを使う動詞"
+    },
+    {
+      "en": "yesterday",
+      "mean": "今日の前の日"
+    },
+    {
+      "en": "last night",
+      "mean": "今日の前の晩"
+    },
+    {
+      "en": "played",
+      "mean": "playの過去形"
+    },
+    {
+      "en": "walked",
+      "mean": "walkの過去形"
+    },
+    {
+      "en": "studied",
+      "mean": "studyの過去形"
+    },
+    {
+      "en": "lived",
+      "mean": "liveの過去形"
+    }
+  ],
+  "tip": "「yesterday」や「last week」のような言葉を探してみましょう。それらを見つけたら、動詞を過去形に変えるのを忘れないようにしてください！",
+  "quiz": [
+    {
+      "ask": "正しい過去形を選んでください",
+      "en": "I ___ to music yesterday.",
+      "choices": [
+        "listen",
+        "listened",
+        "listens"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい過去形を選んでください",
+      "en": "She ___ her friend last weekend.",
+      "choices": [
+        "visit",
+        "visits",
+        "visited"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しいつづりを選んでください",
+      "en": "They ___ in that house ten years ago.",
+      "choices": [
+        "lived",
+        "liveed",
+        "livd"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい過去形を選んでください",
+      "en": "He ___ hard for the test last night.",
+      "choices": [
+        "studyed",
+        "studied",
+        "study"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい文を選んでください",
+      "en": "Select the correct past sentence:",
+      "choices": [
+        "We cook dinner yesterday.",
+        "We cooked dinner yesterday.",
+        "We cooking dinner yesterday."
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "空欄に入る正しい言葉を選んでください",
+      "en": "The baby ___ because he was tired.",
+      "choices": [
+        "cryed",
+        "cried",
+        "cries"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

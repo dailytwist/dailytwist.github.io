@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-24",
+  "slug": "going-to-future",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🗓️",
+  "title": "未来のことについて話そう",
+  "summary": "「be going to」を使って未来の予定について話す方法を学びます。また、天気や目の前にある状況から簡単な予測をする方法も身につけましょう。",
+  "sections": [
+    {
+      "h": "未来の予定",
+      "p": "すでに決めている未来の予定について話すときは、「be going to」のあとにアクションを表す動詞を使います。まず、主語に合わせて「be」を「am」、「is」、「are」のいずれかに変化させます。そのあとに「going to」と主な動作を続けましょう。たとえば、来週旅行する予定なら「I am going to travel.」と言います。週末の予定や休暇、会議などについて話すときによく使われる表現です。",
+      "ex": [
+        {
+          "en": "I am going to visit my grandmother this weekend.",
+          "mean": "近いうちに祖母に会う予定がある。"
+        },
+        {
+          "en": "We are going to buy a new car tomorrow.",
+          "mean": "車を買うことに決めた、計画している。"
+        },
+        {
+          "en": "She is going to study English tonight.",
+          "mean": "今夜の勉強の計画がある。"
+        }
+      ]
+    },
+    {
+      "h": "未来の予測",
+      "p": "また、「be going to」は、今まさに起こっていることを見て、すぐ近い未来を予測できるときにも使います。空を見てみてください！暗くて分厚い雲があれば、このあとどうなるかわかりますよね。まわりのこうした明確な兆候を説明するときに「is going to」や「are going to」を使います。",
+      "ex": [
+        {
+          "en": "Look at those dark clouds! It is going to rain.",
+          "mean": "暗い雲が見えるから、もうすぐ雨が降りそうだ。"
+        },
+        {
+          "en": "Be careful! You are going to drop that glass.",
+          "mean": "持ち方が危なっかしいのがわかるよ。"
+        }
+      ]
+    },
+    {
+      "h": "否定の予定",
+      "p": "予定がないことについて話すには、「am」、「is」、「are」のすぐ後ろに「not」を置くだけです。これで否定文が作れます。たとえば、「I am not going to work on Sunday」は、日曜日には仕事はせず、家でゆっくり休む予定だという意味になります。",
+      "ex": [
+        {
+          "en": "I am not going to cook dinner tonight.",
+          "mean": "料理をする予定はない。たぶん出前をとるだろう。"
+        },
+        {
+          "en": "They are not going to come to the party.",
+          "mean": "彼らは家にとどまることに決めた。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "be going to",
+      "mean": "未来の予定のフレーズ"
+    },
+    {
+      "en": "plan",
+      "mean": "未来へのアイデア"
+    },
+    {
+      "en": "prediction",
+      "mean": "未来を推測すること"
+    },
+    {
+      "en": "tomorrow",
+      "mean": "今日の次の日"
+    },
+    {
+      "en": "tonight",
+      "mean": "今日の夜"
+    },
+    {
+      "en": "weekend",
+      "mean": "土曜日と日曜日"
+    },
+    {
+      "en": "rain",
+      "mean": "雲からの水"
+    }
+  ],
+  "tip": "語順をいつも忘れないようにしよう：主語 ＋ am/is/are ＋ going to ＋ 動作の動詞。「to」を絶対に忘れないでね！",
+  "quiz": [
+    {
+      "ask": "「be」の正しい形を選ぼう",
+      "en": "I ___ going to visit my friend tomorrow.",
+      "choices": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "She is going ___ buy a new dress.",
+      "choices": [
+        "to",
+        "for",
+        "at",
+        "going"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい予測の文を選ぼう",
+      "en": "Look at the grey sky! It ___ going to rain.",
+      "choices": [
+        "am",
+        "be",
+        "is",
+        "are"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい否定の形を選ぼう",
+      "en": "We ___ going to watch TV tonight.",
+      "choices": [
+        "are not",
+        "is not",
+        "am not",
+        "not are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい疑問詞を選ぼう",
+      "en": "___ you going to cook dinner?",
+      "choices": [
+        "Am",
+        "Is",
+        "Are",
+        "Do"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい動作の形を選ぼう",
+      "en": "They are going to ___ football on Saturday.",
+      "choices": [
+        "plays",
+        "playing",
+        "played",
+        "play"
+      ],
+      "answer_index": 3
+    }
+  ]
+}

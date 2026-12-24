@@ -1,0 +1,168 @@
+{
+  "date": "2026-10-24",
+  "slug": "countable-uncountable",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "🍎",
+  "title": "食べものにまつわる英単語：可算名詞・不可算名詞、someとanyの使い方",
+  "summary": "可算名詞と不可算名詞を使って食べものについて話す方法を学びましょう。「some」と「any」を正しく使い分けるコツも紹介します。",
+  "sections": [
+    {
+      "h": "可算名詞（数えられる名詞）",
+      "p": "可算名詞とは、数字を使って数えられるもののことです。単数形の前には「a」や「an」をつけられます。また、applesやbananasのように、語尾に「s」がついて複数形になります。これらについて尋ねるときは「How many?」を使います。",
+      "ex": [
+        {
+          "en": "I have an apple in my bag.",
+          "mean": "数えられる1つのりんご。"
+        },
+        {
+          "en": "Do you want two bananas?",
+          "mean": "バナナの具体的な数について尋ねる。"
+        },
+        {
+          "en": "We need to buy some carrots.",
+          "mean": "複数形になった、1つより多いにんじん。"
+        }
+      ]
+    },
+    {
+      "h": "不可算名詞（数えられない名詞）",
+      "p": "不可算名詞とは、数字で数えられないもののことです。複数形がないため、語尾に「s」がつくことはありません。また、「a」や「an」と一緒に使うこともできません。water、milk、riceなどのこれらについて尋ねるときは「How much?」を使います。",
+      "ex": [
+        {
+          "en": "I drink water every day.",
+          "mean": "水は数えられないため、複数形はない。"
+        },
+        {
+          "en": "Can I have some milk, please?",
+          "mean": "数えられない量の液体を求める。"
+        },
+        {
+          "en": "There is no rice left in the kitchen.",
+          "mean": "お米は1粒ずつ数えるものではない物質。"
+        }
+      ]
+    },
+    {
+      "h": "someとanyの使い方",
+      "p": "「some」は、数量があるときに、可算名詞・不可算名詞のどちらの肯定文でも使います。「any」は、「not」を伴う否定文や疑問文で使います。「any」はゼロの状態、あるいは何かが存在するかどうかを尋ねる意味を持ちます。",
+      "ex": [
+        {
+          "en": "I have some bread for breakfast.",
+          "mean": "不可算名詞を使った肯定文。"
+        },
+        {
+          "en": "We do not have any apples.",
+          "mean": "「any」を使った否定文。"
+        },
+        {
+          "en": "Do you have any questions?",
+          "mean": "「any」を使った疑問文。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "countable",
+      "mean": "数えられるもの"
+    },
+    {
+      "en": "uncountable",
+      "mean": "数えられないもの"
+    },
+    {
+      "en": "some",
+      "mean": "肯定文で使われる数量"
+    },
+    {
+      "en": "any",
+      "mean": "疑問文や否定文で使われる"
+    },
+    {
+      "en": "apple",
+      "mean": "数えられるフルーツ"
+    },
+    {
+      "en": "water",
+      "mean": "数えられない飲みもの"
+    },
+    {
+      "en": "bread",
+      "mean": "数えられない食べもの"
+    },
+    {
+      "en": "banana",
+      "mean": "数えられるフルーツ"
+    }
+  ],
+  "tip": "ワンポイント：名詞のすぐ前に「one」や「two」などの数字を直接置いても自然であれば、それは可算名詞です。もし不自然に聞こえるなら、おそらく不可算名詞です！",
+  "quiz": [
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "I want to buy ___ apple.",
+      "choices": [
+        "a",
+        "an",
+        "some",
+        "any"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "Do we have ___ milk in the fridge?",
+      "choices": [
+        "some",
+        "a",
+        "any",
+        "an"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "She ate ___ rice for lunch.",
+      "choices": [
+        "a",
+        "an",
+        "any",
+        "some"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "There are not ___ oranges left.",
+      "choices": [
+        "any",
+        "some",
+        "an",
+        "a"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "He bought ___ new shoes yesterday.",
+      "choices": [
+        "any",
+        "some",
+        "water",
+        "milk"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "Is there ___ coffee in the cup?",
+      "choices": [
+        "a",
+        "an",
+        "some",
+        "any"
+      ],
+      "answer_index": 3
+    }
+  ]
+}
