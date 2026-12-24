@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-23",
+  "slug": "there-is-there-are",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🏠",
+  "title": "هناك للمفرد وهناك للجمع (There is / There Are)",
+  "summary": "تعلم كيف تتحدث عن الأشياء الموجودة في الغرفة أو أي مكان. استخدم هذه الكلمات لتُظهر أن شيئاً ما موجود هناك.",
+  "sections": [
+    {
+      "h": "ما المقصود بـ 'There is'؟",
+      "p": "نستخدم 'there is' للتعبير عن شيْء واحد. هذه هي صيغة المفرد. وغالباً ما نستخدم حرف الجر 'a' أو 'an' بعدها. على سبيل المثال، يمكنك التحدث عن تفاحة واحدة على الطاولة أو قطة واحدة في الحديقة. إنها قاعدة سهلة للغاية ومفيدة جداً في الحياة اليومية.",
+      "ex": [
+        {
+          "en": "There is a book on the table.",
+          "mean": "يوجد كتاب واحد على الطاولة."
+        },
+        {
+          "en": "There is an apple in the bag.",
+          "mean": "توجد تفاحة واحدة في الحقيبة."
+        }
+      ]
+    },
+    {
+      "h": "ما المقصود بـ 'There are'؟",
+      "p": "نستخدم 'there are' للتعبير عن شيئين أو أكثر. هذه هي صيغة الجمع. ونضيف حرف 's' إلى نهاية الاسم. على سبيل المثال، نتحدث عن قطتين، أو ثلاثة كتب، أو أصدقاء كثر. استخدم هذه الصيغة عندما ترى أكثر من عنصر واحد.",
+      "ex": [
+        {
+          "en": "There are three books on the table.",
+          "mean": "يوجد أكثر من كتاب على الطاولة."
+        },
+        {
+          "en": "There are two cats in the garden.",
+          "mean": "يوجد أكثر من قطة في الخارج."
+        }
+      ]
+    },
+    {
+      "h": "تكوين الأسئلة",
+      "p": "لكي نسأل عما إذا كان هناك شيء ما، نقوم بتغيير ترتيب الكلمات. فنضع 'Is there' أو 'Are there' في بداية الجملة. وبعدها يمكننا الإجابة بـ 'Yes, there is' أو 'No, there are not'. يساعدك هذا على الاستعلام عن المعلومات.",
+      "ex": [
+        {
+          "en": "Is there a pen?",
+          "mean": "السؤال عن قلم واحد."
+        },
+        {
+          "en": "Are there any chairs?",
+          "mean": "السؤال عن أكثر من كرسي."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "there is",
+      "mean": "لشيء واحد"
+    },
+    {
+      "en": "there are",
+      "mean": "لشيئين أو أكثر"
+    },
+    {
+      "en": "singular",
+      "mean": "واحد فقط"
+    },
+    {
+      "en": "plural",
+      "mean": "اثنان أو أكثر"
+    },
+    {
+      "en": "table",
+      "mean": "قطعة أثاث لتناول الطعام أو العمل"
+    },
+    {
+      "en": "apple",
+      "mean": "فاكهة دائرية حمراء أو خضراء"
+    },
+    {
+      "en": "chair",
+      "mean": "مقعد لشخص واحد"
+    }
+  ],
+  "tip": "تذكر: كلمة 'is' للمفرد (مثل الثعبان، طويلة مثل حرف i)، وكلمة 'are' للجمع!",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "___ a cat on the sofa.",
+      "choices": [
+        "There are",
+        "There is",
+        "Is there"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "___ three dogs in the park.",
+      "choices": [
+        "There are",
+        "There is",
+        "Is there"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "___ an apple in my bag?",
+      "choices": [
+        "There is",
+        "There are",
+        "Is there"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "___ five chairs in the kitchen.",
+      "choices": [
+        "There is",
+        "There are",
+        "Are there"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "___ a water bottle on the desk.",
+      "choices": [
+        "There is",
+        "There are",
+        "Are there"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "___ any students in the classroom?",
+      "choices": [
+        "There are",
+        "Is there",
+        "Are there"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

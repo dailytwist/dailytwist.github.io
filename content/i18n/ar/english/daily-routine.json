@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-23",
+  "slug": "daily-routine",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "☀️",
+  "title": "روتين الصباح الخاص بي",
+  "summary": "تعلم كيفية التحدث عن صباحك. واكتشف ثلاثة أفعال يومية مهمة للروتين.",
+  "sections": [
+    {
+      "h": "الاستيقاظ",
+      "p": "نستخدم تعبير 'الاستيقاظ' (wake up) عندما نتوقف عن النوم في الصباح. عندما تفتح عينيك وتغادر سريرك، فأنت تستيقظ. وعادة ما تكون هذه أول شيء نقوم به على الإطلاق كل يوم قبل أن يبدأ صباحنا المزدحم.",
+      "ex": [
+        {
+          "en": "I wake up at seven o'clock.",
+          "mean": "تفتح عيناي في تمام الساعة 7:00."
+        },
+        {
+          "en": "You wake up early on Mondays.",
+          "mean": "أنت تتوقف عن النوم مبكراً في بداية الأسبوع."
+        }
+      ]
+    },
+    {
+      "h": "ارتداء الملابس",
+      "p": "بعد أن تغادر سريرك، تحتاج إلى ارتداء ملابسك. نستخدم تعبير 'ارتداء الملابس' (get dressed) للدلالة على هذا الفعل. أنت تخلع بيجامتك وترتدي قميصاً أو بنطالاً أو فستاناً ليومك الجديد.",
+      "ex": [
+        {
+          "en": "I get dressed in my bedroom.",
+          "mean": "أرتدي ملابسي في غرفتي."
+        },
+        {
+          "en": "She gets dressed quickly.",
+          "mean": "هي ترتدي ملابسها بسرعة."
+        }
+      ]
+    },
+    {
+      "h": "تناول الإفطار",
+      "p": "في الصباح، يحتاج جسمنا إلى الطعام والطاقة. الوجبة الأولى في اليوم هي الإفطار. نستخدم تعبير 'تناول الإفطار' (have breakfast) للحديث عن تناول وجبة الصباح هذه.",
+      "ex": [
+        {
+          "en": "We have breakfast in the kitchen.",
+          "mean": "نتناول طعام الصباح معاً."
+        },
+        {
+          "en": "Do you have breakfast every day?",
+          "mean": "هل من عادتك أن تأكل في الصباح؟"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "wake up",
+      "mean": "التوقف عن النوم"
+    },
+    {
+      "en": "get dressed",
+      "mean": "ارتداء الملابس"
+    },
+    {
+      "en": "have breakfast",
+      "mean": "تناول وجبة الصباح"
+    },
+    {
+      "en": "morning",
+      "mean": "الجزء المبكر من اليوم"
+    },
+    {
+      "en": "bed",
+      "mean": "المكان الذي تنام فيه"
+    },
+    {
+      "en": "clothes",
+      "mean": "ما ترتديه"
+    },
+    {
+      "en": "food",
+      "mean": "ما تأكله"
+    }
+  ],
+  "tip": "ردد روتينك الصباحي بصوت عالٍ كل يوم. قم بأداء الفعل وانطق بالكلمات الإنجليزية في نفس الوقت!",
+  "quiz": [
+    {
+      "ask": "اختر الفعل الصحيح",
+      "en": "I open my eyes and stop sleeping. I ___ at seven o'clock.",
+      "choices": [
+        "get dressed",
+        "wake up",
+        "have breakfast"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الفعل الصحيح",
+      "en": "Now I put on my shirt and pants. I ___.",
+      "choices": [
+        "get dressed",
+        "wake up",
+        "sleep"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الفعل الصحيح",
+      "en": "I eat bread and drink coffee in the morning. I ___.",
+      "choices": [
+        "wake up",
+        "get dressed",
+        "have breakfast"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Breakfast is the first ___ of the day.",
+      "choices": [
+        "sleep",
+        "meal",
+        "night"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الترجمة الصحيحة",
+      "en": "What does 'wake up' mean?",
+      "choices": [
+        "stop sleeping",
+        "eat food",
+        "wear clothes"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر السؤال الصحيح",
+      "en": "___ do you have breakfast?",
+      "choices": [
+        "Where",
+        "What time",
+        "Who"
+      ],
+      "answer_index": 1
+    }
+  ]
+}
