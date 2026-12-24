@@ -1,0 +1,150 @@
+{
+  "date": "2026-10-24",
+  "slug": "present-continuous",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🌟",
+  "title": "今、何をしている？",
+  "summary": "まさに今起きていることの話し方を学びましょう。現在進行形を使って、この瞬間の様子を描写します。",
+  "sections": [
+    {
+      "h": "現在とは？（現在進行形）",
+      "p": "まさに今起きていることについて話すときは、現在進行形を使います。be動詞（am, is, are）に、末尾に「-ing」を付けた動作の言葉を組み合わせます。例えば、ただ「本を読む」と言う代わりに、まさにこの瞬間目の前で本を開いているなら「私は本を読んでいるところです（I am reading）」と言います。",
+      "ex": [
+        {
+          "en": "I am eating lunch now.",
+          "mean": "まさに今まさに食べ物を口に入れているところです"
+        },
+        {
+          "en": "She is listening to music.",
+          "mean": "今まさに彼女の耳で音楽が流れているところです"
+        }
+      ]
+    },
+    {
+      "h": "「I」「He」「She」「It」の形",
+      "p": "自分のことについて話すときは「am」と「-ing」の動詞を使います。he、she、itのような他の1人の人物や1つの物の場合は、「is」と「-ing」の動詞を使います。これらは、周りの人がまさに今何をしているかを描写するのに最適です。",
+      "ex": [
+        {
+          "en": "I am working at my desk.",
+          "mean": "私は今まさに自分の仕事をしているところです"
+        },
+        {
+          "en": "He is running in the park.",
+          "mean": "彼の足が今まさに外で速く動いているところです"
+        }
+      ]
+    },
+    {
+      "h": "「We」「You」「They」の形",
+      "p": "グループや目の前の相手について話すときは、「are」と「-ing」の動詞を使います。これにより、グループの活動や、リアルタイムで周囲で起きていることを描写できるようになります。",
+      "ex": [
+        {
+          "en": "We are learning English together.",
+          "mean": "私たちは今このレッスンを勉強しているところです"
+        },
+        {
+          "en": "They are playing soccer outside.",
+          "mean": "あの人たちは今ボールを蹴っているところです"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "am",
+      "mean": "I と一緒に使います"
+    },
+    {
+      "en": "is",
+      "mean": "he、she、it と一緒に使います"
+    },
+    {
+      "en": "are",
+      "mean": "you、we、they と一緒に使います"
+    },
+    {
+      "en": "now",
+      "mean": "この瞬間に"
+    },
+    {
+      "en": "eating",
+      "mean": "食事をとっている"
+    },
+    {
+      "en": "reading",
+      "mean": "文字を見ている"
+    },
+    {
+      "en": "sleeping",
+      "mean": "目を閉じて休んでいる"
+    },
+    {
+      "en": "working",
+      "mean": "仕事をしている"
+    }
+  ],
+  "tip": "今すぐ部屋の周りを見回して、3つの文を作ってみましょう！自分が何をしているか、友達が何をしているか、そして2人とも何を着ているかを声に出して言ってみましょう！",
+  "quiz": [
+    {
+      "ask": "正しい言葉を選んでください",
+      "en": "I ___ reading a very good book.",
+      "choices": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい言葉を選んでください",
+      "en": "She ___ cooking dinner in the kitchen.",
+      "choices": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい言葉を選んでください",
+      "en": "We ___ learning English today.",
+      "choices": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい語尾を選んでください",
+      "en": "They are play___ soccer outside.",
+      "choices": [
+        "ed",
+        "s",
+        "ing"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい文を選んでください",
+      "en": "Which sentence means it is happening now?",
+      "choices": [
+        "He is sleeping.",
+        "He sleeps every day.",
+        "He slept yesterday."
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい言葉を選んでください",
+      "en": "What ___ you doing right now?",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

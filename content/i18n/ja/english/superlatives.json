@@ -1,0 +1,160 @@
+{
+  "date": "2026-10-24",
+  "slug": "superlatives",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⭐",
+  "title": "最上級：いちばん大きくて最高のもの",
+  "summary": "3つ以上のものを比較して「いちばん〜だ」と言うときの表現を学びましょう。「the biggest」「the most beautiful」「the best」などの言葉をマスターします。",
+  "sections": [
+    {
+      "h": "最上級とは？",
+      "p": "最上級は、グループの中で「あるものがダントツでナンバーワンだ」と言いたいときに使います。たとえば、3台の車があって、そのうちの1台がすごくすごく大きければ「the biggest car（いちばん大きな車）」になります。fast、small、tallのような短い単語の場合は、通常、形容詞の前に「the」をつけて、語尾に「-est」をつけます。",
+      "ex": [
+        {
+          "en": "My house is the biggest on this street.",
+          "mean": "私の家はこの辺りのどの家よりも大きい。"
+        },
+        {
+          "en": "Today is the coldest day of the year.",
+          "mean": "今日の気温は他のどの日よりも低い。"
+        },
+        {
+          "en": "He is the tallest student in our class.",
+          "mean": "クラスで彼より背の高い生徒はいない。"
+        }
+      ]
+    },
+    {
+      "h": "長い形容詞の場合",
+      "p": "2音節以上の長い形容詞には、「-est」はつけません。その代わり、形容詞の前に「the most」置きます。expensive、beautiful、dangerousといった単語は、最上級にするために「the most」が必要です。形容詞の形自体はまったく変わりません。",
+      "ex": [
+        {
+          "en": "This is the most beautiful painting in the museum.",
+          "mean": "この絵は他のどれよりも魅力的だ。"
+        },
+        {
+          "en": "That was the most expensive meal we ever ate.",
+          "mean": "私たちはこの食事に他のどの食事よりも多くのお金を払った。"
+        },
+        {
+          "en": "Mathematics is the most difficult subject for me.",
+          "mean": "私にとって数学は他のどの教科よりも難しい。"
+        }
+      ]
+    },
+    {
+      "h": "不規則な最上級",
+      "p": "よく使われる形容詞の中には、通常のルールに従わないものもあります。これらは覚えるしかありません！「good」は「the best」になり、「bad」は「the worst」になります。形がまったく変わってしまうので、しっかり覚えるために何度も練習しましょう。",
+      "ex": [
+        {
+          "en": "Pizza is the best food in the world.",
+          "mean": "ピザは私が一番大好きな食べ物だ。"
+        },
+        {
+          "en": "Monday is the worst day of the week for me.",
+          "mean": "月曜日は私にとって一番憂鬱な曜日だ。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "superlative",
+      "mean": "最高品質の"
+    },
+    {
+      "en": "the biggest",
+      "mean": "サイズが最大の"
+    },
+    {
+      "en": "the most beautiful",
+      "mean": "見ていて最も美しい"
+    },
+    {
+      "en": "the best",
+      "mean": "最高品質"
+    },
+    {
+      "en": "the worst",
+      "mean": "最低品質"
+    },
+    {
+      "en": "expensive",
+      "mean": "多額の費用がかかる"
+    },
+    {
+      "en": "tallest",
+      "mean": "高さが一番高い"
+    }
+  ],
+  "tip": "最上級の形容詞の前には、必ず「the」をつけるのを忘れずに！単に「biggest」ではなく、「the biggest」と言います。",
+  "quiz": [
+    {
+      "ask": "正しい最上級の形を選ぼう",
+      "en": "Mount Everest is ___ mountain in the world.",
+      "choices": [
+        "the higher",
+        "highest",
+        "the highest",
+        "most high"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "長い形容詞につける正しい言葉を選ぼう",
+      "en": "That was ___ movie I have ever seen.",
+      "choices": [
+        "the most boring",
+        "the boringest",
+        "more boring",
+        "boring"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい不規則な最上級を選ぼう",
+      "en": "She is ___ player on the tennis team.",
+      "choices": [
+        "the goodest",
+        "the best",
+        "best",
+        "the better"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい形にして文を完成させよう",
+      "en": "Yesterday was ___ day of my summer holiday.",
+      "choices": [
+        "the hot",
+        "hotter",
+        "the hottest",
+        "hottest"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい否定の不規則形を選ぼう",
+      "en": "This is ___ coffee I have ever tasted.",
+      "choices": [
+        "the worst",
+        "the baddest",
+        "worst",
+        "the worse"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "長い形容詞の正しい最上級を選ぼう",
+      "en": "Chemistry is ___ subject in high school.",
+      "choices": [
+        "difficult",
+        "the most difficult",
+        "the difficulter",
+        "most difficult"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

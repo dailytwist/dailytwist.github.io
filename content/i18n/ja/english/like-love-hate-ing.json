@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-24",
+  "slug": "like-love-hate-ing",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "❤️",
+  "title": "好きなものについて話そう",
+  "summary": "like、love、hateを使ってお気に入りのものについて話す方法を学びます。また、動作を表す単語に-ingを付ける方法も学びます。",
+  "sections": [
+    {
+      "h": "気持ちを表現しよう",
+      "p": "like、love、hateという言葉を使って、好きなことや嫌いなことについて話します。loveは何かがとても好きだという意味です。likeは何かが良いと思うという意味です。hateは何かが全く好きではないという意味です。これらの単語を使うと、友達と毎日の気持ちを分かち合うのに役立ちます。",
+      "ex": [
+        {
+          "en": "I love pizza.",
+          "mean": "ピザは私の大好物です。"
+        },
+        {
+          "en": "I like tea.",
+          "mean": "お茶は私にとってお気に入りの飲み物です。"
+        },
+        {
+          "en": "I hate cold weather.",
+          "mean": "寒い天気は私にとってあまり良くありません。"
+        }
+      ]
+    },
+    {
+      "h": "-ingを使って動作について話す",
+      "p": "like、love、hateの後に動作について話したいときは、その動作を表す単語に-ingを付ける必要があります。例えば、readはreadingになります。これは英語で趣味や日常の自由時間の活動について話すときに非常によく使われる方法です。",
+      "ex": [
+        {
+          "en": "I love reading books.",
+          "mean": "本を読むことは私をとても幸せな気持ちにします。"
+        },
+        {
+          "en": "She likes cooking dinner.",
+          "mean": "夕食を作ることは彼女にとって楽しいことです。"
+        },
+        {
+          "en": "They hate waiting.",
+          "mean": "待つことは彼らをとても不機嫌にします。"
+        }
+      ]
+    },
+    {
+      "h": "質問をしてみよう",
+      "p": "友達の好きなものを知りたいですか？「Do you like?」の後に-ingが付いた動作を続けることで、簡単な質問ができます。これは会話を始めたり、趣味の合う人を見つけたりするのに絶好の方法です。",
+      "ex": [
+        {
+          "en": "Do you like swimming?",
+          "mean": "泳ぐことはあなたの好きな活動ですか？"
+        },
+        {
+          "en": "What do you love doing?",
+          "mean": "あなたの好きな活動を教えてください。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "like",
+      "mean": "良いことを見つける"
+    },
+    {
+      "en": "love",
+      "mean": "とても好き"
+    },
+    {
+      "en": "hate",
+      "mean": "大嫌い、すごく嫌い"
+    },
+    {
+      "en": "reading",
+      "mean": "本の中の文字を見る"
+    },
+    {
+      "en": "cooking",
+      "mean": "食べ物を作る"
+    },
+    {
+      "en": "swimming",
+      "mean": "水中で動く"
+    },
+    {
+      "en": "waiting",
+      "mean": "何かが起こるまでその場にとどまる"
+    },
+    {
+      "en": "hobby",
+      "mean": "自由時間の活動"
+    }
+  ],
+  "tip": "like、love、hateの後に続く動作の単語には、必ず-ingを付けることを忘れずに！例えば、「I like run」ではなく「I like running」となります。",
+  "quiz": [
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "I ___ pizza very much. It is my favorite food.",
+      "choices": [
+        "hate",
+        "love",
+        "run"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい形を選ぼう",
+      "en": "She likes ___ books in the evening.",
+      "choices": [
+        "read",
+        "reads",
+        "reading"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい答えを選ぼう",
+      "en": "They ___ cold weather. They stay inside all day.",
+      "choices": [
+        "hate",
+        "love",
+        "like"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい質問を選ぼう",
+      "en": "___ you like swimming?",
+      "choices": [
+        "Are",
+        "Do",
+        "Does"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい形を選ぼう",
+      "en": "He loves ___ football with his friends.",
+      "choices": [
+        "play",
+        "plays",
+        "playing"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "I don't like waiting. I ___ it.",
+      "choices": [
+        "hate",
+        "love",
+        "want"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

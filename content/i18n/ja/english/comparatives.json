@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-24",
+  "slug": "comparatives",
+  "cefr": "A2",
+  "cat": "grammar",
+  "emoji": "⚖️",
+  "title": "比較級：より大きく、より美しく、より良く",
+  "summary": "短い単語と長い単語を使って2つのものを比較する方法を学びましょう。どれがより大きく、より優れていて、よりワクワクするかを表現できるようになります。",
+  "sections": [
+    {
+      "h": "短い単語",
+      "p": "「big」や「tall」のような短い単語の場合、語尾に「-er」をつけて2つのものを比較します。例えば、家は大きいですが、ホテルはそれよりも大きいです（bigger）。2つのものを比較する際は、比較級のあとに「than」という単語を置くのが一般的です。",
+      "ex": [
+        {
+          "en": "My car is faster than your car.",
+          "mean": "私の車はあなたの車よりもスピードが出ます。"
+        },
+        {
+          "en": "Today is colder than yesterday.",
+          "mean": "今日は気温が低いです。"
+        }
+      ]
+    },
+    {
+      "h": "長い単語",
+      "p": "「beautiful」や「expensive」のような長い単語の場合、「-er」はつけません。そんな風に言うとおかしな響きになってしまいます！その代わりに、形容詞の前に「more」を置きます。例えば、「more expensive」や「more interesting」のように言います。これを使うと、長い単語の比較がとても簡単になります。",
+      "ex": [
+        {
+          "en": "This book is more interesting than that one.",
+          "mean": "この本の方が読むのに適しています。"
+        },
+        {
+          "en": "Your city is more modern than my town.",
+          "mean": "あなたの街の建物の方が新しいです。"
+        }
+      ]
+    },
+    {
+      "h": "不規則な変化をする単語",
+      "p": "よく使われる単語の中には、ルールに従わないものもあります。形がガラリと変わるのです！「good」は「better」になり、「bad」は「worse」になります。これらは日常会話で頻繁に使うため、特別な単語としてそのまま覚えてしまいましょう。",
+      "ex": [
+        {
+          "en": "Pizza is better than salad.",
+          "mean": "私はサラダよりもピザが好きです。"
+        },
+        {
+          "en": "My English is better now.",
+          "mean": "以前よりも英語が上手に話せるようになりました。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "comparative",
+      "mean": "2つのものを比較すること"
+    },
+    {
+      "en": "than",
+      "mean": "比較に使われる"
+    },
+    {
+      "en": "bigger",
+      "mean": "より大きい"
+    },
+    {
+      "en": "more beautiful",
+      "mean": "美しさをより多く備えている"
+    },
+    {
+      "en": "better",
+      "mean": "より良い"
+    },
+    {
+      "en": "worse",
+      "mean": "より悪い"
+    },
+    {
+      "en": "short word",
+      "mean": "1音節または2音節の"
+    },
+    {
+      "en": "long word",
+      "mean": "3音節以上の"
+    }
+  ],
+  "tip": "覚えておこう：短い単語は語尾に「-er」、長い単語は前に「more」をつけます。そして「good」が「better」に変わる例外にも気をつけましょう！",
+  "quiz": [
+    {
+      "ask": "短い単語の正しい比較級の形を選んでください。",
+      "en": "My brother is ___ than me.",
+      "choices": [
+        "taller",
+        "more tall",
+        "taller than",
+        "tall"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "長い形容詞に使う正しい単語を選んでください。",
+      "en": "This phone is ___ than my old one.",
+      "choices": [
+        "expensiver",
+        "more expensive",
+        "expensive",
+        "most expensive"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい不規則比較級を選んでください。",
+      "en": "Today's weather is ___ than yesterday.",
+      "choices": [
+        "gooder",
+        "more good",
+        "better",
+        "best"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "比較級のあとに続くことが多い単語はどれですか？",
+      "en": "Her bag is bigger ___ mine.",
+      "choices": [
+        "then",
+        "that",
+        "as",
+        "than"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "正しい短い形容詞の形を選んでください。",
+      "en": "A bicycle is ___ than a car.",
+      "choices": [
+        "slower",
+        "slow",
+        "more slow",
+        "slowest"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい長い形容詞の形を選んでください。",
+      "en": "Action movies are ___ than comedies.",
+      "choices": [
+        "excitinger",
+        "more exciting",
+        "exciting",
+        "most exciting"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

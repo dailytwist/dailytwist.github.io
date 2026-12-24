@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-23",
+  "slug": "present-simple-questions",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "❓",
+  "title": "تكوین الأسئلة والنفي",
+  "summary": "تعلم كيفية تكوین الأسئلة والجمل المنفية باستخدام do و does. لتتمكن من التحدث عن عاداتك وروتينك اليومي.",
+  "sections": [
+    {
+      "h": "كيف تنفي باستخدام do not و does not",
+      "p": "عندما تريد أن تقول لا في زمن المضارع البسيط، استخدم do not أو does not قبل فعل الحركة. استخدم do not (don't) مع الضمائر I و you و we و they. واستخدم does not (doesn't) مع he و she و it. وتذكر أن الفعل الرئيسي يبقى في شكله البسيط بدون أي حرف 's' إضافي في نهايته.",
+      "ex": [
+        {
+          "en": "I don't drink coffee in the morning.",
+          "mean": "النفي عن نفسك"
+        },
+        {
+          "en": "She doesn't work on Sundays.",
+          "mean": "النفي عن شخص ثالث"
+        },
+        {
+          "en": "We don't live in a big city.",
+          "mean": "النفي عن مجموعة"
+        }
+      ]
+    },
+    {
+      "h": "كيف تسأل باستخدام do",
+      "p": "لكي تسأل سؤالاً عن العادات، ضع Do في بداية الجملة تماماً. استخدم Do مع I و you و we و they، ثم أضف الفاعل وفعل الحركة. واجعل الإجابة قصيرة وبسيطة بـ yes أو no.",
+      "ex": [
+        {
+          "en": "Do you speak English?",
+          "mean": "السؤال لشخص آخر"
+        },
+        {
+          "en": "Do they like pizza?",
+          "mean": "السؤال عن مجموعة"
+        },
+        {
+          "en": "Do we have time?",
+          "mean": "السؤال عن خطة مشتركة"
+        }
+      ]
+    },
+    {
+      "h": "كيف تسأل باستخدام does",
+      "p": "استخدم Does عندما تسأل أسئلة تتعلق بـ he أو she أو it. ضع Does في بداية الجملة. وكما هو الحال في النفي، لا يحتاج الفعل الرئيسي إلى حرف 's' لأن كلمة does توضح بالفعل أنه مفرد غائب (he أو she أو it).",
+      "ex": [
+        {
+          "en": "Does he play football?",
+          "mean": "السؤال عن شخص مذكر"
+        },
+        {
+          "en": "Does she like cats?",
+          "mean": "السؤال عن شخص مؤنث"
+        },
+        {
+          "en": "Does it rain a lot here?",
+          "mean": "السؤال عن حالة الطقس"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Do",
+      "mean": "كلمة السؤال مع I, you, we, they"
+    },
+    {
+      "en": "Does",
+      "mean": "كلمة السؤال مع he, she, it"
+    },
+    {
+      "en": "Don't",
+      "mean": "لا (للنفي)"
+    },
+    {
+      "en": "Doesn't",
+      "mean": "لا (للنفي مع المفرد الغائب)"
+    },
+    {
+      "en": "Question",
+      "mean": "جملة تطلب معلومات"
+    },
+    {
+      "en": "Negative",
+      "mean": "التعبير عن النفي"
+    },
+    {
+      "en": "Habit",
+      "mean": "فعل روتيني"
+    }
+  ],
+  "tip": "تذكر قاعدة المساعد: 'He, she, it' تحب دائماً حرف الـ 's'. لذا استخدم معها Does و Doesn't!",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "___ you like music?",
+      "choices": [
+        "Does",
+        "Do",
+        "Is"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "She ___ like tea.",
+      "choices": [
+        "don't",
+        "doesn't",
+        "isn't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "___ he work on Mondays?",
+      "choices": [
+        "Do",
+        "Are",
+        "Does"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "We ___ eat meat.",
+      "choices": [
+        "doesn't",
+        "don't",
+        "aren't"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "___ they play tennis?",
+      "choices": [
+        "Do",
+        "Does",
+        "Are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "He ___ live in London.",
+      "choices": [
+        "don't",
+        "doesn't",
+        "not"
+      ],
+      "answer_index": 1
+    }
+  ]
+}
