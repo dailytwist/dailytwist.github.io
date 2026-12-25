@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-25",
+  "title": "Test de trivia diaria del 25 de diciembre de 2026",
+  "questions": [
+    {
+      "category": "geografía",
+      "question": "¿Qué país muestra una hoja de arce de manera prominente en su bandera nacional?",
+      "options": [
+        "Canadá",
+        "Australia",
+        "Nueva Zelanda",
+        "Suiza"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Canadá adoptó oficialmente su bandera roja y blanca con la hoja de arce en 1965."
+    },
+    {
+      "category": "cine y cultura pop",
+      "question": "¿Qué película animada de Disney de 1994 incluye la canción 'Hakuna Matata'?",
+      "options": [
+        "Aladdín",
+        "El Rey León",
+        "La Bella y la Bestia",
+        "Mulan"
+      ],
+      "answer_index": 1,
+      "fun_fact": "La frase 'Hakuna Matata' es una expresión en suajili que se traduce más o menos como 'sin preocupaciones'."
+    },
+    {
+      "category": "comida",
+      "question": "¿Cuál es el ingrediente principal del guacamole tradicional?",
+      "options": [
+        "Tomate",
+        "Aguacate",
+        "Calabacín",
+        "Guisante verde"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Los aguacates ya se cultivaban en Mesoamérica hacia el año 500 a. C."
+    },
+    {
+      "category": "historia",
+      "question": "¿Quién fue el primer emperador del Imperio romano?",
+      "options": [
+        "Augusto",
+        "Constantino",
+        "Julio César",
+        "Nerón"
+      ],
+      "answer_index": 0,
+      "fun_fact": "Augusto, cuyo nombre original era Octaviano, era sobrino nieto e hijo adoptivo de Julio César."
+    },
+    {
+      "category": "ciencia",
+      "question": "¿Cuál es el símbolo químico del elemento oro?",
+      "options": [
+        "Gd",
+        "Au",
+        "Go",
+        "Ag"
+      ],
+      "answer_index": 1,
+      "fun_fact": "El símbolo 'Au' proviene de 'aurum', la palabra en latín para el oro, que significa 'amanecer brillante'."
+    },
+    {
+      "category": "animales",
+      "question": "¿Cuál es el animal terrestre más rápido del mundo?",
+      "options": [
+        "León",
+        "Berrendo",
+        "Gacela",
+        "Guepardo"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Un guepardo puede acelerar de 0 a 60 millas por hora en tan solo tres segundos."
+    },
+    {
+      "category": "deportes",
+      "question": "¿Cuántos jugadores hay en el campo por un solo equipo en un partido de fútbol reglamentario?",
+      "options": [
+        "12",
+        "11",
+        "9",
+        "10"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Cada equipo juega con 11 jugadores, incluido un portero designado."
+    },
+    {
+      "category": "idioma",
+      "question": "¿Qué término se utiliza para las palabras que tienen significados opuestos, como 'caliente' y 'frío'?",
+      "options": [
+        "Acrónimos",
+        "Homófonos",
+        "Antónimos",
+        "Sinónimos"
+      ],
+      "answer_index": 2,
+      "fun_fact": "La palabra 'antónimo' proviene de las raíces griegas 'anti', que significa opuesto, y 'onym', que significa nombre."
+    },
+    {
+      "category": "espacio",
+      "question": "¿Qué planeta de nuestro sistema solar se conoce como el Planeta Rojo?",
+      "options": [
+        "Júpiter",
+        "Saturno",
+        "Venus",
+        "Marte"
+      ],
+      "answer_index": 3,
+      "fun_fact": "El color rojizo de Marte se debe a la abundancia de óxido de hierro, o herrumbre, en su superficie."
+    },
+    {
+      "category": "geografía",
+      "question": "¿Qué microestado independiente está completamente rodeado por la ciudad de Roma, Italia?",
+      "options": [
+        "San Marino",
+        "Mónaco",
+        "Ciudad del Vaticano",
+        "Liechtenstein"
+      ],
+      "answer_index": 2,
+      "fun_fact": "La Ciudad del Vaticano es el estado independiente más pequeño del mundo tanto en superficie como en población."
+    }
+  ]
+}
