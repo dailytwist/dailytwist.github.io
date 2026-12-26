@@ -1,0 +1,166 @@
+{
+  "date": "2026-10-22",
+  "slug": "family-members",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "👨‍👩‍",
+  "title": "الحديث عن عائلتك",
+  "summary": "تعلم كيفية تسمية أفراد عائلتك باللغة الإنجليزية. وتدرب على ذكر من يتكون منهم عائلتك باستخدام كلمات بسيطة.",
+  "sections": [
+    {
+      "h": "الآباء والإخوة والأخوات",
+      "p": "في اللغة الإنجليزية، نستخدم كلمات خاصة للأشخاص في عائلتنا. أمك وأبوك هما والداك (parents). الأخ هو ذكر من أمك وأبيك. الأخت هي أنثى من أمك وأبيك. نستخدم الفعل 'have' (أملك أو عندي) للحديث عن عائلتنا. على سبيل المثال، يمكنك أن تقول 'I have one brother' ( لدي أخ واحد) أو 'I have a sister' (لدي أخت).",
+      "ex": [
+        {
+          "en": "This is my mother.",
+          "mean": "التعريف بوالدتك."
+        },
+        {
+          "en": "I have one brother.",
+          "mean": "القول بأن لديك أخاً."
+        },
+        {
+          "en": "She is my sister.",
+          "mean": "الإشارة إلى أختك."
+        }
+      ]
+    },
+    {
+      "h": "الزوج والزوجة والأطفال",
+      "p": "عندما يتزوج الناس، يكون الرجل زوجاً (husband) وتكون المرأة زوجة (wife). ابنك هو طفلك الذكور. وابنتك هي طفلتك الأنثى. ومعاً، فهما أطفالك (children). يمكنك أن تقول 'I have two children' (لدي طفلان) للحديث عن ابنك وابنتك بطريقة بسيطة وواضحة.",
+      "ex": [
+        {
+          "en": "He is my husband.",
+          "mean": "التعريف بزوجك."
+        },
+        {
+          "en": "We have a daughter.",
+          "mean": "القول بأن لديك طفلة أنثى."
+        },
+        {
+          "en": "This is my son.",
+          "mean": "التعريف بطفلك الذكر."
+        }
+      ]
+    },
+    {
+      "h": "الأجداد",
+      "p": "والدا أمك ووالدا أبيك هم أجدادك (grandparents). الرجل هو جدك (grandfather) والمرأة هي جدتك (grandmother). في اللغة الإنجليزية اليومية، يطلق عليهم الكثير من الناس 'grandpa' و 'grandma' لأنهما يبدوان وديين ودافئين. يمكنك أن تقول 'My grandparents are very nice' (أجدادي لطفاء للغاية).",
+      "ex": [
+        {
+          "en": "This is my grandfather.",
+          "mean": "التعريف بوالد أحد والديك."
+        },
+        {
+          "en": "My grandmother is kind.",
+          "mean": "وصف والدة أحد والديك."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "mother",
+      "mean": "أنثى الوالدين"
+    },
+    {
+      "en": "father",
+      "mean": "ذكر الوالدين"
+    },
+    {
+      "en": "brother",
+      "mean": "أخ ذكر"
+    },
+    {
+      "en": "sister",
+      "mean": "أخت أنثى"
+    },
+    {
+      "en": "husband",
+      "mean": "رجل متزوج"
+    },
+    {
+      "en": "wife",
+      "mean": "امرأة متزوجة"
+    },
+    {
+      "en": "son",
+      "mean": "طفل ذكر"
+    },
+    {
+      "en": "daughter",
+      "mean": "طفلة أنثى"
+    },
+    {
+      "en": "grandfather",
+      "mean": "أبو أحد الوالدين"
+    },
+    {
+      "en": "grandmother",
+      "mean": "أم أحد الوالدين"
+    }
+  ],
+  "tip": "أنظر إلى صور عائلتك على هاتفك. أشر إلى كل شخص وقل اسمه باللغة الإنجليزية بصوت عالٍ.",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "My mother and father are my ___.",
+      "choices": [
+        "parents",
+        "brothers",
+        "children"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "A boy from your mother and father is your ___.",
+      "choices": [
+        "sister",
+        "brother",
+        "wife"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "This is my ___ . She is married to me.",
+      "choices": [
+        "husband",
+        "son",
+        "wife"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "My parent's mother is my ___.",
+      "choices": [
+        "grandmother",
+        "grandfather",
+        "daughter"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "A girl child is your ___.",
+      "choices": [
+        "son",
+        "daughter",
+        "brother"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I ___ one sister.",
+      "choices": [
+        "has",
+        "is",
+        "have"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-23",
+  "slug": "clothes",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "👕",
+  "title": "何を着ている？",
+  "summary": "毎日の服についての話し方を学びましょう。「着る」という動詞の使い方もしっかりマスターできます。",
+  "sections": [
+    {
+      "h": "基本的な服",
+      "p": "私たちは毎日さまざまな服を着ています。暑い日はTシャツと短パン、寒い日はジャケットとズボンを着ますね。いま自分の服を見てみましょう。何を身につけていますか？これらの単語を覚えれば、今日のコーディネートについて友達と楽しく会話できるようになりますよ。",
+      "ex": [
+        {
+          "en": "I wear a blue shirt to work.",
+          "mean": "私の仕事着には青いシャツが含まれています。"
+        },
+        {
+          "en": "She wears a red dress today.",
+          "mean": "彼女の今日の服装は赤いドレスです。"
+        },
+        {
+          "en": "He wears black shoes.",
+          "mean": "彼の靴は黒色です。"
+        }
+      ]
+    },
+    {
+      "h": "色と服",
+      "p": "服を説明するときは、よく色を表す言葉を使います。色を服の名前の前に置くのがポイントです。たとえば、「ブルージーンズ（青いジーンズ）」や「ホワイトハット（白い帽子）」のように言います。こうすると英語表現がグッと豊かになり、自分が何を着ているのかが相手にしっかり伝わります。",
+      "ex": [
+        {
+          "en": "I have a yellow jacket.",
+          "mean": "私のジャケットは黄色です。"
+        },
+        {
+          "en": "He wears green trousers.",
+          "mean": "彼のズボンは緑色です。"
+        },
+        {
+          "en": "She likes her pink hat.",
+          "mean": "その帽子はピンク色で、彼女もお気に入りです。"
+        }
+      ]
+    },
+    {
+      "h": "今日着ているものについて話す",
+      "p": "いま身につけているものについて話すときは、wearという動詞を使います。I wear, you wear, he wears, she wears と変化します。heやsheのときは「s」をつけるのを忘れずに！お買い物に行くときや、天気について話すときにとても役立ちます。",
+      "ex": [
+        {
+          "en": "What do you wear in summer?",
+          "mean": "天気が暑いとき、あなたは何を着ますか？"
+        },
+        {
+          "en": "Today I wear a warm sweater.",
+          "mean": "いまの私の服装はあたたかいセーターです。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "shirt",
+      "mean": "ボタン付きの上着"
+    },
+    {
+      "en": "t-shirt",
+      "mean": "カジュアルな半袖シャツ"
+    },
+    {
+      "en": "trousers",
+      "mean": "脚に履くズボン"
+    },
+    {
+      "en": "jeans",
+      "mean": "青いデニムパンツ"
+    },
+    {
+      "en": "shoes",
+      "mean": "足を覆うもの"
+    },
+    {
+      "en": "jacket",
+      "mean": "上半身を温めるコート"
+    },
+    {
+      "en": "dress",
+      "mean": "女性向けのワンピース"
+    },
+    {
+      "en": "wear",
+      "mean": "服を身につけている"
+    }
+  ],
+  "tip": "毎朝クローゼットを見て、自分の服の名前を英語で声に出して言ってみましょう！",
+  "quiz": [
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "I put on my ___ on my feet.",
+      "choices": [
+        "shoes",
+        "shirts",
+        "jackets"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい動詞を選ぼう",
+      "en": "She ___ a nice red dress today.",
+      "choices": [
+        "wear",
+        "wears",
+        "wearing"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい衣類を選ぼう",
+      "en": "When it is very cold outside, I wear a warm ___.",
+      "choices": [
+        "t-shirt",
+        "shorts",
+        "jacket"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "My blue ___ are comfortable for walking.",
+      "choices": [
+        "dress",
+        "jeans",
+        "hat"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい質問を選ぼう",
+      "en": "___ do you wear in the summer?",
+      "choices": [
+        "What",
+        "Who",
+        "Where"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選ぼう",
+      "en": "He wears a white ___ with buttons to work.",
+      "choices": [
+        "shorts",
+        "shoes",
+        "shirt"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

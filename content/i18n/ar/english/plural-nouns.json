@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-22",
+  "slug": "plural-nouns",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🍎",
+  "title": "الأسماء الجمع: المفرد والجمع",
+  "summary": "في هذا الدرس، ستتعلم كيف تتحدث عن أكثر من شيء واحد. سنلقي نظرة على الأسماء الجمع المنتظمة وغير المنتظمة.",
+  "sections": [
+    {
+      "h": "الجمع المنتظم: إضافة s-",
+      "p": "معظم الكلمات الإنجليزية منتظمة. عندما يكون لديك شيئان أو أكثر، فإنك ببساطة تضيف حرف 's' إلى نهاية الكلمة. على سبيل المثال، قطة واحدة تصبح قططاً (cats). هذه هي أسهل طريقة لجعل الكلمة في صيغة الجمع، وستستخدمها كل يوم عندما تتحدث وتكتب باللغة الإنجليزية.",
+      "ex": [
+        {
+          "en": "I have one cat and two dogs.",
+          "mean": "قطة واحدة، بالإضافة إلى كلبين"
+        },
+        {
+          "en": "Please buy three apples at the store.",
+          "mean": "أكثر من تفاحة واحدة"
+        },
+        {
+          "en": "My books are on the table.",
+          "mean": "أكثر من كتاب واحد"
+        }
+      ]
+    },
+    {
+      "h": "الكلمات التي تنتهي بـ ch-, -sh, -s, -x-",
+      "p": "بعض الكلمات تنتهي بأصوات خاصة مثل ch أو sh أو s أو x. لا يمكنك ببساطة إضافة 's' إلى هذه الكلمات. بدلاً من ذلك، يجب عليك إضافة '-es' إلى النهاية لتbدو سهلة النطق. على سبيل المثال، صندوق واحد يصبح صندوقين (boxes)، وحافلة واحدة تصبح حافلتين (buses).",
+      "ex": [
+        {
+          "en": "I wash the dishes every evening.",
+          "mean": "أكثر من طبق واحد"
+        },
+        {
+          "en": "There are two buses on the street.",
+          "mean": "أكثر من حافلة واحدة"
+        },
+        {
+          "en": "She has three boxes of shoes.",
+          "mean": "أكثر من صندوق واحد"
+        }
+      ]
+    },
+    {
+      "h": "الجموع الشاذة (غير المنتظمة)",
+      "p": "بعض الكلمات الإنجليزية الشائعة لا تتبع القواعد. فهي تتغير في هجائها تماماً عندما تصبح في صيغة الجمع! على سبيل المثال، طفل واحد يصبح أطفالاً (children)، ورجل واحد يصبح رجالاً (men). تحتاج إلى حفظ هذه الكلمات الخاصة لأن الناس يستخدمونها طوال الوقت.",
+      "ex": [
+        {
+          "en": "The children are playing in the park.",
+          "mean": "أكثر من طفل واحد"
+        },
+        {
+          "en": "I see two men near the door.",
+          "mean": "أكثر من رجل واحد"
+        },
+        {
+          "en": "My feet are cold today.",
+          "mean": "كلا قدمي"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "cat",
+      "mean": "حيوان أليف صغير وكساء بفرو"
+    },
+    {
+      "en": "cats",
+      "mean": "أكثر من قطة واحدة"
+    },
+    {
+      "en": "bus",
+      "mean": "مركبة كبيرة للركاب"
+    },
+    {
+      "en": "buses",
+      "mean": "أكثر من حافلة واحدة"
+    },
+    {
+      "en": "child",
+      "mean": "شخص صغير السن"
+    },
+    {
+      "en": "children",
+      "mean": "أكثر من طفل واحد"
+    },
+    {
+      "en": "man",
+      "mean": "ذكر بالغ"
+    },
+    {
+      "en": "men",
+      "mean": "أكثر من رجل واحد"
+    }
+  ],
+  "tip": "اصنع بطاقة استذكار للكلمات الشاذة مثل child و children. تدرب على نطقها بصوت عالٍ كل يوم!",
+  "quiz": [
+    {
+      "ask": "اختر صيغة الجمع الصحيحة",
+      "en": "I have two ___ in my bag.",
+      "choices": [
+        "book",
+        "books",
+        "bookes"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر صيغة الجمع الصحيحة",
+      "en": "The ___ are waiting for the bus.",
+      "choices": [
+        "man",
+        "mans",
+        "men"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر صيغة الجمع الصحيحة",
+      "en": "Please clean the ___ after dinner.",
+      "choices": [
+        "dishs",
+        "dishes",
+        "dish"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر صيغة الجمع الصحيحة",
+      "en": "I see three ___ playing outside.",
+      "choices": [
+        "childs",
+        "childes",
+        "children"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر صيغة الجمع الصحيحة",
+      "en": "She bought four ___ at the market.",
+      "choices": [
+        "apple",
+        "apples",
+        "applese"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر صيغة الجمع الصحيحة",
+      "en": "My ___ hurt after walking all day.",
+      "choices": [
+        "feets",
+        "foot",
+        "feet"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

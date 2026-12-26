@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-22",
+  "slug": "colors",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "🎨",
+  "title": "الألوان ووصف الأشياء",
+  "summary": "تعلم كلمات الألوان الأساسية باللغة الإنجليزية. وتدرب على استخدام الألوان لوصف الأشياء اليومية.",
+  "sections": [
+    {
+      "h": "الألوان الأساسية",
+      "p": "تساعدنا الألوان في وصف العالم من حولنا. في اللغة الإنجليزية، نستخدم الفعل 'to be' (يكون) مع الألوان. على سبيل المثال، نقول 'It is red' (إنه أحمر) أو 'The pen is blue' (القلم أزرق). عادة ما تاتي كلمات الألوان قبل الأسماء، مثل 'a red car' (سيارة حمراء)، أو بعد الفعل 'is'، مثل 'The car is red' (السيارة حمراء).",
+      "ex": [
+        {
+          "en": "The apple is red.",
+          "mean": "لون هذه الفاكهة أحمر."
+        },
+        {
+          "en": "The sky is blue.",
+          "mean": "لون السماء أزرق."
+        },
+        {
+          "en": "I have a yellow bag.",
+          "mean": "حقيبتي صفراء."
+        }
+      ]
+    },
+    {
+      "h": "السؤال عن الألوان",
+      "p": "للسؤال عن لون شيء ما، نستخدم صيغة السؤال 'What color is...?' (ما لون...؟). عادة ما تبدأ الإجابة بـ 'It is' (إنه) أو 'They are' (إنها) يليهما اسم اللون. هذا مفيد للغاية عند التسوق أو البحث عن أشيائك.",
+      "ex": [
+        {
+          "en": "What color is your car?",
+          "mean": "السؤال عن لون السيارة."
+        },
+        {
+          "en": "It is black.",
+          "mean": "لون السيارة أسود."
+        },
+        {
+          "en": "What color are your shoes?",
+          "mean": "السؤال عن لون الحذاء."
+        }
+      ]
+    },
+    {
+      "h": "الألوان للجمع",
+      "p": "عندما نتحدث عن أكثر من شيء واحد، نغير 'is' إلى 'are'. فنقول 'The cats are white' (القطط بيضاء) أو 'The books are green' (الكتب خضراء). يظل اسم اللون كما هو حتى لو كان هناك أشياء كثيرة.",
+      "ex": [
+        {
+          "en": "The flowers are yellow.",
+          "mean": "أكثر من زهرة لونها أصفر."
+        },
+        {
+          "en": "These pens are green.",
+          "mean": "أكثر من قلم لونه أخضر."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "red",
+      "mean": "لون الدم"
+    },
+    {
+      "en": "blue",
+      "mean": "لون السماء"
+    },
+    {
+      "en": "yellow",
+      "mean": "لون الشمس"
+    },
+    {
+      "en": "green",
+      "mean": "لون العشب"
+    },
+    {
+      "en": "black",
+      "mean": "لون داكن"
+    },
+    {
+      "en": "white",
+      "mean": "لون الثلج"
+    },
+    {
+      "en": "What color",
+      "mean": "السؤال عن اللون"
+    },
+    {
+      "en": "bag",
+      "mean": "شيء لحمل الأغراض"
+    }
+  ],
+  "tip": "انظر حول غرفتك الآن. انطق ألوان ثلاثة أشياء بصوت عالٍ باللغة الإنجليزية، مثل 'The door is brown.' (الباب بني).",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "The sun is ___.",
+      "choices": [
+        "blue",
+        "yellow",
+        "red"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "What ___ is your pen?",
+      "choices": [
+        "color",
+        "name",
+        "dog"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الإجابة الصحيحة",
+      "en": "The grass is green. -> Grass is ___.",
+      "choices": [
+        "blue",
+        "black",
+        "green"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Snow is ___.",
+      "choices": [
+        "white",
+        "red",
+        "green"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الفعل الصحيح",
+      "en": "The flowers ___ yellow.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الجملة الصحيحة",
+      "en": "Which sentence is correct?",
+      "choices": [
+        "The car is red.",
+        "Red is car the.",
+        "Car is the red."
+      ],
+      "answer_index": 0
+    }
+  ]
+}

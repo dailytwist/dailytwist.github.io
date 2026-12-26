@@ -1,0 +1,144 @@
+{
+  "date": "2026-10-22",
+  "slug": "possessive-adjectives",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🎒",
+  "title": "صفات التملك: لي، لك، له، لها، لنا، لهم",
+  "summary": "تعلم كيف توضح لمن يعود الشيء باستخدام كلمات مثل 'لي'، 'لك'، و'له'. هذه الكلمات تجعل لغتك الإنجليزية تبدو طبيعية وواضحة.",
+  "sections": [
+    {
+      "h": "ما هي صفات التملك؟",
+      "p": "توضح صفات التملك لمن يعود الشيء. نضع هذه الكلمات مباشرة قبل الاسم. على سبيل المثال، نقول 'قلمي' أو 'حقيبتك'. وهي تتغير بناءً على صاحب الشيء. فنستخدم 'my' مع أنا، و'your' مع أنت، و'his' مع الرجل، و'her' مع المرأة.",
+      "ex": [
+        {
+          "en": "This is my book.",
+          "mean": "الكتاب يخصني."
+        },
+        {
+          "en": "Where is your coat?",
+          "mean": "المعطف يخصك."
+        },
+        {
+          "en": "His car is red.",
+          "mean": "السيارة تخصه."
+        },
+        {
+          "en": "Her name is Anna.",
+          "mean": "الاسم يخصها."
+        }
+      ]
+    },
+    {
+      "h": "الحديث عن الحيوانات، المجموعات، والجميع",
+      "p": "نستخدم 'its' للحيوانات أو الأشياء، مثل الكلب أو الهاتف. ونستخدم 'our' عندما يكون الشيء مملوكاً لي ولك معاً. ونستخدم 'their' عندما يكون الشيء مملوكاً لمجموعة من الأشخاص الآخرين. واحرص دائماً على مطابقة الكلمة مع المالك وليس مع الشيء المملوك.",
+      "ex": [
+        {
+          "en": "The dog wags its tail.",
+          "mean": "الذيل يخص الكلب."
+        },
+        {
+          "en": "This is our classroom.",
+          "mean": "الفصل يخصنا."
+        },
+        {
+          "en": "Their house is big.",
+          "mean": "المنزل يخصهم."
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "my",
+      "mean": "يخصني"
+    },
+    {
+      "en": "your",
+      "mean": "يخصك"
+    },
+    {
+      "en": "his",
+      "mean": "يخص رجلاً"
+    },
+    {
+      "en": "her",
+      "mean": "يخص امرأة"
+    },
+    {
+      "en": "its",
+      "mean": "يخص حيواناً أو شيئاً"
+    },
+    {
+      "en": "our",
+      "mean": "يخصنا"
+    },
+    {
+      "en": "their",
+      "mean": "يخصهم"
+    }
+  ],
+  "tip": "انظر إلى الشخص الذي يمتلك الشيء لتختار الكلمة الصحيحة. وتذكر: He تتحول إلى his، وShe تتحول إلى her، وThey تتحول إلى their!",
+  "quiz": [
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "I have a cat. ___ name is Luna.",
+      "choices": [
+        "His",
+        "Its",
+        "Her"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "You are a student. Where is ___ backpack?",
+      "choices": [
+        "your",
+        "my",
+        "our"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "John is here. This is ___ jacket.",
+      "choices": [
+        "her",
+        "their",
+        "his"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "Maria loves ___ new shoes.",
+      "choices": [
+        "its",
+        "her",
+        "his"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "We live in this city. ___ street is quiet.",
+      "choices": [
+        "their",
+        "your",
+        "our"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "اختر الكلمة الصحيحة",
+      "en": "The children are playing with ___ toys.",
+      "choices": [
+        "their",
+        "our",
+        "its"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

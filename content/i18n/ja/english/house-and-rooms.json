@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-23",
+  "slug": "house-and-rooms",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "🏠",
+  "title": "部屋と家具",
+  "summary": "家の中にあるさまざまな部屋の名前を学びましょう。よく使われる家具の名前も一緒に覚えられます。",
+  "sections": [
+    {
+      "h": "家の中の部屋",
+      "p": "家にはいろいろな部屋があります。部屋ごとに異なることをします。たとえば、ベッドルームで眠り、キッチンで料理をします。これらの部屋の名前を覚えると、自分の家について英語で話せるようになります。",
+      "ex": [
+        {
+          "en": "This is my bedroom.",
+          "mean": "ここで眠ります。"
+        },
+        {
+          "en": "The kitchen is big.",
+          "mean": "料理をする部屋は広いです。"
+        },
+        {
+          "en": "We watch TV in the living room.",
+          "mean": "ここで座ってテレビを見ます。"
+        }
+      ]
+    },
+    {
+      "h": "ベッドルームの家具",
+      "p": "どの部屋にも家具があります。家具とは、部屋を便利に使うために置くもののことです。ベッドルームには、眠るためのベッドや、服をきれいにしまっておくためのワードローブがあります。",
+      "ex": [
+        {
+          "en": "My bed is soft.",
+          "mean": "私の寝る場所は心地よいです。"
+        },
+        {
+          "en": "The clothes are in the wardrobe.",
+          "mean": "シャツやパンツがクローゼットの中にあります。"
+        }
+      ]
+    },
+    {
+      "h": "リビングルームの家具",
+      "p": "リビングルームは、家族や友だちとリラックスする場所です。ふつう、座り心地の良いソファーや、コーヒーや本を置くための小さなテーブルがあります。とても居心地の良い空間です。",
+      "ex": [
+        {
+          "en": "The sofa is red.",
+          "mean": "その長い椅子は赤色です。"
+        },
+        {
+          "en": "There is a table in the room.",
+          "mean": "ここに4本の脚を持つ家具があります。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "bedroom",
+      "mean": "寝室"
+    },
+    {
+      "en": "kitchen",
+      "mean": "台所"
+    },
+    {
+      "en": "living room",
+      "mean": "居間"
+    },
+    {
+      "en": "bathroom",
+      "mean": "洗面所"
+    },
+    {
+      "en": "bed",
+      "mean": "寝具"
+    },
+    {
+      "en": "sofa",
+      "mean": "快適な座席"
+    },
+    {
+      "en": "table",
+      "mean": "脚付きの平らな家具"
+    },
+    {
+      "en": "wardrobe",
+      "mean": "衣類用クローゼット"
+    }
+  ],
+  "tip": "家の中を歩き回って、いろいろな家具に触れてみましょう。その英語の名前を声に出して3回言ってみてください。",
+  "quiz": [
+    {
+      "ask": "正しい部屋を選んでね",
+      "en": "We cook food in the ___.",
+      "choices": [
+        "bedroom",
+        "kitchen",
+        "bathroom"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい家具を選んでね",
+      "en": "You sleep in a ___ at night.",
+      "choices": [
+        "bed",
+        "table",
+        "sofa"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい部屋を選んでね",
+      "en": "We watch television in the ___ room.",
+      "choices": [
+        "bed",
+        "living",
+        "bath"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい家具を選んでね",
+      "en": "Put your clothes in the ___.",
+      "choices": [
+        "table",
+        "lamp",
+        "wardrobe"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい部屋を選んでね",
+      "en": "You take a shower in the ___.",
+      "choices": [
+        "kitchen",
+        "bedroom",
+        "bathroom"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい家具を選んでね",
+      "en": "Sit on the comfortable ___ and watch TV.",
+      "choices": [
+        "sofa",
+        "bed",
+        "wardrobe"
+      ],
+      "answer_index": 0
+    }
+  ]
+}
