@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-23",
+  "slug": "there-is-there-are",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🏠",
+  "title": "There is と There Are",
+  "summary": "部屋や場所にあるものについて話す方法を学びましょう。これらの表現を使って、何かがそこにあることを伝えます。",
+  "sections": [
+    {
+      "h": "「There is」とは？",
+      "p": "「there is」は1つのものに対して使います。これが単数形です。通常、その後に「a」や「an」を使います。例えば、テーブルの上にある1つのリンゴや、庭にいる1匹の猫について話すことができます。とても簡単で、日常生活でとても役立ちます。",
+      "ex": [
+        {
+          "en": "There is a book on the table.",
+          "mean": "テーブルの上に本が1冊あります。"
+        },
+        {
+          "en": "There is an apple in the bag.",
+          "mean": "バッグの中にリンゴが1個あります。"
+        }
+      ]
+    },
+    {
+      "h": "「There are」とは？",
+      "p": "「there are」は2つ以上のものに対して使います。これが複数形です。名詞の語尾に「s」を付けます。例えば、2匹の猫、3冊の本、あるいはたくさんの友達について話します。複数のものがあるときに使いましょう。",
+      "ex": [
+        {
+          "en": "There are three books on the table.",
+          "mean": "テーブルの上に本が複数あります。"
+        },
+        {
+          "en": "There are two cats in the garden.",
+          "mean": "外に猫が複数います。"
+        }
+      ]
+    },
+    {
+      "h": "疑問文の作り方",
+      "p": "何かがそこにあるか尋ねるには、語順を入れ替えます。文の最初に「Is there」や「Are there」を置きます。そして「Yes, there is」や「No, there are not」で答えることができます。これで情報を尋ねることができるようになります。",
+      "ex": [
+        {
+          "en": "Is there a pen?",
+          "mean": "1本のペンについて尋ねる。"
+        },
+        {
+          "en": "Are there any chairs?",
+          "mean": "複数の椅子について尋ねる。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "there is",
+      "mean": "1つのものに対して"
+    },
+    {
+      "en": "there are",
+      "mean": "2つ以上のものに対して"
+    },
+    {
+      "en": "singular",
+      "mean": "ただ1つの"
+    },
+    {
+      "en": "plural",
+      "mean": "2つ以上の"
+    },
+    {
+      "en": "table",
+      "mean": "食事や仕事のための家具"
+    },
+    {
+      "en": "apple",
+      "mean": "丸くて赤い、または緑の果物"
+    },
+    {
+      "en": "chair",
+      "mean": "1人用の座席"
+    }
+  ],
+  "tip": "覚えておいてね：「is」は1つのもの用（ヘビみたいに「i」の文字の形をして1匹！）、そして「are」はたくさんのもの用だよ！",
+  "quiz": [
+    {
+      "ask": "正しい言葉を選んでね",
+      "en": "___ a cat on the sofa.",
+      "choices": [
+        "There are",
+        "There is",
+        "Is there"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい言葉を選んでね",
+      "en": "___ three dogs in the park.",
+      "choices": [
+        "There are",
+        "There is",
+        "Is there"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい言葉を選んでね",
+      "en": "___ an apple in my bag?",
+      "choices": [
+        "There is",
+        "There are",
+        "Is there"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい言葉を選んでね",
+      "en": "___ five chairs in the kitchen.",
+      "choices": [
+        "There is",
+        "There are",
+        "Are there"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい言葉を選んでね",
+      "en": "___ a water bottle on the desk.",
+      "choices": [
+        "There is",
+        "There are",
+        "Are there"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい言葉を選んでね",
+      "en": "___ any students in the classroom?",
+      "choices": [
+        "There are",
+        "Is there",
+        "Are there"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

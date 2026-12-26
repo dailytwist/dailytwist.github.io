@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-23",
+  "slug": "can-and-cant",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🌟",
+  "title": "能力と許可を表す can と can't",
+  "summary": "自分が何ができるかについて話す方法を学びましょう。また、許可を求めたり与えたりする方法も学びます。",
+  "sections": [
+    {
+      "h": "「can」とは？",
+      "p": "「can」という言葉は、自分にできることについて話すときに使います。これを「能力」と言います。「can」の形は、誰が主語であっても変わりません（I can, you can, he can, she can, it can, we can, they can）。「can」の後には、swim（泳ぐ）、cook（料理する）、speak（話す）のような簡単な動詞を使います。とても使いやすく、自分の特技を友達に伝えるのに役立ちます。",
+      "ex": [
+        {
+          "en": "I can speak a little English.",
+          "mean": "私は英語が少し話せます。"
+        },
+        {
+          "en": "She can swim very fast.",
+          "mean": "彼女は速く泳ぐ能力があります。"
+        },
+        {
+          "en": "Can you cook dinner?",
+          "mean": "夕食の料理の仕方がわかりますか？"
+        }
+      ]
+    },
+    {
+      "h": "「can't」とは？",
+      "p": "何かをできないときは、「can't」を使います。「can't」は「cannot」の短縮形です。できないことや、許可されていないことに使います。「can」と同様に、「can't」の形も誰に対して使う場合でも変わりません。丁寧に断ったり、自分の限界を説明したりするのにとても便利な表現です。",
+      "ex": [
+        {
+          "en": "I can't play the guitar.",
+          "mean": "私はギターの弾き方がわかりません。"
+        },
+        {
+          "en": "Cats can't fly.",
+          "mean": "猫が空を飛ぶことは不可能です。"
+        },
+        {
+          "en": "He can't come to the party.",
+          "mean": "彼はパーティーに来ることができません。"
+        }
+      ]
+    },
+    {
+      "h": "許可を求める",
+      "p": "また、「can」は何かをしてもよいか尋ねる際にも使います。これを「許可」と言います。公共の場所や誰かの家で何かをしたいときは、「Can I...」で質問を始めましょう。相手は「Yes, you can」や「No, you can't」と答えてくれます。日常生活でとても役立つ表現です。",
+      "ex": [
+        {
+          "en": "Can I open the window, please?",
+          "mean": "窓を開けてもいいですか？"
+        },
+        {
+          "en": "Yes, you can.",
+          "mean": "それをしても構いません。"
+        },
+        {
+          "en": "Can I use your phone?",
+          "mean": "あなたの電話を使ってもよろしいですか？"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "can",
+      "mean": "能力がある"
+    },
+    {
+      "en": "can't",
+      "mean": "何かをできない"
+    },
+    {
+      "en": "ability",
+      "mean": "何かをするためのスキル"
+    },
+    {
+      "en": "permission",
+      "mean": "許可されていること"
+    },
+    {
+      "en": "swim",
+      "mean": "水中を移動する"
+    },
+    {
+      "en": "cook",
+      "mean": "食べ物を作る"
+    },
+    {
+      "en": "please",
+      "mean": "丁寧な言葉"
+    }
+  ],
+  "tip": "「can」の形は決して変わらないことを覚えておこう！「s」を付けることは絶対にないので、「He cans」ではなく常に「He can」と言います。",
+  "quiz": [
+    {
+      "ask": "能力を表す正しい言葉を選んでください",
+      "en": "I ___ swim very well.",
+      "choices": [
+        "can",
+        "cans",
+        "to can"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい否定の形を選んでください",
+      "en": "Birds can fly, but fish ___ fly.",
+      "choices": [
+        "can",
+        "can't",
+        "is not"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "許可を求める正しい質問を選んでください",
+      "en": "___ I borrow your pen, please?",
+      "choices": [
+        "Are",
+        "Do",
+        "Can"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい短い返答を選んでください",
+      "en": "Can she speak Spanish? Yes, she ___.",
+      "choices": [
+        "can",
+        "does",
+        "is"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい言葉を選んでください",
+      "en": "He ___ play the piano. He is a great musician.",
+      "choices": [
+        "can't",
+        "can",
+        "does"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "否定の疑問文に対する正しい答えを選んでください",
+      "en": "Can I park here? No, you ___.",
+      "choices": [
+        "can",
+        "don't",
+        "can't"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

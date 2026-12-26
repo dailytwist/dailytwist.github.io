@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-23",
+  "slug": "ordering-at-a-restaurant",
+  "cefr": "A1",
+  "cat": "phrases",
+  "emoji": "☕",
+  "title": "カフェでの注文",
+  "summary": "英語でカフェのフードやドリンクを注文する方法を学びましょう。店員さんに話しかけるときの丁寧な表現を練習します。",
+  "sections": [
+    {
+      "h": "挨拶と席への案内",
+      "p": "カフェやレストランに入ったら、まずはスタッフに挨拶をし、人数を伝えます。「Hello」や「I would like」を使うと、とても丁寧な印象になります。文は短めにし、笑顔を心がけましょう。そうすると、店員さんもスムーズに素敵な席へ案内しやすくなります。",
+      "ex": [
+        {
+          "en": "Hello, a table for two, please.",
+          "mean": "2人分の席を頼む"
+        },
+        {
+          "en": "Hi, I would like a coffee, please.",
+          "mean": "丁寧に飲み物を注文する"
+        }
+      ]
+    },
+    {
+      "h": "メニューをもらうと注文",
+      "p": "次に、食べ物や飲み物のメニューを見せてもらいます。「Can I have the menu, please?」と尋ねてみましょう。頼むものが決まったら、「Can I have」や「I would like」で注文を始めます。マナーはとても大切なので、「please」や「thank you」を言うのを忘れないようにしましょう。",
+      "ex": [
+        {
+          "en": "Can I have the menu, please?",
+          "mean": "食べ物のリストを見せてほしいと頼む"
+        },
+        {
+          "en": "I would like a sandwich, please.",
+          "mean": "店員に注文するメニューを伝える"
+        },
+        {
+          "en": "Can I have a glass of water?",
+          "mean": "飲み物の水を頼む"
+        }
+      ]
+    },
+    {
+      "h": "お会計をする",
+      "p": "飲食が終わったら、お店を出る時間です。いくら支払うべきかを尋ねる必要があります。店員さんの方を見て、小切手や勘定書（お会計）を求めましょう。また、クレジットカードが使えるか、現金で払う必要があるかを聞くこともできます。",
+      "ex": [
+        {
+          "en": "Can I have the bill, please?",
+          "mean": "食事の代金を支払うよう頼む"
+        },
+        {
+          "en": "How much is it?",
+          "mean": "合計金額を聞く"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "menu",
+      "mean": "メニュー"
+    },
+    {
+      "en": "table",
+      "mean": "座る場所"
+    },
+    {
+      "en": "water",
+      "mean": "冷たい飲み物"
+    },
+    {
+      "en": "coffee",
+      "mean": "温かい茶色い飲み物"
+    },
+    {
+      "en": "sandwich",
+      "mean": "具材を挟んだパン"
+    },
+    {
+      "en": "bill",
+      "mean": "合計金額が書かれた紙"
+    },
+    {
+      "en": "please",
+      "mean": "丁寧な言葉"
+    },
+    {
+      "en": "thank you",
+      "mean": "感謝を表す言葉"
+    }
+  ],
+  "tip": "注文はいつも「Can I have」で始めて、最後に「please」で締めくくりましょう。簡単でとても丁寧な話し方ですよ！",
+  "quiz": [
+    {
+      "ask": "正しい丁寧な表現を選んでください",
+      "en": "___ a table for one, please.",
+      "choices": [
+        "Hello",
+        "Goodbye",
+        "No"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "メニューを表す正しい単語を選んでください",
+      "en": "Can I have the ___, please?",
+      "choices": [
+        "pen",
+        "menu",
+        "book"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "飲み物を注文する正しい方法を選んでください",
+      "en": "I ___ like a tea, please.",
+      "choices": [
+        "am",
+        "do",
+        "would"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "食べ終わったときに使う正しい言葉を選んでください",
+      "en": "Can I have the ___, please?",
+      "choices": [
+        "bill",
+        "chair",
+        "door"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい丁寧な言葉を選んでください",
+      "en": "A coffee, ___.",
+      "choices": [
+        "bad",
+        "please",
+        "wrong"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "値段を尋ねる質問を選んでください",
+      "en": "___ much is it?",
+      "choices": [
+        "How",
+        "What",
+        "Where"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

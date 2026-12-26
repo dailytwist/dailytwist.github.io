@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-23",
+  "slug": "body-parts",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "👤",
+  "title": "体の部位",
+  "summary": "人間の体の基本的なパーツを表す単語を学びましょう。顔や腕、脚について話せるようになりますよ。",
+  "sections": [
+    {
+      "h": "頭と顔",
+      "p": "一番上から始めましょう！頭は1つあります。顔には、見るための目が2つ、においを嗅ぐための鼻が1つあります。また、話したり食べたりするための口もあります。外見や体調について話すとき、これらの単語を毎日使います。",
+      "ex": [
+        {
+          "en": "I have two blue eyes.",
+          "mean": "私の両目は青色です。"
+        },
+        {
+          "en": "Open your mouth, please.",
+          "mean": "口の中を見せてください。"
+        },
+        {
+          "en": "My head hurts today.",
+          "mean": "頭が痛いです。"
+        }
+      ]
+    },
+    {
+      "h": "腕と手",
+      "p": "次は、体の中央を見てみましょう。腕は2本あります。それぞれの腕の先端には手があります。手には指があります。文字を書いたり、物を掴んだり、挨拶をしたりするときに、手や指を使います！",
+      "ex": [
+        {
+          "en": "Wash your hands before you eat.",
+          "mean": "水と石鹸で手を洗いましょう。"
+        },
+        {
+          "en": "She has a ring on her finger.",
+          "mean": "彼女の指の1つに指輪がはまっています。"
+        }
+      ]
+    },
+    {
+      "h": "脚と足",
+      "p": "最後は脚と足です。立ったり、歩いたり、走ったりするための脚が2本あります。それぞれの脚の一番下には足があります。足が2つあるときは、feet（フィート）と呼びます。足には靴を履きます。",
+      "ex": [
+        {
+          "en": "My legs are tired from walking.",
+          "mean": "たくさん歩いたので、脚を休ませる必要があります。"
+        },
+        {
+          "en": "Put your shoes on your feet.",
+          "mean": "靴で足を覆いましょう。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "head",
+      "mean": "体の最上部"
+    },
+    {
+      "en": "eye",
+      "mean": "見るための器官"
+    },
+    {
+      "en": "nose",
+      "mean": "においを嗅ぐための器官"
+    },
+    {
+      "en": "mouth",
+      "mean": "食べたり話したりするのに使う"
+    },
+    {
+      "en": "arm",
+      "mean": "上半身の肢"
+    },
+    {
+      "en": "hand",
+      "mean": "腕の先端にある"
+    },
+    {
+      "en": "finger",
+      "mean": "手の指"
+    },
+    {
+      "en": "leg",
+      "mean": "下半身の肢"
+    },
+    {
+      "en": "foot",
+      "mean": "立つために使う"
+    },
+    {
+      "en": "feet",
+      "mean": "footの複数形"
+    }
+  ],
+  "tip": "英単語を声に出して言いながら、自分の体の部位を指さしてみましょう。体を動かすと、脳が新しい単語をより早く覚えることができますよ！",
+  "quiz": [
+    {
+      "ask": "「見る」という意味の正しい単語を選んでください。",
+      "en": "I look at the picture with my ___.",
+      "choices": [
+        "ears",
+        "eyes",
+        "nose"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "footの複数形を表す正しい単語を選んでください。",
+      "en": "I wear shoes on my two ___.",
+      "choices": [
+        "feet",
+        "foots",
+        "hands"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい体の部位を選んでください。",
+      "en": "I write my name with a pen in my ___.",
+      "choices": [
+        "head",
+        "leg",
+        "hand"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "食べ物のにおいを嗅ぐための正しい単語を選んでください。",
+      "en": "I smell the nice soup with my ___.",
+      "choices": [
+        "mouth",
+        "eye",
+        "nose"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい体の部位を選んでください。",
+      "en": "I wear a hat on my ___.",
+      "choices": [
+        "head",
+        "foot",
+        "arm"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "歩くときに使う正しい体の部位を選んでください。",
+      "en": "I use my two ___ to walk to the store.",
+      "choices": [
+        "ears",
+        "legs",
+        "eyes"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

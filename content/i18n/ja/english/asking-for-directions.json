@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-23",
+  "slug": "asking-for-directions",
+  "cefr": "A1",
+  "cat": "phrases",
+  "emoji": "🗺️",
+  "title": "道順の尋ね方と教え方",
+  "summary": "このレッスンでは、街の中で場所の尋ね方を学びます。また、相手への道案内についても学びます。",
+  "sections": [
+    {
+      "h": "場所の尋ね方",
+      "p": "見知らぬ街で目的地を探したいときは、人に道を尋ねる必要があります。丁寧な会話の切り出し方は、「すみません」と声をかけることです。その上で、具体的な場所がどこにあるかを尋ねます。1つの場所について聞くときは、動詞「is」を使います。例えば、銀行、ホテル、駅などについて尋ねることができます。丁寧に尋ねれば、みんな親切に教えてくれますよ。",
+      "ex": [
+        {
+          "en": "Excuse me, where is the train station?",
+          "mean": "駅への道を丁寧に尋ねる。"
+        },
+        {
+          "en": "Excuse me, is there a bank near here?",
+          "mean": "現在地の近くに銀行があるか尋ねる。"
+        },
+        {
+          "en": "Where is the supermarket, please?",
+          "mean": "お店の場所を尋ねるシンプルな表現。"
+        }
+      ]
+    },
+    {
+      "h": "基本的な道案内",
+      "p": "人から道を尋ねられたときは、分かりやすく案内する必要があります。「まっすぐ行く」、「左に曲がる」、「右に曲がる」といった指示を出します。この3つのシンプルなフレーズはとても重要です。また、「隣に」や「向かいに」といった言葉を使うと、建物の位置を分かりやすく伝えることができます。",
+      "ex": [
+        {
+          "en": "Go straight.",
+          "mean": "曲がらずに前へ進む。"
+        },
+        {
+          "en": "Turn left at the corner.",
+          "mean": "左側へ進む。"
+        },
+        {
+          "en": "Turn right.",
+          "mean": "右側へ進む。"
+        }
+      ]
+    },
+    {
+      "h": "街の施設",
+      "p": "道を尋ねたり教えてもらったりするには、街によくある施設の名前を知っておく必要があります。街には便利な建物やエリアがたくさんあります。これらの単語を知っていると、相手の返事がよく理解できるようになります。例えば、病院、公園、カフェなどを探すことになるかもしれません。",
+      "ex": [
+        {
+          "en": "The hotel is next to the park.",
+          "mean": "ホテルと公園が並んで建っている。"
+        },
+        {
+          "en": "The cafe is opposite the museum.",
+          "mean": "カフェは博物館の通りを挟んだ反対側にある。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Excuse me",
+      "mean": "見知らぬ人に声をかけるときの丁寧な表現"
+    },
+    {
+      "en": "Where is",
+      "mean": "場所を尋ねる表現"
+    },
+    {
+      "en": "Go straight",
+      "mean": "まっすぐ歩く"
+    },
+    {
+      "en": "Turn left",
+      "mean": "左側に曲がる・進む"
+    },
+    {
+      "en": "Turn right",
+      "mean": "右側に曲がる・進む"
+    },
+    {
+      "en": "Next to",
+      "mean": "〜のそばに、〜の隣に"
+    },
+    {
+      "en": "Opposite",
+      "mean": "〜の向かい側に"
+    },
+    {
+      "en": "Station",
+      "mean": "電車やバスに乗る場所"
+    }
+  ],
+  "tip": "左や右を指さすときは手を使うと、相手によりわかりやすくなります。まずは笑顔で「すみません」と声をかけることから始めましょう。",
+  "quiz": [
+    {
+      "ask": "質問を切り出すのに正しいフレーズを選んでください。",
+      "en": "___ , where is the hotel?",
+      "choices": [
+        "Excuse me",
+        "Thank you",
+        "Goodbye"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "前に進むときの正しい方向を選んでください。",
+      "en": "Go ___ down this street.",
+      "choices": [
+        "left",
+        "straight",
+        "right"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "利き手の方へ方向転換するときの正しい単語を選んでください。",
+      "en": "Turn ___ at the traffic lights.",
+      "choices": [
+        "straight",
+        "stop",
+        "right"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "目的地が通りの向こう側にあるときの正しい前置詞を選んでください。",
+      "en": "The shop is ___ the park.",
+      "choices": [
+        "opposite",
+        "under",
+        "in"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "ある場所について尋ねるときの正しい動詞を選んでください。",
+      "en": "Where ___ the train station?",
+      "choices": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "ある場所が別の場所のすぐそばにあるときの正しいフレーズを選んでください。",
+      "en": "The bank is ___ the post office.",
+      "choices": [
+        "on",
+        "next to",
+        "over"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-23",
+  "slug": "food-and-drinks",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "🍎",
+  "title": "食べ物と飲み物",
+  "summary": "英語で身近な食べ物や飲み物の名前を学びましょう。好きな食べ物や飲み物を注文する練習をします。",
+  "sections": [
+    {
+      "h": "食べ物について話す",
+      "p": "私たちは毎日食事をします。好きな食べ物について話すときは、簡単な言葉を使います。朝食、昼食、夕食には、フルーツ、パン、ご飯などを食べます。世界中でよく食べられている人気の食べ物の名前をいくつか覚えましょう。",
+      "ex": [
+        {
+          "en": "I eat an apple every day.",
+          "mean": "リンゴは毎日食べている健康的なフルーツです。"
+        },
+        {
+          "en": "Do you like bread?",
+          "mean": "パンが美味しいかどうかを尋ねる質問。"
+        }
+      ]
+    },
+    {
+      "h": "飲み物について話す",
+      "p": "喉が渇いたときは飲み物が必要です。水は体にとって一番の飲み物です。多くの人が朝にお茶やコーヒーを飲み、暑い日には冷たいジュースを飲みます。こうした飲み物について話す方法を学びましょう。",
+      "ex": [
+        {
+          "en": "I want a glass of water, please.",
+          "mean": "お水を頼むときの丁寧な言い方。"
+        },
+        {
+          "en": "She drinks tea with breakfast.",
+          "mean": "お茶は彼女のお気に入りの朝の飲み物です。"
+        }
+      ]
+    },
+    {
+      "h": "自分の好みを伝える",
+      "p": "食べたいものや飲みたいものについて話すのは簡単です。好きなものには「I like」、お店やレストランで注文するときには「I want」と言えます。「please」のような丁寧な言葉はとても大切です。",
+      "ex": [
+        {
+          "en": "I like bananas.",
+          "mean": "バナナは私が食べるのが好きなフルーツです。"
+        },
+        {
+          "en": "Coffee, please.",
+          "mean": "コーヒーを注文する短くて丁寧な言い方。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "apple",
+      "mean": "丸くて赤い、または緑色の果物"
+    },
+    {
+      "en": "bread",
+      "mean": "小麦粉で作られた焼いた食べ物"
+    },
+    {
+      "en": "water",
+      "mean": "私たちが飲む透明な液体"
+    },
+    {
+      "en": "tea",
+      "mean": "葉を使って作られる温かい飲み物"
+    },
+    {
+      "en": "coffee",
+      "mean": "朝に飲む温かい色の濃い飲み物"
+    },
+    {
+      "en": "rice",
+      "mean": "小さくて白い、または茶色の粒"
+    },
+    {
+      "en": "milk",
+      "mean": "牛からしぼった白い液体"
+    },
+    {
+      "en": "banana",
+      "mean": "甘くて黄色い細長い果物"
+    }
+  ],
+  "tip": "キッチンのなかにある食べ物を見て、英語の名前を声に出して言ってみましょう。すぐに覚えられるようになりますよ！",
+  "quiz": [
+    {
+      "ask": "空欄に入る正しい単語を選んでね",
+      "en": "I drink a glass of ___ when I am thirsty.",
+      "choices": [
+        "water",
+        "bread",
+        "apple",
+        "rice"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでね",
+      "en": "An ___ is a red or green fruit.",
+      "choices": [
+        "milk",
+        "apple",
+        "coffee",
+        "tea"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでね",
+      "en": "She drinks hot ___ in the morning.",
+      "choices": [
+        "water",
+        "banana",
+        "coffee",
+        "bread"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでね",
+      "en": "A ___ is a long yellow fruit.",
+      "choices": [
+        "banana",
+        "apple",
+        "rice",
+        "water"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでね",
+      "en": "We eat white ___ with our dinner.",
+      "choices": [
+        "tea",
+        "milk",
+        "water",
+        "rice"
+      ],
+      "answer_index": 3
+    },
+    {
+      "ask": "空欄に入る正しい単語を選んでね",
+      "en": "Cats and babies like to drink ___.",
+      "choices": [
+        "bread",
+        "milk",
+        "apple",
+        "coffee"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

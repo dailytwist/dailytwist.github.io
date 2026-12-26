@@ -1,0 +1,164 @@
+{
+  "date": "2026-10-23",
+  "slug": "weather",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "☀️",
+  "title": "天気について話す",
+  "summary": "天気の話の聞き方や、晴れ、雨、寒い日について話す方法を学びましょう。毎日のちょっとした会話を始めるのに役立つレッスンです。",
+  "sections": [
+    {
+      "h": "今日の天気はどう？",
+      "p": "今日の天気を知りたいときは、簡単な質問をしてみましょう。「It is」を使って天気について話すことができます。例えば、外を見て太陽が出ているときは、「It is sunny（晴れだよ）」と言えます。とても簡単ですし、みんな日常のちょっとした会話のきっかけによく使っています。",
+      "ex": [
+        {
+          "en": "How is the weather today?",
+          "mean": "今の天気を尋ねること。"
+        },
+        {
+          "en": "It is sunny today.",
+          "mean": "外に太陽がたくさん出ていること。"
+        },
+        {
+          "en": "It is raining now.",
+          "mean": "空から水が降ってきていること。"
+        }
+      ]
+    },
+    {
+      "h": "暑い天気と寒い天気",
+      "p": "天気はくるくる変わります。夏はとても暑い日もあれば、冬はとても寒い日もありますよね。こうした言葉を使うときも「It is」が使えます。また、空気が激しく動いているときは、風について話すこともできます。",
+      "ex": [
+        {
+          "en": "It is very hot today.",
+          "mean": "夏のように、気温が高いこと。"
+        },
+        {
+          "en": "It is cold outside.",
+          "mean": "気温が低いこと。ジャケットを着よう。"
+        },
+        {
+          "en": "It is windy today.",
+          "mean": "強い風が吹いていること。"
+        }
+      ]
+    },
+    {
+      "h": "曇りと雪",
+      "p": "空が灰色で覆われているときは、「cloudy（曇り）」と言います。寒い地域では、水分が白い雪に変わります。窓の外を見て、こうした簡単な言葉で目の前の景色を表現してみましょう。",
+      "ex": [
+        {
+          "en": "It is cloudy today.",
+          "mean": "太陽がはっきり見えないこと。"
+        },
+        {
+          "en": "It is snowing in winter.",
+          "mean": "白い雪が降っていること。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "weather",
+      "mean": "晴れ、雨、風"
+    },
+    {
+      "en": "sunny",
+      "mean": "明るい太陽の出ている"
+    },
+    {
+      "en": "raining",
+      "mean": "空から降る水"
+    },
+    {
+      "en": "hot",
+      "mean": "高い気温"
+    },
+    {
+      "en": "cold",
+      "mean": "低い気温"
+    },
+    {
+      "en": "windy",
+      "mean": "動く空気"
+    },
+    {
+      "en": "cloudy",
+      "mean": "灰色の空"
+    },
+    {
+      "en": "snowing",
+      "mean": "白い氷が降ること"
+    }
+  ],
+  "tip": "毎朝窓の外を見て、天気予報を英語で言ってみましょう。例えば、「It is sunny」や「It is raining」などと言ってみてください。",
+  "quiz": [
+    {
+      "ask": "正しい質問を選んでください",
+      "en": "___ is the weather today?",
+      "choices": [
+        "How",
+        "What",
+        "Where",
+        "Who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "燦々と輝く太陽を表す言葉を選んでください",
+      "en": "It is ___ today.",
+      "choices": [
+        "cold",
+        "rainy",
+        "sunny",
+        "snowing"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "高い気温を表す言葉を選んでください",
+      "en": "It is very ___ in summer.",
+      "choices": [
+        "hot",
+        "snowy",
+        "cold",
+        "cloudy"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "空から降る水を表す言葉を選んでください",
+      "en": "Take an umbrella because it is ___.",
+      "choices": [
+        "sunny",
+        "raining",
+        "hot",
+        "windy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "どんぐり色の空を表す言葉を選んでください",
+      "en": "I cannot see the sun because it is ___.",
+      "choices": [
+        "cloudy",
+        "hot",
+        "sunny",
+        "raining"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "冬の氷を表す言葉を選んでください",
+      "en": "Put on a warm coat because it is ___.",
+      "choices": [
+        "sunny",
+        "hot",
+        "cold",
+        "windy"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

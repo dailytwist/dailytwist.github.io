@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-23",
+  "slug": "daily-routine",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "☀️",
+  "title": "私のお決まりの朝のルーティン",
+  "summary": "朝の過ごし方について話せるようになりましょう。毎日のルーティンに関する大切な3つの行動を紹介します。",
+  "sections": [
+    {
+      "h": "Wake up",
+      "p": "「目を覚ます」や「起きて」と言いたいときは \"wake up\" という表現を使います。朝、目が覚めてベッドから出るとき、それが wake up です。これは通常、忙しい朝が始まる前に、私たちが毎日一番最初に行うことです。",
+      "ex": [
+        {
+          "en": "I wake up at seven o'clock.",
+          "mean": "My eyes open at 7:00."
+        },
+        {
+          "en": "You wake up early on Mondays.",
+          "mean": "You stop sleeping early at the start of the week."
+        }
+      ]
+    },
+    {
+      "h": "Get dressed",
+      "p": "ベッドから出たら、服を着る必要があります。この一連の動作を \"get dressed\" と言います。パジャマを脱いで、新しい一日に向けてシャツやパンツ、ドレスなどを身にまといます。",
+      "ex": [
+        {
+          "en": "I get dressed in my bedroom.",
+          "mean": "I put my clothes on in my room."
+        },
+        {
+          "en": "She gets dressed quickly.",
+          "mean": "She puts on her clothes fast."
+        }
+      ]
+    },
+    {
+      "h": "Have breakfast",
+      "p": "朝、私たちの体には食べ物とエネルギーが必要です。一日の最初の食事が朝食です。この朝の食事を食べることを \"have breakfast\" というフレーズで表現します。",
+      "ex": [
+        {
+          "en": "We have breakfast in the kitchen.",
+          "mean": "We eat our morning food together."
+        },
+        {
+          "en": "Do you have breakfast every day?",
+          "mean": "Is it your habit to eat in the morning?"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "wake up",
+      "mean": "起きる"
+    },
+    {
+      "en": "get dressed",
+      "mean": "服を着る"
+    },
+    {
+      "en": "have breakfast",
+      "mean": "朝食を食べる"
+    },
+    {
+      "en": "morning",
+      "mean": "朝"
+    },
+    {
+      "en": "bed",
+      "mean": "寝室"
+    },
+    {
+      "en": "clothes",
+      "mean": "衣服"
+    },
+    {
+      "en": "food",
+      "mean": "食べ物"
+    }
+  ],
+  "tip": "毎朝のルーティンを毎日声に出して言ってみましょう！実際の動作と英語のフレーズを同時に行うのがコツです！",
+  "quiz": [
+    {
+      "ask": "正しい行動を選んでください",
+      "en": "I open my eyes and stop sleeping. I ___ at seven o'clock.",
+      "choices": [
+        "get dressed",
+        "wake up",
+        "have breakfast"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい行動を選んでください",
+      "en": "Now I put on my shirt and pants. I ___.",
+      "choices": [
+        "get dressed",
+        "wake up",
+        "sleep"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい行動を選んでください",
+      "en": "I eat bread and drink coffee in the morning. I ___.",
+      "choices": [
+        "wake up",
+        "get dressed",
+        "have breakfast"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "Breakfast is the first ___ of the day.",
+      "choices": [
+        "sleep",
+        "meal",
+        "night"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい翻訳を選んでください",
+      "en": "What does 'wake up' mean?",
+      "choices": [
+        "stop sleeping",
+        "eat food",
+        "wear clothes"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい質問を選んでください",
+      "en": "___ do you have breakfast?",
+      "choices": [
+        "Where",
+        "What time",
+        "Who"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

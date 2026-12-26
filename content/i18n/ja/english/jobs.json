@@ -1,0 +1,162 @@
+{
+  "date": "2026-10-23",
+  "slug": "jobs",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "💼",
+  "title": "仕事と職場",
+  "summary": "英語での仕事の話し方を学びましょう。さまざまな職業を表す便利な単語が身につきます。",
+  "sections": [
+    {
+      "h": "自分の仕事について話す",
+      "p": "英語で仕事について話すときは、「to be」動詞と「a」または「an」を使います。子音で始まる単語の前には「a」を、母音（a, e, i, o, u）の前には「an」を使います。これは、普段どんな仕事をしているかを相手に伝える、簡単で丁寧な表現方法です。",
+      "ex": [
+        {
+          "en": "I am a teacher.",
+          "mean": "私の仕事は人に教えることです。"
+        },
+        {
+          "en": "She is an engineer.",
+          "mean": "彼女の仕事はものを組み立てることです。"
+        },
+        {
+          "en": "He is a chef.",
+          "mean": "彼の仕事は料理を作ることです。"
+        }
+      ]
+    },
+    {
+      "h": "仕事について尋ねる",
+      "p": "相手の仕事について尋ねるときは、よく使われる一般的な質問表現を使います。「What do you do?」や「What is your job?」と聞いてみましょう。どちらもとても丁寧で、職場や社交の場で初めて会った人にも使いやすい表現です。",
+      "ex": [
+        {
+          "en": "What do you do?",
+          "mean": "お仕事は何ですか？"
+        },
+        {
+          "en": "What is your job?",
+          "mean": "どんな仕事をしていますか？"
+        },
+        {
+          "en": "I am a student.",
+          "mean": "学校や大学で勉強しています。"
+        }
+      ]
+    },
+    {
+      "h": "どこで働いていますか？",
+      "p": "自分が働いている場所を伝えることもできます。場所の名前の前には「at」や「in」を使います。これにより仕事に関するより詳しい情報が伝わり、相手があなたの日常のルーティンをイメージしやすくなります。",
+      "ex": [
+        {
+          "en": "I work in an office.",
+          "mean": "私の職場はオフィスです。"
+        },
+        {
+          "en": "She works in a hospital.",
+          "mean": "彼女の職場は病院です。"
+        },
+        {
+          "en": "He works from home.",
+          "mean": "彼の自宅が職場です。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Teacher",
+      "mean": "教える人"
+    },
+    {
+      "en": "Doctor",
+      "mean": "病気の人を助ける人"
+    },
+    {
+      "en": "Chef",
+      "mean": "料理を作る人"
+    },
+    {
+      "en": "Engineer",
+      "mean": "ものを組み立てる人"
+    },
+    {
+      "en": "Student",
+      "mean": "学ぶ人"
+    },
+    {
+      "en": "Office",
+      "mean": "机とコンピューターがある場所"
+    },
+    {
+      "en": "Hospital",
+      "mean": "病気の人格好の場所"
+    },
+    {
+      "en": "Work",
+      "mean": "仕事をしていること"
+    }
+  ],
+  "tip": "単数の職業名の前には必ず「a」または「an」を付けましょう。例えば、「I am doctor」ではなく「I am a doctor」と言います。",
+  "quiz": [
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "I ___ a teacher.",
+      "choices": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "She is ___ engineer.",
+      "choices": [
+        "a",
+        "an",
+        "the"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい質問を選んでね",
+      "en": "___ do you do?",
+      "choices": [
+        "What",
+        "Where",
+        "Who"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "He works ___ a hospital.",
+      "choices": [
+        "on",
+        "at",
+        "to"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい文を選んでね",
+      "en": "Select the right job sentence.",
+      "choices": [
+        "I am doctor.",
+        "I am a doctor.",
+        "I a doctor am."
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "A chef works with ___.",
+      "choices": [
+        "food",
+        "computers",
+        "cars"
+      ],
+      "answer_index": 0
+    }
+  ]
+}

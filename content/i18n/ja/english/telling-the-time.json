@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-23",
+  "slug": "telling-the-time",
+  "cefr": "A1",
+  "cat": "phrases",
+  "emoji": "⏰",
+  "title": "いま何時？",
+  "summary": "英語で時間の尋ね方を学びましょう。時刻をスムーズに伝える表現もマスターできます。",
+  "sections": [
+    {
+      "h": "時間の尋ね方",
+      "p": "時間を知りたいときは、簡単な質問をしてみましょう。通常は「What time is it?」を使います。とても丁寧な表現で、外出中や仕事中、友達と話しているときなど、どんなシチュエーションでも役立ちます。どこで使っても相手にきちんと伝わりますよ。",
+      "ex": [
+        {
+          "en": "Excuse me, what time is it?",
+          "mean": "時間を尋ねるときの丁寧な表現。"
+        },
+        {
+          "en": "Do you have the time?",
+          "mean": "時間を尋ねるときによく使われるもう一つの表現。"
+        }
+      ]
+    },
+    {
+      "h": "時刻の言い方：〜時ちょうど（O'Clock）",
+      "p": "長い針が時計の一番上を指しているときは、ちょうどその時間です。「o'clock」という言葉を使います。例えば、短い針が7で、長い針が12を指しているなら、7時（seven o'clock）です。",
+      "ex": [
+        {
+          "en": "It is three o'clock.",
+          "mean": "ちょうど3時です。"
+        },
+        {
+          "en": "It is ten o'clock.",
+          "mean": "ちょうど10時です。"
+        }
+      ]
+    },
+    {
+      "h": "午前？午後？",
+      "p": "1日は24時間ですが、時計の文字盤には12までの数字しかありません。わかりやすくするために、追加の言葉を添えることができます。「in the morning（朝に）」「in the afternoon（午後に）」「at night（夜に）」を使って区別します。",
+      "ex": [
+        {
+          "en": "It is eight o'clock in the morning.",
+          "mean": "起きて朝食を食べる時間。"
+        },
+        {
+          "en": "It is nine o'clock at night.",
+          "mean": "寝る時間。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "What time is it?",
+      "mean": "時間を尋ねる"
+    },
+    {
+      "en": "O'clock",
+      "mean": "ちょうど何時"
+    },
+    {
+      "en": "Clock",
+      "mean": "時間を表すもの"
+    },
+    {
+      "en": "Morning",
+      "mean": "一日の早い時間"
+    },
+    {
+      "en": "Afternoon",
+      "mean": "一日の真ん中の時間"
+    },
+    {
+      "en": "Night",
+      "mean": "一日の暗い時間"
+    },
+    {
+      "en": "Hour",
+      "mean": "60分"
+    }
+  ],
+  "tip": "今日はいろんなタイミングで自分の腕時計やスマホを見て、英語で何時か声に出して言ってみましょう！",
+  "quiz": [
+    {
+      "ask": "時間を尋ねる正しい質問を選びましょう。",
+      "en": "___, what time is it?",
+      "choices": [
+        "Excuse me",
+        "Hello you",
+        "Thank you"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "5:00を表す文を完成させましょう。",
+      "en": "It is five ___.",
+      "choices": [
+        "time",
+        "o'clock",
+        "clock"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "太陽が昇る時間帯を表す表現を選びましょう。",
+      "en": "It is seven o'clock in the ___.",
+      "choices": [
+        "night",
+        "afternoon",
+        "morning"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい動詞を選びましょう。",
+      "en": "What time ___ it?",
+      "choices": [
+        "are",
+        "is",
+        "am"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "就寝時間を表す表現を選びましょう。",
+      "en": "It is ten o'clock at ___.",
+      "choices": [
+        "night",
+        "morning",
+        "afternoon"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "時間を尋ねる別の言い方を選びましょう。",
+      "en": "Do you ___ the time?",
+      "choices": [
+        "make",
+        "see",
+        "have"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

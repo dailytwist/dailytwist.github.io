@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-23",
+  "slug": "adjectives-basics",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🎨",
+  "title": "ものの描写：よく使う形容詞",
+  "summary": "人やものを描写するための一般的な形容詞の使い方を学びましょう。文の中でどこに置くのが正しいかも発見できます。",
+  "sections": [
+    {
+      "h": "形容詞とは？",
+      "p": "形容詞とは、名詞を説明する言葉です。名詞とは、人、場所、またはもののことです。形容詞を使うことで、より詳しい情報を伝えることができます。例えば、大きさ、色、あるいはどのような感じがするかなどを教えてくれます。「大きい」「赤い」「幸せな」といった言葉はすべて形容詞です。",
+      "ex": [
+        {
+          "en": "The car is red.",
+          "mean": "その車の色は赤です。"
+        },
+        {
+          "en": "She is happy.",
+          "mean": "彼女の気持ちは幸せです。"
+        }
+      ]
+    },
+    {
+      "h": "形容詞を置く位置は？",
+      "p": "英語では、形容詞は通常名詞の前に置きます。色や大きさを先に言ってから、そのものの名前を言います。例えば、「a dog big」ではなく「a big dog」と言います。これは英語を話すときに覚えておくべき非常に重要なルールです。",
+      "ex": [
+        {
+          "en": "I have a small cat.",
+          "mean": "私の猫はサイズが小さいです。"
+        },
+        {
+          "en": "He wears a blue shirt.",
+          "mean": "彼のシャツの色は青です。"
+        }
+      ]
+    },
+    {
+      "h": "「be動詞」と一緒に使う形容詞",
+      "p": "形容詞は、be動詞（am, is, are）の後に置くこともできます。このように使うと、形容詞は文の最初にある主語を説明します。これは、ものの見た目、感触、あるいは現在の状態について話すときにとても便利です。",
+      "ex": [
+        {
+          "en": "The food is hot.",
+          "mean": "その食べ物の温度は高いです。"
+        },
+        {
+          "en": "They are tired.",
+          "mean": "彼らの体の状態は疲れています。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "big",
+      "mean": "サイズが大きい"
+    },
+    {
+      "en": "small",
+      "mean": "サイズが小さい"
+    },
+    {
+      "en": "happy",
+      "mean": "気分が良い"
+    },
+    {
+      "en": "sad",
+      "mean": "気分が良くない"
+    },
+    {
+      "en": "hot",
+      "mean": "温度が高い"
+    },
+    {
+      "en": "cold",
+      "mean": "温度が低い"
+    },
+    {
+      "en": "new",
+      "mean": "最近作られた"
+    }
+  ],
+  "tip": "ものの絵を描いて、その色や大きさを横に書き留めてみましょう。言葉を実際の絵と結びつけると、脳がより早く覚えるのを助けてくれますよ！",
+  "quiz": [
+    {
+      "ask": "正しい言葉を選んでね",
+      "en": "The sun is ___ today.",
+      "choices": [
+        "hot",
+        "tall",
+        "old"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい言葉を選んでね",
+      "en": "I have a ___ car. It is blue.",
+      "choices": [
+        "fast",
+        "big",
+        "sad"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい文を選んでね",
+      "en": "Where do adjectives usually go?",
+      "choices": [
+        "After the noun",
+        "Before the noun",
+        "At the end of the sentence"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい言葉を選んでね",
+      "en": "She is a ___ student. She smiles a lot.",
+      "choices": [
+        "cold",
+        "happy",
+        "heavy"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい言葉を選んでね",
+      "en": "My coffee is very ___.",
+      "choices": [
+        "small",
+        "hot",
+        "sad"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい文を選んでね",
+      "en": "Select the correct English sentence.",
+      "choices": [
+        "The house is big.",
+        "The big is house.",
+        "Is big the house."
+      ],
+      "answer_index": 0
+    }
+  ]
+}
