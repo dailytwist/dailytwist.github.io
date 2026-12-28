@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-22",
+  "slug": "days-and-months",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "📅",
+  "title": "曜日・月・季節",
+  "summary": "英語での曜日、月、季節の言い方を学びましょう。時間の表現や予定を立てる際の実践的な使い方を身につけられます。",
+  "sections": [
+    {
+      "h": "曜日",
+      "p": "1週間は7日間です。MondayやTuesdayのように、曜日の頭文字は必ず大文字にします。曜日の前には「on」を使います（例：on Monday）。週末は土曜日と日曜日です。",
+      "ex": [
+        {
+          "en": "Today is Monday.",
+          "mean": "今日はこの曜日です。"
+        },
+        {
+          "en": "I work on Tuesday.",
+          "mean": "私の仕事の日は火曜日です。"
+        },
+        {
+          "en": "We rest on Sunday.",
+          "mean": "日曜日は休息の日です。"
+        }
+      ]
+    },
+    {
+      "h": "月（つき）",
+      "p": "1年は12ヶ月です。1月のJanuaryで始まり、12月のDecemberで終わります。月名も頭文字を大文字にします。月の前には「in」を使います（例：in January）。",
+      "ex": [
+        {
+          "en": "My birthday is in January.",
+          "mean": "私が生まれた月は1月です。"
+        },
+        {
+          "en": "School starts in September.",
+          "mean": "新学期は9月に始まります。"
+        }
+      ]
+    },
+    {
+      "h": "四季",
+      "p": "1年には春、夏、秋、冬の4つの季節があります。季節ごとに異なる気候が訪れます。季節の前には「in」を使います（例：in summer）。",
+      "ex": [
+        {
+          "en": "It is hot in summer.",
+          "mean": "夏の気候は暖かいです。"
+        },
+        {
+          "en": "It snows in winter.",
+          "mean": "冬には雪が降ります。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "Monday",
+      "mean": "週の最初の仕事の日"
+    },
+    {
+      "en": "Saturday",
+      "mean": "週末の日"
+    },
+    {
+      "en": "January",
+      "mean": "最初の月"
+    },
+    {
+      "en": "December",
+      "mean": "最後の月"
+    },
+    {
+      "en": "Spring",
+      "mean": "花の季節"
+    },
+    {
+      "en": "Summer",
+      "mean": "暑い季節"
+    },
+    {
+      "en": "Autumn",
+      "mean": "秋の季節"
+    },
+    {
+      "en": "Winter",
+      "mean": "寒い季節"
+    }
+  ],
+  "tip": "机用に小さなカレンダーを作って、英語の予定を毎日1つ書き込んでみましょう。",
+  "quiz": [
+    {
+      "ask": "正しい曜日を選びましょう",
+      "en": "After Monday comes ___.",
+      "choices": [
+        "Tuesday",
+        "Sunday",
+        "Friday"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい前置詞を選びましょう",
+      "en": "My birthday is ___ July.",
+      "choices": [
+        "on",
+        "in",
+        "at"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい季節を選びましょう",
+      "en": "The weather is very hot in ___.",
+      "choices": [
+        "winter",
+        "autumn",
+        "summer"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい月を選びましょう",
+      "en": "The first month of the year is ___.",
+      "choices": [
+        "December",
+        "January",
+        "March"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい曜日を選びましょう",
+      "en": "Saturday and Sunday are the ___.",
+      "choices": [
+        "weekdays",
+        "weekend",
+        "months"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい前置詞を選びましょう",
+      "en": "We have no class ___ Friday.",
+      "choices": [
+        "in",
+        "at",
+        "on"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

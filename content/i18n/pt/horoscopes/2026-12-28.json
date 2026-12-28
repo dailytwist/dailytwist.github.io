@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-28",
+  "signs": {
+    "aries": {
+      "overview": "A segunda-feira chega com um brilho intenso de energia cinética, Áries, incentivando você a se livrar da bagunça pós-feriado e mergulhar de cabeça na sua próxima grande aventura. Você pode sentir uma vontade irresistível de reorganizar toda a sua sala de estar antes do meio-dia ou lançar um projeto totalmente novo antes que o sol se ponha. Canalize esse espírito fogoso para algo genuinamente criativo, em vez de apenas correr pela sua lista de tarefas só pela emoção de ticar os itens. Uma caminhada espontânea ao meio-dia ou uma conversa animada com um velho amigo trarão alegria e manterão seu ritmo vibrante a todo vapor.",
+      "love": "Suas tiradas brincalhonas são magnéticas hoje, atraindo admiradores para a sua órbita sem que você precise fazer esforço. Se você tem um par, surpreenda o seu amor com um café improvisado ou uma mensagem boba só porque sim.",
+      "career": "Suas habilidades de liderança ousadas brilham intensamente nas reuniões matinais, inspirando seus colegas a pensarem fora da caixa. Não tenha medo de apresentar aquela ideia pouco convencional que você vem gestando.",
+      "wellness": "Troque seu treino habitual de alta intensidade por uma sessão divertida de dança aeróbica na sua sala de estar.",
+      "lucky_number": 7,
+      "lucky_color": "Carmesim",
+      "mood": "Elétrico"
+    },
+    "taurus": {
+      "overview": "A vibração aconchegante e pé no chão de hoje convida você a desacelerar e saborear os prazeres simples, Touro. Em vez de correr contra o relógio, dê a si mesmo a permissão de desfrutar de uma manhã calma, com uma xícara extra do seu chá favorito e um bom livro. Seu olhar natural para a estética está aguçado agora, tornando este um momento maravilhoso para reorganizar seu espaço de trabalho ou adicionar um toque de conforto aconchegante à sua rotina diária. Acaricie sua teimosia lendária da melhor maneira possível, recusando-se a deixar que alguém apresse o seu ritmo pacífico.",
+      "love": "Romantismo sensual e conforto profundo definem seu coração hoje, tornando o dia ideal para uma noite aconchegante em casa. Compartilhe uma refeição caseira e suas músicas nostálgicas favoritas com alguém especial.",
+      "career": "Progresso firme e deliberado vence a corrida hoje, então leve o tempo que precisar para acertar cada detalhe. Sua natureza confiável faz de você a âncora que sua equipe tanto precisa.",
+      "wellness": "Mime seus sentidos com um banho luxuoso com aroma de lavanda ou uma rotina calmante de cuidados com a pele antes de dormir.",
+      "lucky_number": 14,
+      "lucky_color": "Sálvia",
+      "mood": "Sereno"
+    },
+    "gemini": {
+      "overview": "Sua mente é uma partida brilhante de pingue-pongue de ideias inteligentes e observações espirituosas hoje, Gêmeos. Você está vibrando com energia social, o que faz de você a borboleta social definitiva, quer esteja conversando com colegas ou folheando livros em uma livraria local. Mergulhe em um novo podcast, comece a rascunhar aquele texto criativo ou entre em contato com alguém que você não vê há eras. Apenas lembre-se de ancorar seus pensamentos turbulentos de vez em quando para não espalhar seu foco fabuloso em distrações demais.",
+      "love": "Mensagens de texto flertantes e conversas cintilantes manterão as faíscas românticas bem no alto. Mantenha seus planos flexíveis para poder seguir para onde a conversa divertida o levar.",
+      "career": "Multitarefa é o seu superpoder hoje, permitindo que você passe voando por uma montanha de e-mails com um sorriso. Seu raciocínio rápido ajuda a desarmar qualquer imprevisto no escritório.",
+      "wellness": "Dê uma pausa nas telas para os seus olhos fazendo alguns minutos de respiração profunda e palming consciente.",
+      "lucky_number": 23,
+      "lucky_color": "Amarelo",
+      "mood": "Curioso"
+    },
+    "cancer": {
+      "overview": "Envolva-se em sua armadura emocional favorita e encare o dia com bondade, Câncer. Sua intuição está praticamente tocando como um sino agora, ajudando você a se sintonizar com as necessidades não ditas das pessoas ao seu redor. É um dia fantástico para colocar seu coração em um projeto doméstico, assar algo delicioso para compartilhar com os vizinhos ou simplesmente criar um santuário de paz no seu quarto. Lembre-se de que sua sensibilidade é um superpoder, não uma falha, então proteja sua preciosa energia com unhas e dentes.",
+      "love": "Abra-se sobre seus devaneios mais doces e deixe alguém especial ver seu interior maravilhosamente terno. A vulnerabilidade é o seu traço mais charmoso agora.",
+      "career": "Sua abordagem empática ao trabalho em equipe transforma uma colaboração potencialmente complicada em um sucesso retumbante. Confie na sua intuição ao escolher qual tarefa atacar primeiro.",
+      "wellness": "Prepare uma xícara quentinha de chá de camomila e passe dez minutos tranquilos escrevendo seus pensamentos em um diário.",
+      "lucky_number": 2,
+      "lucky_color": "Prata",
+      "mood": "Nostálgico"
+    },
+    "leo": {
+      "overview": "Os holofotes estão praticamente implorando para você entrar neles hoje, Leão, então não seja tímido na hora de exibir seu estilo único. Seu carisma natural está no máximo, transformando tarefas cotidianas em um evento teatral onde todos adoram ser o seu elenco de apoio. Quer você esteja vestindo sua roupa mais ousada ou assumindo o comando de um plano social divertido, deixe seu coração caloroso guiar o show. Espalhe sua luz com generosidade, mas lembre-se de guardar muitos aplausos para o seu próprio eu fabuloso.",
+      "love": "Grandes gestos românticos e elogios brincalhões farão seu coração bater um pouco mais rápido hoje. Se você está solteiro, seu brilho magnético transforma qualquer ambiente na sua passarela pessoal.",
+      "career": "Sua visão criativa é incomparável agora, tornando você a estrela de qualquer sessão de brainstorming. Assuma o seu brilho e compartilhe seus maiores conceitos com confiança.",
+      "wellness": "Faça uma pose de poder na frente do espelho por um minuto para aumentar instantaneamente a sua autoconfiança.",
+      "lucky_number": 19,
+      "lucky_color": "Dourado",
+      "mood": "Radiante"
+    },
+    "virgo": {
+      "overview": "A organização parece pura poesia hoje, Virgem. Você tem um talento magnífico para notar os mínimos detalhes que todo mundo deixa passar, permitindo que você otimize sua agenda e crie uma harmonia sem esforço ao seu redor. Use esse foco laser para organizar seu espaço digital, planejar um próximo roteiro divertido ou simplesmente arrumar seus materiais de mesa por cor. Lembre-se de equilibrar seu amor pela perfeição com uma generosa dose de autocompaixão caso as coisas não saiam exatamente como o roteiro.",
+      "love": "Atos de serviço atenciosos são a sua principal linguagem do amor hoje, desde preparar o café da manhã de alguém até deixar um post-it carinhoso. O romance é encontrado nos detalhes do cotidiano.",
+      "career": "Seu planejamento meticuloso salva o dia e lhe rende a admiração silenciosa de seus colegas. Mantenha seu fluxo de trabalho arrumado e veja como tudo se encaixa facilmente.",
+      "wellness": "Limpe seu espaço de trabalho físico no final do dia para limpar instantaneamente a bagunça da sua mente.",
+      "lucky_number": 5,
+      "lucky_color": "Azul-marinho",
+      "mood": "Focado"
+    },
+    "libra": {
+      "overview": "Beleza, equilíbrio e parcerias deliciosas estão chamando por você hoje, Libra. Você é o diplomata supremo do zodíaco, suavizando pequenos desacordos com sua graça característica e sorriso encantador. É um dia maravilhoso para visitar uma galeria de arte, montar uma playlist linda para a sua caminhada à tarde ou planejar um encontro estiloso com suas pessoas favoritas. Deixe suas sensibilidades estéticas guiarem suas escolhas e não hesite em se cercar de coisas que simplesmente façam sua alma se sentir bela.",
+      "love": "A doce harmonia romântica está ao seu alcance se você apostar em um compromisso gracioso e em uma escuta sincera. Solteiro? Um encontro casual e encantador pode alegrar sua tarde.",
+      "career": "Projetos colaborativos prosperam sob sua orientação equilibrada e perspectiva justa. Você tem o dom de fazer com que todos se sintam ouvidos e valorizados.",
+      "wellness": "Pratique alongamentos suaves enquanto ouve sua playlist clássica ou acústica favorita.",
+      "lucky_number": 11,
+      "lucky_color": "Rosa",
+      "mood": "Harmonioso"
+    },
+    "scorpio": {
+      "overview": "Sua aura misteriosa é totalmente irresistível hoje, Escorpião, atraindo conversas intrigantes e percepções fascinantes direto para a sua porta. Você está com vontade de mergulhar abaixo da superfície da conversa fiada cotidiana e explorar tópicos mais profundos e significativos. Quer você esteja resolvendo um quebra-cabeça complicado, pesquisando um hobby apaixonante ou aproveitando um momento tranquilo de introspecção, seu foco é absoluto. Confie em seus instintos aguçados e não tenha medo de abraçar um pouco de privacidade.",
+      "love": "Intensidade e conexão emocional profunda estão no cardápio, garantindo uma noite memorável. Compartilhe um segredo ou uma paixão oculta com alguém digno da sua confiança.",
+      "career": "Suas habilidades investigativas ajudam você a desvendar um problema complexo que estava deixando a equipe confusa. Sua dedicação silenciosa fala mais alto do que qualquer apresentação espalhafatosa.",
+      "wellness": "Faça uma caminhada rápida ao ar livre para ajudar a ancorar sua intensa energia mental.",
+      "lucky_number": 8,
+      "lucky_color": "Bordô",
+      "mood": "Enigmático"
+    },
+    "sagittarius": {
+      "overview": "A aventura está chamando bem ali na esquina, Sagitário, mesmo que seja apenas uma cafeteria novinha em folha do outro lado da cidade ou um documentário inspirador sobre uma terra distante. Seu otimismo contagiante é o seu melhor acessório hoje, transformando momentos comuns em grandes escapadas. Abrace seu lado filosófico aprendendo algo totalmente inesperado ou conversando com alguém de um background totalmente diferente. Mantenha sua mala arrumada mentalmente, porque a espontaneidade é o seu parquinho favorito no momento.",
+      "love": "Diversão espontânea e rir até a barriga doer são as marcas registradas da sua vida romântica hoje. Planeje uma aventura diferentona ou experimente um restaurante inédito juntos.",
+      "career": "Pensar no panorama geral é a sua especialidade agora, então deixe sua imaginação voar sem limites. Inspire sua equipe com seu entusiasmo ilimitado pelas possibilidades futuras.",
+      "wellness": "Passe um tempo ao ar livre absorvendo o ar fresco e esticando as pernas.",
+      "lucky_number": 3,
+      "lucky_color": "Turquesa",
+      "mood": "Aventureiro"
+    },
+    "capricorn": {
+      "overview": "Sua ambição lendária ganha um impulso maravilhoso hoje, Capricórnio, ajudando você a mapear seus próximos grandes objetivos com precisão cirúrgica. Enquanto os outros ainda estão desacelerando, você está construindo silenciosamente o projeto para o seu futuro sucesso com dedicação incomparável. Tire um momento para apreciar o quão longe você chegou e recompense seu trabalho árduo com algo genuinamente reconfortante esta noite. Sua sabedoria prática faz de você um mentor nato, então não hesite em compartilhar uma dica útil com quem pedir.",
+      "love": "Confiabilidade e devoção constante fazem de você um parceiro sólido como uma rocha hoje. Mostre seu afeto através de atitudes confiáveis e de uma presença calorosa e tranquilizadora.",
+      "career": "Sua abordagem estruturada para as tarefas ajuda você a realizar o dobro na metade do tempo. A gestão ou os principais tomadores de decisão notarão facilmente sua competência silenciosa.",
+      "wellness": "Priorize boas oito horas de sono para ajudar a recarregar suas baterias ambiciosas.",
+      "lucky_number": 22,
+      "lucky_color": "Chumbo",
+      "mood": "Ambiçioso"
+    },
+    "aquarius": {
+      "overview": "Sua mente futurista está a todo vapor hoje, Aquário, gerando ideias brilhantemente excêntricas que estão muito à frente do seu tiempo. Você está ávida por estimulação intelectual e conexão com a comunidade, tornando este o momento ideal para fazer um brainstorming com outros visionários ou participar de um grupo online peculiar. Não tenha medo de exibir sua excentricidade e abraçar sua perspectiva única sobre o mundo. A mudança é o seu elemento favorito, então receba qualquer reviravolta inesperada com um sorriso animado.",
+      "love": "Conexão mental é o seu principal afrodisíaco agora, então busque conversas profundas sobre o universo. Se estiver compromissado, conecte-se através de um hobby excêntrico ou sonho futurista em comum.",
+      "career": "Suas soluções inovadoras pegam todo mundo de surpresa da melhor maneira possível. Apresente aquela ideia excêntrica que você tem guardada na manga.",
+      "wellness": "Desconecte-se das redes sociais por algumas horas para dar ao seu cérebro nativo digital um descanso mais do que merecido.",
+      "lucky_number": 17,
+      "lucky_color": "Azul Elétrico",
+      "mood": "Inovador"
+    },
+    "pisces": {
+      "overview": "O véu entre a realidade e sua imaginação vívida está deliciosamente tênue hoje, Peixes. Sua natureza artística e poética está profundamente ativada, tornando este um momento estelar para pintar, escrever, ouvir música etérea ou simplesmente sonhar acordado durante a tarde. Sua empatia é como uma esponja, então certifique-se de se cercar de energia edificante e gentil que nutre sua alma sensível. Confie nesses sentimentos bons e deixe sua criatividade fluir para onde a correnteza artística a levar.",
+      "love": "Devaneios românticos e doces gestos poéticos preenchem seu coração com um calor suave. Compartilhe um momento terno enrolado em cobertores aconchegantes com a sua pessoa favorita.",
+      "career": "Sua intuição criativa ajuda você a navegar por uma situação no local de trabalho com graça e compaixão sem esforço. Deixe sua imaginação liderar o caminho durante tarefas de brainstorming.",
+      "wellness": "Ouça sons ambientes ou músicas instrumentais relaxantes enquanto descansa com os olhos fechados.",
+      "lucky_number": 12,
+      "lucky_color": "Verde-água",
+      "mood": "Sonhador"
+    }
+  }
+}

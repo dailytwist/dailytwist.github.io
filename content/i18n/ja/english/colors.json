@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-22",
+  "slug": "colors",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "🎨",
+  "title": "色とものの描写",
+  "summary": "英語の基本的な色の名前を学びます。色を使って身の回りのものを描写する練習をしましょう。",
+  "sections": [
+    {
+      "h": "基本的な色",
+      "p": "色は私たちの周りの世界を表現するのに役立ちます。英語では、色を表すときに「to be」動詞を使います。例えば、「It is red（それは赤です）」や「The pen is blue（そのペンは青です）」のように言います。色の単語は、「a red car（赤い車）」のように名詞の前に置くか、「The car is red（車は赤い）」のように「is」の後に置くのが一般的です。",
+      "ex": [
+        {
+          "en": "The apple is red.",
+          "mean": "果物は赤い色をしています。"
+        },
+        {
+          "en": "The sky is blue.",
+          "mean": "空は青い色をしています。"
+        },
+        {
+          "en": "I have a yellow bag.",
+          "mean": "私のカバンは黄色です。"
+        }
+      ]
+    },
+    {
+      "h": "色を尋ねる",
+      "p": "何かの色を尋ねるには、「What color is...?（…は何色ですか？）」という疑問文を使います。答えは通常、「It is」または「They are」の後に色の名前が続きます。これは買い物をする時や、自分の持ち物を探す時にとても便利です。",
+      "ex": [
+        {
+          "en": "What color is your car?",
+          "mean": "車の色について尋ねています。"
+        },
+        {
+          "en": "It is black.",
+          "mean": "その車は黒い色をしています。"
+        },
+        {
+          "en": "What color are your shoes?",
+          "mean": "靴の色について尋ねています。"
+        }
+      ]
+    },
+    {
+      "h": "複数形のときの色",
+      "p": "1つより多いものについて話すときは、「is」を「are」に変えます。「The cats are white（ネコたちは白い）」や「The books are green（本たちは緑色だ）」のように言います。ものがたくさんあっても、色の単語の形は変わりません。",
+      "ex": [
+        {
+          "en": "The flowers are yellow.",
+          "mean": "黄色い花が複数あります。"
+        },
+        {
+          "en": "These pens are green.",
+          "mean": "緑色のペンが複数あります。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "red",
+      "mean": "血の色"
+    },
+    {
+      "en": "blue",
+      "mean": "空の色"
+    },
+    {
+      "en": "yellow",
+      "mean": "太陽の色"
+    },
+    {
+      "en": "green",
+      "mean": "草の色"
+    },
+    {
+      "en": "black",
+      "mean": "暗い色"
+    },
+    {
+      "en": "white",
+      "mean": "雪の色"
+    },
+    {
+      "en": "What color",
+      "mean": "色を尋ねる"
+    },
+    {
+      "en": "bag",
+      "mean": "物を入れて持ち運ぶもの"
+    }
+  ],
+  "tip": "今すぐ部屋の中を見回してみましょう。「The door is brown.（ドアは茶色です）」のように、3つのものの色を英語で声に出して言ってみてください。",
+  "quiz": [
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "The sun is ___.",
+      "choices": [
+        "blue",
+        "yellow",
+        "red"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "What ___ is your pen?",
+      "choices": [
+        "color",
+        "name",
+        "dog"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい答えを選んでください",
+      "en": "The grass is green. -> Grass is ___.",
+      "choices": [
+        "blue",
+        "black",
+        "green"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでください",
+      "en": "Snow is ___.",
+      "choices": [
+        "white",
+        "red",
+        "green"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい動詞を選んでください",
+      "en": "The flowers ___ yellow.",
+      "choices": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい文を選んでください",
+      "en": "Which sentence is correct?",
+      "choices": [
+        "The car is red.",
+        "Red is car the.",
+        "Car is the red."
+      ],
+      "answer_index": 0
+    }
+  ]
+}

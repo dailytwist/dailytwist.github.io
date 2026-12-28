@@ -1,0 +1,152 @@
+{
+  "date": "2026-10-22",
+  "slug": "numbers-1-100",
+  "cefr": "A1",
+  "cat": "vocab",
+  "emoji": "🔢",
+  "title": "数字、年齢、そして電話番号",
+  "summary": "この楽しいレッスンでは、1から100までの数字を学びます。さらに、自分の年齢や電話番号の言い方もマスターしましょう。",
+  "sections": [
+    {
+      "h": "1から20までの数字",
+      "p": "まずは基本の数字から学びましょう。1から10までは簡単です：one、two、three、four、five、six、seven、eight、nine、ten。11から20までは、eleven、twelve、fifteen、twentyのように、覚えておくべき特別な単語になります。",
+      "ex": [
+        {
+          "en": "I have three cats.",
+          "mean": "その数字は3です。"
+        },
+        {
+          "en": "She is twenty years old.",
+          "mean": "その数字は20です。"
+        }
+      ]
+    },
+    {
+      "h": "10刻みの数字（30から100）",
+      "p": "10ずつ数えるときは、語尾に「ty」を付けます。例：thirty、forty、fifty、sixty、seventy、eighty、ninety、そしてone hundred。35や42のような数字を作るには、まず10の位を言い、そのあとに細かい数字を言います：thirty-five、forty-two。",
+      "ex": [
+        {
+          "en": "The book costs fifty dollars.",
+          "mean": "その数字は50です。"
+        },
+        {
+          "en": "My grandfather is seventy-five.",
+          "mean": "その数字は75です。"
+        }
+      ]
+    },
+    {
+      "h": "年齢と電話番号の伝え方",
+      "p": "自分の年齢を言うときは、be動詞を使います。「I am」のあとに自分の年齢を続けます。電話番号を伝えるときは、数字を1桁ずつ言います。例えば、555-1234なら five-five-five, one-two-three-four となります。",
+      "ex": [
+        {
+          "en": "I am twenty-five years old.",
+          "mean": "これが年齢の言い方です。"
+        },
+        {
+          "en": "My phone number is 555-4321.",
+          "mean": "これが電話番号の伝え方です。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "one",
+      "mean": "数字の1"
+    },
+    {
+      "en": "ten",
+      "mean": "数字の10"
+    },
+    {
+      "en": "twenty",
+      "mean": "数字の20"
+    },
+    {
+      "en": "fifty",
+      "mean": "数字の50"
+    },
+    {
+      "en": "one hundred",
+      "mean": "数字の100"
+    },
+    {
+      "en": "age",
+      "mean": "あなたの年齢"
+    },
+    {
+      "en": "phone number",
+      "mean": "誰かに電話するための番号"
+    }
+  ],
+  "tip": "買い物に行ったときに、目にした商品の値段を声に出して数字の練習をしましょう！また、電話番号は毎日声に出して言うことで覚えられます。",
+  "quiz": [
+    {
+      "ask": "30の正しい数字を選んでください",
+      "en": "I have ___ pens.",
+      "choices": [
+        "thirteen",
+        "thirty",
+        "three",
+        "third"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "年齢の正しい言い方を選んでください",
+      "en": "I ___ twenty years old.",
+      "choices": [
+        "have",
+        "am",
+        "do",
+        "make"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "100の正しい数字を選んでください",
+      "en": "The maximum score is ___.",
+      "choices": [
+        "ten",
+        "fifty",
+        "one hundred",
+        "one thousand"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "15の正しいスペルを選んでください",
+      "en": "She is ___ years old.",
+      "choices": [
+        "fiveteen",
+        "fifteen",
+        "fifti",
+        "fivety"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "電話の連絡先を表す正しい言葉を選んでください",
+      "en": "What is your phone ___?",
+      "choices": [
+        "number",
+        "age",
+        "name",
+        "house"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "80の正しい数字を選んでください",
+      "en": "He is ___ years old.",
+      "choices": [
+        "eight",
+        "eighty",
+        "eighteen",
+        "Eighty-eight"
+      ],
+      "answer_index": 1
+    }
+  ]
+}

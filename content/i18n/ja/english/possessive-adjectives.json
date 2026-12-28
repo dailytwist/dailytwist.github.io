@@ -1,0 +1,144 @@
+{
+  "date": "2026-10-22",
+  "slug": "possessive-adjectives",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🎒",
+  "title": "所有形容詞：my、your、his、her、its、our、their",
+  "summary": "my、your、hisなどの言葉を使って、誰のものかを表現する方法を学びましょう。これらの表現をマスターすると、英語が自然でクリアになります。",
+  "sections": [
+    {
+      "h": "所有形容詞とは？",
+      "p": "所有形容詞は、何が誰のものかを示します。名詞のすぐ前に置くのが特徴です。例えば、「my pen（私のペン）」や「your bag（あなたのカバン）」のように使います。所有者によって言葉が変化します。「I」なら「my」、「you」なら「your」、「男性」なら「his」、「女性」なら「her」を使います。",
+      "ex": [
+        {
+          "en": "This is my book.",
+          "mean": "その本は私のものです。"
+        },
+        {
+          "en": "Where is your coat?",
+          "mean": "そのコートはあなたのものです。"
+        },
+        {
+          "en": "His car is red.",
+          "mean": "その車は彼のものです。"
+        },
+        {
+          "en": "Her name is Anna.",
+          "mean": "その名前は彼女のもの（彼女の名前）です。"
+        }
+      ]
+    },
+    {
+      "h": "動物、グループ、複数人について話す",
+      "p": "犬やスマホなどの動物や物には「its」を使います。あなたと私で共有しているものには「our」を使います。他の人たちのグループに属するものには「their」を使います。所有するオブジェクトではなく、所有している主体に言葉を合わせるのがポイントです。",
+      "ex": [
+        {
+          "en": "The dog wags its tail.",
+          "mean": "そのしっぽは犬のものです。"
+        },
+        {
+          "en": "This is our classroom.",
+          "mean": "その教室は私たちのものです。"
+        },
+        {
+          "en": "Their house is big.",
+          "mean": "その家は彼らのものです。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "my",
+      "mean": "私のもの"
+    },
+    {
+      "en": "your",
+      "mean": "あなたのもの"
+    },
+    {
+      "en": "his",
+      "mean": "男性のもの"
+    },
+    {
+      "en": "her",
+      "mean": "女性のもの"
+    },
+    {
+      "en": "its",
+      "mean": "動物やもののもの"
+    },
+    {
+      "en": "our",
+      "mean": "私たちのもの"
+    },
+    {
+      "en": "their",
+      "mean": "彼らのもの"
+    }
+  ],
+  "tip": "所有している人を見て、正しい単語を選びましょう。He ＝ his、She ＝ her、They ＝ their と覚えておいてくださいね！",
+  "quiz": [
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "I have a cat. ___ name is Luna.",
+      "choices": [
+        "His",
+        "Its",
+        "Her"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "You are a student. Where is ___ backpack?",
+      "choices": [
+        "your",
+        "my",
+        "our"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "John is here. This is ___ jacket.",
+      "choices": [
+        "her",
+        "their",
+        "his"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "Maria loves ___ new shoes.",
+      "choices": [
+        "its",
+        "her",
+        "his"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "We live in this city. ___ street is quiet.",
+      "choices": [
+        "their",
+        "your",
+        "our"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "正しい単語を選んでね",
+      "en": "The children are playing with ___ toys.",
+      "choices": [
+        "their",
+        "our",
+        "its"
+      ],
+      "answer_index": 0
+    }
+  ]
+}
