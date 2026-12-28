@@ -1,0 +1,176 @@
+{
+  "date": "2026-10-21",
+  "slug": "greetings-and-introductions",
+  "cefr": "A1",
+  "cat": "phrases",
+  "emoji": "👋",
+  "title": "英語の挨拶と自己紹介",
+  "summary": "挨拶の仕方、自己紹介の仕方、相手の名前の聞き方を学びましょう。これらは、あらゆる会話で最初に使うフレーズです。",
+  "sections": [
+    {
+      "h": "挨拶をする",
+      "p": "「Hello」はどんな場面でも使えます。「Hi」や「Hey」は友人や家族向けで、親しみやすくカジュアルな表現です。知らない人や職場では、「Good morning」「Good afternoon」「Good evening」を使うと丁寧な印象になります。「Good night」は、夜に別れを告げるときにのみ使います。",
+      "ex": [
+        {
+          "en": "Hi, Sam! How are you?",
+          "mean": "友達への気軽な挨拶。"
+        },
+        {
+          "en": "Good morning, everyone.",
+          "mean": "12時までの丁寧な挨拶。"
+        },
+        {
+          "en": "Good evening, sir.",
+          "mean": "夕方以降の丁寧な挨拶。"
+        }
+      ]
+    },
+    {
+      "h": "自己紹介をする",
+      "p": "自分の名前を伝えるには、「My name is...」またはより短い「I'm...」を使います。出身地や職業を付け加えることもできます。初めて誰かに会ったときは「Nice to meet you」と言いましょう。相手はよく「Nice to meet you too」と返してくれます。",
+      "ex": [
+        {
+          "en": "Hello, my name is Lina.",
+          "mean": "相手に名前を伝える。"
+        },
+        {
+          "en": "I'm from Morocco.",
+          "mean": "自分の出身国を言う。"
+        },
+        {
+          "en": "Nice to meet you!",
+          "mean": "新しい人に出会ったときの丁寧なフレーズ。"
+        }
+      ]
+    },
+    {
+      "h": "質問をする",
+      "p": "相手について知るために、簡単な質問をしてみましょう。「What's your name?」と「Where are you from?」が最も一般的です。「How are you?」は挨拶なので、「I'm fine, thanks. And you?」と簡潔に答えれば十分です。",
+      "ex": [
+        {
+          "en": "What's your name?",
+          "mean": "相手の名前を尋ねる。"
+        },
+        {
+          "en": "Where are you from?",
+          "mean": "相手の出身国や都市を尋ねる。"
+        },
+        {
+          "en": "I'm fine, thanks. And you?",
+          "mean": "「How are you?」に答えて、逆に相手の様子を尋ねる。"
+        }
+      ]
+    },
+    {
+      "h": "別れの挨拶",
+      "p": "「Goodbye」は丁寧で、どこでも使えます。「Bye」や「See you!」はカジュアルです。「See you later」や「See you tomorrow」は、またすぐに会う予定があるときに便利です。「Have a nice day!」は、会話を締めくくる親切な表現です。",
+      "ex": [
+        {
+          "en": "Bye! See you tomorrow.",
+          "mean": "翌日また会うときのカジュアルな別れの挨拶。"
+        },
+        {
+          "en": "Have a nice day!",
+          "mean": "別れ際に伝える温かい願い。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "hello",
+      "mean": "挨拶"
+    },
+    {
+      "en": "hi",
+      "mean": "カジュアルな挨拶"
+    },
+    {
+      "en": "goodbye",
+      "mean": "別れの言葉"
+    },
+    {
+      "en": "nice to meet you",
+      "mean": "お近づきになれて嬉しい"
+    },
+    {
+      "en": "How are you?",
+      "mean": "安否を尋ねる質問"
+    },
+    {
+      "en": "I'm fine",
+      "mean": "私は元気です"
+    },
+    {
+      "en": "from",
+      "mean": "出身、母国"
+    },
+    {
+      "en": "see you later",
+      "mean": "とりあえずの別れの挨拶"
+    }
+  ],
+  "tip": "毎日声に出して自己紹介の練習をしましょう：自分の名前、出身国、そして好きなものを1つ。1週間後には、考えなくてもスラスラ言えるようになりますよ。",
+  "quiz": [
+    {
+      "ask": "最も適切な答えを選んでください",
+      "en": "A: How are you? B: ___",
+      "choices": [
+        "I'm fine, thanks.",
+        "I'm Lina.",
+        "Nice to meet you."
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "文を完成させてください",
+      "en": "___ name is Omar.",
+      "choices": [
+        "I",
+        "My",
+        "Me"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "午前9時にぴったりの挨拶を選んでください",
+      "en": "___, everyone!",
+      "choices": [
+        "Good night",
+        "Good evening",
+        "Good morning"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "質問を完成させてください",
+      "en": "Where are you ___?",
+      "choices": [
+        "from",
+        "of",
+        "to"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "丁寧な返事を選んでください",
+      "en": "A: Nice to meet you. B: ___",
+      "choices": [
+        "Goodbye.",
+        "Nice to meet you too.",
+        "I'm from Spain."
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "カジュアルな表現はどれですか？",
+      "en": "Choose the informal way to say goodbye.",
+      "choices": [
+        "Good evening",
+        "Goodbye, sir",
+        "See you!"
+      ],
+      "answer_index": 2
+    }
+  ]
+}

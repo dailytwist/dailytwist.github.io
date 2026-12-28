@@ -1,0 +1,176 @@
+{
+  "date": "2026-10-21",
+  "slug": "present-simple",
+  "cefr": "A1",
+  "cat": "grammar",
+  "emoji": "🔁",
+  "title": "現在形：習慣と事実",
+  "summary": "現在形を使って、毎日することやいつも変わらない真実について話しましょう。he、she、itの重要な「-s」のルールを学びます。",
+  "sections": [
+    {
+      "h": "どんな時に使うの？",
+      "p": "現在形は、習慣（何度も繰り返すこと）、日課、そしていつでも変わらない事実に対して使われます。every day、always、usually、on Mondaysといった言葉がよくこの時制と一緒に使われます。",
+      "ex": [
+        {
+          "en": "I drink coffee every morning.",
+          "mean": "毎日の習慣。"
+        },
+        {
+          "en": "Water boils at 100 degrees.",
+          "mean": "科学的な事実。"
+        },
+        {
+          "en": "We play football on Sundays.",
+          "mean": "毎週のルーティン。"
+        }
+      ]
+    },
+    {
+      "h": "-sのルール",
+      "p": "he、she、itのときは、動詞に-sを付けます（he works、she lives、it rains）。-ch、-sh、-s、-x、-oで終わる動詞には-esを付けます（watches、goes）。「子音字 + y」で終わる場合は、yをiに変えて-iesを付けます（studyはstudiesになります）。「Have」は「has」になります。",
+      "ex": [
+        {
+          "en": "She works in a bank.",
+          "mean": "女性がどこで働いているかを言う。"
+        },
+        {
+          "en": "He watches TV after dinner.",
+          "mean": "男性の夜の習慣。"
+        },
+        {
+          "en": "My sister studies English.",
+          "mean": "妹（姉）が学ぶこと。"
+        }
+      ]
+    },
+    {
+      "h": "否定文",
+      "p": "I、you、we、theyにはdon't（do not）を使います。he、she、itにはdoesn't（does not）を使います。don'tやdoesn'tの後ろの動詞には-sを付けません。",
+      "ex": [
+        {
+          "en": "I don't eat meat.",
+          "mean": "肉を一切食べないと言う。"
+        },
+        {
+          "en": "He doesn't like rain.",
+          "mean": "男性が雨を好きではないと言う。"
+        }
+      ]
+    },
+    {
+      "h": "疑問文",
+      "p": "疑問文はDoまたはDoesで始めます。この場合も、動詞の原形に-sは付きません。短い返答（短答）では、do、don't、does、doesn'tを使います。",
+      "ex": [
+        {
+          "en": "Do you speak French?",
+          "mean": "誰かの話す言語について尋ねる。"
+        },
+        {
+          "en": "Does she live here?",
+          "mean": "女性がどこに住んでいるか尋ねる。"
+        },
+        {
+          "en": "No, she doesn't.",
+          "mean": "否定の短い返答。"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "en": "every day",
+      "mean": "毎日"
+    },
+    {
+      "en": "usually",
+      "mean": "たいてい"
+    },
+    {
+      "en": "always",
+      "mean": "いつも"
+    },
+    {
+      "en": "never",
+      "mean": "決して〜ない"
+    },
+    {
+      "en": "work",
+      "mean": "働く"
+    },
+    {
+      "en": "live",
+      "mean": "住んでいる"
+    },
+    {
+      "en": "don't",
+      "mean": "〜ない（I/you/we/they用）"
+    },
+    {
+      "en": "doesn't",
+      "mean": "〜ない（he/she/it用）"
+    }
+  ],
+  "tip": "he、she、itを使うときはいつでも、動詞の最後に小さなヘビが「スーーッ」と音を立てているのを想像してね：she work-s、he play-s。",
+  "quiz": [
+    {
+      "ask": "正しい形を選ぼう",
+      "en": "She ___ in Madrid.",
+      "choices": [
+        "live",
+        "lives",
+        "living"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい形を選ぼう",
+      "en": "They ___ tea in the evening.",
+      "choices": [
+        "drinks",
+        "drinking",
+        "drink"
+      ],
+      "answer_index": 2
+    },
+    {
+      "ask": "否定文にしよう",
+      "en": "He ___ like coffee.",
+      "choices": [
+        "don't",
+        "doesn't",
+        "not"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "疑問文を完成させよう",
+      "en": "___ you play the guitar?",
+      "choices": [
+        "Do",
+        "Does",
+        "Are"
+      ],
+      "answer_index": 0
+    },
+    {
+      "ask": "正しいスペルを選ぼう",
+      "en": "My father ___ the news every night.",
+      "choices": [
+        "watchs",
+        "watches",
+        "watch"
+      ],
+      "answer_index": 1
+    },
+    {
+      "ask": "正しい疑問文を選ぼう",
+      "en": "Which question is correct?",
+      "choices": [
+        "Does she works here?",
+        "Do she work here?",
+        "Does she work here?"
+      ],
+      "answer_index": 2
+    }
+  ]
+}
