@@ -1,5 +1,5 @@
 {
- "day": "2026-12-28",
+ "day": "2026-12-29",
  "created": 5,
  "results": [
   [
@@ -16,8 +16,10 @@
    "en",
    "aries",
    {
-    "id": "2762b0fe-aaea-422f-9a8a-021efb2cbac6",
-    "external_id": null
+    "id": "",
+    "errors": [
+     "All included players are not subscribed"
+    ]
    }
   ],
   [
@@ -134,7 +136,7 @@
    "es",
    "general",
    {
-    "id": "931c4484-c45f-490a-b3f1-64095ea3f20d",
+    "id": "f4f309e7-4dcd-4075-b0ca-88074a387a91",
     "external_id": null
    }
   ],
@@ -262,7 +264,7 @@
    "fr",
    "general",
    {
-    "id": "1614512f-0cf8-4ac8-b3ff-fdcdf14bca4b",
+    "id": "d60e5efd-240d-4daf-b70d-699aa26d1520",
     "external_id": null
    }
   ],
@@ -910,7 +912,7 @@
    "ar",
    "general",
    {
-    "id": "806e09f9-0d72-4010-8417-c387fa1910fa",
+    "id": "45d6bc39-dffa-41df-93ab-437aa10a47b3",
     "external_id": null
    }
   ],
@@ -918,10 +920,8 @@
    "ar",
    "aries",
    {
-    "id": "",
-    "errors": [
-     "All included players are not subscribed"
-    ]
+    "id": "4d9f3585-b1fb-4b2f-97e9-00d60fe0304c",
+    "external_id": null
    }
   ],
   [
@@ -938,7 +938,7 @@
    "ar",
    "gemini",
    {
-    "id": "0178e923-0056-491a-a7b4-702c218d9c6b",
+    "id": "d10d09c7-a921-463c-9853-9828c3e8e730",
     "external_id": null
    }
   ],
