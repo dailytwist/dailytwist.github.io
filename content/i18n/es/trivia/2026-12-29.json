@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-29",
+  "title": "Desafío de Trivia Diario: 29 de diciembre de 2026",
+  "questions": [
+    {
+      "category": "geografía",
+      "question": "¿Qué capital europea está dividida por el río Danubio en dos partes distintas conocidas como Buda y Pest?",
+      "options": [
+        "Belgrado",
+        "Budapest",
+        "Viena",
+        "Bratislava"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Budapest se creó oficialmente en 1873 cuando Buda, Óbuda y Pest se unificaron en una sola ciudad."
+    },
+    {
+      "category": "ciencia",
+      "question": "¿Qué partícula subatómica tiene carga eléctrica negativa?",
+      "options": [
+        "Protón",
+        "Neutrón",
+        "Electrón",
+        "Positrón"
+      ],
+      "answer_index": 2,
+      "fun_fact": "Los electrones fueron descubiertos en 1897 por el físico británico J.J. Thomson durante sus experimentos con tubos de rayos catódicos."
+    },
+    {
+      "category": "historia",
+      "question": "La piedra de Rosetta, fundamental para descifrar los jeroglíficos egipcios, ¿presenta inscripciones en cuántos sistemas de escritura o idiomas diferentes?",
+      "options": [
+        "Cuatro",
+        "Dos",
+        "Cinco",
+        "Tres"
+      ],
+      "answer_index": 3,
+      "fun_fact": "La piedra de Rosetta contiene texto en jeroglíficos del antiguo Egipto, escritura demótica y griego antiguo."
+    },
+    {
+      "category": "cine y cultura pop",
+      "question": "¿Qué icónica película dramática y romántica de 1942 está protagonizada por Humphrey Bogart e Ingrid Bergman y se desarrolla durante la Segunda Guerra Mundial?",
+      "options": [
+        "Citizen Kane",
+        "Lo que el viento se llevó",
+        "Casablanca",
+        "El crepúsculo de los dioses"
+      ],
+      "answer_index": 2,
+      "fun_fact": "A pesar de su fama, la famosa frase 'Tócala otra vez, Sam' es en realidad una cita incorrecta; nunca se pronuncia exactamente así en la película."
+    },
+    {
+      "category": "gastronomía",
+      "question": "¿Cuál es el ingrediente principal de la salsa tradicional griega conocida como tzatziki?",
+      "options": [
+        "Queso feta",
+        "Berenjena",
+        "Yogur",
+        "Garbanzos"
+      ],
+      "answer_index": 2,
+      "fun_fact": "El tzatziki se suele preparar con yogur escurrido mezclado con pepinos, ajo, sal, aceite de oliva y hierbas como la menta o el eneldo."
+    },
+    {
+      "category": "animales",
+      "question": "¿Qué mecanismo de defensa físico único utilizan los cefalópodos, como los pulpos y los calamares, para escapar de los depredadores?",
+      "options": [
+        "Inflar sus cuerpos",
+        "Liberar una nube de tinta",
+        "Generar descargas de alto voltaje",
+        "Desprenderse de la cola"
+      ],
+      "answer_index": 1,
+      "fun_fact": "La tinta liberada por los cefalópodos contiene melanina, que puede confundir a los depredadores al nublar su visión y entorpecer su sentido del olfato."
+    },
+    {
+      "category": "deportes",
+      "question": "En el deporte del curling, ¿cómo se llama el objeto que los jugadores deslizan por la pista de hielo hacia una diana?",
+      "options": [
+        "Disco",
+        "Puck",
+        "Bola",
+        "Piedra"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Las piedras de curling se fabrican tradicionalmente con un granito denso y raro procedente exclusivamente de Ailsa Craig, en Escocia, y Trefor, en Gales."
+    },
+    {
+      "category": "idiomas",
+      "question": "¿Qué término gramatical se utiliza para una palabra que modifica a un verbo, un adjetivo u otro adverbio?",
+      "options": [
+        "Preposición",
+        "Sustantivo",
+        "Pronombre",
+        "Adverbio"
+      ],
+      "answer_index": 3,
+      "fun_fact": "Muchos adverbios en inglés se reconocen fácilmente porque terminan con el sufijo '-ly'."
+    },
+    {
+      "category": "espacio",
+      "question": "¿Qué planeta de nuestro sistema solar gira de lado, con una inclinación axial de aproximadamente 98 grados?",
+      "options": [
+        "Neptuno",
+        "Urano",
+        "Saturno",
+        "Mercurio"
+      ],
+      "answer_index": 1,
+      "fun_fact": "Debido a su extrema inclinación axial, cada polo de Urano experimenta 42 años continuos de luz solar seguidos de 42 años de oscuridad."
+    },
+    {
+      "category": "historia",
+      "question": "La antigua ciudad de Cartago, gran rival de la República romana, ¿en el territorio de qué país norteafricano actual se encontraba?",
+      "options": [
+        "Marruecos",
+        "Libia",
+        "Túnez",
+        "Egipto"
+      ],
+      "answer_index": 2,
+      "fun_fact": "El yacimiento arqueológico de Cartago está situado a las afueras de la actual ciudad de Túnez, la capital de Túnez."
+    }
+  ]
+}
