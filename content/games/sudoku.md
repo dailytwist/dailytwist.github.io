@@ -1,4 +1,5 @@
 name: Sudoku
+title: Sudoku free online: daily puzzle, easy to expert
 tag: A daily puzzle, with hints that teach
 cat: Daily puzzle
 desc: A new sudoku every day and 960 more in four levels. Every puzzle has one solution and needs no guessing. Hints explain the next step. Free online.

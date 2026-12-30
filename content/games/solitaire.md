@@ -1,4 +1,5 @@
 name: Solitaire
+title: Solitaire free online: every deal can be won
 tag: Klondike with deals that can always be won
 cat: Card games
 desc: Classic Klondike solitaire with large, clear cards. Draw one or draw three, unlimited undo, a daily deal, and only deals that can be won. Free, no sign-up.

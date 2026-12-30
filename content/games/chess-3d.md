@@ -1,4 +1,5 @@
 name: Chess 3D
+title: Chess 3D: play free online against the computer
 tag: A marble chess set against six levels
 cat: Board games
 desc: Play chess on a real 3D marble board. Six computer levels from Beginner to Toughest, hints, take-backs and a two-player mode on one screen. Free, no sign-up.

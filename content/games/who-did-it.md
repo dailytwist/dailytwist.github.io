@@ -1,4 +1,5 @@
 name: Who Did It? Mystery Files
+title: Who Did It? A free detective game with three cases
 tag: Search rooms, question suspects, name the thief
 cat: Detective
 desc: Three detective stories with rooms to search, suspects to question and one culprit to name. A free story puzzle game for phone and PC.

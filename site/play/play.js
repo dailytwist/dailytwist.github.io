@@ -5,7 +5,7 @@
   var slug = (location.pathname.match(/\/play\/([^/]+)/) || [])[1] || 'game', P = 'dt_' + slug + '_';
   var get1 = function (k) { try { return localStorage.getItem(P + k); } catch (e) { return null; } };
   var set1 = function (k, v) { try { localStorage.setItem(P + k, typeof v === 'string' ? v : JSON.stringify(v)); } catch (e) {} };
-  var touch = matchMedia('(pointer: coarse)').matches, lang = (navigator.language || 'en').slice(0, 2);
+  var touch = matchMedia('(pointer: coarse)').matches, lang = (location.search.match(/[?&]lang=([a-z]{2})/) || [])[1] || 'en';
   var no = function () { return Promise.reject(new Error('not available')); }, yes = function () { return Promise.resolve(); };
   var b = window.bridge = {
     version: 'site', isInitialized: false,

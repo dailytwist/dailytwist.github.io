@@ -1,4 +1,5 @@
 name: Hoppy Market
+title: Hoppy Market: free shop and farm game
 tag: Run a rabbit's shop, from carrots to cakes
 cat: Management
 desc: Grow, stock and sell. Build a market from one carrot field to a cake kitchen, hire helpers and serve VIP customers. A free shop game for phone and PC.

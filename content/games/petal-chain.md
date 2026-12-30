@@ -1,4 +1,5 @@
 name: Petal Chain: Garden Puzzle
+title: Petal Chain: free flower puzzle with 60 levels
 tag: Turn the buds and send the sunlight round
 cat: Puzzle
 desc: Turn flower buds so that pollen travels from bud to bud and the whole garden opens. 60 levels in four gardens. A calm free puzzle for phone and PC.

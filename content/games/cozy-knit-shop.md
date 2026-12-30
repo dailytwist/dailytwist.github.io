@@ -1,4 +1,5 @@
 name: Cozy Knit Shop
+title: Cozy Knit Shop: free and relaxing knitting game
 tag: Knit scarves and sweaters, and learn real stitches
 cat: Creative
 desc: Knit scarves, hats, sweaters and dresses for your customers and learn how real knitting works, from casting on to binding off. Free and relaxing.

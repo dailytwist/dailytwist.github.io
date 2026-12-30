@@ -1,4 +1,5 @@
 name: Night Watch: The Still Museum
+title: Night Watch: free horror game in a museum
 tag: Five nights with a statue that moves
 cat: Horror
 desc: Keep watch over a museum statue that only moves in the dark. Cameras, lights, two doors and very little power. A free atmospheric horror game.

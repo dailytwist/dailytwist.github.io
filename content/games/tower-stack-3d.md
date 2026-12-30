@@ -1,4 +1,5 @@
 name: Tower Stack 3D
+title: Tower Stack 3D: free tower building game
 tag: Drop floors from a crane, up to the stars
 cat: Arcade
 desc: Stack floors from a moving crane and build a skyscraper from morning to midnight. A one-button 3D arcade game. Free on phone and PC.

@@ -1,4 +1,5 @@
 name: Mahjong
+title: Mahjong solitaire free online: 8 boards in 3D
 tag: Match free tiles on eight 3D boards
 cat: Board games
 desc: Mahjong solitaire with real 3D tiles. Eight boards, a new daily board, small numbers for beginners and deals that can always be cleared. Free online.

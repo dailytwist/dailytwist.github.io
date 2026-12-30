@@ -1,4 +1,5 @@
 name: Prism Blocks
+title: Prism Blocks: free 9 by 9 block puzzle
 tag: Fill rows, columns and squares with glass blocks
 cat: Puzzle
 desc: Place glass blocks on a 9 by 9 board and clear rows, columns and 3 by 3 squares. Build combos, finish missions, unlock colors. Free, no time limit.

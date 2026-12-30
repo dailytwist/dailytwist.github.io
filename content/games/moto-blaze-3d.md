@@ -1,4 +1,5 @@
 name: Moto Blaze 3D
+title: Moto Blaze 3D: free motorcycle racing game
 tag: Race a motorcycle through six cities
 cat: Racing
 desc: Race five rivals through six cities on a sport bike in your browser. Slipstream, overtake, save your nitro and finish first. Free, no download, on phone and PC.

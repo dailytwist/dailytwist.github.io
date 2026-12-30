@@ -1,4 +1,5 @@
 name: The Daily Case
+title: The Daily Case: free logic and detective puzzle
 tag: Four suspects, six clues, one thief
 cat: Daily puzzle
 desc: A new logic mystery every day. Work out who was where and what they carried, then name the thief. One answer, no guessing. Free detective puzzle.

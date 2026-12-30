@@ -1,5 +1,6 @@
 /* theme | words | the true fact that the leftover letters spell */
-const THEMES = `Ocean life|OCTOPUS DOLPHIN SEAHORSE STARFISH LOBSTER JELLYFISH WHALE SQUID TURTLE SHARK WALRUS STINGRAY CORAL URCHIN|An octopus has three hearts and blue blood
+const LABEL = {}, PLAIN = w => { const p = w.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); LABEL[p] = w; return p; };
+const THEMES = ((typeof window !== 'undefined' && window.THEMES_LOCAL) || `Ocean life|OCTOPUS DOLPHIN SEAHORSE STARFISH LOBSTER JELLYFISH WHALE SQUID TURTLE SHARK WALRUS STINGRAY CORAL URCHIN|An octopus has three hearts and blue blood
 Busy bees|HIVE NECTAR POLLEN QUEEN DRONE WORKER HONEYCOMB SWARM STING BEEKEEPER BLOSSOM COLONY LARVA|Bees tell each other where flowers are by dancing
 Space|PLANET COMET GALAXY ORBIT ROCKET SATURN NEBULA ASTEROID ECLIPSE GRAVITY JUPITER METEOR NEPTUNE CRATER|A day on Venus is longer than its year
 In the kitchen|SPATULA WHISK KETTLE TOASTER BLENDER SAUCEPAN LADLE GRATER COLANDER APRON TEASPOON FREEZER SKILLET|A melted snack led to the microwave oven
@@ -76,10 +77,10 @@ Fun fair|CAROUSEL COASTER TICKETS POPCORN LEMONADE PRIZE BALLOON LIGHTS ARCADE C
 Go fish|SALMON TROUT TUNA HERRING SARDINE MACKEREL PIRANHA SWORDFISH HALIBUT CATFISH ANCHOVY GOLDFISH|Every clownfish starts its life as a male
 Snow day|IGLOO SNOWMAN BLIZZARD ICICLE FROST MITTENS SHOVEL FREEZING AVALANCHE GLACIER WINTER SNOWBALL|Every snow crystal has six sides
 Architecture|SKYSCRAPER BRIDGE COLUMN ARCHES BALCONY DOME STAIRCASE FOUNTAIN CHIMNEY TERRACE BLUEPRINT FACADE|The Eiffel Tower grows taller in summer
-Art studio|CANVAS PAINTBRUSH SKETCH EASEL PORTRAIT SCULPTURE GALLERY PALETTE WATERCOLOR MURAL CHARCOAL MUSEUM|The Mona Lisa has no eyebrows`.split('\n').map(l => { const [name, w, fact] = l.split('|'); return { name, words: w.split(' '), fact }; });
+Art studio|CANVAS PAINTBRUSH SKETCH EASEL PORTRAIT SCULPTURE GALLERY PALETTE WATERCOLOR MURAL CHARCOAL MUSEUM|The Mona Lisa has no eyebrows`).split('\n').map(l => { const [name, w, fact] = l.split('|'); return { name, words: w.split(' ').map(PLAIN), fact }; });
 /* packs the words so that the squares left over are exactly the letters of the fact */
 function makeGrid(theme, rnd, level) {
-  const F = theme.fact.toUpperCase().replace(/[^A-Z]/g, ''), DIR = [[0, 1], [1, 0], [1, 1], [-1, 1], [0, -1], [-1, 0], [-1, -1], [1, -1]].slice(0, { easy: 2, medium: 4, hard: 8 }[level]), T = theme.words.reduce((a, w) => a + w.length, 0), sz = [];
+  const F = theme.fact.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().replace(/[^A-Z]/g, ''), DIR = [[0, 1], [1, 0], [1, 1], [-1, 1], [0, -1], [-1, 0], [-1, -1], [1, -1]].slice(0, { easy: 2, medium: 4, hard: 8 }[level]), T = theme.words.reduce((a, w) => a + w.length, 0), sz = [];
   for (let c = 9; c <= 12; c++) for (let r = c; r <= c + 3; r++) { const cover = c * r - F.length; if (cover >= T * .8 && cover <= T * .97) sz.push([c, r]); }
   if (!sz.length) for (let c = 9; c <= 12; c++) for (let r = c; r <= c + 3; r++) if (c * r - F.length >= T * .72 && c * r - F.length <= T) sz.push([c, r]);
   sz.sort((a, b) => Math.abs((a[0] * a[1] - F.length) / T - .91) - Math.abs((b[0] * b[1] - F.length) / T - .91));

@@ -1,4 +1,5 @@
 name: Word Search
+title: Word search free online: a new puzzle every day
 tag: The letters you leave spell a true fact
 cat: Daily puzzle
 desc: A daily word search with a twist: the leftover letters spell a true fact. 78 themes, three levels, play on phone or PC. Free, nothing to print.
