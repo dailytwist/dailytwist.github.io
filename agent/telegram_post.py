@@ -1,94 +1,38 @@
 #!/usr/bin/env python3
-"""Posts today's highlights to the Telegram channel once per day.
-
-Needs the TELEGRAM_BOT_TOKEN secret and "telegram_channel" in config.json (channel username without @).
-The bot must be an admin of the channel with permission to post messages.
-"""
-import datetime as dt
-import html
-import json
-import os
-import sys
-import urllib.parse
-import urllib.request
+"""Posts today's three puzzles to the Telegram channel, once a day."""
+import datetime as dt, json, os, re, sys, urllib.parse, urllib.request
 from pathlib import Path
-
 ROOT = Path(__file__).resolve().parent.parent
-CONTENT = ROOT / "content"
 C = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
-STATE = CONTENT / "telegram_sent.json"
-
+STATE = ROOT / "state" / "telegram_sent.json"
 
 def main():
-    import re
-    raw = os.environ.get("TELEGRAM_BOT_TOKEN") or ""
-    found = re.search(r"\d{6,12}:[A-Za-z0-9_-]{30,40}", raw)  # pick the token even if extra text was pasted with it
-    token = found.group(0) if found else "".join(raw.split())
+    found = re.search(r"\d{6,12}:[A-Za-z0-9_-]{30,40}", os.environ.get("TELEGRAM_BOT_TOKEN") or "")
     channel = C.get("telegram_channel", "").lstrip("@")
-    if not token or not channel:
-        print("Telegram not configured, skipping.")
-        return
-    import re
+    if not found or not channel:
+        return print("Telegram is not configured, skipping.")
+    token = found.group(0)
     if "--check" in sys.argv:
-        ok_format = bool(re.fullmatch(r"\d{6,12}:[A-Za-z0-9_-]{30,40}", token))
-        print(f"::warning::token length {len(token)}, looks like a bot token: {ok_format}")
-        try:
-            with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/getMe", timeout=30) as r:
-                me = json.loads(r.read())["result"]
-            print(f"::warning::token works for bot @{me.get('username')}")
-        except Exception as ex:
-            print(f"::warning::getMe failed: {ex}")
-        return
-    if "--welcome" in sys.argv:
-        url = C["site_url"].rstrip("/")
-        text = (f"👋 <b>Welcome to {html.escape(C['site_name'])}!</b>\n\n"
-                "Every morning you'll get here:\n🔮 the daily horoscope for every sign\n🧠 a fresh trivia quiz\n"
-                "🧩 a new word puzzle\n📖 fun explainers about what everyone is searching for\n\n"
-                f"🎮 Free mini games: <a href=\"{url}/games/\">play now</a>\n🌍 <a href=\"{url}/\">{url.split('//')[-1]}</a>")
-        body = urllib.parse.urlencode({"chat_id": f"@{channel}", "text": text, "parse_mode": "HTML"}).encode()
-        try:
-            with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data=body, timeout=30) as r:
-                print("::warning::welcome posted:", json.loads(r.read()).get("ok"))
-        except Exception as ex:
-            print(f"::warning::welcome failed: {ex} {ex.read().decode()[:200] if hasattr(ex, 'read') else ''}")
-        return
-    today = str(dt.datetime.now(dt.timezone.utc).date())
-    sent = json.loads(STATE.read_text()) if STATE.exists() else []
-    if today in sent:
-        print("Already posted today.")
-        return
-    url = C["site_url"].rstrip("/")
-    e = html.escape
-    lines = [f"✨ <b>{e(C['site_name'])}</b> — {dt.date.fromisoformat(today):%A, %B %-d}", ""]
-    if (CONTENT / "horoscopes" / f"{today}.json").exists():
-        lines.append(f"🔮 <a href=\"{url}/horoscope/\">Today's horoscope for every sign</a>")
-    trivia = CONTENT / "trivia" / f"{today}.json"
-    if trivia.exists():
-        t = json.loads(trivia.read_text(encoding="utf-8"))
-        lines.append(f"🧠 <a href=\"{url}/trivia/\">{e(t.get('title', 'Daily trivia'))}</a>")
-    lines.append(f"🧩 <a href=\"{url}/puzzle/\">Today's word puzzle</a>")
-    new = []
-    for f in (CONTENT / "articles").glob("*.json"):
-        a = json.loads(f.read_text(encoding="utf-8"))
-        if a.get("date") == today:
-            new.append(a)
-    if new:
-        lines += ["", "📖 <b>New explainers</b>"]
-        lines += [f"• <a href=\"{url}/articles/{a['slug']}/\">{e(a['title'])}</a>" for a in new]
-    body = urllib.parse.urlencode({"chat_id": f"@{channel}", "text": "\n".join(lines), "parse_mode": "HTML",
-                                   "disable_web_page_preview": "true"}).encode()
+        with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/getMe", timeout=30) as r:
+            return print("::warning::token works for bot @" + json.loads(r.read())["result"].get("username", ""))
+    day = dt.datetime.now(dt.timezone.utc).date(); sent = json.loads(STATE.read_text()) if STATE.exists() else []
+    if str(day) in sent:
+        return print("Already posted today.")
+    url = C["site_url"].rstrip("/"); w = day.weekday()   # Monday = 0
+    lv = lambda fri: "easy" if w < 2 else "medium" if w < 4 else fri if w == 4 else "hard"
+    text = "\n".join([f"<b>{day:%A, %B} {day.day}</b>: three new puzzles", "",
+        f'<a href="{url}/games/sudoku/?play=1">Daily Sudoku</a> ({"expert" if w == 6 else lv("hard")})',
+        f'<a href="{url}/games/word-search/?play=1">Word Search</a> ({lv("medium")}): the leftover letters spell a true fact',
+        f'<a href="{url}/games/daily-case/?play=1">The Daily Case</a> ({lv("medium")}): one thief, one answer', "",
+        f'More games: <a href="{url}/games/">{url.split("//")[-1]}</a>'])
+    body = urllib.parse.urlencode({"chat_id": "@" + channel, "text": text, "parse_mode": "HTML", "disable_web_page_preview": "true"}).encode()
     try:
         with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data=body, timeout=30) as r:
             ok = json.loads(r.read()).get("ok")
     except Exception as ex:
-        detail = ex.read().decode()[:300] if hasattr(ex, "read") else ""
-        print(f"::warning::Telegram post failed: {ex} {detail}")
-        return
+        return print(f"::warning::Telegram post failed: {type(ex).__name__}")
     if ok:
-        sent = (sent + [today])[-30:]
-        STATE.write_text(json.dumps(sent))
-        print("Posted to Telegram.")
-
+        STATE.parent.mkdir(exist_ok=True); STATE.write_text(json.dumps((sent + [str(day)])[-30:])); print("Posted to Telegram.")
 
 if __name__ == "__main__":
-    sys.exit(main())
+    main()

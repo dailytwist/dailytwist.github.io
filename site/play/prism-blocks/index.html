@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Prism Blocks</title>
+<script src="../play.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;background:#120f2b;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#fff;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
+.ov{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(10,8,30,.72);backdrop-filter:blur(5px);z-index:5;padding:20px}
+.ov.on{display:flex}
+.card{max-height:92vh;overflow-y:auto;background:linear-gradient(160deg,#2b2466,#1a1640);border:1px solid rgba(255,255,255,.12);border-radius:26px;padding:26px 24px;width:min(88vw,360px);text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.logo{font-weight:900;font-size:min(13vw,58px);line-height:.95;letter-spacing:1px;background:linear-gradient(90deg,#7df9ff,#c77dff,#ff6bcb,#ffd166);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{opacity:.8;margin:10px 0 18px;font-size:min(4.2vw,17px)}
+.big{font-size:min(15vw,64px);font-weight:900;color:#ffd166;line-height:1.05}
+.lbl{opacity:.75;font-weight:700;letter-spacing:2px;font-size:13px}
+.btn{display:block;width:100%;border:0;border-radius:999px;padding:14px;margin-top:12px;font-size:min(5.4vw,21px);font-weight:900;color:#1a1640;background:#ffd166;box-shadow:0 5px 0 #c99a2e;cursor:pointer}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #c99a2e}
+.btn.g{background:#5ef0a0;box-shadow:0 5px 0 #2aa868}
+.btn.o{background:transparent;color:#fff;box-shadow:none;border:2px solid rgba(255,255,255,.3);padding:10px;font-size:min(4.4vw,17px)}
+.how{display:flex;gap:10px;justify-content:center;margin:6px 0 4px;font-size:min(3.6vw,14px);opacity:.85}
+.how div{background:rgba(255,255,255,.08);border-radius:12px;padding:8px 10px}
+.meta{margin-top:12px;text-align:start}.lv{display:flex;justify-content:space-between;font-size:13px;font-weight:800}.lv span{opacity:.75}.mb{height:7px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden;margin-top:4px}.mb i{display:block;height:100%;background:linear-gradient(90deg,#5ef0a0,#7df9ff);border-radius:9px}.mb.big2{height:10px}.mb.big2 i{background:linear-gradient(90deg,#ffd166,#ff6bcb)}.nt{font-size:11px;opacity:.7;margin-top:3px}.mh{margin-top:10px;font-size:11px;letter-spacing:2px;font-weight:900;opacity:.7}.ms{margin-top:6px}.mt{font-size:12.5px;font-weight:700}.ms.ok .mt{color:#5ef0a0}.xpg{color:#ffd166;font-weight:900;font-size:13px;margin-top:6px;min-height:16px}
+.newb{color:#5ef0a0;font-weight:900;margin-top:6px;display:none}
+#snd{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:20px;z-index:6;cursor:pointer}
+#snd svg,#menuBtn svg{display:block;margin:auto}#snd .x{display:none}#snd.off .x{display:inline}#snd.off .w{display:none}
+#menuBtn{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:20px;z-index:6;cursor:pointer;display:none}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="ov on" id="menu"><div class="card">
+  <div class="logo">PRISM<br>BLOCKS</div>
+  <div class="sub" id="t_sub">Drag the blocks. Fill rows, columns and squares!</div>
+  <div class="how"><div id="t_h1">↔ Rows</div><div id="t_h2">↕ Columns</div><div id="t_h3">▦ 3×3</div></div>
+  <button class="btn" id="play">PLAY</button>
+  <button class="btn g" id="resume" style="display:none">CONTINUE</button>
+  <div class="lbl" style="margin-top:14px" id="bestMenu"></div>
+  <div class="meta" id="metaMenu"></div>
+</div></div>
+<div class="ov" id="over"><div class="card">
+  <div style="font-weight:900;font-size:min(6.5vw,26px)" id="t_over">NO MORE MOVES</div>
+  <div class="big" id="final">0</div>
+  <div class="lbl" id="t_score">SCORE</div>
+  <div class="newb" id="t_new">NEW BEST!</div>
+  <div class="lbl" style="margin-top:6px" id="bestOver"></div>
+  <div class="xpg" id="xpGain"></div>
+  <div class="meta" id="metaOver"></div>
+  <button class="btn g" id="revive">WATCH AD · REVIVE</button>
+  <button class="btn" id="again">PLAY AGAIN</button>
+</div></div>
+<div class="ov" id="pausem"><div class="card">
+  <div style="font-weight:900;font-size:26px" id="t_pause">PAUSED</div>
+  <button class="btn" id="unpause">RESUME</button>
+  <button class="btn o" id="restart">NEW GAME</button>
+</div></div>
+<button id="menuBtn" aria-label="Pause"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="5" y="6" width="5" height="12" rx="1.6" fill="#fff"/><rect x="14" y="6" width="5" height="12" rx="1.6" fill="#fff"/></svg></button>
+<button id="snd" aria-label="Sound"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="#fff"/><path class="w" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/><path class="x" d="M16 9l6 6M22 9l-6 6" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+<script src="game.js"></script>
+</body>
+</html>

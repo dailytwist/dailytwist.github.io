@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 KEY = "e181b022bc448928dc04bbbaad68aabf"
 HOST = "www.mydailytwist.com"
-SENT = ROOT / "content" / "indexnow_sent.json"
+SENT = ROOT / "state" / "indexnow_sent.json"
 
 
 def main():
@@ -27,6 +27,7 @@ def main():
         except Exception as ex:
             print(f"::warning::IndexNow failed: {ex}")
             break
+    SENT.parent.mkdir(exist_ok=True)
     SENT.write_text(json.dumps(sorted(sent), indent=0))
 
 

@@ -1,0 +1,3 @@
+/* how many deals can be won? same solver as make_solitaire.js, more deals, larger search */
+const fs=require('fs');let src=fs.readFileSync(__dirname+'/make_solitaire.js','utf8');src=src.slice(0,src.indexOf('const out ='));const {solve}=new Function('require','__dirname',src+';return {solve}')(p=>require(p.startsWith('.')?__dirname+'/'+p:p),__dirname);
+const N=+process.argv[2],lim=+process.argv[3],o={};for(const d of [1,3]){let w=0,mv=[],lost=0;const t0=Date.now();for(let s=500000;s<500000+N;s++){const r=solve(s,d,lim);if(r){w++;mv.push(r.n)}}mv.sort((a,b)=>a-b);o[d]={deals:N,won:w,pct:(100*w/N).toFixed(1),median:mv[mv.length>>1],p10:mv[mv.length*.1|0],p90:mv[mv.length*.9|0],sec:(Date.now()-t0)/1000|0};console.log(d,JSON.stringify(o[d]))}

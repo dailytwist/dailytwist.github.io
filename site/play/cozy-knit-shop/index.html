@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Cozy Knit Shop</title>
+<script src="../play.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+html,body{width:100%;height:100%;overflow:hidden;background:#2a160e;font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;color:#3b2416;touch-action:manipulation}
+#scene{position:fixed;inset:0;overflow:hidden}
+#bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:45% 50%;filter:saturate(1.05)}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 60%,transparent 45%,rgba(30,10,0,.55));pointer-events:none}
+#granny{position:absolute;left:50%;bottom:-2%;height:78%;transform:translateX(-50%);filter:drop-shadow(0 18px 22px rgba(0,0,0,.45));transition:transform .3s}
+#kitty{position:absolute;left:6%;bottom:4%;font-size:min(9vh,60px);filter:drop-shadow(0 6px 6px rgba(0,0,0,.4))}
+#cust{position:absolute;right:-30%;bottom:0;height:52%;opacity:0;transition:right .7s cubic-bezier(.2,.9,.3,1.1),opacity .5s;filter:drop-shadow(0 14px 18px rgba(0,0,0,.45))}
+#cust.in{right:3%;opacity:1}
+body:not(.land) #granny{height:60%;left:40%}
+@media (max-width:520px){.ib .t{display:none}.pill{padding:6px 10px;font-size:14px}.ib{padding:8px 10px}#hud{gap:6px}}
+body:not(.land) #cust{height:28%}
+body:not(.land) #cust.in{right:-8%}
+#held{position:absolute;left:50%;bottom:13%;width:min(40vh,46vw);transform:translate(-50%,40px) scale(.6);opacity:0;transition:all .6s cubic-bezier(.2,1.2,.3,1);pointer-events:none;filter:drop-shadow(0 12px 14px rgba(0,0,0,.4))}
+#held.on{opacity:1;transform:translate(-50%,0) scale(1)}
+body:not(.land) #held{left:42%;bottom:12%;width:min(34vh,60vw)}
+#hud{position:fixed;top:10px;left:10px;right:10px;display:flex;gap:8px;align-items:center;z-index:5}
+.pill{background:rgba(255,248,235,.94);border-radius:999px;padding:7px 14px;font-weight:800;box-shadow:0 4px 12px rgba(0,0,0,.25);display:flex;align-items:center;gap:6px;font-size:15px}
+.coin{display:inline-block;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3b0,#f2b72c 55%,#b47a10);box-shadow:inset 0 -2px 0 rgba(0,0,0,.2);vertical-align:-3px;margin-right:2px}
+.sp{flex:1}
+.ib{border:0;background:rgba(255,248,235,.94);border-radius:14px;padding:8px 12px;font-weight:800;font-size:14px;color:#5a321c;box-shadow:0 4px 12px rgba(0,0,0,.25);cursor:pointer}
+#snd.off{opacity:.5}
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;z-index:10;background:rgba(20,8,2,.35)}
+.modal.on{display:flex;animation:fi .25s}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+.card{background:linear-gradient(#fffaf0,#f6ead3);border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.5),inset 0 0 0 3px #e6cfa6;padding:18px;max-width:92vw;max-height:92vh;overflow:auto;position:relative}
+.card h2{font-size:22px;color:#7a3a1d;margin-bottom:6px}
+.btn{border:0;border-radius:16px;padding:12px 22px;font-weight:900;font-size:17px;cursor:pointer;color:#fff;background:linear-gradient(#e7604f,#b8352a);box-shadow:0 5px 0 #7d1f17,0 8px 16px rgba(0,0,0,.3)}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #7d1f17}
+.btn.g{background:linear-gradient(#5fbf6f,#2f8a45);box-shadow:0 5px 0 #1f5c2d,0 8px 16px rgba(0,0,0,.3)}
+.btn.y{background:linear-gradient(#ffcf4d,#e19a14);color:#4a2a05;box-shadow:0 5px 0 #9a6208,0 8px 16px rgba(0,0,0,.3)}
+.muted{color:#8b6a52;font-size:13px}
+#order{background:transparent;align-items:flex-start;justify-content:flex-end;pointer-events:none}
+#order .card{pointer-events:auto;margin:64px 14px 0 0;width:min(360px,92vw);display:flex;gap:12px;align-items:center}
+body:not(.land) #order{justify-content:center}
+body:not(.land) #order .card{margin:58px auto 0}
+#ordPrev{width:92px;height:104px;flex:none}
+#ordText{font-size:15px;line-height:1.35;margin:4px 0 8px}
+#ordName{font-weight:900;color:#7a3a1d}
+#title{background:rgba(20,8,2,.25)}
+#title .card{text-align:center;padding:26px 30px}
+#title h1{font-size:40px;color:#b8352a;text-shadow:0 3px 0 #f2d6a8;letter-spacing:1px;font-family:Georgia,serif}
+#title p{margin:8px 0 18px;color:#7a5236}
+#knit .card{width:min(980px,96vw);padding:14px}
+.kwrap{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:stretch}
+body:not(.land) .kwrap{grid-template-columns:1fr}
+.kleft{display:flex;flex-direction:column;gap:6px;align-items:center}
+.kwrap>div{min-width:0}
+#kWork,#kChart{max-width:100%}
+#kChart{width:140px;height:150px;background:#fff;border-radius:10px;box-shadow:inset 0 0 0 2px #e6cfa6}
+body:not(.land) .kleft{flex-direction:row;justify-content:center}
+body:not(.land) #kChart{width:110px;height:110px}
+#kWork{width:100%;height:min(46vh,360px);background:radial-gradient(ellipse at 50% 40%,#fff7ea,#ecd9b9);border-radius:14px;box-shadow:inset 0 0 0 2px #e6cfa6}
+body:not(.land) #kWork{height:min(36vh,330px)}
+#kHint{text-align:center;font-size:15px;min-height:22px;margin:8px 0 6px}
+#kYarns{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin:4px 0 8px}
+.yarn{width:38px;height:38px;border-radius:50%;border:3px solid #fff;cursor:pointer;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.55),transparent 40%),repeating-linear-gradient(35deg,var(--c) 0 3px,rgba(0,0,0,.18) 3px 5px),var(--c);box-shadow:0 3px 8px rgba(0,0,0,.3)}
+.yarn.cur{outline:3px solid #7a3a1d}
+.yarn.need{animation:pulse .7s infinite alternate;border-color:#ffd34d}
+@keyframes pulse{to{transform:scale(1.18);box-shadow:0 0 0 6px rgba(255,211,77,.6)}}
+#kBar{position:relative;height:22px;border-radius:12px;background:linear-gradient(#e9d6b5,#d9c09a);margin:4px auto 10px;max-width:520px;box-shadow:inset 0 2px 4px rgba(0,0,0,.2)}
+#kZone{position:absolute;top:0;bottom:0;background:rgba(122,204,120,.55);border-radius:10px}
+#kPerf{position:absolute;top:0;bottom:0;background:rgba(53,170,82,.85);border-radius:10px}
+#kNeedle{position:absolute;top:-6px;width:8px;height:34px;margin-left:-4px;border-radius:4px;background:linear-gradient(90deg,#a5733b,#f2d29b,#a5733b);box-shadow:0 2px 4px rgba(0,0,0,.4)}
+#kBtns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+#kHand{position:absolute;right:6px;bottom:6px;width:40%;max-width:300px;pointer-events:none;filter:drop-shadow(0 8px 10px rgba(0,0,0,.35))}
+#kHand.mv{animation:hmv .35s ease-out}
+@keyframes hmv{0%{transform:translate(6px,8px) rotate(2deg)}100%{transform:none}}
+body:not(.land) #kHand{width:44%;top:6px;bottom:auto}
+.kb.st{min-width:0;padding:10px 12px;font-size:15px;background:linear-gradient(#8d6a4a,#5f4128);box-shadow:0 5px 0 #3b2614,0 8px 16px rgba(0,0,0,.25)}
+.kb.st .n{display:inline-block;width:22px;height:22px;line-height:22px;border-radius:50%;background:rgba(255,255,255,.25);margin-right:6px;font-size:13px}
+.kb.st.glow{background:linear-gradient(#5fbf6f,#2f8a45);box-shadow:0 5px 0 #1f5c2d,0 0 0 4px rgba(255,211,77,.8);animation:pulse2 .6s infinite alternate}
+@keyframes pulse2{to{transform:scale(1.06)}}
+#granny{transform-origin:50% 100%;animation:gsway 3.2s ease-in-out infinite}
+@keyframes gsway{0%,100%{transform:translateX(-50%) rotate(-1deg)}50%{transform:translateX(-50%) rotate(1deg) scaleY(1.012)}}
+#granny.happy{animation:ghop .5s ease-out 3}
+@keyframes ghop{0%,100%{transform:translateX(-50%) translateY(0)}40%{transform:translateX(-50%) translateY(-4%)}}
+#rack{position:absolute;top:54px;left:10px;height:96px;display:flex;gap:10px;padding:0 8px;pointer-events:none;max-width:48%}
+#rack:empty{display:none}
+#rack::before{content:'';position:absolute;top:0;left:0;right:0;height:6px;border-radius:3px;background:linear-gradient(#c08a55,#7a4f24);box-shadow:0 3px 6px rgba(0,0,0,.35)}
+body:not(.land) #rack{display:none}
+.hang{display:flex;flex-direction:column;align-items:center;position:relative;padding-top:10px;transform-origin:50% 0;animation:swing 2.8s ease-in-out infinite alternate}
+.hang:nth-child(2n){animation-delay:-1.4s}
+@keyframes swing{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.hang::before{content:'';position:absolute;top:2px;left:50%;width:2px;height:12px;margin-left:-1px;background:#5a321c}
+.hang canvas{width:54px;height:60px;filter:drop-shadow(0 4px 4px rgba(0,0,0,.35))}
+.nin{width:100%;border:2px solid #e6cfa6;border-radius:12px;padding:10px;font:inherit;font-size:20px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin:6px 0 10px;user-select:text;-webkit-user-select:text;background:#fff;color:#3b2416;text-align:center}
+.opts{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:4px 0 10px}
+.opt{border:2px solid #e6cfa6;background:#fff;border-radius:12px;padding:7px 10px;font-weight:800;cursor:pointer;color:#5a321c}
+.opt.on{border-color:#2f8a45;background:#e6f6e9}
+.sw{width:32px;height:32px;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3);cursor:pointer}
+.sw.on{outline:3px solid #2f8a45}
+#stPrev{width:150px;height:166px;display:block;margin:0 auto}
+#res .share{margin-top:10px}
+.kb{border:0;border-radius:16px;padding:12px 22px;font-weight:900;font-size:18px;cursor:pointer;color:#fff;background:linear-gradient(#5fbf6f,#2f8a45);box-shadow:0 5px 0 #1f5c2d,0 8px 16px rgba(0,0,0,.25);min-width:130px}
+.kb.big{min-width:220px;font-size:20px}
+.kb:active{transform:translateY(3px);box-shadow:0 2px 0 #1f5c2d}
+.kb.bad{background:linear-gradient(#e7604f,#b8352a);box-shadow:0 5px 0 #7d1f17}
+.kb .v{display:inline-block;width:22px;font-family:Georgia,serif}
+#kPop{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);font-size:30px;font-weight:900;color:#2f8a45;text-shadow:0 2px 0 #fff;opacity:0;pointer-events:none}
+#kPop.go{animation:pp .7s}
+@keyframes pp{0%{opacity:0;transform:translate(-50%,-30%) scale(.7)}25%{opacity:1;transform:translate(-50%,-50%) scale(1.1)}100%{opacity:0;transform:translate(-50%,-90%)}}
+#lesson{z-index:20}
+#lesson .card{width:min(420px,90vw);text-align:center}
+#lesson .tag{display:inline-block;background:#7a3a1d;color:#fff;border-radius:999px;padding:3px 12px;font-size:12px;font-weight:800;letter-spacing:1px;margin-bottom:8px}
+#lesD{font-size:15px;line-height:1.45;margin:8px 0 16px}
+#res{background:transparent;justify-content:flex-end;align-items:flex-start}
+#res .card{text-align:center;width:min(340px,90vw);margin:64px 14px 0 0}
+body:not(.land) #res{justify-content:center;align-items:flex-start}
+body:not(.land) #res .card{margin:56px auto 0}
+#resStars{font-size:40px;color:#f2b72c;letter-spacing:3px;text-shadow:0 2px 0 #b47a10}
+#resStars .off{color:#d8c7a8;text-shadow:none}
+#resTxt{font-style:italic;margin:6px 0}
+#resPay{font-size:28px;font-weight:900;color:#b47a10;margin:6px 0 12px}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.close{position:absolute;top:10px;right:12px;border:0;background:#e6cfa6;border-radius:50%;width:32px;height:32px;font-weight:900;cursor:pointer;color:#5a321c}
+#albList{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px;margin:10px 0}
+.alb{background:#fff;border-radius:12px;padding:6px;text-align:center;font-size:13px;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.alb canvas{width:100%;height:auto}
+.st{color:#f2b72c}
+.gl{background:#fff;border-radius:12px;padding:10px;margin:6px 0;font-size:13px;line-height:1.4}
+.sh{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border-radius:12px;padding:10px 12px;margin:8px 0}
+.sh.own{opacity:.6}
+.buy{border:0;border-radius:12px;padding:8px 12px;font-weight:900;background:linear-gradient(#ffcf4d,#e19a14);color:#4a2a05;cursor:pointer;white-space:nowrap}
+#toast{position:fixed;left:50%;top:42%;transform:translate(-50%,-20px);background:rgba(60,25,10,.92);color:#fff;border-radius:16px;padding:10px 18px;font-weight:700;text-align:center;opacity:0;transition:all .3s;z-index:30;pointer-events:none;font-size:15px;line-height:1.4}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head><body class="land">
+<div id="scene">
+  <img id="bg" src="img/bg.jpg" alt="">
+  <div id="vig"></div>
+  <div id="kitty" style="display:none"></div>
+  <div id="rack"></div>
+  <img id="granny" src="img/granny.webp" alt="">
+  <img id="cust" alt="">
+  <canvas id="held" width="360" height="400"></canvas>
+</div>
+<div id="hud">
+  <div class="pill"><span class="coin"></span><span id="coins">0</span></div>
+  <div class="pill" id="lvl" style="white-space:nowrap">Level 1</div>
+  <div class="sp"></div>
+  <button class="ib" id="bDesign"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><path d="M4 20l4-1 11-11-3-3L5 16z"/></svg><span class="t"> Design</span></button>
+  <button class="ib" id="bAlbum"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 19V5"/></svg><span class="t"> Album</span></button>
+  <button class="ib" id="bShop"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 016 0"/></svg><span class="t"> Shop</span></button>
+  <button class="ib" id="snd"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9a4 4 0 010 6"/></svg></button>
+</div>
+
+<div class="modal" id="title"><div class="card">
+  <h1>Cozy Knit Shop</h1>
+  <p>Knit cozy pieces for your customers<br>and learn real knitting stitches!</p>
+  <button class="btn" id="play"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><path d="M7 5l12 7-12 7z" fill="currentColor"/></svg> Open the shop</button>
+</div></div>
+
+<div class="modal" id="order"><div class="card">
+  <canvas id="ordPrev" width="184" height="208"></canvas>
+  <div><div id="ordName"></div><div id="ordText"></div>
+  <div class="row" style="justify-content:flex-start;align-items:center"><button class="btn g" id="ordGo">Knit it!</button><span class="pill" style="box-shadow:none;background:#f3e2c0"><span class="coin"></span><span id="ordPay"></span></span></div></div>
+</div></div>
+
+<div class="modal" id="knit"><div class="card">
+  <div class="kwrap">
+    <div class="kleft"><div class="muted">Chart</div><canvas id="kChart" width="280" height="300"></canvas></div>
+    <div style="position:relative"><canvas id="kWork" width="760" height="560"></canvas><img id="kHand" alt=""><div id="kPop"></div></div>
+  </div>
+  <div id="kHint"></div>
+  <div id="kYarns"></div>
+    <div id="kBtns"></div>
+</div></div>
+
+<div class="modal" id="lesson"><div class="card">
+  <div class="tag">KNITTING SCHOOL</div><h2 id="lesT"></h2><p id="lesD"></p>
+  <button class="btn g" id="lesOk">Got it!</button>
+</div></div>
+
+<div class="modal" id="res"><div class="card">
+  <div id="resWho" style="font-weight:900;color:#7a3a1d"></div>
+  <div id="resStars"></div><div id="resTxt"></div>
+  <div id="resPay"></div>
+  <div class="row"><button class="btn y" id="resDbl">Watch ad: x2 coins</button><button class="btn g" id="resOk">Collect</button></div>
+  <div class="row share"><button class="ib" id="resSave"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg> Save photo</button><button class="ib" id="resShare"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 11l7.6-4M8.2 13l7.6 4"/></svg> Share</button></div>
+</div></div>
+
+<div class="modal" id="album"><div class="card" style="width:min(640px,94vw)">
+  <button class="close">&times;</button><h2>My Album</h2>
+  <div id="albList"></div>
+  <h2 style="font-size:18px;margin-top:10px">Knitting School notes</h2><div id="albGlos"></div>
+</div></div>
+
+<div class="modal" id="shop"><div class="card" style="width:min(460px,94vw)">
+  <button class="close">&times;</button><h2>Shop</h2>
+  <div id="shopList"></div>
+  <div class="row" style="margin-top:8px"><button class="btn y" id="shopFree">Watch ad: +40 coins</button></div>
+</div></div>
+
+<div class="modal" id="studio"><div class="card" style="width:min(440px,94vw);text-align:center">
+  <button class="close">&times;</button><h2>Design your own</h2>
+  <div class="muted">Write any name, number or word (up to 10)</div>
+  <input class="nin" id="stText" maxlength="10" placeholder="YOUR NAME" autocomplete="off">
+  <div class="opts" id="stItems"></div>
+  <div class="muted">Main yarn</div><div class="opts" id="stMain"></div>
+  <div class="muted">Letters yarn</div><div class="opts" id="stAlt"></div>
+  <canvas id="stPrev" width="300" height="332"></canvas>
+  <button class="btn g" id="stGo" style="margin-top:8px">Knit it!</button>
+</div></div>
+<div id="toast"></div>
+<script src="knitrender.js"></script>
+<script src="game.js"></script>
+</body></html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Hoppy Market: Shop Tycoon</title>
+<script src="../play.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+html,body{width:100%;height:100%;overflow:hidden;background:#7cc35a;font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;touch-action:none;overscroll-behavior:none}
+#cv{position:fixed;inset:0;width:100%;height:100%;display:block}
+.hud{position:fixed;left:0;right:0;top:0;display:flex;align-items:flex-start;justify-content:space-between;padding:10px 12px;pointer-events:none;gap:8px}
+.pill{pointer-events:auto;display:flex;align-items:center;gap:8px;background:rgba(40,26,14,.72);color:#fff;border-radius:999px;padding:6px 16px 6px 6px;font-weight:800;font-size:22px;box-shadow:0 3px 0 rgba(0,0,0,.25);backdrop-filter:blur(4px)}
+.coin{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff7b0 0 12%,#ffd23f 13% 55%,#e8a400 56% 100%);box-shadow:inset 0 -3px 0 #b87800,0 1px 0 rgba(0,0,0,.3);position:relative}
+.coin:after{content:"";position:absolute;inset:7px;border-radius:50%;border:2px solid rgba(160,100,0,.45)}
+.lft{display:flex;flex-direction:column;gap:6px;align-items:flex-start;pointer-events:none}
+.gp{font-size:17px;padding:4px 14px 4px 5px}
+.gemi{width:24px;height:24px;background:linear-gradient(135deg,#ffb3f0,#d23cc8 60%,#8a1f9c);clip-path:polygon(50% 100%,0 35%,22% 5%,78% 5%,100% 35%);}
+.lvbar{display:flex;align-items:center;gap:6px;background:rgba(40,26,14,.6);border-radius:999px;padding:3px 10px 3px 3px;color:#fff;font-weight:800;font-size:12px}
+.lvbar b{width:26px;height:26px;border-radius:50%;background:#4aa3ff;display:flex;align-items:center;justify-content:center;font-size:14px;box-shadow:inset 0 -3px 0 #2b78c9}
+.lvt{width:84px;height:9px;border-radius:5px;background:rgba(255,255,255,.25);overflow:hidden}
+.lvt i{display:block;height:100%;width:0;background:linear-gradient(90deg,#7cf08a,#3ccf55);transition:width .3s}
+.lvl{font-size:12px;opacity:.9}
+.cos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ci{background:#fff;border-radius:16px;padding:8px 4px;box-shadow:0 3px 0 #ecd2ac;cursor:pointer;border:3px solid transparent}
+.ci.on{border-color:#4cc95a}
+.ci img{width:64px;height:48px;object-fit:contain;display:block;margin:0 auto}
+.ci b{display:block;font-size:12px}.ci small{display:block;font-size:11px;color:#2e8f3a;font-weight:700}
+.ci .pr{display:inline-flex;align-items:center;gap:3px;font-weight:900;font-size:13px;margin-top:3px}
+.ci .pr i{width:13px;height:13px;background:linear-gradient(135deg,#ffb3f0,#d23cc8);clip-path:polygon(50% 100%,0 35%,22% 5%,78% 5%,100% 35%)}
+.days{display:flex;gap:5px;justify-content:center;margin:8px 0 14px}
+.days div{width:44px;padding:6px 0;border-radius:10px;background:#fff;font-size:11px;font-weight:800;box-shadow:0 2px 0 #ecd2ac}
+.days div.d{background:#4cc95a;color:#fff}.days div.t{background:#ffc93c}
+.quest{pointer-events:auto;cursor:pointer;display:flex;align-items:center;gap:8px;width:206px;background:#fff8ec;border-radius:14px;padding:6px 10px 6px 6px;box-shadow:0 3px 0 rgba(0,0,0,.22);color:#5a3a1a;font-weight:800;font-size:13px;line-height:1.15}
+.quest.hide{display:none}
+.quest img{width:30px;height:38px;object-fit:contain;flex:none}
+.quest .qt{flex:1;min-width:0}
+.quest .qr{display:flex;align-items:center;gap:6px;margin-top:4px;font-size:12px}
+.quest .qb{flex:1;height:8px;border-radius:4px;background:#ead6b8;overflow:hidden}
+.quest .qb i{display:block;height:100%;width:0;background:linear-gradient(90deg,#7cf08a,#3ccf55);transition:width .3s}
+.quest.ok{background:#4cc95a;color:#fff;animation:qp .5s infinite alternate}
+@keyframes qp{to{transform:scale(1.05)}}
+.trk{display:flex;flex-direction:column;gap:5px}.trk.hide{display:none}
+.tk{display:flex;align-items:center;gap:9px;background:#fff;border-radius:12px;padding:4px 11px 4px 4px;font-weight:900;font-size:14px;color:#5a3a1a;box-shadow:0 3px 0 rgba(0,0,0,.22);width:max-content}
+.tk b{min-width:34px;height:28px;line-height:28px;text-align:center;border-radius:9px;background:#3ccf55;color:#fff;font-size:15px;font-variant-numeric:tabular-nums}
+.tk span{display:flex;align-items:center;gap:4px}.tk img{height:22px;width:22px;object-fit:contain}.tk .dn{color:#2fae48}
+.tk.gd{background:#ffe89a}.tk.ur{animation:qp .3s infinite alternate}.tk.ur b{background:#ff4d4d}
+#keysL{color:#fff;font-weight:800;font-size:16px;margin-top:14px;text-shadow:0 2px 4px rgba(0,0,0,.5)}
+.btns{display:flex;flex-direction:column;gap:8px;align-items:flex-end;pointer-events:none}
+.btn{pointer-events:auto;border:0;cursor:pointer;display:flex;align-items:center;gap:6px;background:#fff;color:#5a3a1a;font-weight:800;font-size:15px;border-radius:14px;padding:8px 12px;box-shadow:0 4px 0 #c9a77c;font-family:inherit}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #c9a77c}
+.btn svg{width:22px;height:22px}
+.btn.green{background:#4cc95a;color:#fff;box-shadow:0 4px 0 #2e8f3a}
+.btn.gold{background:#ffc93c;color:#5a3a00;box-shadow:0 4px 0 #c48f00}
+.btn.round{width:44px;height:44px;padding:0;justify-content:center;border-radius:50%}
+.btn.off{opacity:.5}
+.btn.hide{display:none}
+.boost{font-size:13px}
+#hint{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);color:#5a3a1a;font-weight:800;font-size:17px;padding:9px 18px;border-radius:999px;box-shadow:0 4px 0 rgba(0,0,0,.18);pointer-events:none;white-space:nowrap;transition:opacity .3s}
+#hint:empty{opacity:0}
+#toast{position:fixed;left:50%;top:190px;max-width:86vw;transform:translateX(-50%) scale(.9);background:#5a3a1a;color:#fff;padding:10px 18px;border-radius:14px;font-weight:800;opacity:0;transition:all .25s;pointer-events:none;text-align:center}
+#toast.on{opacity:1;transform:translateX(-50%) scale(1)}
+.modal{position:fixed;inset:0;background:rgba(30,20,10,.55);display:none;align-items:center;justify-content:center;z-index:10;padding:14px}
+.modal.on{display:flex}
+.card{background:linear-gradient(#fff8ec,#ffeccc);border-radius:24px;padding:22px 20px;max-width:430px;width:100%;box-shadow:0 8px 0 #c9975a,0 20px 50px rgba(0,0,0,.35);text-align:center;color:#5a3a1a;position:relative;max-height:92vh;overflow:auto}
+.card h2{font-size:26px;margin-bottom:6px}
+.card p{font-size:16px;margin:6px 0 14px;opacity:.85}
+.x{position:absolute;right:12px;top:12px;width:36px;height:36px;border-radius:50%;border:0;background:#f0d3a8;color:#5a3a1a;font-size:20px;font-weight:900;cursor:pointer}
+.up{display:flex;align-items:center;gap:10px;background:#fff;border-radius:16px;padding:10px;margin:8px 0;text-align:left;box-shadow:0 3px 0 #ecd2ac}
+.up .ic{width:44px;height:44px;border-radius:12px;background:#ffe2b0;display:flex;align-items:center;justify-content:center;flex:none}
+.up .ic svg{width:28px;height:28px}
+.up .tx{flex:1;min-width:0}
+.up b{display:block;font-size:16px}
+.up small{font-size:12px;opacity:.75}
+.dots{display:flex;gap:3px;margin-top:4px}
+.dots i{width:12px;height:6px;border-radius:3px;background:#ead6b8}
+.dots i.f{background:#4cc95a}
+.up .btn{min-width:86px;justify-content:center;font-size:15px}
+.up .btn.no{background:#ddd;color:#999;box-shadow:0 4px 0 #bbb}
+#title{background:radial-gradient(circle at 50% 40%,rgba(255,240,200,.35),rgba(30,20,10,.6))}
+.logo{font-size:44px;font-weight:900;color:#fff;line-height:1;text-shadow:0 4px 0 #d9822b,0 8px 0 #9c5512,0 12px 20px rgba(0,0,0,.35);letter-spacing:1px}
+.logo span{display:block;font-size:22px;color:#ffe08a;text-shadow:0 3px 0 #9c5512;margin-top:8px}
+.big{font-size:24px;padding:14px 40px;margin:22px auto 0;border-radius:20px}
+#tcard{background:none;box-shadow:none;max-width:520px}
+#tcard canvas{width:220px;height:170px;display:block;margin:10px auto}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+@media (max-width:600px){#toast{top:282px}}
+@media (max-width:389px){.hud{zoom:.84}#toast{top:240px}#hint{font-size:15px}}
+@media (max-height:420px){.hud{zoom:.72}#toast{top:12px;padding:7px 14px;font-size:14px}#hint{font-size:14px;padding:6px 14px;bottom:8px}.logo{font-size:32px}.logo span{font-size:17px;margin-top:5px}#tcard canvas{width:150px;height:116px;margin:4px auto}#title .big{margin-top:8px;padding:9px 32px;font-size:20px}#title #keysL{margin-top:8px;font-size:14px}}
+#tcard{overflow:visible!important;max-height:none!important;padding:6px!important}.card{scrollbar-width:thin;scrollbar-color:#e0b98a transparent}
+.boot>*{visibility:hidden!important}
+.fev{position:relative;width:206px;height:18px;border-radius:9px;background:rgba(60,35,10,.62);overflow:hidden}.fev.hide{display:none}.fev i{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,#ffb020,#ffe066);border-radius:9px;transition:width .25s}.fev span{position:absolute;inset:0;text-align:center;font-weight:900;font-size:12px;line-height:18px;letter-spacing:2px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6)}.fev.on{animation:qp .3s infinite alternate}
+#glow{position:fixed;inset:0;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(ellipse at center,rgba(255,200,40,0) 55%,rgba(255,170,20,.5))}#glow.on{opacity:1}
+</style>
+</head>
+<body class="boot">
+<canvas id="cv"></canvas>
+<div class="hud">
+  <div class="lft">
+    <div class="pill"><div class="coin"></div><span id="money">0</span></div>
+    <div class="pill gp"><div class="gemi"></div><span id="gems">0</span></div>
+    <div class="lvbar"><b id="slvl">1</b><div class="lvt"><i id="xpb"></i></div><span id="lvl"></span></div>
+    <div class="quest hide" id="questC"><img id="qI" alt=""><div class="qt"><div id="qD"></div><div class="qr"><div class="qb"><i id="qB"></i></div><span id="qN"></span></div></div></div>
+    <div class="fev hide" id="fev"><i id="fevB"></i><span>RUSH</span></div>
+    <div class="trk hide" id="trk"></div>
+  </div>
+  <div class="btns">
+    <div class="row" style="pointer-events:none;gap:8px">
+      <button class="btn round" id="sndB" title="Sound"><svg viewBox="0 0 24 24" fill="none" stroke="#5a3a1a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h4l5-4v14l-5-4H4z" fill="#5a3a1a"/><path id="sndW" d="M16 9c1.5 1.5 1.5 4.5 0 6M18.5 6.5c3 3 3 8 0 11"/></svg></button>
+      <button class="btn round" id="cosB" title="Wardrobe"><svg viewBox="0 0 24 24"><path d="M4 15c0-5 3.5-9 8-9s8 4 8 9z" fill="#e8b45a"/><path d="M2 15.5h20c0 1.8-4.5 3-10 3s-10-1.2-10-3z" fill="#c98a2e"/><rect x="5" y="12.5" width="14" height="2.6" rx="1.2" fill="#e04848"/></svg></button>
+      <button class="btn" id="upB"><svg viewBox="0 0 24 24" fill="none" stroke="#5a3a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Upgrades</button>
+    </div>
+    <button class="btn gold boost hide" id="cashB"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="13" rx="3" fill="#5a3a00"/><path d="M10 10l5 2.5-5 2.5z" fill="#ffc93c"/></svg><span id="cashT">+$50</span></button>
+    <button class="btn green boost" id="dblB"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="13" rx="3" fill="#fff"/><path d="M10 10l5 2.5-5 2.5z" fill="#4cc95a"/></svg><span id="dblT">Ad: 2x Cash</span></button>
+  </div>
+</div>
+<div id="glow"></div>
+<div id="hint"></div>
+<div id="toast"></div>
+
+<div class="modal on" id="title">
+  <div class="card" id="tcard">
+    <div class="logo">HOPPY MARKET<span>Shop Tycoon</span></div>
+    <canvas id="tcv" width="440" height="340"></canvas>
+    <button class="btn green big" id="playB">Play</button>
+    <div id="keysL"></div>
+  </div>
+</div>
+
+<div class="modal" id="upM"><div class="card">
+  <button class="x" data-close="upM">×</button>
+  <h2>Upgrades</h2><p>Grow your market faster!</p>
+  <div id="upList"></div>
+</div></div>
+
+<div class="modal" id="offM"><div class="card">
+  <h2>Welcome back!</h2>
+  <p>Your helpers kept the shop running while you were away.</p>
+  <div class="pill" style="display:inline-flex;margin:4px auto 10px;font-size:28px"><div class="coin"></div><span id="offAmt">0</span></div>
+  <div class="row"><button class="btn" id="offTake">Collect</button><button class="btn gold" id="offDbl"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="13" rx="3" fill="#5a3a00"/><path d="M10 10l5 2.5-5 2.5z" fill="#ffc93c"/></svg>Watch ad: x2</button></div>
+</div></div>
+
+<div class="modal" id="cosM"><div class="card">
+  <button class="x" data-close="cosM">×</button>
+  <h2>Wardrobe</h2><p>Look great and get a bonus! Earn gems by serving customers and leveling up.</p>
+  <div class="cos" id="cosList"></div>
+</div></div>
+
+<div class="modal" id="dayM"><div class="card">
+  <h2>Daily Gift</h2><p>Come back every day for bigger gifts!</p>
+  <div class="days" id="dayList"></div>
+  <div class="row" style="align-items:center;gap:14px;margin-bottom:12px"><div class="pill" style="font-size:22px"><div class="coin"></div><span id="dayCash">0</span></div><div class="pill gp" style="font-size:22px"><div class="gemi"></div><span id="dayGem">0</span></div></div>
+  <div class="row"><button class="btn" id="dayTake">Collect</button><button class="btn gold" id="dayDbl"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="13" rx="3" fill="#5a3a00"/><path d="M10 10l5 2.5-5 2.5z" fill="#ffc93c"/></svg>Watch ad: x2</button></div>
+</div></div>
+
+<div class="modal" id="bonM"><div class="card">
+  <h2 id="bonT">Bonus</h2><p id="bonP"></p>
+  <div class="row"><button class="btn" data-close="bonM">No thanks</button><button class="btn gold" id="bonGo"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="13" rx="3" fill="#5a3a00"/><path d="M10 10l5 2.5-5 2.5z" fill="#ffc93c"/></svg>Watch ad</button></div>
+</div></div>
+
+<div class="modal" id="goldM"><div class="card">
+  <h2>Golden Market</h2>
+  <p>Move to a bigger, richer town! Your shop starts fresh, but everything sells for <b id="goldMul">more</b> and you keep all your upgrades.</p>
+  <div class="row"><button class="btn" data-close="goldM">Not yet</button><button class="btn gold" id="goldGo">Move!</button></div>
+</div></div>
+
+<script src="game.js"></script>
+</body>
+</html>

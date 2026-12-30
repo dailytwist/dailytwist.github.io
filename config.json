@@ -1,63 +1,14 @@
 {
   "site_name": "DailyTwist",
-  "tagline": "Your daily dose of horoscopes, trivia, puzzles and fun explainers",
   "site_url": "https://www.mydailytwist.com",
-  "contact_email": "",
   "adsense_client": "ca-pub-4439582693861205",
-  "ai_model": "claude-haiku-5-5",
-  "trends_geo": "US",
-  "articles_per_day": 0,
-  "trivia_questions_per_day": 10,
-  "gemini_model": "gemini-3.5-flash-lite",
   "web3forms_key": "69067e7d-35ca-4a6f-9735-7f78f4660230",
-  "languages": [
-    "en",
-    "es",
-    "fr",
-    "de",
-    "pt",
-    "it",
-    "ja",
-    "ar"
-  ],
-  "max_translations_per_run": 50,
-  "ai_delay_seconds": 4,
   "telegram_channel": "dailytwist_daily",
   "android_package": "com.mydailytwist.app",
   "android_sha256": [
     "99:1B:F7:44:2E:8C:13:A5:07:3D:6A:46:A6:48:01:44:43:C7:59:D3:A7:67:18:8C:6B:B9:EA:7C:3C:0B:D4:E1"
   ],
-  "pairs_per_day": 6,
   "goatcounter": "dailytwist",
-  "yearly_topic_langs": [
-    "en",
-    "it",
-    "de",
-    "fr",
-    "es",
-    "ja"
-  ],
-  "yearly_topics_per_run": 10,
-  "dreams_per_day": 0,
-  "guides_per_run": {
-    "tarot": 4,
-    "angel": 4,
-    "birthday": 6,
-    "birthstone": 2
-  },
-  "english_per_run": 0,
-  "names_per_run": 0,
-  "onesignal_app_id": "00f06768-9b43-4ef4-96e1-9a38e56c8844",
-  "lang_weight": {
-    "it": 3,
-    "de": 3,
-    "fr": 2,
-    "es": 2,
-    "pt": 1
-  },
-  "redirects": {
-    "articles/columbia-football-ivy-league-tradition-history": "articles/columbia-football-history-ivy-league-pride-culture"
-  },
-  "names_backfill_per_run": 8,
-  "max_trending_per_day": 1
+  "tagline": "Free browser games and three new puzzles every day",
+  "content_date": "2026-12-30"
 }

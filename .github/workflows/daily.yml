@@ -1,113 +1,64 @@
-name: Daily AI agent + publish
+name: Build and publish the games site
 
 on:
   schedule:
-    - cron: "17 5 * * *"   # 05:17 UTC: today's horoscopes/trivia early, using what is left of yesterday's free AI quota
-    - cron: "23 8 * * *"   # 08:23 UTC: just after Google resets the free Gemini quota
-    - cron: "23 19 * * *"  # 19:23 UTC: continue the backlog (guides, lessons, translations)
+    - cron: "12 7 * * *"   # every morning: new date on the pages, then the Telegram post
   workflow_dispatch:
-    inputs:
-      backfill_days:
-        description: "How many past days to fill (use 5 the first time on the free plan)"
-        required: false
-        default: "0"
   push:
     branches: [main]
-    paths: ["config.json", "site_builder/**", "content/**", ".github/workflows/daily.yml", "android/fingerprints.json"]
+    paths: ["config.json", "build.py", "site/**", "content/**", ".github/workflows/daily.yml"]
 
 permissions:
   contents: write
   pages: write
   id-token: write
 
-concurrency:  # site updates (push) publish right away; the long AI runs queue in their own lane
-  group: ${{ github.event_name == 'push' && 'publish' || 'daily' }}
-  cancel-in-progress: ${{ github.event_name == 'push' }}
+concurrency:
+  group: publish
+  cancel-in-progress: false
 
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 170
+    timeout-minutes: 40
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url || steps.deploy1.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Install Pillow (Pinterest images)
-        continue-on-error: true
-        run: pip install --quiet pillow
-
-      - name: Update time-zone data (Morocco is on GMT since 20 Sep 2026)
-        continue-on-error: true
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq tzdata && python -c "from zoneinfo import ZoneInfo;from datetime import datetime;print('Casablanca offset', datetime.now(ZoneInfo('Africa/Casablanca')).utcoffset())"
-
-      - name: AI agent writes today's content
-        if: github.event_name != 'push'
-        timeout-minutes: 140
-        continue-on-error: true
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: |
-          set -o pipefail
-          rc=0
-          python -u agent/run_daily.py --backfill "${{ github.event.inputs.backfill_days || 0 }}" 2>&1 | tee /tmp/agent.log || rc=$?
-          grep -v -i "key=" /tmp/agent.log | tail -n 400 > content/agent_log.txt || true
-          exit $rc
-
-      - name: Save new content to the repository
-        if: github.event_name != 'push'
-        run: |
-          git config user.name "dailytwist-bot"
-          git config user.email "bot@users.noreply.github.com"
-          python agent/save_content.py
-
+      - run: pip install --quiet markdown==3.11
       - name: Build website
-        run: python site_builder/build.py
-
-      - name: Safety check before publishing (stops the deploy if anything is broken)
+        run: python build.py
+      - name: Check every page and link before publishing
         run: python agent/predeploy_check.py
-
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
       - id: deploy1
         uses: actions/deploy-pages@v4
-        continue-on-error: true   # GitHub Pages sometimes hangs while syncing a big site: try once more below
-        with:
-          timeout: 1800000
+        continue-on-error: true
       - name: Wait a moment before trying again
         if: steps.deploy1.outcome == 'failure'
-        run: sleep 90
+        run: sleep 60
       - id: deploy
         if: steps.deploy1.outcome == 'failure'
         uses: actions/deploy-pages@v4
-        with:
-          timeout: 1800000
-
       - name: Tell search engines about new pages (IndexNow)
         continue-on-error: true
-        run: |
-          sleep 60
-          git config user.name "dailytwist-bot"
-          git config user.email "bot@users.noreply.github.com"
-          python agent/indexnow.py
-          git add content/indexnow_sent.json
-          if ! git diff --cached --quiet; then git commit -m "IndexNow $(date -u +%F)"; git pull --rebase origin main; git push; fi
-
-      - name: Post today's highlights to Telegram
-        if: github.event_name != 'push'
+        run: sleep 30 && python agent/indexnow.py
+      - name: Post today's puzzles to Telegram
+        if: github.event_name == 'schedule'
+        continue-on-error: true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python agent/telegram_post.py
+      - name: Remember what was sent
         run: |
-          python agent/telegram_post.py
-          git add content
-          if ! git diff --cached --quiet; then git commit -m "Telegram post $(date -u +%F)"; git pull --rebase origin main; git push; fi
+          git config user.name "dailytwist-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add state
+          if ! git diff --cached --quiet; then git commit -m "Sent $(date -u +%F)"; git pull --rebase origin main; git push; fi

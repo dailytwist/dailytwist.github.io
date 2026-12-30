@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Solitaire</title><link rel="stylesheet" href="../kit/kit.css">
+<style>
+#table{flex:1;min-height:0;position:relative;margin:4px auto 8px;width:min(100%,calc(100dvh*1.28),1080px);touch-action:none}
+.slot{position:absolute;border-radius:calc(var(--w)*.085);border:2px solid rgba(255,255,255,.16);background:rgba(0,0,0,.14);width:var(--w);height:var(--h);display:grid;place-items:center;color:rgba(255,255,255,.22)}.slot svg{width:46%}
+.slot.stock{cursor:pointer}.slot.stock svg{width:44%;stroke:rgba(255,255,255,.5)}
+.card{position:absolute;left:0;top:0;width:var(--w);height:var(--h);transition:transform .24s cubic-bezier(.25,.8,.3,1);will-change:transform;cursor:pointer;perspective:900px}
+.card .in{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .26s}.card.dn .in{transform:rotateY(180deg)}
+.card .f,.card .b{position:absolute;inset:0;border-radius:calc(var(--w)*.085);backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 1px 3px rgba(0,0,0,.35);background-size:1300% 400%}.card .b{transform:rotateY(180deg);background:url(back.webp) center/100% 100%}
+.card.drag{transition:none;z-index:2000!important}.card.drag .f{box-shadow:0 14px 26px rgba(0,0,0,.4)}.card.hi .f,.slot.hi{box-shadow:0 0 0 4px var(--brass),0 6px 16px rgba(0,0,0,.35)}.card.no{animation:no .28s}@keyframes no{25%{margin-left:-5px}75%{margin-left:5px}}
+#lv{display:flex}#auto{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:3000;display:none}#auto.on{display:inline-flex}
+@media (max-width:760px){.bar{flex-wrap:wrap}#lv{order:9;width:100%}#lv button{flex:1;padding:0 4px;height:33px}#table{width:calc(100% - 8px)}.bar h1{display:none}.bar .stat:first-of-type{margin-right:0}#clk{margin-right:auto}}
+@media (max-height:480px){.bar{min-height:44px;padding:3px 10px}#table{margin:0 auto 2px}}
+</style></head><body><header class="bar"><h1 id="ti">Solitaire<small id="sub"></small></h1><div class="tabs" id="lv" role="group" aria-label="Rules"></div><span class="stat num"><i>Moves</i><span id="mv">0</span></span><span class="stat num" id="clk">0:00</span></header><main id="table"><button class="btn go" id="auto">Finish</button></main>
+<script src="../kit/kit.js"></script><script src="deal.js"></script><script src="game.js"></script></body></html>
