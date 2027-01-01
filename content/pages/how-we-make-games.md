@@ -17,7 +17,7 @@ A game goes on this site when it passes the checks on this page. We publish them
 Every game is played on a wide computer screen and on a narrow phone screen before it is published. Buttons have to be big enough for a thumb, and nothing may sit on top of anything else. Games that can be played with a keyboard say so on their page.
 
 ## Size and speed
-Our biggest game is under 3 MB, which is less than many news pages. The page opens first and the game loads when you press Play, so you do not pay for something you do not want to play.
+Our biggest game is under 5 MB, which is less than many news pages. The page opens first and the game loads when you press Play, so you do not pay for something you do not want to play.
 
 ## Sound and motion
 Every game has a sound button. If your device asks for less motion, the table games follow that setting. [Night Watch](/games/night-watch/) has sudden scares and says so.

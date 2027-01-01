@@ -1,7 +1,7 @@
 title: About DailyTwist
-desc: DailyTwist is a small collection of browser games made by ReadyKit Games: fourteen games, three new puzzles a day, no download and no account.
+desc: DailyTwist is a small collection of browser games made by ReadyKit Games: fifteen games, three new puzzles a day, no download and no account.
 ---
-DailyTwist is a small games site. Every game here is made by us, ReadyKit Games, an independent studio in Morocco. We do not collect games from other places. That is why there are fourteen and not five thousand.
+DailyTwist is a small games site. Every game here is made by us, ReadyKit Games, an independent studio in Morocco. We do not collect games from other places. That is why there are fifteen and not five thousand.
 
 ## What you will find
 **Three new puzzles every day.** A sudoku, a word search that hides a fact, and a detective case. Solve all three and today's block lines up on the front page.

@@ -18,7 +18,7 @@ Un juego llega a esta web cuando pasa las pruebas de esta página. Las publicamo
 Cada juego se prueba en una pantalla ancha de computadora y en una estrecha de móvil antes de publicarse. Los botones deben ser lo bastante grandes para un pulgar y nada puede tapar otra cosa. Los juegos que se pueden jugar con teclado lo dicen en su página.
 
 ## Tamaño y velocidad
-Nuestro juego más grande pesa menos de 3 MB, menos que muchas páginas de noticias. Primero se abre la página y el juego se carga cuando pulsas Jugar, así que no gastas datos en algo que no quieres jugar.
+Nuestro juego más grande pesa menos de 5 MB, menos que muchas páginas de noticias. Primero se abre la página y el juego se carga cuando pulsas Jugar, así que no gastas datos en algo que no quieres jugar.
 
 ## Sonido y movimiento
 Todos los juegos tienen un botón de sonido. Si tu dispositivo pide menos movimiento, los juegos de mesa lo respetan. [Vigilia nocturna](/games/night-watch/) tiene sustos y lo avisa.

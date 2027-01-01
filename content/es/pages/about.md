@@ -1,8 +1,8 @@
 path: quienes-somos
 title: Quiénes somos
-desc: DailyTwist es una pequeña colección de juegos para el navegador hechos por ReadyKit Games: catorce juegos, tres retos nuevos al día, sin descargas ni cuentas.
+desc: DailyTwist es una pequeña colección de juegos para el navegador hechos por ReadyKit Games: quince juegos, tres retos nuevos al día, sin descargas ni cuentas.
 ---
-DailyTwist es una web de juegos pequeña. Todos los juegos los hacemos nosotros, ReadyKit Games, un estudio independiente de Marruecos. No recogemos juegos de otros sitios. Por eso hay catorce y no cinco mil.
+DailyTwist es una web de juegos pequeña. Todos los juegos los hacemos nosotros, ReadyKit Games, un estudio independiente de Marruecos. No recogemos juegos de otros sitios. Por eso hay quince y no cinco mil.
 
 ## Qué vas a encontrar
 **Tres retos nuevos cada día.** Un sudoku, una sopa de letras que esconde un dato y un caso de detectives. Resuelve los tres y el bloque de la portada se alinea.

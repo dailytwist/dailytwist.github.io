@@ -10,5 +10,8 @@ Casi todo lo que ves se hizo para estos juegos. Algunas partes son un regalo de 
 | Mahjong | Los dibujos de las fichas | FluffyStuff, riichi-mahjong-tiles | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Solitario | Las figuras y la baraja clásica | Byron Knoll, Vector Playing Cards | Dominio público |
 | Varios juegos | Sonidos de botones, cartas y melodías cortas | Kenney, kenney.nl | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
+| Hombre Escorpión | Movimientos de lucha | Kay Lousberg, KayKit | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
+| Hombre Escorpión | Cuerpos y caras de base | Comunidad MakeHuman | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
+| Hombre Escorpión | Tipografías Reem Kufi y Tajawal | Khaled Hosny, Boutros Fonts | SIL Open Font License 1.1 |
 | Juegos 3D | three.js | Los autores de three.js | MIT |
 | Toda la web | Tipografía Archivo | Omnibus-Type | SIL Open Font License 1.1 |
